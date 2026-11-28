@@ -135,3 +135,14 @@ Anytime TD (Play 45%+ RB): McCaffrey 63% (fair -168, take -140), Henry 54% (-119
 Skattebo 47%, Bucky Irving 46% (CAR #1 vs RB TDs, #1 RZ TD%). Small: C. Rodriguez 42% (Tuten OUT), Chase 42%, Bijan 42%, Collins 40%.
 Receptions: McBride 5+ vs WSH (TE rec rank #1; 11/11 at 5+, backup QB), JSN 5+ @ SF (WR #5; 10/10), Jefferson 4+ vs ATL (WR #5), Chase 5+ vs NO (#24, 8/10).
 First TD top: Irving 16.2% (+518), McCaffrey 13.3%, Judkins 13.2%, Stevenson 12.3%, Hubbard 11.5%. Size only after the Sunday 11:43 AM inactives rerun.
+
+## Sat 11/28 3:24 PM first TD run: Saturday final, recheck Sunday 11:43 after inactives
+
+`first_td_week.py --week 12` (availability.py, backup fix) + Either Player pairs. Game-day rosters: not posted (Sunday/MNF).
+Charts: `analysis/nfl/out/charts/first_td_wk12.png`, `analysis/nfl/out/charts/first_td_either_wk12.png`.
+Changes since 10:47: CLE Raheim Sanders back on the board (IR return window, Q; Jaleel McLaughlin now off the CLE RB depth chart);
+CLE TE Zaire Mitchell-Paden promoted from practice squad (back in pool); CAR McMillan, Tremble, Waller no longer Questionable.
+Judkins 13.2% to 12.8%. Every other Sunday/MNF top 5 unchanged.
+Top-2 either pairs (take-at): CIN Brown/Chase +305, IND/NYG Taylor/Skattebo +320, TB/CAR Irving/Hubbard +333, ATL/MIN Bijan/Jones +388,
+JAX Meyers/Rodriguez +401, SF/SEA CMC/JSN +436, CLE/LV Judkins/Jeanty +437, BAL/HOU Henry/Collins +460, NE/LAC Stevenson/Hampton +465,
+NYJ Hall/Wilson +471, ARI/WAS McBride/Croskey-Merritt +511. No bets until the Sunday inactives rerun.
