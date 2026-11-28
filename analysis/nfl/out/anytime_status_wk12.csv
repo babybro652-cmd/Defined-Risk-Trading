@@ -35,10 +35,11 @@ CIN,Tanner Hudson,TE,depth chart TE6 (top 3 only); roster: reserve list (R01)
 CLE,Isaiah Bond,WR,depth chart WR6 (top 5 only)
 CLE,Michael Burton,RB,depth chart RB5 (top 3 only); roster: reserve list (R01)
 CLE,Raheim Sanders,RB,injury report: IR; depth chart RB4 (top 3 only)
-DAL,Hunter Luepke,RB,depth chart RB5 (top 3 only)
+DAL,Hunter Luepke,RB,depth chart RB4 (top 3 only)
 DAL,Israel Abanikanda,RB,not on DAL depth chart at RB
 DAL,Jake Ferguson,TE,injury report: Out; inactive (game-day list); roster: inactive (roster)
 DAL,James Mitchell,TE,depth chart TE4 (top 3 only)
+DAL,Jashaun Corbin,RB,not on DAL depth chart at RB
 DAL,Jonathan Mingo,WR,injury report: Out; inactive (game-day list); roster: inactive (roster)
 DAL,Jordan Hudson,WR,not on DAL depth chart at WR
 DAL,Tyler Goodson,RB,not on game-day roster; roster: reserve list (R01)
@@ -48,7 +49,7 @@ DEN,J.K. Dobbins,RB,injury report: Suspension; not on game-day roster; roster: s
 DEN,Lil'Jordan Humphrey,WR,injury report: Out (inactive); inactive (game-day list); depth chart WR6 (top 5 only)
 DEN,RJ Harvey,RB,not on game-day roster; depth chart RB5 (top 3 only); roster: reserve list (R01)
 DET,Jackson Meeks,WR,not on game-day roster; not on DET depth chart at WR; roster: practice squad (P01)
-GB,,,"VACANCY GB: RB out (MarShawn Lloyd, Josh Jacobs, Pierre Strong Jr.); next up Kaleb Johnson"
+GB,,,"VACANCY GB: RB out (Josh Jacobs, Pierre Strong Jr., MarShawn Lloyd); next up Kaleb Johnson"
 GB,Jayden Reed,WR,not on game-day roster; depth chart WR7 (top 5 only); roster: reserve list (R01)
 GB,Josh Jacobs,RB,injury report: Out; inactive (game-day list); roster: inactive (roster)
 GB,MarShawn Lloyd,RB,depth chart RB4 (top 3 only)
@@ -92,7 +93,7 @@ LAR,Davante Adams,WR,not on game-day roster; roster: reserve list (R01)
 LAR,Davis Allen,TE,injury report: Doubtful
 LAR,Jordan Whittington,WR,not on game-day roster; depth chart WR6 (top 5 only); roster: reserve list (R01)
 LAR,Puka Nacua,WR,not on game-day roster; depth chart WR7 (top 5 only); roster: reserve list (R40)
-LAR,Terrance Ferguson,TE,injury report: IR; not on game-day roster; depth chart TE5 (top 3 only); roster: reserve list (R01)
+LAR,Terrance Ferguson,TE,not on game-day roster; depth chart TE5 (top 3 only); roster: reserve list (R01)
 LV,Connor Heyward,RB,depth chart RB4 (top 3 only)
 LV,Deven Thompkins,WR,not on LV depth chart at WR; roster: practice squad (P07)
 LV,Malik Benson,WR,depth chart WR7 (top 5 only)
