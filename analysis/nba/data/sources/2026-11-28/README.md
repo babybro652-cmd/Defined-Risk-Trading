@@ -11,3 +11,5 @@ Jumpers / player tip win: Carter 64 v Davis 57; Sharpe 33 v Diabate 37; Zubac 46
 Expected fives (RotoWire): PHI Maxey, Edgecombe, Caldwell-Pope, Barlow, Jabari Walker (NO Embiid, NO LeBron in this five: check status);
 CHA Coby White, Grayson Allen (Q), Miller, Reid, Diabate; ORL Suggs, A. Black (Q), Bane, F. Wagner, Carter; CHI Giddey, Hield, Okoro, Buzelis, Jalen Smith (P).
 OKC five: SGA, Stirtz, Ajay Mitchell, Peavy, Hartenstein.
+
+## TipProj (tipproj.jpg): Carter 64 / Davis 36; Sharpe 47 / Diabate 53; Zubac 68 / J. Smith 32; Hartenstein 68 / Turner 32; Walker 62 / Sengun 38.
