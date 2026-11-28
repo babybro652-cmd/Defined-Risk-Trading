@@ -36,3 +36,12 @@ Not logged to the Bet Tracker (PrizePicks, not FanDuel) unless Tim places it.
 | 6 | Zion PRA More 28.5 | 37 (25+7+5) | W |
 Legs 3-3. 6-pick Power and Flex both lose. Backups: Booker P+R 36 W, Maxey P+R 15 L.
 Lesson: three of the misses were minutes/script legs (PIT game script, Siakam 25 min in a 24-point IND loss, Daniels 37 min but 5 pts). PHI won 111-87, so the Siakam leg lost to a blowout we did not expect (IND was a home team in a close spread).
+
+## PLACED by Tim (slip: analysis/slips/2026-11-27-prizepicks-flex6.png): $5 6-pick FLEX, paid $11.25 (net +$6.25), 5 of 6
+- Sutton Recs LESS 2.5: 1, W
+- Coleman Rush Atts LESS 19.5 (Tim flipped our MORE; line was above our 17.5 cutoff): 15, W
+- Giannis Pts+Rebs MORE 39.5: 45, W
+- Siakam Pts+Rebs LESS 29.5 (Tim flipped; line above our 26.5 cutoff): 13, W
+- Dyson Daniels PRA MORE 22.5: 16, L
+- Zion PRA MORE 30.5: 37, W
+Lesson: when the PP line is past our cutoff, Tim's flip to the other side won both times. Use cutoffs both ways: line well above our projection = consider LESS.

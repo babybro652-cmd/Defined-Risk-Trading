@@ -42,3 +42,4 @@ Balance snapshots from Tim's FanDuel screenshots. Newest at the bottom. Deposits
 - 11/27 graded 11/28 (est., Tim to confirm balance): staked $14.25 (CBB $9, NFL DEN@PIT $3, NBA MIA@NY $2.25; 9:30 games cancelled, PrizePicks not confirmed). CBB 1-4 (-$5.26 at listed prices), NFL 0-7 (-$3.00), NBA 0-4 (-$2.25: Klay Thompson 3 scored first). Day net about -$10.51.
 - 11/28 plan: CFB $8.00 (5 sides $6.00, 4 anytime TDs $2.00). Leaves $12 for NBA and CBB tonight.
 - 11/28: Tim placed $5 PrizePicks Power Play (over the $20 day budget; day total about $25).
+- 11/27 (logged 11/28): PrizePicks $5 Flex paid $11.25 (+$6.25). Friday net now about -$4.26 (was -$10.51 est.).
