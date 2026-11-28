@@ -35,3 +35,12 @@ Power vs Flex: a 6-pick Power pays about 37.5x, worth it only if most lines are 
 better fit given yesterday's 3/6 and lines likely above our cutoffs.
 Budget: today's $20 is used, so this is over budget. $1 Flex at most, or skip. ORL@WSH tips 5:00: lock legs 1-2 first or use backups.
 Not logged to the Bet Tracker (PrizePicks, not FanDuel) unless Tim places it.
+
+## PLACED (Tim, 5:56 PM): $5 6-pick Power Play, to win $187.50 (slip: analysis/slips/2026-11-28-prizepicks-power6.png)
+1. Kyshawn George Pts+Ast MORE 16.5 (our cutoff 17.5: OK). At Q2 3:37: 5, ORL up 58-36.
+2. Randle PRA MORE 30.5 (our cutoff 28.5: line 2 pts worse)
+3. Diabate Reb MORE 10 (backup; cutoff 9.5: line worse)
+4. SGA Points MORE 31.5 (cutoff 29.5: line worse)
+5. Nembhard Pts+Ast LESS 24.5 (we had MORE 19.5; Tim chose Less at a higher line)
+6. Siakam Pts+Ast LESS 27.5 (we had Pts+Reb MORE 24.5; different stat and side)
+Early payout offered at 5:56: $2.41.
