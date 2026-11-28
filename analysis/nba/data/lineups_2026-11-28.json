@@ -1,0 +1,92 @@
+{
+ "ORL": {
+  "five": [
+   "Desmond Bane",
+   "Tristan da Silva",
+   "Jalen Suggs",
+   "Franz Wagner",
+   "Wendell Carter Jr."
+  ]
+ },
+ "WSH": {
+  "five": [
+   "Kyshawn George",
+   "AJ Dybantsa",
+   "Trae Young",
+   "Anthony Davis",
+   "Alex Sarr"
+  ]
+ },
+ "BKN": {
+  "five": [
+   "Michael Porter Jr.",
+   "Danny Wolf",
+   "Mikel Brown Jr.",
+   "Julius Randle",
+   "Day'Ron Sharpe"
+  ]
+ },
+ "CHA": {
+  "five": [
+   "Grayson Allen",
+   "Brandon Miller",
+   "Coby White",
+   "Naz Reid",
+   "Moussa Diabate"
+  ]
+ },
+ "IND": {
+  "five": [
+   "Kelly Oubre Jr.",
+   "Aaron Nesmith",
+   "Andrew Nembhard",
+   "Pascal Siakam",
+   "Ivica Zubac"
+  ]
+ },
+ "CHI": {
+  "five": [
+   "Buddy Hield",
+   "Isaac Okoro",
+   "Josh Giddey",
+   "Matas Buzelis",
+   "Jalen Smith"
+  ]
+ },
+ "OKC": {
+  "five": [
+   "Bennett Stirtz",
+   "Ajay Mitchell",
+   "Shai Gilgeous-Alexander",
+   "Micah Peavy",
+   "Isaiah Hartenstein"
+  ]
+ },
+ "MIL": {
+  "five": [
+   "Brayden Burries",
+   "Nate Ament",
+   "Ryan Rollins",
+   "Kel'el Ware",
+   "Myles Turner"
+  ]
+ },
+ "PHI": {
+  "five": [
+   "VJ Edgecombe",
+   "Kentavious Caldwell-Pope",
+   "Tyrese Maxey",
+   "Jabari Walker",
+   "Adem Bona"
+  ]
+ },
+ "HOU": {
+  "five": [
+   "Amen Thompson",
+   "Kevin Durant",
+   "Fred VanVleet",
+   "Jabari Smith Jr.",
+   "Alperen Sengun"
+  ]
+ }
+}
