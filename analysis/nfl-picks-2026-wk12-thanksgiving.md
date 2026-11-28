@@ -113,3 +113,25 @@ First TD: T.J. Watt fumble recovery in the end zone (1Q 6:03, defense). Then DK 
 - Coleman first TD: L | Warren first TD: L (20 car, 46 yds) | Sutton first TD: L (1 rec, 4 yds)
 - Either Coleman/Warren: L | Either Coleman/Sutton: L | Either Warren/Dowdle: L
 All 7 lost: -$3.00 (no payout to estimate, so the missing prices do not matter). Coleman's workload held (23 touches) but DEN's offense scored 0 TD vs Rudolph's PIT. A defensive TD first is the noise first TD carries (no model covers it).
+
+## Sat 11/28 recheck: Sunday + MNF slate (11 games)
+
+Built 10:48 AM ET: `build_tracker.py --week 12 --slate 12 --injuries-only`, `first_td_week.py --week 12` (availability.py, backup fix).
+Sheet: Injuries + Week Shortlist pushed (shortlist trimmed to Sunday/MNF rows, 137 players). Game-day rosters: not posted yet.
+No Sunday picks were logged before this run, so nothing to drop. Thu/Fri picks above are all played.
+
+QB changes in the lines: SF Mac Jones (Purdy OUT, SF -1.5 to +1.5), LAC Uiagalelei (Herbert OUT) and NE DeVito (Maye OUT), total 45.5 to 34.5;
+IND Richardson (line IND -2.5 to +5.5), MIA McCord (MIA -1.5 to +5.5), ARI Josh Johnson, LV Mendoza. Other moves: JAX -5.5 to -14, HOU -1.5 to -6.5, CIN -6.5 to -9.5.
+
+Hand checks (ESPN athlete pages):
+- Michael Wilson ARI: IR (neck) since 11/10, not on the injuries feed. Drop correct.
+- James Conner ARI: IR (foot), "working to return". Drop correct.
+- Demarcus Robinson SF: active, WR6, inactive Wk 11, 4 games all year. Drop correct.
+- Ja'Tavion Sanders CAR: active, TE5, inactive Wks 8, 10, 11. Drop correct.
+- Kyle Juszczyk SF: active FB (11 games, 23-38 snaps); the RB top-3 rule drops him. False drop, no betting impact (FB, about 2% TD share).
+- Also confirmed: De'Von Achane (IR knee 9/28) and Terry McLaurin (IR, knee surgery 10/30) are off the feed but correctly dropped.
+
+Anytime TD (Play 45%+ RB): McCaffrey 63% (fair -168, take -140), Henry 54% (-119 / +101), Charbonnet 49% (+105 / +126), J. Taylor 49% (backup QB cut),
+Skattebo 47%, Bucky Irving 46% (CAR #1 vs RB TDs, #1 RZ TD%). Small: C. Rodriguez 42% (Tuten OUT), Chase 42%, Bijan 42%, Collins 40%.
+Receptions: McBride 5+ vs WSH (TE rec rank #1; 11/11 at 5+, backup QB), JSN 5+ @ SF (WR #5; 10/10), Jefferson 4+ vs ATL (WR #5), Chase 5+ vs NO (#24, 8/10).
+First TD top: Irving 16.2% (+518), McCaffrey 13.3%, Judkins 13.2%, Stevenson 12.3%, Hubbard 11.5%. Size only after the Sunday 11:43 AM inactives rerun.
