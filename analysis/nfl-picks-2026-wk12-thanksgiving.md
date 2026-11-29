@@ -146,3 +146,30 @@ Judkins 13.2% to 12.8%. Every other Sunday/MNF top 5 unchanged.
 Top-2 either pairs (take-at): CIN Brown/Chase +305, IND/NYG Taylor/Skattebo +320, TB/CAR Irving/Hubbard +333, ATL/MIN Bijan/Jones +388,
 JAX Meyers/Rodriguez +401, SF/SEA CMC/JSN +436, CLE/LV Judkins/Jeanty +437, BAL/HOU Henry/Collins +460, NE/LAC Stevenson/Hampton +465,
 NYJ Hall/Wilson +471, ARI/WAS McBride/Croskey-Merritt +511. No bets until the Sunday inactives rerun.
+
+## Sun 11/29 11:43 AM inactives rerun (1 PM games)
+
+`first_td_week.py --week 12` (availability.py) and `build_tracker.py --week 12 --slate 12 --injuries-only`. Game-day rosters: posted for all 1 PM games.
+Charts: `analysis/nfl/out/charts/first_td_wk12.png`, `analysis/nfl/out/charts/first_td_either_wk12.png`.
+
+New drops since Sat 3:24 PM (game-day inactives): HOU Woody Marks RB (59% snaps) and Marvin Harrison Jr. WR (62%); CIN Tee Higgins WR (Out, 80%),
+Cam Grandy TE; NO CJ Donaldson RB; NYG Theo Johnson TE (57%); NYJ Isaiah Williams WR; BAL Elijah Sarratt WR; TEN Nicholas Singleton RB.
+Moves: Chase 14.6% to 17.1% first TD (Higgins out), Gesicki into CIN top 3; Collins 9.7% to 12.0%, Tank Dell 10.2% and Montgomery 9.9% (Marks out);
+Skattebo 13.9% to 15.0%, Nabers 10.5% to 11.4% (Theo Johnson out). JAX, NYJ/MIA, ATL/MIN unchanged (Bijan 12.5% to 11.7%).
+Anytime TD: Montgomery 58.7% (fair -142, take -118), Henry 54.3% (-119 / +101), J. Taylor 49.4% (+102 / +123), Skattebo 46.6% (+114 / +137).
+
+| Game | First TD top 3 (take-at) | Top either pair (take-at) |
+|---|---|---|
+| NO@CIN | Chase 17.1% (+603), C. Brown 14.8% (+710), Gesicki 7.0% (+1622) | Chase or Brown 31.9% (+276) |
+| BAL@HOU | Collins 12.0% (+903), Henry 12.0% (+904), Dell 10.2% (+1073) | Collins or Henry 23.9% (+402) |
+| NYG@IND | Skattebo 15.0% (+698), J. Taylor 14.6% (+720), Nabers 11.4% (+955) | Skattebo or Taylor 29.7% (+304) |
+| TEN@JAX | Meyers 12.3% (+878), C. Rodriguez 11.7% (+926), Strange 10.3% (+1068) | Meyers or Rodriguez 24.0% (+400) |
+| NYJ@MIA | B. Hall 11.3% (+964), G. Wilson 10.6% (+1036), McCord 7.5% (+1493) | Hall or Wilson 21.8% (+449) |
+| ATL@MIN | A. Jones 12.1% (+896), Bijan 11.7% (+924), Jefferson 11.0% (+993) | Jones or Bijan 23.8% (+405) |
+
+PrizePicks 1 PM legs: Henry, Nabers, Skattebo, Olave all active, no designation. Theo Johnson out helps Nabers; Tyrone Tracy is RB4, helps Skattebo.
+Later legs (McBride, JSN, Jeanty): not dropped, preliminary until their own inactives.
+
+Suggested NFL plan ($3.75, cap $4; BET only at take-at or longer):
+Skattebo ATD $0.50, Henry ATD $0.50, Montgomery ATD $0.50, J. Taylor ATD $0.50, Chase or Brown either $0.50, Skattebo or Taylor either $0.50,
+Chase first TD $0.25, Skattebo first TD $0.25, Collins or Henry either $0.25. First TD is mostly noise. No promises.
