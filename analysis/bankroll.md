@@ -43,3 +43,4 @@ Balance snapshots from Tim's FanDuel screenshots. Newest at the bottom. Deposits
 - 11/28 plan: CFB $8.00 (5 sides $6.00, 4 anytime TDs $2.00). Leaves $12 for NBA and CBB tonight.
 - 11/28: Tim placed $5 PrizePicks Power Play (over the $20 day budget; day total about $25).
 - 11/27 (logged 11/28): PrizePicks $5 Flex paid $11.25 (+$6.25). Friday net now about -$4.26 (was -$10.51 est.).
+- 11/28 graded 11/29 (est., Tim to confirm balance): PrizePicks $5 Power Play lost (4 W, 1 L, Diabate DNP; SGA 31 vs 31.5): -$5.00. CFB picks not confirmed placed; if placed at $8: sides 2-3 (-$2.17), ATDs 2-1 (about +$0.41), about -$1.76. Day net about -$5.00 (PP only) or about -$6.76 with CFB. NBA/CBB graded separately.

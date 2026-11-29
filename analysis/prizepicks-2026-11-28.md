@@ -44,3 +44,25 @@ Not logged to the Bet Tracker (PrizePicks, not FanDuel) unless Tim places it.
 5. Nembhard Pts+Ast LESS 24.5 (we had MORE 19.5; Tim chose Less at a higher line)
 6. Siakam Pts+Ast LESS 27.5 (we had Pts+Reb MORE 24.5; different stat and side)
 Early payout offered at 5:56: $2.41.
+
+## Results (graded 11/29, ESPN box scores)
+Placed $5 6-pick Power Play:
+| Leg | Line | Actual | Result |
+|---|---|---|---|
+| Kyshawn George Pts+Ast | MORE 16.5 | 13+4 = 17 | W |
+| Randle PRA | MORE 30.5 | 28+6+3 = 37 | W |
+| Diabate Reb | MORE 10 | DNP | Void (removed) |
+| SGA Points | MORE 31.5 | 31 | L (by half a point) |
+| Nembhard Pts+Ast | LESS 24.5 | 9+9 = 18 | W |
+| Siakam Pts+Ast | LESS 27.5 | 14+4 = 18 | W |
+Slip: 4 W, 1 L, 1 void. Power Play drops to 5 picks and needs all to hit, so it lost. Net -$5.00.
+(Taking SGA at our 29.5 cutoff would have won it; the early payout offer was $2.41.)
+
+Our 6 suggested legs (graded at our cutoffs, tracking only): 3/6.
+- Franz Wagner PRA More 37.5: 23+4+6 = 33, L
+- Kyshawn George P+A More 17.5: 17, L (W at the 16.5 PP line)
+- Siakam P+R More 24.5: 14+5 = 19, L (30 min, close game, still short)
+- SGA Pts More 29.5: 31, W
+- Durant Pts Less 23.5: 16, W
+- Randle PRA More 28.5: 37, W
+Backups: Nembhard P+A More 19.5: 18, L. Diabate Reb More 9.5: DNP.
