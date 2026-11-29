@@ -68,3 +68,6 @@ after 2 weeks out), Avdija / POR (10.5-pt favorite), Jalen Johnson PRA (6 of 10,
 - Power (all 6) is a long shot: worth it only if every line is at or past our cutoff.
 - Stake: $2 A, $1.50 B, $1.50 C, all Flex = $5 total. Leaves $15 of the $20 day for FanDuel. Stop if down $20.
 - Not logged to the Bet Tracker (PrizePicks, not FanDuel) unless Tim places it.
+
+## How to read the cutoffs (Tim asked 11/29)
+Two numbers are always in the same order: first = MORE cutoff (take MORE if the PP line is at or BELOW it), second = LESS cutoff (take LESS if the line is at or ABOVE it). The word MORE/LESS on a leg is only our lean (which side we expect the line to land on). Line between the two numbers = skip, use a backup.

@@ -15,3 +15,6 @@ Jumpers + cheat-sheet player tip win / TipProj / StarTool team tip (away first):
 - MIN@SAC: Gobert* 56 v Sabonis 35 | TipProj 68/32 | StarTool MIN 62
 (* = injury designation)
 StarTool top per game: Giannis 20, Luka 23, Wemby 18, K. George 20, Collins 16, Brunson 17, Barnes 16, Avdija 17, Ingram/Garland 15, Dosunmu/McDaniels 17.
+
+## First basket cheat sheet cards 1-2 (cheatsheet_fb_card1/2.jpg). Flags: Edey (D) MEM; Josh Hart (Q) NY; Quickley (Q), Walter (Q) TOR; Gobert (Q) MIN; LaVine (Q) SAC; A. Black (Q) ORL.
+High 1st-shot rates: Luka 47% (59% 1st bsk), Barnes 69%, Merrill 67%, Paul George 38%, Vassell 39%, Brunson 37%, Sabonis 35%.
