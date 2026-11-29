@@ -626,6 +626,7 @@ as StarTool: it never changes a pick, rank, fair price or the play list. It says
   `out/cheatsheet/fbsheet_log.csv` for the scorecard. Light check (20% sheet method split, ranking only): Randle,
   Embiid, Sharpe hold; Cade - Other fell to #10 (sheet Oth 21%), Daniss Jenkins - 3PT (sheet 3P 60%) rose to #4 and
   replaced it in Bets A1684:H1684 ($0.10, est 5.0%, fair +1,883, take +2,280). Sheet note: Horford's method split sums to 120%.
+- 11/29 2:30 PM (step 1): 10 games; NBA daily lineups feed expected fives (`data/lineups_2026-11-29.json`, accents stripped), co-start jumper rule. Edey OUT, Stewart (Q) jumps for MEM. Play list LAL 89, SA 91, UTAH 80, ORL 78, POR 83; skipped MIN 69, GS 67, TOR 60, NY 54, MIA 52. NBA cap $4: 6 straights $0.50 + method $0.70 = $3.70. Bets full: logged only in `out/play_list_2026-11-29.md`. NBA tab rebuilt (485 rows) and reformatted. Charts fb/plan/team_fb/method_2026-11-29. Graded 11/28: top 3 1 of 5 (Zubac #1, also Zubac - Other hit).
 
 ## Tim vs model log (first basket)
 
