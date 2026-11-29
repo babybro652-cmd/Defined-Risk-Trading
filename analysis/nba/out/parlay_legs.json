@@ -91,6 +91,14 @@
    "note": "97 starts"
   },
   {
+   "player": "Grayson Allen",
+   "team": "CHA",
+   "game": "BKN @ CHA",
+   "market": "3+ threes",
+   "p": 0.583,
+   "note": "30 starts"
+  },
+  {
    "player": "Brandon Miller",
    "team": "CHA",
    "game": "BKN @ CHA",
@@ -155,12 +163,12 @@
    "note": "72 starts"
   },
   {
-   "player": "Josh Giddey",
+   "player": "Tre Jones",
    "team": "CHI",
    "game": "IND @ CHI",
    "market": "3+ threes",
-   "p": 0.171,
-   "note": "69 starts"
+   "p": 0.049,
+   "note": "41 starts"
   },
   {
    "player": "Matas Buzelis",
