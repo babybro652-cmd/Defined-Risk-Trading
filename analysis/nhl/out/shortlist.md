@@ -41,5 +41,7 @@ Only categories that beat their price season to date: NBA 3+ threes, NHL 3+ SOG,
 
 ### NBA
 - **2-leg #1:** Brandon Miller 3+ threes (66%, BKN @ CHA) + Michael Porter Jr. 3+ threes (64%, BKN @ CHA). Fair +138 (42%); take +162 or longer; same game, correlated, fair price is optimistic.
+- **2-leg #2:** Brandon Miller 3+ threes (66%, BKN @ CHA) + Grayson Allen 3+ threes (58%, BKN @ CHA). Fair +162 (38%); take +188 or longer; same game, correlated, fair price is optimistic.
+- **2-leg #3:** Michael Porter Jr. 3+ threes (64%, BKN @ CHA) + Grayson Allen 3+ threes (58%, BKN @ CHA). Fair +168 (37%); take +194 or longer; same game, correlated, fair price is optimistic.
 
 <!-- parlays:end -->
