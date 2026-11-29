@@ -9,8 +9,8 @@ First basket,Luka Doncic,LAL @ MEM 4:00,"Est 25% (fair +304; old model 27%; chai
 First basket,Bam Adebayo,MIA @ CLE 3:30,"Est 20% (fair +393; old model 15%; tip jumper x1.2 if his team wins the tip; chain model): MIA scores first 51%; first pts 23/73 and first shot 33/73 starts 25-26, 5/18 26-27, first 3 FGA 1.02 per start, FG 47%; CLE vs C x0.85",Better than +393,,,,,,,,,,,,,,
 First basket,Scottie Barnes,TOR vs DEN 6:00,"Est 17% (fair +473; old model 11%; chain model): TOR scores first 54%; first pts 12/80 and first shot 13/80 starts 25-26, 4/13 26-27, first 3 FGA 0.53 per start, FG 50%; DEN vs F x1.11",Better than +473,,,,,,,,,,,,,,
 First basket,Charles Bassey,GS vs LAC 8:30,"Est 17% (fair +491; old model 23%; tip jumper x1.2 if his team wins the tip; chain model): GS scores first 57%; first pts 0/0 and first shot 0/0 starts 25-26, 3/6 26-27, first 3 FGA 0.67 per start, FG 61%; LAC vs C x0.99",Better than +491,,,,,,,,,,,,,,
-First basket,Karl-Anthony Towns,NY vs ATL 6:00,"Est 16% (fair +528; old model 10%; tip jumper x1.2 if his team wins the tip; chain model): NY scores first 52%; first pts 17/77 and first shot 15/77 starts 25-26, 3/18 26-27, first 3 FGA 0.60 per start, FG 52%; ATL vs C x1.15",Better than +528,,,,,,,,,,,,,,
 First basket,Wendell Carter Jr.,ORL @ DET 6:00,"Est 16% (fair +535; old model 13%; tip jumper x1.2 if his team wins the tip; chain model): ORL scores first 60%; first pts 18/78 and first shot 21/78 starts 25-26, 4/18 26-27, first 3 FGA 0.66 per start, FG 52%; DET vs C x0.99",Better than +535,,,,,,,,,,,,,,
+First basket,Donovan Clingan,POR vs NO 6:00,"Est 15% (fair +558; old model 10%; tip jumper x1.2 if his team wins the tip; chain model): POR scores first 63%; first pts 14/77 and first shot 12/77 starts 25-26, 2/19 26-27, first 3 FGA 0.59 per start, FG 53%; NO vs C x0.86",Better than +558,,,,,,,,,,,,,,
 First basket,Nikola Jokic,DEN @ TOR 6:00,"Est 15% (fair +566; old model 12%; tip jumper x1.2 if his team wins the tip; chain model): DEN scores first 46%; first pts 20/66 and first shot 18/66 starts 25-26, 4/17 26-27, first 3 FGA 0.69 per start, FG 54%; TOR vs C x1.08",Better than +566,,,,,,,,,,,,,,
 Team first basket,Bam Adebayo,MIA @ CLE,"Model share of MIA's first points 39% (old 29%); raw 25-26 23/73, first shot 33/73, FG 47%",Better than +154,,,,,,,,,,,,,,
 Team first basket,Victor Wembanyama,SA vs BOS,"Model share of SA's first points 38% (old 38%); raw 25-26 24/57, first shot 22/57, FG 52%",Better than +164,,,,,,,,,,,,,,
@@ -29,12 +29,12 @@ Game (ET),Away jumper (tip win%),Home jumper (tip win%),Away wins tip,Away score
 MIA @ CLE 3:30,Bam Adebayo (69%),Jarrett Allen (67%),0.522,0.514,"CLE: Evan Mobley, Nae'Qwan Tomlin",,,,,,,,,,,,,
 LAL @ MEM 4:00,Walker Kessler (72%),Isaiah Stewart (24%),0.895,0.659,"MEM: Jerami Grant, GG Jackson",,,,,,,,,,,,,
 BOS @ SA 4:00,Neemias Queta (42%),Victor Wembanyama (88%),0.088,0.341,BOS: Mitchell Robinson; SA: Tobias Harris,,,,,,,,,,,,,
-PHX @ UTAH 5:00,Oso Ighodaro (38%),Jusuf Nurkic (71%),0.202,0.413,"PHX: Mark Williams; UTAH: Jaren Jackson Jr., Lauri Markkanen",,,,,,,,,,,,,
+PHX @ UTAH 5:00,Oso Ighodaro (38%),Jusuf Nurkic (71%),0.202,0.413,"PHX: Mark Williams; UTAH: Jaren Jackson Jr., Lauri Markkanen, Svi Mykhailiuk",,,,,,,,,,,,,
 ORL @ DET 6:00,Wendell Carter Jr. (67%),John Collins (36%),0.782,0.599,"ORL: Paolo Banchero, Jonathan Isaac, Noah Penda, Kevin Porter Jr.; DET: Cade Cunningham, Jalen Duren, Duncan Robinson",,,,,,,,,,,,,
-ATL @ NY 6:00,Onyeka Okongwu (44%),Karl-Anthony Towns (48%),0.463,0.483,"ATL: Mouhamed Gueye, Jock Landale, CJ McCollum, Asa Newell; NY: OG Anunoby, Jordan Clarkson, Andre Drummond, Miles McBride",,,,,,,,,,,,,
+ATL @ NY 6:00,Onyeka Okongwu (44%),Karl-Anthony Towns (48%),0.463,0.482,"ATL: Mouhamed Gueye, Jock Landale, CJ McCollum, Asa Newell; NY: Andre Drummond, Josh Hart",,,,,,,,,,,,,
 DEN @ TOR 6:00,Nikola Jokic (52%),Jakob Poeltl (62%),0.402,0.46,"TOR: RJ Barrett, Kawhi Leonard",,,,,,,,,,,,,
-NO @ POR 6:00,Yves Missi (22%),Donovan Clingan (58%),0.168,0.379,"NO: Bennedict Mathurin; POR: Yang Hansen, Vit Krejci, Shaedon Sharpe, Chris Youngblood",,,,,,,,,,,,,
-LAC @ GS 8:30,Brook Lopez (60%),Charles Bassey (75%),0.331,0.426,"LAC: Jordan Miller; GS: Jimmy Butler III, Stephen Curry, Moses Moody, Kristaps Porzingis",,,,,,,,,,,,,
+NO @ POR 6:00,Yves Missi (22%),Donovan Clingan (58%),0.168,0.368,"NO: Bennedict Mathurin, Zion Williamson; POR: Yang Hansen, Vit Krejci, Shaedon Sharpe, Robert Williams III",,,,,,,,,,,,,
+LAC @ GS 8:30,Brook Lopez (60%),Charles Bassey (75%),0.331,0.426,"LAC: Jordan Miller, Yanic Konan Niederhauser; GS: Jimmy Butler III, Stephen Curry, Moses Moody, Kristaps Porzingis",,,,,,,,,,,,,
 MIN @ SAC 9:00,Rudy Gobert (55%),Domantas Sabonis (35%),0.693,0.587,"MIN: LaMelo Ball, Jaylen Clark, Donte DiVincenzo, Anthony Edwards; SAC: Zach LaVine, Maxime Raynaud",,,,,,,,,,,,,
 ,,,,,,,,,,,,,,,,,,
 "First basket method: game level (first points incl FT, and first basket = first made FG)",,,,,,,,,,,,,,,,,,
@@ -44,9 +44,9 @@ LAL @ MEM 4:00,0.659,0.32,0.335,0.269,0.076,0.338,0.366,0.295,+212 / +198 / +272
 BOS @ SA 4:00,0.341,0.322,0.24,0.318,0.119,0.359,0.263,0.378,+210 / +316 / +215 / +737,+179 / +280 / +165,,,,,,,,
 PHX @ UTAH 5:00,0.413,0.31,0.331,0.273,0.086,0.34,0.362,0.298,+223 / +202 / +266 / +1063,+194 / +176 / +236,,,,,,,,
 ORL @ DET 6:00,0.599,0.39,0.25,0.231,0.129,0.445,0.264,0.291,+157 / +300 / +333 / +672,+125 / +278 / +244,,,,,,,,
-ATL @ NY 6:00,0.483,0.345,0.261,0.287,0.107,0.377,0.284,0.339,+190 / +283 / +248 / +837,+165 / +252 / +195,,,,,,,,
+ATL @ NY 6:00,0.482,0.345,0.261,0.287,0.107,0.377,0.284,0.339,+190 / +283 / +248 / +837,+165 / +252 / +195,,,,,,,,
 DEN @ TOR 6:00,0.46,0.348,0.206,0.346,0.101,0.403,0.219,0.378,+187 / +386 / +189 / +893,+148 / +356 / +165,,,,,,,,
-NO @ POR 6:00,0.379,0.327,0.207,0.308,0.159,0.375,0.232,0.393,+206 / +384 / +225 / +530,+167 / +332 / +154,,,,,,,,
+NO @ POR 6:00,0.368,0.326,0.206,0.309,0.16,0.374,0.231,0.395,+207 / +385 / +224 / +526,+168 / +332 / +153,,,,,,,,
 LAC @ GS 8:30,0.426,0.293,0.278,0.352,0.077,0.311,0.292,0.396,+241 / +260 / +184 / +1205,+221 / +242 / +152,,,,,,,,
 MIN @ SAC 9:00,0.587,0.349,0.293,0.255,0.103,0.393,0.327,0.28,+187 / +241 / +292 / +870,+155 / +206 / +257,,,,,,,,
 ,,,,,,,,,,,,,,,,,,
@@ -57,20 +57,20 @@ Luka Doncic,LAL,LAL @ MEM 4:00,0.248,+304,0.118,0.557,0.325,0.029,+3320,0.138,+6
 Bam Adebayo,MIA,MIA @ CLE 3:30,0.203,+393,0.324,0.474,0.202,0.066,+1422,0.096,+941,0.041,+2341,38.0,869.0,,,
 Scottie Barnes,TOR,TOR vs DEN 6:00,0.175,+473,0.369,0.565,0.066,0.064,+1454,0.099,+914,0.012,+8524,24.0,970.0,,,
 Charles Bassey,GS,GS vs LAC 8:30,0.169,+491,0.607,0.387,0.006,0.103,+874,0.066,+1427,0.001,+90813,9.0,220.0,,,
-Karl-Anthony Towns,NY,NY vs ATL 6:00,0.159,+528,0.457,0.181,0.362,0.073,+1274,0.029,+3373,0.058,+1635,25.0,939.0,,,
 Wendell Carter Jr.,ORL,ORL @ DET 6:00,0.158,+535,0.505,0.198,0.297,0.08,+1155,0.031,+3113,0.047,+2036,30.0,572.0,,,
+Donovan Clingan,POR,POR vs NO 6:00,0.152,+558,0.575,0.088,0.337,0.088,+1043,0.013,+7377,0.051,+1854,20.0,617.0,,,
 Nikola Jokic,DEN,DEN @ TOR 6:00,0.15,+566,0.293,0.442,0.265,0.044,+2173,0.066,+1405,0.04,+2417,32.0,1122.0,,,
 Ace Bailey,UTAH,UTAH vs PHX 5:00,0.149,+570,0.329,0.34,0.331,0.049,+1938,0.051,+1874,0.049,+1922,22.0,713.0,,,
-Jrue Holiday,POR,POR vs NO 6:00,0.148,+574,0.285,0.251,0.464,0.042,+2267,0.037,+2589,0.069,+1352,15.0,590.0,,,
-Donovan Clingan,POR,POR vs NO 6:00,0.148,+577,0.575,0.088,0.337,0.085,+1077,0.013,+7600,0.05,+1913,20.0,617.0,,,
+Karl-Anthony Towns,NY,NY vs ATL 6:00,0.149,+571,0.457,0.181,0.362,0.068,+1367,0.027,+3609,0.054,+1753,25.0,939.0,,,
+Ja Morant,POR,POR vs NO 6:00,0.149,+573,0.301,0.49,0.208,0.045,+2133,0.073,+1273,0.031,+3130,13.0,210.0,,,
 Austin Reaves,LAL,LAL @ MEM 4:00,0.147,+581,0.282,0.35,0.368,0.041,+2313,0.051,+1847,0.054,+1750,20.0,688.0,,,
 Jusuf Nurkic,UTAH,UTAH vs PHX 5:00,0.146,+587,0.446,0.403,0.151,0.065,+1439,0.059,+1606,0.022,+4458,7.0,186.0,,,
-Jalen Brunson,NY,NY vs ATL 6:00,0.144,+595,0.154,0.604,0.242,0.022,+4429,0.087,+1051,0.035,+2772,39.0,1212.0,,,
-Deni Avdija,POR,POR vs NO 6:00,0.14,+615,0.584,0.186,0.23,0.082,+1124,0.026,+3741,0.032,+3004,27.0,923.0,,,
+Deni Avdija,POR,POR vs NO 6:00,0.142,+604,0.584,0.186,0.23,0.083,+1106,0.026,+3683,0.033,+2957,27.0,923.0,,,
 Domantas Sabonis,SAC,SAC vs MIN 9:00,0.139,+617,0.805,0.161,0.034,0.112,+791,0.023,+4342,0.005,+21161,24.0,420.0,,,
 Jaden McDaniels,MIN,MIN @ SAC 9:00,0.138,+627,0.3,0.521,0.18,0.041,+2324,0.072,+1295,0.025,+3946,27.0,870.0,,,
 Jarrett Allen,CLE,CLE vs MIA 3:30,0.136,+637,0.624,0.361,0.015,0.085,+1080,0.049,+1940,0.002,+49157,26.0,577.0,,,
 Keyonte George,UTAH,UTAH vs PHX 5:00,0.135,+641,0.342,0.371,0.286,0.046,+2065,0.05,+1895,0.039,+2487,27.0,780.0,,,
+Jalen Brunson,NY,NY vs ATL 6:00,0.132,+656,0.154,0.604,0.242,0.02,+4826,0.08,+1151,0.032,+3023,39.0,1212.0,,,
 Giannis Antetokounmpo,MIA,MIA @ CLE 3:30,0.13,+670,0.728,0.242,0.03,0.095,+958,0.031,+3083,0.004,+25520,21.0,922.0,,,
 Franz Wagner,ORL,ORL @ DET 6:00,0.129,+676,0.493,0.396,0.111,0.064,+1474,0.051,+1861,0.014,+6871,30.0,742.0,,,
 Walker Kessler,LAL,LAL @ MEM 4:00,0.129,+676,0.913,0.049,0.038,0.118,+750,0.006,+15728,0.005,+20295,4.0,332.0,,,
@@ -79,7 +79,8 @@ Bones Hyland,MIN,MIN @ SAC 9:00,0.121,+724,0.24,0.164,0.596,0.029,+3335,0.02,+49
 ,,,,,,,,,,,,,,,,,,
 "First basket: probable starters, all 30 teams (estimate from recent starts)",,,,,,,,,,,,,,,,,,
 Player,Tm,Pos,GS 26,FB 26,Team 1st 26,1st shot 26,GS 25,FB 25,Team 1st 25,1st shot 25,Blend FB%,Blend team 1st%,Blend 1st shot%,Pre 26 (GS / FB / T1 / S1),First pts incl FT 25,Injury,"FG% (blend, shrunk)",Model share v2 (no opp)
-Luka Doncic,LAL,G,17,5,10,8,65,11,20,33,"=ARRAYFORMULA(IF($B$3*D82:D261+H82:H261=0,""-"",($B$3*E82:E261+I82:I261)/($B$3*D82:D261+H82:H261)))","=ARRAYFORMULA(IF($B$3*D82:D261+H82:H261=0,""-"",($B$3*F82:F261+J82:J261)/($B$3*D82:D261+H82:H261)))","=ARRAYFORMULA(IF($B$3*D82:D261+H82:H261=0,""-"",($B$3*G82:G261+K82:K261)/($B$3*D82:D261+H82:H261)))",'3 / 1 / 1 / 2,10,,0.468,0.407
+Luka Doncic,LAL,G,17,5,10,8,65,11,20,33,"=ARRAYFORMULA(IF($B$3*D82:D263+H82:H263=0,""-"",($B$3*E82:E263+I82:I263)/($B$3*D82:D263+H82:H263)))","=ARRAYFORMULA(IF($B$3*D82:D263+H82:H263=0,""-"",($B$3*F82:F263+J82:J263)/($B$3*D82:D263+H82:H263)))","=ARRAYFORMULA(IF($B$3*D82:D263+H82:H263=0,""-"",($B$3*G82:G263+K82:K263)/($B$3*D82:D263+H82:H263)))",'3 / 1 / 1 / 2,10,,0.468,0.407
+Landry Shamet,NY,G,7,2,4,2,12,1,2,4,,,,'0 / 0 / 0 / 0,1,,0.471,0.209
 Victor Wembanyama,SA,F,19,5,7,4,57,13,24,22,,,,'4 / 0 / 2 / 2,15,,0.521,0.31
 Charles Bassey,GS,C,6,1,3,1,0,0,0,0,,,,'3 / 0 / 0 / 0,0,,0.605,0.266
 Franz Wagner,ORL,F,18,2,8,3,32,4,6,8,,,,'4 / 1 / 1 / 1,4,,0.474,0.219
@@ -87,8 +88,9 @@ Bones Hyland,MIN,G,0,0,0,0,3,1,2,1,,,,'1 / 0 / 1 / 0,1,,0.456,0.214
 Jalen Green,PHX,G,18,2,6,5,27,4,10,7,,,,'4 / 1 / 3 / 3,4,,0.429,0.249
 Lauri Markkanen,UTAH,F,8,3,3,3,42,8,13,10,,,,'3 / 0 / 0 / 2,8,Out,0.453,-
 Paul George,BOS,F,16,5,6,6,37,6,11,12,,,,'2 / 0 / 0 / 2,7,,0.45,0.282
+Ja Morant,POR,G,4,0,2,0,20,4,7,7,,,,'3 / 0 / 0 / 0,4,,0.452,0.232
 Jayson Tatum,BOS,F,17,4,7,6,16,0,2,2,,,,'2 / 0 / 0 / 0,0,,0.428,0.256
-Jalen Brunson,NY,G,19,4,6,7,78,14,21,22,,,,'4 / 3 / 3 / 3,15,,0.45,0.295
+Jalen Brunson,NY,G,19,4,6,7,78,14,21,22,,,,'4 / 3 / 3 / 3,15,,0.45,0.26
 Anthony Edwards,MIN,G,4,0,0,0,63,15,22,21,,,,'4 / 2 / 2 / 2,13,Out,0.487,-
 Domantas Sabonis,SAC,F,17,0,7,6,15,2,3,5,,,,'2 / 0 / 0 / 0,2,,0.592,0.312
 Bam Adebayo,MIA,C,18,6,6,7,73,14,20,33,,,,'2 / 0 / 0 / 1,17,,0.474,0.384
@@ -114,21 +116,20 @@ Keyonte George,UTAH,G,19,2,5,5,54,7,12,12,,,,'4 / 1 / 2 / 0,8,,0.449,0.24
 Naz Reid,CHA,C,18,1,5,7,3,0,0,1,,,,'4 / 0 / 0 / 1,0,,0.424,0.267
 Wendell Carter Jr.,ORL,C,18,2,4,3,78,13,18,21,,,,'4 / 1 / 1 / 1,12,,0.524,0.242
 Jaime Jaquez Jr.,MIL,F,15,3,5,2,1,0,0,0,,,,'4 / 0 / 1 / 0,0,Day-To-Day,0.488,0.203
-Jrue Holiday,POR,G,1,1,1,1,51,6,12,17,,,,'1 / 0 / 0 / 0,5,,0.456,0.247
 Ivica Zubac,IND,C,15,3,3,4,47,4,18,12,,,,'4 / 1 / 2 / 1,4,,0.553,0.25
 Brandon Miller,CHA,F,16,1,1,1,65,13,25,29,,,,'3 / 0 / 0 / 1,11,,0.403,0.23
 Tobias Harris,SA,F,0,0,0,0,63,8,15,18,,,,'0 / 0 / 0 / 0,7,Out,0.468,-
 Chet Holmgren,OKC,C,3,0,1,0,69,11,15,15,,,,'0 / 0 / 0 / 0,10,Out,0.533,-
 Jamal Murray,DEN,G,17,2,3,4,77,15,21,21,,,,'4 / 0 / 0 / 2,17,,0.489,0.238
 Ayo Dosunmu,MIN,G,16,2,4,2,19,0,2,2,,,,'0 / 0 / 0 / 0,0,,0.515,0.178
+Derik Queen,NO,C,1,0,1,0,48,2,10,10,,,,'0 / 0 / 0 / 0,2,,0.477,0.223
 Donte DiVincenzo,MIN,G,0,0,0,0,82,8,17,19,,,,'0 / 0 / 0 / 0,8,Out,0.415,-
-Zion Williamson,NO,F,18,4,5,2,55,6,12,9,,,,'3 / 1 / 2 / 1,7,,0.584,0.215
+Zion Williamson,NO,F,18,4,5,2,55,6,12,9,,,,'3 / 1 / 2 / 1,7,Out,0.584,-
 LeBron James,PHI,F,16,3,4,6,63,10,16,7,,,,'2 / 0 / 0 / 1,10,Day-To-Day,0.502,0.191
-OG Anunoby,NY,F,15,1,3,2,68,7,14,11,,,,'4 / 0 / 0 / 0,6,Out,0.454,0.178
-OG Anunoby,NY,F,15,1,3,2,68,7,14,11,,,,'4 / 0 / 0 / 0,6,Out,0.454,0.178
+OG Anunoby,NY,F,15,1,3,2,68,7,14,11,,,,'4 / 0 / 0 / 0,6,,0.454,0.157
 Jaden McDaniels,MIN,F,20,4,5,6,73,8,12,13,,,,'4 / 0 / 1 / 1,8,,0.531,0.237
 Stephen Curry,GS,G,10,1,3,2,41,5,9,8,,,,'5 / 0 / 1 / 1,5,Out,0.479,-
-Herbert Jones,NO,F,14,1,3,3,56,8,15,11,,,,'2 / 0 / 0 / 0,8,,0.383,0.169
+Herbert Jones,NO,F,14,1,3,3,56,8,15,11,,,,'2 / 0 / 0 / 0,8,,0.383,0.168
 Rui Hachimura,LAC,F,16,1,5,3,41,3,8,10,,,,'3 / 0 / 1 / 1,3,,0.473,0.187
 Buddy Hield,CHI,G,4,1,2,1,3,1,1,1,,,,'0 / 0 / 0 / 0,1,,0.468,0.219
 Brandon Ingram,LAC,F,3,0,0,1,77,14,22,25,,,,'0 / 0 / 0 / 0,12,,0.465,0.255
@@ -142,23 +143,23 @@ Moses Moody,GS,G,0,0,0,0,49,7,12,13,,,,'0 / 0 / 0 / 0,6,Out,0.446,-
 Darius Garland,LAC,G,18,4,6,6,43,5,6,9,,,,'3 / 0 / 1 / 0,5,,0.463,0.211
 Cade Cunningham,DET,G,15,0,4,3,67,8,12,15,,,,'3 / 0 / 0 / 0,7,Out,0.464,-
 Amen Thompson,HOU,G,19,3,5,4,79,7,18,12,,,,'3 / 1 / 1 / 1,6,,0.542,0.203
-Karl-Anthony Towns,NY,C,18,1,3,5,77,9,16,15,,,,'4 / 0 / 0 / 0,10,,0.516,0.256
+Karl-Anthony Towns,NY,C,18,1,3,5,77,9,16,15,,,,'4 / 0 / 0 / 0,10,,0.516,0.226
 Jalen Smith,CHI,F,16,1,6,6,21,1,7,6,,,,'4 / 2 / 2 / 2,1,,0.501,0.294
 Scottie Barnes,TOR,F,13,4,4,9,80,7,12,13,,,,'4 / 1 / 2 / 0,6,,0.501,0.302
 Michael Porter Jr.,BKN,F,18,2,3,3,52,10,22,21,,,,'3 / 0 / 2 / 0,10,,0.459,0.232
 Maxime Raynaud,SAC,C,0,0,0,0,56,8,13,13,,,,'1 / 0 / 0 / 0,7,Out,0.552,-
 Nolan Traore,BKN,G,10,3,4,3,31,3,6,7,,,,'0 / 0 / 0 / 0,2,Out,0.444,-
 Kevin Durant,HOU,F,20,3,5,4,81,10,18,24,,,,'2 / 0 / 0 / 0,9,,0.512,0.243
-Trey Murphy III,NO,F,11,2,4,4,66,6,10,14,,,,'3 / 0 / 0 / 0,6,,0.468,0.238
+Trey Murphy III,NO,F,11,2,4,4,66,6,10,14,,,,'3 / 0 / 0 / 0,6,,0.468,0.235
 Shaedon Sharpe,POR,G,0,0,0,0,42,3,10,5,,,,'0 / 0 / 0 / 0,1,Out,0.454,-
 Darryn Peterson,UTAH,G,20,1,4,2,0,0,0,0,,,,'4 / 1 / 1 / 0,0,,0.414,0.157
-Jeremiah Fears,NO,G,20,2,4,6,49,8,12,11,,,,'3 / 1 / 2 / 3,7,,0.434,0.247
+Jeremiah Fears,NO,G,20,2,4,6,49,8,12,11,,,,'3 / 1 / 2 / 3,7,,0.434,0.244
 Peyton Watson,CLE,G,15,1,3,4,40,2,6,7,,,,'3 / 0 / 0 / 1,1,,0.453,0.195
 Alperen Sengun,HOU,C,18,2,3,3,72,12,20,23,,,,'2 / 0 / 0 / 1,11,,0.528,0.26
 Brandin Podziemski,GS,G,17,3,5,4,43,3,6,10,,,,'5 / 1 / 1 / 2,5,,0.453,0.239
-Mikal Bridges,NY,G,19,1,3,2,83,7,16,18,,,,'4 / 0 / 1 / 1,7,,0.471,0.157
+Mikal Bridges,NY,G,19,1,3,2,83,7,16,18,,,,'4 / 0 / 1 / 1,7,,0.471,0.138
 Devin Vassell,SA,G,18,2,2,7,66,10,18,14,,,,'4 / 0 / 0 / 2,10,,0.422,0.212
-Deni Avdija,POR,F,17,0,4,4,68,6,15,10,,,,'4 / 2 / 2 / 2,8,,0.483,0.233
+Deni Avdija,POR,F,17,0,4,4,68,6,15,10,,,,'4 / 2 / 2 / 2,8,,0.483,0.238
 Kawhi Leonard,TOR,F,2,0,0,0,68,5,14,18,,,,'2 / 0 / 0 / 0,7,Out,0.494,-
 Day'Ron Sharpe,BKN,C,19,2,5,5,7,1,3,2,,,,'3 / 1 / 1 / 1,1,,0.561,0.252
 Kyrie Irving,DAL,G,15,0,4,2,0,0,0,0,,,,'2 / 1 / 1 / 1,0,Day-To-Day,0.448,0.184
@@ -171,7 +172,7 @@ Hugo Gonzalez,BOS,G,6,1,1,1,3,0,1,1,,,,'1 / 0 / 0 / 0,0,,0.459,0.145
 Onyeka Okongwu,ATL,F,18,1,2,2,63,8,19,15,,,,'4 / 0 / 0 / 0,8,,0.478,0.205
 Jerami Grant,MEM,F,0,0,0,0,38,5,9,10,,,,'0 / 0 / 0 / 0,5,Out,0.457,-
 Jusuf Nurkic,UTAH,C,1,0,0,0,36,5,7,7,,,,'1 / 0 / 0 / 0,7,,0.492,0.212
-Moussa Diabate,CHA,F,15,2,3,2,47,4,9,6,,,,'3 / 1 / 2 / 2,3,Day-To-Day,0.6,0.165
+Moussa Diabate,CHA,F,15,2,3,2,47,4,9,6,,,,'3 / 1 / 2 / 2,3,,0.6,0.165
 Brook Lopez,LAC,C,12,0,2,3,40,4,10,12,,,,'1 / 0 / 0 / 0,3,,0.481,0.198
 Keegan Murray,SAC,F,9,1,2,2,22,1,4,2,,,,'3 / 0 / 0 / 1,1,,0.432,0.138
 Kon Knueppel,CHA,G,1,0,0,0,80,10,16,20,,,,'0 / 0 / 0 / 0,9,Out,0.474,-
@@ -180,11 +181,11 @@ Pascal Siakam,IND,F,19,2,3,4,63,8,18,9,,,,'4 / 0 / 0 / 0,9,,0.486,0.2
 Jaylen Wells,MEM,F,20,3,5,5,69,5,14,10,,,,'3 / 0 / 0 / 1,5,,0.46,0.179
 Davion Mitchell,MIA,G,18,2,3,1,70,5,12,8,,,,'4 / 1 / 1 / 1,3,,0.494,0.106
 Javonte Green,DET,G,2,0,0,0,6,0,2,1,,,,'0 / 0 / 0 / 0,0,,0.447,0.146
-Isaiah Stewart,MEM,C,3,0,1,2,13,2,2,4,,,,'0 / 0 / 0 / 0,2,Day-To-Day,0.546,0.267
+Isaiah Stewart,MEM,C,3,0,1,2,13,2,2,4,,,,'0 / 0 / 0 / 0,2,,0.546,0.267
 Jakob Poeltl,TOR,C,13,2,2,1,44,3,8,5,,,,'4 / 0 / 0 / 0,3,,0.609,0.181
 Jaylen Brown,PHI,G,16,0,2,1,74,9,18,31,,,,'3 / 0 / 0 / 1,11,Day-To-Day,0.479,0.23
 Andrew Nembhard,IND,G,16,1,3,3,57,6,14,20,,,,'3 / 0 / 0 / 0,6,,0.434,0.238
-Ja'Kobe Walter,TOR,G,16,2,3,4,19,1,2,0,,,,'2 / 0 / 0 / 1,1,Day-To-Day,0.415,0.176
+Ja'Kobe Walter,TOR,G,16,2,3,4,19,1,2,0,,,,'2 / 0 / 0 / 1,1,,0.415,0.176
 Matisse Thybulle,LAL,G,19,2,3,3,0,0,0,0,,,,'3 / 0 / 0 / 0,0,,0.446,0.133
 Cooper Flagg,DAL,F,18,2,4,9,70,5,16,16,,,,'3 / 0 / 0 / 1,5,,0.472,0.303
 CJ McCollum,ATL,G,9,0,1,2,60,7,14,12,,,,'3 / 1 / 1 / 1,8,Out,0.45,-
@@ -197,16 +198,17 @@ Mikel Brown Jr.,BKN,G,4,0,1,1,0,0,0,0,,,,'0 / 0 / 0 / 0,0,,0.401,0.191
 Kevin Huerter,DET,G,6,1,1,2,14,0,2,1,,,,'0 / 0 / 0 / 0,0,,0.445,0.213
 Derrick White,BOS,G,18,1,2,2,77,7,16,14,,,,'2 / 0 / 0 / 0,7,,0.403,0.13
 Draymond Green,GS,F,16,1,2,4,68,8,15,17,,,,'4 / 0 / 0 / 0,7,,0.419,0.194
-Anthony Davis,WSH,F,17,1,4,6,20,3,6,7,,,,'3 / 1 / 1 / 2,3,Day-To-Day,0.521,0.316
+Anthony Davis,WSH,F,17,1,4,6,20,3,6,7,,,,'3 / 1 / 1 / 2,3,,0.521,0.316
 Alex Sarr,WSH,C,19,1,5,3,48,5,11,13,,,,'3 / 1 / 1 / 0,6,,0.491,0.195
 James Harden,CLE,G,18,1,3,4,70,5,8,5,,,,'2 / 0 / 1 / 0,6,,0.425,0.133
+Svi Mykhailiuk,UTAH,G,0,0,0,0,41,4,6,5,,,,'0 / 0 / 0 / 0,4,Out,0.458,-
 Fred VanVleet,HOU,G,17,1,3,5,0,0,0,0,,,,'2 / 1 / 1 / 0,0,,0.443,0.161
 Derrick Jones Jr.,LAC,F,17,0,2,2,45,9,11,9,,,,'3 / 0 / 0 / 0,9,,0.49,0.139
 Isaiah Hartenstein,OKC,C,20,1,3,3,46,4,7,6,,,,'2 / 0 / 0 / 0,4,,0.546,0.2
 Dillon Brooks,PHX,F,18,1,1,4,56,4,14,14,,,,'4 / 0 / 0 / 0,5,,0.443,0.183
 Ausar Thompson,DET,G,17,1,2,2,72,5,13,10,,,,'4 / 0 / 0 / 1,5,,0.526,0.152
 Paolo Banchero,ORL,F,2,0,0,0,72,7,11,10,,,,'4 / 1 / 1 / 2,8,Out,0.467,-
-Immanuel Quickley,TOR,G,16,0,1,0,70,6,14,10,,,,'4 / 0 / 0 / 1,5,Day-To-Day,0.435,0.143
+Immanuel Quickley,TOR,G,16,0,1,0,70,6,14,10,,,,'4 / 0 / 0 / 1,5,,0.435,0.143
 Ty Jerome,MEM,G,15,1,2,2,15,3,5,7,,,,'4 / 1 / 2 / 2,1,,0.471,0.226
 Dyson Daniels,ATL,G,18,1,4,5,76,5,10,6,,,,'4 / 0 / 1 / 1,4,,0.496,0.17
 Cedric Coward,MEM,F,19,1,3,3,47,5,10,15,,,,'4 / 1 / 1 / 1,4,,0.473,0.204
@@ -214,16 +216,16 @@ Shai Gilgeous-Alexander,OKC,G,19,3,3,5,68,3,9,7,,,,'3 / 1 / 1 / 1,5,,0.514,0.262
 Jalen Suggs,ORL,G,9,0,0,1,56,8,11,14,,,,'2 / 0 / 0 / 0,9,,0.416,0.168
 Aaron Gordon,DEN,F,17,1,2,2,33,3,6,7,,,,'4 / 2 / 3 / 2,3,,0.461,0.188
 Joel Embiid,PHI,C,15,0,0,2,38,6,13,9,,,,'2 / 0 / 1 / 1,8,Day-To-Day,0.445,0.19
-Yves Missi,NO,C,9,1,2,1,14,0,0,0,,,,'4 / 0 / 0 / 0,0,,0.511,0.121
+Yves Missi,NO,C,9,1,2,1,14,0,0,0,,,,'4 / 0 / 0 / 0,0,,0.511,0.12
 Julius Randle,BKN,F,19,2,4,4,79,9,15,22,,,,'4 / 0 / 0 / 2,8,,0.485,0.242
 Ryan Rollins,MIL,G,12,1,1,2,67,6,16,17,,,,'4 / 0 / 2 / 2,6,,0.445,0.2
 Kingston Flemings,ATL,G,7,1,1,2,0,0,0,0,,,,'2 / 0 / 0 / 0,0,,0.477,0.202
-Toumani Camara,POR,F,19,1,3,4,82,5,13,17,,,,'4 / 1 / 1 / 1,5,,0.441,0.174
+Toumani Camara,POR,F,19,1,3,4,82,5,13,17,,,,'4 / 1 / 1 / 1,5,,0.441,0.177
 Pelle Larsson,MIA,G,6,0,1,0,54,3,6,4,,,,'1 / 0 / 0 / 0,4,,0.49,0.099
 Klay Thompson,MIA,G,17,2,2,5,8,0,1,2,,,,'4 / 0 / 0 / 1,1,,0.411,0.17
 Jalen Williams,OKC,G,3,0,0,1,33,4,5,6,,,,'3 / 0 / 0 / 1,4,Out,0.468,-
 Julian Champagnie,SA,F,8,1,2,1,68,3,6,9,,,,'3 / 0 / 0 / 1,3,,0.443,0.12
-Donovan Clingan,POR,C,19,1,2,3,77,6,14,12,,,,'4 / 1 / 1 / 1,6,,0.533,0.194
+Donovan Clingan,POR,C,19,1,2,3,77,6,14,12,,,,'4 / 1 / 1 / 1,6,,0.533,0.198
 Miles Bridges,PHX,F,18,2,4,3,77,2,5,9,,,,'3 / 1 / 1 / 1,4,,0.463,0.145
 Caleb Martin,DAL,F,12,1,2,1,12,0,2,1,,,,'0 / 0 / 0 / 0,0,Day-To-Day,0.477,0.119
 Christian Braun,DEN,G,17,1,4,1,44,0,0,1,,,,'5 / 0 / 1 / 1,0,,0.506,0.09
@@ -245,14 +247,14 @@ Duncan Robinson,DET,F,12,1,1,3,77,6,9,13,,,,'4 / 0 / 0 / 0,5,Out,0.455,-
 VJ Edgecombe,PHI,G,20,2,2,3,75,3,10,18,,,,'3 / 1 / 2 / 1,3,,0.45,0.151
 Kyshawn George,WSH,F,20,0,3,5,48,3,9,8,,,,'4 / 0 / 1 / 2,4,,0.457,0.189
 Allen Graves,TOR,F,3,0,0,0,0,0,0,0,,,,'1 / 0 / 0 / 0,0,,0.461,0.187
-Sidy Cissoko,POR,G,10,1,1,1,26,3,3,6,,,,'0 / 0 / 0 / 0,3,,0.429,0.142
+Sidy Cissoko,POR,G,10,1,1,1,26,3,3,6,,,,'0 / 0 / 0 / 0,3,,0.429,0.145
 Jake LaRavia,LAL,F,13,1,1,0,43,3,4,5,,,,'2 / 0 / 0 / 0,3,,0.467,0.101
 Matas Buzelis,CHI,F,19,1,1,1,77,7,19,15,,,,'5 / 0 / 1 / 1,6,,0.462,0.166
 Oso Ighodaro,PHX,F,12,1,1,2,24,1,2,5,,,,'2 / 0 / 0 / 0,1,,0.601,0.172
 Walker Kessler,LAL,C,18,1,1,2,5,1,1,1,,,,'2 / 0 / 0 / 0,1,,0.622,0.111
-Anthony Black,ORL,G,13,0,0,3,40,2,5,5,,,,'0 / 0 / 0 / 0,2,Day-To-Day,0.443,0.155
+Anthony Black,ORL,G,13,0,0,3,40,2,5,5,,,,'0 / 0 / 0 / 0,2,,0.443,0.155
 Jonathan Kuminga,MIN,F,19,1,1,5,14,0,1,1,,,,'3 / 1 / 1 / 1,0,,0.46,0.207
-Josh Hart,NY,G,16,0,0,1,53,3,6,5,,,,'3 / 0 / 0 / 0,6,Day-To-Day,0.448,0.104
+Josh Hart,NY,G,16,0,0,1,53,3,6,5,,,,'3 / 0 / 0 / 0,6,Out,0.448,-
 Micah Peavy,OKC,G,4,0,0,0,4,0,0,0,,,,'0 / 0 / 0 / 0,0,,0.393,0.094
 Sion James,CHA,G,15,0,1,0,19,0,1,1,,,,'1 / 0 / 0 / 0,0,,0.376,0.06
 Isaac Okoro,CHI,F,11,1,1,1,62,2,7,11,,,,'1 / 0 / 0 / 0,3,,0.446,0.156
@@ -262,7 +264,7 @@ Danny Wolf,BKN,F,9,0,0,0,15,1,2,1,,,,'0 / 0 / 0 / 0,0,,0.422,0.073
 ,,,,,,,,,,,,,,,,,,
 Tip-off by team (opening jump ball only),,,,,,,,,,,,,,,,,,
 Team,Main jumper now,Jumper tips 26,Won 26,Jumper tips 25,Won 25,Jumper blend win%,Team tips 25,Team won 25,Team tip% 25,Team scores 1st% 25,1st when won tip 25,Pre 26 tips won,Next game,,,,,
-SA,Victor Wembanyama,19,17,56,51,"=ARRAYFORMULA(IF($B$3*C265:C294+E265:E294=0,""-"",($B$3*D265:D294+F265:F294)/($B$3*C265:C294+E265:E294)))",82,63,0.768,0.53,0.635,'4 of 5,11/29 vs BOS,,,,,
+SA,Victor Wembanyama,19,17,56,51,"=ARRAYFORMULA(IF($B$3*C267:C296+E267:E296=0,""-"",($B$3*D267:D296+F267:F296)/($B$3*C267:C296+E267:E296)))",82,63,0.768,0.53,0.635,'4 of 5,11/29 vs BOS,,,,,
 ORL,Wendell Carter Jr.,18,11,77,56,,82,60,0.732,0.573,0.65,'2 of 3,11/29 @ DET,,,,,
 PHX,Oso Ighodaro,12,3,23,13,,81,58,0.716,0.537,0.586,'2 of 5,11/29 @ UTAH,,,,,
 LAL,Walker Kessler,18,13,5,5,,82,54,0.659,0.573,0.759,'2 of 5,11/29 @ MEM,,,,,
@@ -319,12 +321,11 @@ Jayson Tatum,BOS,26.9,21.8,1.0,0.94,0.851,0.403,2.9,0.955,0.821,0.522,0.299,'20 
 Trey Murphy III,NO,15.9,21.5,0.879,0.727,0.485,0.263,3.2,0.97,0.747,0.515,0.343,'25 9 26 10 18,'3 1 4 1 3,,,,
 Julius Randle,BKN,22.2,21.1,0.985,0.838,0.581,0.309,1.4,0.728,0.463,0.243,0.051,'28 21 28 29 27,'3 0 2 2 1,,,,
 Cooper Flagg,DAL,24.8,21.0,0.984,0.806,0.565,0.387,1.0,0.677,0.371,0.177,0.016,'34 24 28 22 33,'1 1 3 3 3,,,,
-Zion Williamson,NO,22.1,21.0,0.982,0.881,0.716,0.321,0.0,0.119,0.055,0.0,0.0,'25 25 22 24 16,'0 0 0 0 0,,,,
 Brandon Ingram,LAC,16.3,20.9,0.953,0.814,0.523,0.302,1.7,0.686,0.477,0.279,0.128,'15 18 16 25 16,'0 2 0 3 0,,,,
 Nickeil Alexander-Walker,ATL,21.2,20.8,0.992,0.832,0.616,0.28,3.2,0.96,0.872,0.6,0.424,'20 27 17 19 20,'2 6 2 3 2,,,,
 Franz Wagner,ORL,24.2,20.6,0.988,0.919,0.686,0.372,1.4,0.663,0.372,0.198,0.023,'23 20 16 35 27,'1 0 0 2 1,,,,
 Tyler Herro,MIL,22.2,20.5,0.918,0.812,0.635,0.294,2.5,0.906,0.718,0.529,0.424,'20 28 32 50 19,'2 3 4 7 4,Day-To-Day,,,
-Anthony Davis,WSH,25.6,20.4,0.915,0.845,0.718,0.535,0.5,0.437,0.254,0.042,0.0,'33 22 36 25 23,'1 2 0 2 0,Day-To-Day,,,
+Anthony Davis,WSH,25.6,20.4,0.915,0.845,0.718,0.535,0.5,0.437,0.254,0.042,0.0,'33 22 36 25 23,'1 2 0 2 0,,,,
 Brandon Miller,CHA,19.8,20.2,0.85,0.761,0.522,0.292,3.1,0.929,0.788,0.637,0.398,'4 35 20 19 28,'0 4 4 5 5,,,,
 LeBron James,PHI,17.4,20.2,0.937,0.739,0.505,0.18,1.3,0.676,0.378,0.162,0.072,'21 25 23 21 22,'3 4 4 0 1,Day-To-Day,,,
 Dillon Brooks,PHX,14.8,20.2,0.882,0.7,0.355,0.182,2.3,0.836,0.609,0.373,0.191,'12 12 16 18 29,'0 0 2 2 5,,,,
@@ -333,6 +334,7 @@ Desmond Bane,ORL,18.0,20.1,0.88,0.789,0.496,0.203,2.0,0.925,0.684,0.526,0.293,'7
 Alperen Sengun,HOU,21.9,19.8,0.937,0.833,0.532,0.302,0.5,0.556,0.127,0.048,0.024,'21 23 20 28 7,'0 3 1 1 1,,,,
 Ty Jerome,MEM,24.1,19.7,1.0,0.917,0.567,0.333,2.8,1.0,0.75,0.433,0.25,'18 17 29 18 17,'2 1 7 3 2,,,,
 Karl-Anthony Towns,NY,21.1,19.7,0.954,0.817,0.565,0.214,1.5,0.855,0.534,0.252,0.053,'19 12 30 22 16,'1 1 4 2 1,,,,
+Ja Morant,POR,15.8,19.4,0.938,0.562,0.375,0.094,1.0,0.688,0.406,0.094,0.0,'14 23 12 14 23,'2 1 1 2 1,,,,
 Zach LaVine,SAC,20.3,19.2,0.929,0.729,0.447,0.247,2.5,0.929,0.753,0.506,0.2,'18 13 19 18 12,'2 2 2 2 3,Out,,,
 Darius Garland,LAC,20.6,18.8,0.969,0.825,0.526,0.237,2.7,0.969,0.732,0.536,0.258,'19 12 26 16 23,'3 2 4 2 3,,,,
 Amen Thompson,HOU,16.6,18.3,0.904,0.713,0.375,0.096,0.3,0.25,0.044,0.022,0.0,'20 18 20 22 15,'0 0 1 0 0,,,,
@@ -346,12 +348,11 @@ Ryan Rollins,MIL,10.9,17.3,0.806,0.456,0.301,0.136,2.5,0.835,0.631,0.398,0.243,'
 Miles Bridges,PHX,13.9,17.1,0.824,0.542,0.237,0.107,1.9,0.779,0.519,0.29,0.115,'13 2 14 18 13,'1 0 2 1 1,,,,
 Josh Giddey,CHI,10.4,17.0,0.676,0.448,0.21,0.076,1.9,0.771,0.429,0.171,0.076,'12 4 23 2 18,'0 0 2 0 1,Day-To-Day,,,
 Andrew Nembhard,IND,15.6,16.9,0.848,0.59,0.286,0.086,1.9,0.876,0.61,0.314,0.152,'9 14 15 16 12,'0 2 2 2 3,,,,
-OG Anunoby,NY,16.3,16.9,0.841,0.655,0.354,0.097,2.4,0.92,0.637,0.354,0.195,'15 16 21 11 14,'1 1 2 2 2,Out,,,
+OG Anunoby,NY,16.3,16.9,0.841,0.655,0.354,0.097,2.4,0.92,0.637,0.354,0.195,'15 16 21 11 14,'1 1 2 2 2,,,,
 Stephon Castle,SA,17.2,16.6,0.891,0.711,0.312,0.102,1.2,0.766,0.5,0.266,0.133,'26 20 28 19 21,'4 2 4 5 2,,,,
 Derrick White,BOS,12.4,16.5,0.748,0.496,0.198,0.092,2.7,0.924,0.641,0.397,0.221,'13 6 14 12 9,'2 2 2 0 1,,,,
-Immanuel Quickley,TOR,17.9,16.4,0.915,0.627,0.297,0.119,2.5,0.915,0.754,0.559,0.271,'24 13 18 24 14,'4 2 3 4 2,Day-To-Day,,,
+Immanuel Quickley,TOR,17.9,16.4,0.915,0.627,0.297,0.119,2.5,0.915,0.754,0.559,0.271,'24 13 18 24 14,'4 2 3 4 2,,,,
 Matas Buzelis,CHI,15.9,16.3,0.851,0.597,0.313,0.075,2.2,0.828,0.709,0.373,0.187,'22 24 15 21 9,'2 0 4 4 1,,,,
-Jrue Holiday,POR,13.8,16.3,0.833,0.5,0.37,0.13,2.6,0.889,0.667,0.481,0.259,'12 23 9 13 19,'2 2 0 1 5,,,,
 Alex Sarr,WSH,10.9,16.3,0.657,0.4,0.19,0.124,1.0,0.695,0.267,0.124,0.048,'9 7 10 3 13,'1 1 2 1 3,,,,
 Aaron Gordon,DEN,11.2,16.2,0.655,0.464,0.155,0.024,1.7,0.702,0.31,0.119,0.048,'8 1 18 18 13,'0 0 1 1 0,,,,
 VJ Edgecombe,PHI,13.7,16.0,0.8,0.437,0.215,0.074,2.0,0.844,0.467,0.252,0.133,'14 9 18 12 16,'1 1 2 1 1,,,,
@@ -360,7 +361,7 @@ Domantas Sabonis,SAC,15.2,15.8,0.818,0.561,0.288,0.106,0.3,0.288,0.0,0.0,0.0,'27
 Jarrett Allen,CLE,12.6,15.4,0.76,0.385,0.183,0.096,0.0,0.096,0.0,0.0,0.0,'10 16 6 19 13,'0 0 0 0 0,,,,
 Jaime Jaquez Jr.,MIL,14.4,15.4,0.674,0.587,0.196,0.0,0.8,0.87,0.457,0.13,0.065,'16 21 3 9 16,'1 1 1 1 2,Day-To-Day,,,
 Onyeka Okongwu,ATL,13.9,15.2,0.778,0.496,0.231,0.111,1.9,0.752,0.598,0.274,0.137,'4 6 16 28 16,'0 1 2 5 3,,,,
-Anthony Black,ORL,15.3,15.0,0.785,0.557,0.354,0.127,1.6,0.823,0.595,0.266,0.076,'5 14 13 15 20,'0 2 2 2 3,Day-To-Day,,,
+Anthony Black,ORL,15.3,15.0,0.785,0.557,0.354,0.127,1.6,0.823,0.595,0.266,0.076,'5 14 13 15 20,'0 2 2 2 3,,,,
 Ayo Dosunmu,MIN,18.5,14.8,0.881,0.851,0.433,0.254,1.8,0.881,0.716,0.478,0.313,'27 16 23 19 6,'4 4 4 1 2,,,,
 Jaden McDaniels,MIN,18.9,14.8,0.88,0.617,0.263,0.12,1.4,0.774,0.459,0.188,0.098,'13 32 34 25 17,'1 4 4 1 4,,,,
 Kyshawn George,WSH,17.9,14.8,0.861,0.537,0.352,0.12,2.1,0.833,0.639,0.426,0.25,'13 24 24 11 20,'0 4 6 1 4,,,,
@@ -391,11 +392,11 @@ Cameron Johnson,DEN,12.9,12.2,0.635,0.385,0.073,0.01,2.0,0.854,0.594,0.302,0.229
 Jonathan Kuminga,MIN,13.3,12.2,0.761,0.437,0.127,0.014,1.0,0.746,0.423,0.141,0.056,'19 7 15 16 23,'1 0 1 2 2,,,,
 Donovan Clingan,POR,11.2,12.1,0.575,0.291,0.112,0.007,1.1,0.627,0.269,0.127,0.007,'10 5 15 22 7,'1 0 1 3 0,,,,
 Christian Braun,DEN,14.2,12.0,0.705,0.432,0.168,0.042,1.0,0.705,0.368,0.2,0.053,'20 15 21 19 15,'2 3 3 3 1,,,,
-Josh Hart,NY,7.1,12.0,0.545,0.228,0.079,0.02,1.5,0.683,0.426,0.188,0.079,'6 15 10 0 11,'1 1 0 0 3,Day-To-Day,,,
 Dyson Daniels,ATL,9.1,11.9,0.562,0.223,0.069,0.015,0.3,0.238,0.023,0.0,0.0,'5 5 11 10 9,'1 0 1 0 0,,,,
 Myles Turner,MIL,7.9,11.9,0.5,0.188,0.086,0.031,2.1,0.82,0.469,0.289,0.148,'8 7 3 27 5,'1 1 1 5 1,Day-To-Day,,,
 Wendell Carter Jr.,ORL,12.8,11.8,0.576,0.348,0.129,0.038,0.9,0.629,0.265,0.068,0.015,'17 9 9 8 15,'2 1 1 0 2,,,,
 Klay Thompson,MIA,13.9,11.7,0.627,0.305,0.203,0.153,2.9,1.0,0.831,0.542,0.407,'6 7 9 13 17,'2 1 3 4 5,,,,
+Derik Queen,NO,12.0,11.7,0.647,0.451,0.196,0.078,0.3,0.216,0.059,0.02,0.02,'15 30 25 17 10,'0 1 0 0 1,,,,
 Rui Hachimura,LAC,14.3,11.5,0.787,0.404,0.169,0.011,1.7,0.91,0.697,0.337,0.157,'14 14 19 19 17,'4 1 2 4 2,,,,
 Pelle Larsson,MIA,11.3,11.4,0.694,0.375,0.139,0.014,0.9,0.667,0.347,0.153,0.0,'11 8 21 4 14,'1 1 3 1 2,,,,
 Julian Champagnie,SA,10.8,11.0,0.609,0.228,0.163,0.043,2.4,0.891,0.609,0.478,0.25,'7 11 22 9 20,'1 1 6 3 4,,,,
@@ -406,12 +407,13 @@ Neemias Queta,BOS,10.4,10.2,0.518,0.228,0.044,0.009,0.0,0.114,0.0,0.0,0.0,'11 21
 Jalen Smith,CHI,13.8,10.2,0.783,0.362,0.087,0.043,1.5,0.855,0.609,0.246,0.087,'9 11 26 14 17,'2 1 6 2 3,,,,
 Derrick Jones Jr.,LAC,9.8,10.1,0.562,0.177,0.021,0.0,1.1,0.688,0.396,0.208,0.052,'12 4 7 4 8,'1 0 1 1 0,,,,
 Kevin Huerter,DET,10.0,10.0,0.531,0.312,0.219,0.0,1.4,0.531,0.281,0.281,0.188,'6 13 2 20 11,'0 1 0 4 1,,,,
-Isaiah Stewart,MEM,10.6,10.0,0.727,0.182,0.091,0.091,0.7,0.5,0.364,0.045,0.0,'11 12 13 15 4,'0 0 2 1 0,Day-To-Day,,,
+Isaiah Stewart,MEM,10.6,10.0,0.727,0.182,0.091,0.091,0.7,0.5,0.364,0.045,0.0,'11 12 13 15 4,'0 0 2 1 0,,,,
 Ausar Thompson,DET,10.8,9.9,0.577,0.13,0.008,0.0,0.1,0.049,0.0,0.0,0.0,'12 6 18 13 10,'0 0 0 0 0,,,,
 Daniel Gafford,DAL,8.9,9.5,0.446,0.188,0.079,0.0,0.0,0.059,0.0,0.0,0.0,'8 13 10 10 6,'0 0 0 0 0,,,,
 Isaac Okoro,CHI,7.7,9.3,0.505,0.126,0.032,0.0,1.2,0.642,0.379,0.189,0.032,'4 10 12 11 9,'0 1 3 2 1,,,,
 Daniss Jenkins,DET,14.1,9.3,0.939,0.633,0.286,0.122,1.0,0.939,0.592,0.367,0.061,'13 15 11 14 17,'3 1 1 2 3,,,,
 Davion Mitchell,MIA,16.9,9.3,0.71,0.387,0.153,0.0,1.3,0.774,0.524,0.323,0.089,'12 20 14 24 16,'1 3 1 6 1,,,,
+Landry Shamet,NY,11.4,9.3,0.606,0.242,0.091,0.0,2.0,0.97,0.636,0.424,0.152,'13 11 17 20 10,'1 3 3 6 2,,,,
 Isaiah Hartenstein,OKC,8.1,9.2,0.415,0.17,0.066,0.009,0.0,0.0,0.0,0.0,0.0,'2 8 18 2 5,'0 0 0 0 0,,,,
 Danny Wolf,BKN,8.9,8.9,0.595,0.095,0.071,0.0,1.2,0.929,0.452,0.214,0.143,'3 5 5 11 20,'1 1 1 3 4,,,,
 Herbert Jones,NO,6.7,8.9,0.408,0.102,0.0,0.0,1.4,0.724,0.408,0.204,0.061,'7 7 2 14 9,'1 1 0 4 3,,,,
@@ -420,8 +422,8 @@ Brook Lopez,LAC,14.6,8.5,0.566,0.447,0.276,0.066,1.5,0.895,0.408,0.25,0.145,'17 
 Draymond Green,GS,3.7,8.4,0.224,0.052,0.017,0.0,1.5,0.586,0.302,0.138,0.069,'3 6 9 3 2,'0 2 3 1 0,,,,
 Jared McCain,OKC,13.7,8.3,0.974,0.564,0.308,0.0,1.5,0.821,0.641,0.487,0.308,'13 20 18 18 12,'1 2 3 4 1,,,,
 Jake LaRavia,LAL,6.6,8.2,0.39,0.134,0.037,0.024,1.0,0.561,0.402,0.098,0.049,'10 15 4 12 0,'2 1 0 2 0,,,,
-Moussa Diabate,CHA,9.9,7.9,0.478,0.098,0.033,0.0,0.0,0.011,0.0,0.0,0.0,'14 10 21 5 12,'0 0 0 0 0,Day-To-Day,,,
-Ja'Kobe Walter,TOR,11.6,7.5,0.522,0.313,0.104,0.045,1.5,0.836,0.582,0.433,0.209,'3 15 8 18 25,'0 2 2 3 7,Day-To-Day,,,
+Moussa Diabate,CHA,9.9,7.9,0.478,0.098,0.033,0.0,0.0,0.011,0.0,0.0,0.0,'14 10 21 5 12,'0 0 0 0 0,,,,
+Ja'Kobe Walter,TOR,11.6,7.5,0.522,0.313,0.104,0.045,1.5,0.836,0.582,0.433,0.209,'3 15 8 18 25,'0 2 2 3 7,,,,
 Oso Ighodaro,PHX,6.3,6.5,0.183,0.05,0.0,0.0,0.0,0.0,0.0,0.0,0.0,'5 13 7 3 7,'0 0 0 0 0,,,,
 Matisse Thybulle,LAL,7.4,5.8,0.368,0.053,0.0,0.0,1.2,0.789,0.579,0.211,0.105,'0 14 14 2 7,'0 2 4 0 2,,,,
 Kris Murray,MEM,2.9,5.8,0.208,0.042,0.0,0.0,0.6,0.417,0.125,0.0,0.0,'6 8 9 0 2,'0 0 1 0 0,,,,
@@ -483,4 +485,4 @@ Fri 12/4,9:30 PM,SA @ DAL,Regular,Victor Wembanyama vs Daniel Gafford,0.937,,,,,
 Sat 12/5,7:30 PM,BOS @ DET,Regular,Neemias Queta vs John Collins,0.559,,,,,,,,,,,,,
 Sat 12/5,10:00 PM,MEM @ POR,Regular,Isaiah Stewart vs Donovan Clingan,0.183,,,,,,,,,,,,,
 ,,,,,,,,,,,,,,,,,,
-Sources,"ESPN NBA scoreboard, game summaries (boxscore starters and play-by-play) for 1235 2025-26 regular-season games, 67 2026-27 preseason and 286 2026-27 regular-season games; ESPN rosters and injuries. Pulled 11/29 3:01 PM ET. Probable starters are an estimate from recent starts, not official lineups; the main jumper (most recent opening tips this season, weighted to the newest) is always put in the probable five. Rebuilt by analysis/nba/build_nba_tab.py; model check in analysis/nba/backtest_fb.py.",,,,,,,,,,,,,,,,,
+Sources,"ESPN NBA scoreboard, game summaries (boxscore starters and play-by-play) for 1235 2025-26 regular-season games, 67 2026-27 preseason and 286 2026-27 regular-season games; ESPN rosters and injuries. Pulled 11/29 5:32 PM ET. Probable starters are an estimate from recent starts, not official lineups; the main jumper (most recent opening tips this season, weighted to the newest) is always put in the probable five. Rebuilt by analysis/nba/build_nba_tab.py; model check in analysis/nba/backtest_fb.py.",,,,,,,,,,,,,,,,,

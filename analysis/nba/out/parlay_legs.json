@@ -339,20 +339,20 @@
    "note": "102 starts"
   },
   {
-   "player": "Josh Hart",
-   "team": "NY",
-   "game": "ATL @ NY",
-   "market": "3+ threes",
-   "p": 0.188,
-   "note": "69 starts"
-  },
-  {
    "player": "Jalen Brunson",
    "team": "NY",
    "game": "ATL @ NY",
    "market": "3+ threes",
    "p": 0.504,
    "note": "97 starts"
+  },
+  {
+   "player": "OG Anunoby",
+   "team": "NY",
+   "game": "ATL @ NY",
+   "market": "3+ threes",
+   "p": 0.354,
+   "note": "83 starts"
   },
   {
    "player": "Karl-Anthony Towns",
@@ -451,6 +451,22 @@
    "note": "69 starts"
   },
   {
+   "player": "Derik Queen",
+   "team": "NO",
+   "game": "NO @ POR",
+   "market": "3+ threes",
+   "p": 0.02,
+   "note": "49 starts"
+  },
+  {
+   "player": "Ja Morant",
+   "team": "POR",
+   "game": "NO @ POR",
+   "market": "3+ threes",
+   "p": 0.094,
+   "note": "24 starts"
+  },
+  {
    "player": "Sidy Cissoko",
    "team": "POR",
    "game": "NO @ POR",
@@ -465,14 +481,6 @@
    "market": "3+ threes",
    "p": 0.496,
    "note": "101 starts"
-  },
-  {
-   "player": "Jrue Holiday",
-   "team": "POR",
-   "game": "NO @ POR",
-   "market": "3+ threes",
-   "p": 0.481,
-   "note": "52 starts"
   },
   {
    "player": "Deni Avdija",

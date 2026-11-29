@@ -7,8 +7,8 @@ Tip winner scores first 66% (25-26).
 - **First basket: Bam Adebayo** (MIA @ CLE 3:30). Est 20% (fair +393; old model 15%; tip jumper x1.2 if his team wins the tip; chain model): MIA scores first 51%; first pts 23/73 and first shot 33/73 starts 25-26, 5/18 26-27, first 3 FGA 1.02 per start, FG 47%; CLE vs C x0.85
 - **First basket: Scottie Barnes** (TOR vs DEN 6:00). Est 17% (fair +473; old model 11%; chain model): TOR scores first 54%; first pts 12/80 and first shot 13/80 starts 25-26, 4/13 26-27, first 3 FGA 0.53 per start, FG 50%; DEN vs F x1.11
 - **First basket: Charles Bassey** (GS vs LAC 8:30). Est 17% (fair +491; old model 23%; tip jumper x1.2 if his team wins the tip; chain model): GS scores first 57%; first pts 0/0 and first shot 0/0 starts 25-26, 3/6 26-27, first 3 FGA 0.67 per start, FG 61%; LAC vs C x0.99
-- **First basket: Karl-Anthony Towns** (NY vs ATL 6:00). Est 16% (fair +528; old model 10%; tip jumper x1.2 if his team wins the tip; chain model): NY scores first 52%; first pts 17/77 and first shot 15/77 starts 25-26, 3/18 26-27, first 3 FGA 0.60 per start, FG 52%; ATL vs C x1.15
 - **First basket: Wendell Carter Jr.** (ORL @ DET 6:00). Est 16% (fair +535; old model 13%; tip jumper x1.2 if his team wins the tip; chain model): ORL scores first 60%; first pts 18/78 and first shot 21/78 starts 25-26, 4/18 26-27, first 3 FGA 0.66 per start, FG 52%; DET vs C x0.99
+- **First basket: Donovan Clingan** (POR vs NO 6:00). Est 15% (fair +558; old model 10%; tip jumper x1.2 if his team wins the tip; chain model): POR scores first 63%; first pts 14/77 and first shot 12/77 starts 25-26, 2/19 26-27, first 3 FGA 0.59 per start, FG 53%; NO vs C x0.86
 - **First basket: Nikola Jokic** (DEN @ TOR 6:00). Est 15% (fair +566; old model 12%; tip jumper x1.2 if his team wins the tip; chain model): DEN scores first 46%; first pts 20/66 and first shot 18/66 starts 25-26, 4/17 26-27, first 3 FGA 0.69 per start, FG 54%; TOR vs C x1.08
 - **Team first basket: Bam Adebayo** (MIA @ CLE). Model share of MIA's first points 39% (old 29%); raw 25-26 23/73, first shot 33/73, FG 47%
 - **Team first basket: Victor Wembanyama** (SA vs BOS). Model share of SA's first points 38% (old 38%); raw 25-26 24/57, first shot 22/57, FG 52%
@@ -41,14 +41,14 @@ Tip winner scores first 66% (25-26).
   - ORL: 1st-shot pick Wendell Carter Jr. 16% (fair +535; scores on ORL's first shot 10%); 2nd-chance pick Franz Wagner 13% (fair +676; after a miss 13%)
   - DET: 1st-shot pick John Collins 11% (fair +818; scores on DET's first shot 11%); 2nd-chance pick Daniss Jenkins 8% (fair +1102; after a miss 12%)
 - ATL @ NY 6:00: tip NY 54% (Onyeka Okongwu vs Karl-Anthony Towns); ATL scores first 48%
-  - NY: 1st-shot pick Jalen Brunson 14% (fair +595; scores on NY's first shot 14%); 2nd-chance pick Karl-Anthony Towns 16% (fair +528; after a miss 16%)
-  - ATL: 1st-shot pick Nickeil Alexander-Walker 10% (fair +895; scores on ATL's first shot 10%); 2nd-chance pick Jalen Johnson 11% (fair +844; after a miss 14%)
+  - NY: 1st-shot pick Jalen Brunson 13% (fair +656; scores on NY's first shot 13%); 2nd-chance pick Karl-Anthony Towns 15% (fair +571; after a miss 16%)
+  - ATL: 1st-shot pick Nickeil Alexander-Walker 10% (fair +896; scores on ATL's first shot 10%); 2nd-chance pick Jalen Johnson 11% (fair +845; after a miss 14%)
 - DEN @ TOR 6:00: tip TOR 60% (Nikola Jokic vs Jakob Poeltl); DEN scores first 46%
   - TOR: 1st-shot pick Scottie Barnes 17% (fair +473; scores on TOR's first shot 18%); 2nd-chance pick Jakob Poeltl 11% (fair +801; after a miss 12%)
   - DEN: 1st-shot pick Nikola Jokic 15% (fair +566; scores on DEN's first shot 14%); 2nd-chance pick Jamal Murray 10% (fair +865; after a miss 11%)
-- NO @ POR 6:00: tip POR 83% (Yves Missi vs Donovan Clingan); NO scores first 38%
-  - POR: 1st-shot pick Jrue Holiday 15% (fair +574; scores on POR's first shot 12%); 2nd-chance pick Donovan Clingan 15% (fair +577; after a miss 15%)
-  - NO: 1st-shot pick Trey Murphy III 9% (fair +1028; scores on NO's first shot 11%); 2nd-chance pick Zion Williamson 9% (fair +1005; after a miss 14%)
+- NO @ POR 6:00: tip POR 83% (Yves Missi vs Donovan Clingan); NO scores first 37%
+  - POR: 1st-shot pick Ja Morant 15% (fair +573; scores on POR's first shot 12%); 2nd-chance pick Donovan Clingan 15% (fair +558; after a miss 15%)
+  - NO: 1st-shot pick Trey Murphy III 9% (fair +1061; scores on NO's first shot 11%); 2nd-chance pick Derik Queen 9% (fair +1057; after a miss 14%)
 - LAC @ GS 8:30: tip GS 67% (Brook Lopez vs Charles Bassey); LAC scores first 43%
   - GS: 1st-shot pick Charles Bassey 17% (fair +491; scores on GS's first shot 11%); 2nd-chance pick Yaxel Lendeborg 12% (fair +742; after a miss 12%)
   - LAC: 1st-shot pick Brandon Ingram 11% (fair +836; scores on LAC's first shot 11%); 2nd-chance pick Darius Garland 9% (fair +1013; after a miss 11%)
@@ -67,7 +67,7 @@ Dunk/layup includes tip-ins and putbacks; 2pt jumper includes floaters and hooks
 - ORL @ DET 6:00: first points Dunk/layup 39% (+157), 2pt jumper 25% (+300), 3-pointer 23% (+333), Free throw 13% (+672); first basket Dunk/layup 44% (+125), 2pt jumper 26% (+278), 3-pointer 29% (+244)
 - ATL @ NY 6:00: first points Dunk/layup 34% (+190), 2pt jumper 26% (+283), 3-pointer 29% (+248), Free throw 11% (+837); first basket Dunk/layup 38% (+165), 2pt jumper 28% (+252), 3-pointer 34% (+195)
 - DEN @ TOR 6:00: first points Dunk/layup 35% (+187), 2pt jumper 21% (+386), 3-pointer 35% (+189), Free throw 10% (+893); first basket Dunk/layup 40% (+148), 2pt jumper 22% (+356), 3-pointer 38% (+165)
-- NO @ POR 6:00: first points Dunk/layup 33% (+206), 2pt jumper 21% (+384), 3-pointer 31% (+225), Free throw 16% (+530); first basket Dunk/layup 38% (+167), 2pt jumper 23% (+332), 3-pointer 39% (+154)
+- NO @ POR 6:00: first points Dunk/layup 33% (+207), 2pt jumper 21% (+385), 3-pointer 31% (+224), Free throw 16% (+526); first basket Dunk/layup 37% (+168), 2pt jumper 23% (+332), 3-pointer 39% (+153)
 - LAC @ GS 8:30: first points Dunk/layup 29% (+241), 2pt jumper 28% (+260), 3-pointer 35% (+184), Free throw 8% (+1205); first basket Dunk/layup 31% (+221), 2pt jumper 29% (+242), 3-pointer 40% (+152)
 - MIN @ SAC 9:00: first points Dunk/layup 35% (+187), 2pt jumper 29% (+241), 3-pointer 26% (+292), Free throw 10% (+870); first basket Dunk/layup 39% (+155), 2pt jumper 33% (+206), 3-pointer 28% (+257)
 
@@ -95,7 +95,7 @@ Best player + method (fair price; bet only if the book pays more):
 - ORL @ DET 6:00 ET: Wendell Carter Jr. vs John Collins; away wins tip 78%, away scores first 60%
 - ATL @ NY 6:00 ET: Onyeka Okongwu vs Karl-Anthony Towns; away wins tip 46%, away scores first 48%
 - DEN @ TOR 6:00 ET: Nikola Jokic vs Jakob Poeltl; away wins tip 40%, away scores first 46%
-- NO @ POR 6:00 ET: Yves Missi vs Donovan Clingan; away wins tip 17%, away scores first 38%
+- NO @ POR 6:00 ET: Yves Missi vs Donovan Clingan; away wins tip 17%, away scores first 37%
 - LAC @ GS 8:30 ET: Brook Lopez vs Charles Bassey; away wins tip 33%, away scores first 43%
 - MIN @ SAC 9:00 ET: Rudy Gobert vs Domantas Sabonis; away wins tip 69%, away scores first 59%
 
