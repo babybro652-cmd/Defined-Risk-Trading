@@ -13,7 +13,7 @@ Tip winner scores first 66% (25-26).
 - **Team first basket: Bam Adebayo** (MIA @ CLE). Model share of MIA's first points 39% (old 29%); raw 25-26 23/73, first shot 33/73, FG 47%
 - **Team first basket: Victor Wembanyama** (SA vs BOS). Model share of SA's first points 38% (old 38%); raw 25-26 24/57, first shot 22/57, FG 52%
 - **Team first basket: Luka Doncic** (LAL @ MEM). Model share of LAL's first points 38% (old 41%); raw 25-26 22/65, first shot 33/65, FG 47%
-- **Team first basket: Domantas Sabonis** (SAC vs MIN). Model share of SAC's first points 34% (old 34%); raw 25-26 4/15, first shot 5/15, FG 59%
+- **Team first basket: Domantas Sabonis** (SAC vs MIN). Model share of SAC's first points 36% (old 34%); raw 25-26 4/15, first shot 5/15, FG 59%
 - **Over 2.5 threes: Luka Doncic** (LAL @ MEM). Over 2.5 in 78% of starts (blend); last 5 starts 25-26: 1 6 5 4 3; fair -346 is shorter than -300, so take over 3.5 instead (59%, fair -147)
 - **Over 19.5 points: Giannis Antetokounmpo** (MIA @ CLE). Over 19.5 in 92% of starts (blend); last 5 starts 25-26: 31 31 22 27 24; fair -1143 is shorter than -300, so take over 24.5 instead (69%, fair -222); singles only, never in a parlay
 - **Over 19.5 points: Jayson Tatum** (BOS @ SA). Over 19.5 in 85% of starts (blend); last 5 starts 25-26: 24 23 23 23 25; fair -570 is shorter than -300, so take over 24.5 instead (40%, fair +148); singles only, never in a parlay
@@ -53,8 +53,8 @@ Tip winner scores first 66% (25-26).
   - GS: 1st-shot pick Charles Bassey 17% (fair +491; scores on GS's first shot 11%); 2nd-chance pick Yaxel Lendeborg 12% (fair +742; after a miss 12%)
   - LAC: 1st-shot pick Brandon Ingram 11% (fair +836; scores on LAC's first shot 11%); 2nd-chance pick Darius Garland 9% (fair +1013; after a miss 11%)
 - MIN @ SAC 9:00: tip MIN 69% (Rudy Gobert vs Domantas Sabonis); MIN scores first 59%
-  - MIN: 1st-shot pick Jaden McDaniels 14% (fair +627; scores on MIN's first shot 12%); 2nd-chance pick Ayo Dosunmu 11% (fair +851; after a miss 11%)
-  - SAC: 1st-shot pick Domantas Sabonis 14% (fair +617; scores on SAC's first shot 15%); 2nd-chance pick Darius Acuff Jr. 7% (fair +1433; after a miss 10%)
+  - MIN: 1st-shot pick Jaden McDaniels 14% (fair +617; scores on MIN's first shot 12%); 2nd-chance pick Ayo Dosunmu 11% (fair +837; after a miss 11%)
+  - SAC: 1st-shot pick Domantas Sabonis 15% (fair +586; scores on SAC's first shot 15%); 2nd-chance pick Darius Acuff Jr. 7% (fair +1314; after a miss 12%)
 
 ## First basket method
 
@@ -69,17 +69,17 @@ Dunk/layup includes tip-ins and putbacks; 2pt jumper includes floaters and hooks
 - DEN @ TOR 6:00: first points Dunk/layup 35% (+187), 2pt jumper 21% (+386), 3-pointer 35% (+189), Free throw 10% (+893); first basket Dunk/layup 40% (+148), 2pt jumper 22% (+356), 3-pointer 38% (+165)
 - NO @ POR 6:00: first points Dunk/layup 33% (+207), 2pt jumper 21% (+385), 3-pointer 31% (+224), Free throw 16% (+526); first basket Dunk/layup 37% (+168), 2pt jumper 23% (+332), 3-pointer 39% (+153)
 - LAC @ GS 8:30: first points Dunk/layup 29% (+241), 2pt jumper 28% (+260), 3-pointer 35% (+184), Free throw 8% (+1205); first basket Dunk/layup 31% (+221), 2pt jumper 29% (+242), 3-pointer 40% (+152)
-- MIN @ SAC 9:00: first points Dunk/layup 35% (+187), 2pt jumper 29% (+241), 3-pointer 26% (+292), Free throw 10% (+870); first basket Dunk/layup 39% (+155), 2pt jumper 33% (+206), 3-pointer 28% (+257)
+- MIN @ SAC 9:00: first points Dunk/layup 35% (+186), 2pt jumper 29% (+242), 3-pointer 26% (+290), Free throw 10% (+874); first basket Dunk/layup 39% (+154), 2pt jumper 33% (+207), 3-pointer 28% (+255)
 
 Best player + method (fair price; bet only if the book pays more):
 
 - **Victor Wembanyama first basket: Dunk/layup** (SA vs BOS 4:00). Est 14.7% (fair +581) = FB 25% x 59% if he scores first; his first-FG sample 45, made FGs 1224
 - **Luka Doncic first basket: 2pt jumper** (LAL @ MEM 4:00). Est 13.8% (fair +626) = FB 25% x 56% if he scores first; his first-FG sample 50, made FGs 1288
 - **Walker Kessler first basket: Dunk/layup** (LAL @ MEM 4:00). Est 11.8% (fair +750) = FB 13% x 91% if he scores first; his first-FG sample 4, made FGs 332
-- **Domantas Sabonis first basket: Dunk/layup** (SAC vs MIN 9:00). Est 11.2% (fair +791) = FB 14% x 80% if he scores first; his first-FG sample 24, made FGs 420
+- **Domantas Sabonis first basket: Dunk/layup** (SAC vs MIN 9:00). Est 11.7% (fair +752) = FB 15% x 80% if he scores first; his first-FG sample 24, made FGs 420
 - **Charles Bassey first basket: Dunk/layup** (GS vs LAC 8:30). Est 10.3% (fair +874) = FB 17% x 61% if he scores first; his first-FG sample 9, made FGs 220
 - **Scottie Barnes first basket: 2pt jumper** (TOR vs DEN 6:00). Est 9.9% (fair +914) = FB 17% x 57% if he scores first; his first-FG sample 24, made FGs 970
-- **Rudy Gobert first basket: Dunk/layup** (MIN @ SAC 9:00). Est 9.7% (fair +932) = FB 10% x 96% if he scores first; his first-FG sample 26, made FGs 497
+- **Rudy Gobert first basket: Dunk/layup** (MIN @ SAC 9:00). Est 9.8% (fair +919) = FB 10% x 96% if he scores first; his first-FG sample 26, made FGs 497
 - **Bam Adebayo first basket: 2pt jumper** (MIA @ CLE 3:30). Est 9.6% (fair +941) = FB 20% x 47% if he scores first; his first-FG sample 38, made FGs 869
 
 ## StarTool check (side by side, no blend)
