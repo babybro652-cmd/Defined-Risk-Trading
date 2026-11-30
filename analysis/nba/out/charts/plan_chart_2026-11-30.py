@@ -3,9 +3,9 @@ import matplotlib.pyplot as plt
 plt.rcParams['text.parse_math']=False
 from matplotlib.patches import FancyBboxPatch
 BG='#0f1420'; CARD='#1a2233'; TXT='#e8ecf3'; MUTED='#9aa4b5'; GOLD='#f5c542'; BLUE='#5aa9ff'; GREEN='#4cd38a'; RED='#ff6b6b'
-DATE='MON 11/30 (6 PM, preliminary)'; OUT='analysis/nba/out/charts/plan_2026-11-30.png'
+DATE='MON 11/30 (6:30 PM, FINAL)'; OUT='analysis/nba/out/charts/plan_2026-11-30.png'
 fb=[('WSH @ CHA','7:00','WSH 74%',[('Anthony Davis  $0.50','+371 / +465'),('Alex Sarr','+780 / +955'),('Naz Reid','+843 / +1,031')],'Davis vs Diabate. CHA Knueppel, Schroder OUT'),
- ('LAL @ HOU','7:30','LAL 78%',[('Luka Doncic  $0.50','+346 / +435'),('Austin Reaves','+649 / +799'),('Walker Kessler','+757 / +928')],'Kessler vs Sengun. No key injuries')]
+ ('LAL @ HOU','7:30','LAL 78%',[('Luka Doncic  $0.50','+346 / +435'),('Austin Reaves','+649 / +799'),('Walker Kessler','+757 / +928')],'Kessler vs Sengun. Gafford cleared (DAL jumper)')]
 meth=[('Luka Doncic - Other','track','+788','+966'),('Anthony Davis - Other','track','+1,219','+1,483'),('Walker Kessler - Dunk','track','+1,694','+2,053'),('Moussa Diabate - Dunk','track','+2,341','+2,830')]
 fig=plt.figure(figsize=(7.2,9.6),dpi=200); fig.patch.set_facecolor(BG)
 ax=fig.add_axes([0,0,1,1]); ax.set_xlim(0,100); ax.set_ylim(72,200); ax.axis('off')
@@ -35,6 +35,6 @@ for i,(n,st,f,t) in enumerate(meth):
     ax.text(93,yy,'fair '+f+' / take '+t,color=MUTED,fontsize=8.6,va='center',ha='right')
 y=y-h-3.5
 ax.text(5,y,'FanDuel Method of First Basket = player + method. Other = jumper, floater, hook, tip.',color=MUTED,fontsize=8.2,va='center')
-ax.text(5,y-4,'Preliminary, final after official lineups. Place off the rerun.',color=MUTED,fontsize=8.2,va='center')
+ax.text(5,y-4,'Final 6:30 PM. Fives unchanged; NBA feed still Expected. NO@SAC may shift.',color=MUTED,fontsize=8.2,va='center')
 ax.text(5,y-8,'Bet only at take-at or longer. First basket is mostly noise; small stakes.',color=MUTED,fontsize=8.2,va='center')
 fig.savefig(OUT,facecolor=BG)

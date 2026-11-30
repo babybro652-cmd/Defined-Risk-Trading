@@ -30,7 +30,7 @@ WSH @ CHA 7:00,Anthony Davis (62%),Moussa Diabate (37%),0.742,0.594,"WSH: Justin
 DEN @ DET 7:00,Nikola Jokic (53%),John Collins (33%),0.695,0.575,"DEN: Christian Braun, DeMar DeRozan, Aaron Gordon, Spencer Jones; DET: Cade Cunningham, Jalen Duren, Duncan Robinson",,,,,,,,,,,,,
 OKC @ BKN 7:30,Isaiah Hartenstein (49%),Day'Ron Sharpe (44%),0.546,0.528,"OKC: Chet Holmgren, Cason Wallace, Jalen Williams, Jaylin Williams; BKN: Nolan Traore, Moritz Wagner",,,,,,,,,,,,,
 LAL @ HOU 7:30,Walker Kessler (74%),Alperen Sengun (44%),0.78,0.603,none of note,,,,,,,,,,,,,
-BOS @ DAL 8:00,Neemias Queta (41%),Daniel Gafford (34%),0.578,0.526,"BOS: Paul George, Mitchell Robinson",,,,,,,,,,,,,
+BOS @ DAL 8:00,Neemias Queta (41%),Daniel Gafford (34%),0.578,0.526,"BOS: Paul George, Mitchell Robinson; DAL: Caleb Martin",,,,,,,,,,,,,
 SA @ MIL 8:00,Luke Kornet (47%),Kel'el Ware (52%),0.447,0.503,"SA: Dylan Harper, Tobias Harris, Victor Wembanyama; MIL: Kasparas Jakucionis, Myles Turner",,,,,,,,,,,,,
 NO @ SAC 10:00,Karlo Matkovic (38%),Domantas Sabonis (38%),0.498,0.511,"NO: Herbert Jones, Bennedict Mathurin, Yves Missi, Trey Murphy III; SAC: Zach LaVine, Maxime Raynaud",,,,,,,,,,,,,
 ,,,,,,,,,,,,,,,,,,
@@ -157,7 +157,7 @@ Jeremiah Fears,NO,G,21,2,4,6,49,8,12,11,,,,'3 / 1 / 2 / 3,7,,0.429,0.217
 Day'Ron Sharpe,BKN,C,19,2,5,5,7,1,3,2,,,,'3 / 1 / 1 / 1,1,,0.561,0.252
 Kyrie Irving,DAL,G,15,0,4,2,0,0,0,0,,,,'2 / 1 / 1 / 1,0,,0.448,0.169
 Peyton Watson,CLE,G,16,1,3,4,40,2,6,7,,,,'3 / 0 / 0 / 1,1,,0.45,0.208
-Daniel Gafford,DAL,F,19,3,6,3,44,6,8,4,,,,'2 / 0 / 0 / 0,6,Day-To-Day,0.632,0.193
+Daniel Gafford,DAL,F,19,3,6,3,44,6,8,4,,,,'2 / 0 / 0 / 0,6,,0.632,0.193
 Mikal Bridges,NY,G,20,1,3,2,83,7,16,18,,,,'4 / 0 / 1 / 1,7,,0.47,0.157
 Brandin Podziemski,GS,G,18,3,5,4,43,3,6,10,,,,'5 / 1 / 1 / 2,5,Day-To-Day,0.457,0.238
 Devin Vassell,SA,G,19,2,2,7,66,10,18,14,,,,'4 / 0 / 0 / 2,10,,0.42,0.24
@@ -405,7 +405,7 @@ Kevin Huerter,DET,10.1,10.0,0.571,0.286,0.2,0.0,1.4,0.571,0.343,0.257,0.171,'12 
 Isaiah Stewart,MEM,10.8,10.0,0.727,0.182,0.091,0.091,0.7,0.5,0.364,0.045,0.0,'11 12 13 15 4,'0 0 2 1 0,Day-To-Day,,,
 Ausar Thompson,DET,10.8,9.9,0.587,0.127,0.008,0.0,0.1,0.048,0.0,0.0,0.0,'11 12 6 18 13,'0 0 0 0 0,,,,
 Zaccharie Risacher,DAL,9.2,9.6,0.625,0.234,0.031,0.016,1.4,0.703,0.266,0.172,0.078,'10 12 15 11 2,'1 1 0 1 0,,,,
-Daniel Gafford,DAL,8.9,9.5,0.446,0.188,0.079,0.0,0.0,0.059,0.0,0.0,0.0,'8 13 10 10 6,'0 0 0 0 0,Day-To-Day,,,
+Daniel Gafford,DAL,8.9,9.5,0.446,0.188,0.079,0.0,0.0,0.059,0.0,0.0,0.0,'8 13 10 10 6,'0 0 0 0 0,,,,
 Isaac Okoro,CHI,7.7,9.3,0.505,0.126,0.032,0.0,1.2,0.642,0.379,0.189,0.032,'4 10 12 11 9,'0 1 3 2 1,,,,
 Daniss Jenkins,DET,13.8,9.3,0.885,0.596,0.269,0.115,1.0,0.942,0.558,0.346,0.058,'9 13 15 11 14,'1 3 1 1 2,,,,
 Davion Mitchell,MIA,16.7,9.3,0.717,0.378,0.15,0.0,1.3,0.78,0.512,0.315,0.087,'14 12 20 14 24,'1 1 3 1 6,,,,
@@ -474,4 +474,4 @@ Fri 12/4,9:30 PM,SA @ DAL,Regular,Luke Kornet vs Daniel Gafford,0.635,,,,,,,,,,,
 Sat 12/5,7:30 PM,BOS @ DET,Regular,Neemias Queta vs John Collins,0.581,,,,,,,,,,,,,
 Sat 12/5,10:00 PM,MEM @ POR,Regular,Isaiah Stewart vs Donovan Clingan,0.178,,,,,,,,,,,,,
 ,,,,,,,,,,,,,,,,,,
-Sources,"ESPN NBA scoreboard, game summaries (boxscore starters and play-by-play) for 1235 2025-26 regular-season games, 67 2026-27 preseason and 296 2026-27 regular-season games; ESPN rosters and injuries. Pulled 11/30 6:04 PM ET. Probable starters are an estimate from recent starts, not official lineups; the main jumper (most recent opening tips this season, weighted to the newest) is always put in the probable five. Rebuilt by analysis/nba/build_nba_tab.py; model check in analysis/nba/backtest_fb.py.",,,,,,,,,,,,,,,,,
+Sources,"ESPN NBA scoreboard, game summaries (boxscore starters and play-by-play) for 1235 2025-26 regular-season games, 67 2026-27 preseason and 296 2026-27 regular-season games; ESPN rosters and injuries. Pulled 11/30 6:31 PM ET. Probable starters are an estimate from recent starts, not official lineups; the main jumper (most recent opening tips this season, weighted to the newest) is always put in the probable five. Rebuilt by analysis/nba/build_nba_tab.py; model check in analysis/nba/backtest_fb.py.",,,,,,,,,,,,,,,,,
