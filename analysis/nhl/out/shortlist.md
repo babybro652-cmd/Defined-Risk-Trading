@@ -35,13 +35,13 @@
 - No StarTool cards saved for this slate yet. Add lines to out/startool/star_bomb.txt (date|AWAY @ HOME|star,star|bomb,bomb) and rerun.
 
 <!-- parlays:begin -->
-## Parlays 2026-11-29 (2-3 legs, $0.10 to $0.20)
+## Parlays 2026-11-30 (2-3 legs, $0.10 to $0.20)
 
 Only categories that beat their price season to date: NBA 3+ threes, NHL 3+ SOG, NFL receptions, soccer 1+ shot on target. No points overs, no first basket / first goal / anytime goal legs. Fair = product of the leg chances (no correlation boost). Take only at the minimum price or longer (fair with a 10% cushion). Legs from the same game are correlated and marked.
 
 ### NBA
-- **2-leg #1:** Luka Doncic 3+ threes (78%, LAL @ MEM) + James Harden 3+ threes (60%, MIA @ CLE). Fair +113 (47%); take +134 or longer.
-- **2-leg #2:** Luka Doncic 3+ threes (78%, LAL @ MEM) + Nickeil Alexander-Walker 3+ threes (60%, ATL @ NY). Fair +115 (47%); take +136 or longer.
-- **2-leg #3:** James Harden 3+ threes (60%, MIA @ CLE) + Nickeil Alexander-Walker 3+ threes (60%, ATL @ NY). Fair +175 (36%); take +203 or longer.
+- **2-leg #1:** Luka Doncic 3+ threes (78%, LAL @ HOU) + Michael Porter Jr. 3+ threes (65%, OKC @ BKN). Fair -104 (51%); take +116 or longer.
+- **2-leg #2:** Luka Doncic 3+ threes (78%, LAL @ HOU) + Brandon Miller 3+ threes (64%, WSH @ CHA). Fair +101 (50%); take +121 or longer.
+- **2-leg #3:** Michael Porter Jr. 3+ threes (65%, OKC @ BKN) + Brandon Miller 3+ threes (64%, WSH @ CHA). Fair +141 (41%); take +165 or longer.
 
 <!-- parlays:end -->

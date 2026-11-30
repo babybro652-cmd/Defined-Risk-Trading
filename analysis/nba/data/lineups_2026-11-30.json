@@ -1,0 +1,128 @@
+{
+ "WSH": {
+  "five": [
+   "Kyshawn George",
+   "AJ Dybantsa",
+   "Trae Young",
+   "Anthony Davis",
+   "Alex Sarr"
+  ]
+ },
+ "CHA": {
+  "five": [
+   "Sion James",
+   "Brandon Miller",
+   "Coby White",
+   "Naz Reid",
+   "Moussa Diabate"
+  ]
+ },
+ "DEN": {
+  "five": [
+   "Julian Strawther",
+   "Cameron Johnson",
+   "Tyus Jones",
+   "Trevon Brazile",
+   "Nikola Jokic"
+  ]
+ },
+ "DET": {
+  "five": [
+   "Javonte Green",
+   "Kevin Huerter",
+   "Daniss Jenkins",
+   "Ausar Thompson",
+   "John Collins"
+  ]
+ },
+ "OKC": {
+  "five": [
+   "Bennett Stirtz",
+   "Ajay Mitchell",
+   "Shai Gilgeous-Alexander",
+   "Micah Peavy",
+   "Isaiah Hartenstein"
+  ]
+ },
+ "BKN": {
+  "five": [
+   "Michael Porter Jr.",
+   "Danny Wolf",
+   "Mikel Brown Jr.",
+   "Julius Randle",
+   "Day'Ron Sharpe"
+  ]
+ },
+ "LAL": {
+  "five": [
+   "Austin Reaves",
+   "Matisse Thybulle",
+   "Luka Doncic",
+   "Jake LaRavia",
+   "Walker Kessler"
+  ]
+ },
+ "HOU": {
+  "five": [
+   "Amen Thompson",
+   "Kevin Durant",
+   "Fred VanVleet",
+   "Jabari Smith Jr.",
+   "Alperen Sengun"
+  ]
+ },
+ "BOS": {
+  "five": [
+   "Hugo Gonzalez",
+   "Jayson Tatum",
+   "Derrick White",
+   "Sam Hauser",
+   "Neemias Queta"
+  ]
+ },
+ "DAL": {
+  "five": [
+   "Zaccharie Risacher",
+   "Cooper Flagg",
+   "Kyrie Irving",
+   "P.J. Washington",
+   "Daniel Gafford"
+  ]
+ },
+ "SA": {
+  "five": [
+   "Stephon Castle",
+   "Devin Vassell",
+   "De'Aaron Fox",
+   "Julian Champagnie",
+   "Luke Kornet"
+  ]
+ },
+ "MIL": {
+  "five": [
+   "Tyler Herro",
+   "Jaime Jaquez Jr.",
+   "Ryan Rollins",
+   "Kyle Kuzma",
+   "Kel'el Ware"
+  ]
+ },
+ "NO": {
+  "five": [
+   "Jordan Poole",
+   "Saddiq Bey",
+   "Jeremiah Fears",
+   "Zion Williamson",
+   "Karlo Matkovic"
+  ]
+ },
+ "SAC": {
+  "five": [
+   "Emanuel Sharp",
+   "De'Andre Hunter",
+   "Darius Acuff Jr.",
+   "Keegan Murray",
+   "Domantas Sabonis"
+  ]
+ }
+}
