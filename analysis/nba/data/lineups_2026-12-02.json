@@ -1,0 +1,200 @@
+{
+ "MEM": {
+  "five": [
+   "Cedric Coward",
+   "Jaylen Wells",
+   "Ty Jerome",
+   "Kris Murray",
+   "Zach Edey"
+  ]
+ },
+ "DET": {
+  "five": [
+   "Isaiah Joe",
+   "Duncan Robinson",
+   "Daniss Jenkins",
+   "Ausar Thompson",
+   "John Collins"
+  ]
+ },
+ "DEN": {
+  "five": [
+   "Christian Braun",
+   "Cameron Johnson",
+   "Jamal Murray",
+   "Aaron Gordon",
+   "Nikola Jokic"
+  ]
+ },
+ "PHI": {
+  "five": [
+   "VJ Edgecombe",
+   "Kentavious Caldwell-Pope",
+   "Tyrese Maxey",
+   "Jabari Walker",
+   "Adem Bona"
+  ]
+ },
+ "CHA": {
+  "five": [
+   "Grayson Allen",
+   "Brandon Miller",
+   "Coby White",
+   "Naz Reid",
+   "Moussa Diabate"
+  ]
+ },
+ "BOS": {
+  "five": [
+   "Hugo Gonzalez",
+   "Jayson Tatum",
+   "Derrick White",
+   "Paul George",
+   "Neemias Queta"
+  ]
+ },
+ "ORL": {
+  "five": [
+   "Desmond Bane",
+   "Franz Wagner",
+   "Jalen Suggs",
+   "Wendell Carter Jr.",
+   "Goga Bitadze"
+  ]
+ },
+ "DAL": {
+  "five": [
+   "Max Christie",
+   "Cooper Flagg",
+   "Kyrie Irving",
+   "P.J. Washington",
+   "Daniel Gafford"
+  ]
+ },
+ "NY": {
+  "five": [
+   "Josh Hart",
+   "Mikal Bridges",
+   "Jalen Brunson",
+   "OG Anunoby",
+   "Karl-Anthony Towns"
+  ]
+ },
+ "MIL": {
+  "five": [
+   "Tyler Herro",
+   "Jaime Jaquez Jr.",
+   "Ryan Rollins",
+   "Kyle Kuzma",
+   "Kel'el Ware"
+  ]
+ },
+ "LAL": {
+  "five": [
+   "Austin Reaves",
+   "Matisse Thybulle",
+   "Luka Doncic",
+   "Jake LaRavia",
+   "Walker Kessler"
+  ]
+ },
+ "NO": {
+  "five": [
+   "Trey Murphy III",
+   "Saddiq Bey",
+   "Jeremiah Fears",
+   "Zion Williamson",
+   "Yves Missi"
+  ]
+ },
+ "BKN": {
+  "five": [
+   "Michael Porter Jr.",
+   "Danny Wolf",
+   "Mikel Brown Jr.",
+   "Julius Randle",
+   "Day'Ron Sharpe"
+  ]
+ },
+ "OKC": {
+  "five": [
+   "Bennett Stirtz",
+   "Ajay Mitchell",
+   "Shai Gilgeous-Alexander",
+   "Micah Peavy",
+   "Isaiah Hartenstein"
+  ]
+ },
+ "IND": {
+  "five": [
+   "Kelly Oubre Jr.",
+   "Aaron Nesmith",
+   "Andrew Nembhard",
+   "Pascal Siakam",
+   "Ivica Zubac"
+  ]
+ },
+ "ATL": {
+  "five": [
+   "Nickeil Alexander-Walker",
+   "Dyson Daniels",
+   "Kingston Flemings",
+   "Jalen Johnson",
+   "Onyeka Okongwu"
+  ]
+ },
+ "TOR": {
+  "five": [
+   "Ja'Kobe Walter",
+   "Allen Graves",
+   "Jamal Shead",
+   "Scottie Barnes",
+   "Jakob Poeltl"
+  ]
+ },
+ "SA": {
+  "five": [
+   "Dylan Harper",
+   "Devin Vassell",
+   "De'Aaron Fox",
+   "Julian Champagnie",
+   "Victor Wembanyama"
+  ]
+ },
+ "SAC": {
+  "five": [
+   "Keegan Murray",
+   "De'Andre Hunter",
+   "Darius Acuff Jr.",
+   "Precious Achiuwa",
+   "Domantas Sabonis"
+  ]
+ },
+ "PHX": {
+  "five": [
+   "Jalen Green",
+   "Dillon Brooks",
+   "Devin Booker",
+   "Miles Bridges",
+   "Oso Ighodaro"
+  ]
+ },
+ "MIN": {
+  "five": [
+   "Ayo Dosunmu",
+   "Jonathan Kuminga",
+   "Terrence Shannon Jr.",
+   "Jaden McDaniels",
+   "Rudy Gobert"
+  ]
+ },
+ "LAC": {
+  "five": [
+   "Kris Dunn",
+   "Derrick Jones Jr.",
+   "Darius Garland",
+   "Rui Hachimura",
+   "Brook Lopez"
+  ]
+ }
+}
