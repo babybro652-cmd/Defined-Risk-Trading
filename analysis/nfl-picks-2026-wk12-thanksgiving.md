@@ -173,3 +173,22 @@ Later legs (McBride, JSN, Jeanty): not dropped, preliminary until their own inac
 Suggested NFL plan ($3.75, cap $4; BET only at take-at or longer):
 Skattebo ATD $0.50, Henry ATD $0.50, Montgomery ATD $0.50, J. Taylor ATD $0.50, Chase or Brown either $0.50, Skattebo or Taylor either $0.50,
 Chase first TD $0.25, Skattebo first TD $0.25, Collins or Henry either $0.25. First TD is mostly noise. No promises.
+
+## Week 12 graded (Tue 12/1, ESPN box scores and scoring plays)
+
+Thanksgiving singles (picks, not placed; only the 3-leg either parlay was placed and won):
+- DET +1.5: L (CHI 39-35). DAL -8.5: L (PHI 39-38).
+- Swift ATD W (1), Monangai ATD W (2), Gibbs ATD W (3), Javonte ATD W (3), Cook ATD W, Barkley ATD L (5 car).
+- First TD: Gibbs W, Javonte W, Cook W; Swift L, Emmett Johnson L.
+- First scoring play: DAL TD W, BUF TD W (CHI TD was a pass, DET FG first).
+- Record 13-5 on the Thanksgiving pick list.
+
+Sunday 1 PM final plays (suggested $3.75; Tim's fills and prices not sent):
+- ATD: J. Taylor W (2 TD, 133 yds); Montgomery L (13 car, 35 yds); Henry L (20 car, 0 TD; Justice Hill scored); Skattebo L (13 car).
+- Either: Skattebo or Taylor W (Taylor 30-yd run, 1Q 11:59); Chase or Brown L (Burrow 5-yd run first); Collins or Henry L (Justice Hill first).
+- First TD: Chase L (1 catch), Skattebo L.
+- Record 2-7. At take-at prices the 2 wins return about $1.12 (Taylor ATD $0.50 at +123) + $2.02 (pair $0.50 at +304) = $3.14 on $3.75, about -$0.61.
+
+Either-player model, Week 12 (all 16 games, Sunday rerun file): top-2 combo hit 8 of 16 (50%, model avg 25.2%);
+pair #2 5/16, pair #3 4/16; best same-team pairs 10/32. Misses: two non-offense first TDs (Watt fumble return, Myles Price KR TD)
+and three QB/backup first TDs (Burrow, Cam Ward, Justice Hill). First TD singles: our #1 scored first in 5 of 16, top 3 in 8 of 16.

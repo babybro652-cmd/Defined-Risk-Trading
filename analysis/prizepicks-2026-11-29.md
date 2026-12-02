@@ -71,3 +71,20 @@ after 2 weeks out), Avdija / POR (10.5-pt favorite), Jalen Johnson PRA (6 of 10,
 
 ## How to read the cutoffs (Tim asked 11/29)
 Two numbers are always in the same order: first = MORE cutoff (take MORE if the PP line is at or BELOW it), second = LESS cutoff (take LESS if the line is at or ABOVE it). The word MORE/LESS on a leg is only our lean (which side we expect the line to land on). Line between the two numbers = skip, use a backup.
+
+## Graded 12/1 (ESPN box scores)
+Tim's actual slip: $3.25 Power Play (6 picks). Result 3 of 6: LOSS, -$3.25.
+| Leg | Result | Actual |
+|---|---|---|
+| Nabers MORE 5.5 rec | L | 4 |
+| Olave MORE 5.5 rec | W | 7 |
+| Jeanty LESS 12.5 rush att | L | 15 |
+| Kittle MORE 3.5 rec | L | 2 (1 TD) |
+| Scottie Barnes MORE 37.5 PRA | W | 55 (41/10/4) |
+| Sabonis MORE 9.5 reb | W | 19 |
+
+$1 Flex (refund decision unknown, tracking only). Our three slips at our cutoffs:
+- A 3/6 (Giannis P+R 45 W, Sabonis 19 W, JSN 7 W; McBride 6 L at 6.5, Jokic 4 ast L, KAT 11 reb L at 11.5): no Flex payout.
+- B 3/6 (Mitchell 9 ast W, Doncic 38 W, Barnes 55 W; Wemby 10 reb L at 10.5, Henry 20 att L for LESS, Nabers 4 L): no payout.
+- C 4/6 (Acuff 31 W, Jenkins 9 W, Olave 7 W, Booker 23 W at 22.5; Skattebo 13 att L, Jeanty 15 att L for LESS): no payout on a 6-pick Flex (needs 5).
+Lesson: both rush-attempt LESS legs on bad-team RBs lost (Henry 20, Jeanty 15); NFL receptions MORE on WR2-type usage split 1-2.
