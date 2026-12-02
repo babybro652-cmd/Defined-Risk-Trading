@@ -35,13 +35,15 @@
 - No StarTool cards saved for this slate yet. Add lines to out/startool/star_bomb.txt (date|AWAY @ HOME|star,star|bomb,bomb) and rerun.
 
 <!-- parlays:begin -->
-## Parlays 2026-11-30 (2-3 legs, $0.10 to $0.20)
+## Parlays 2026-12-02 (2-3 legs, $0.10 to $0.20)
 
 Only categories that beat their price season to date: NBA 3+ threes, NHL 3+ SOG, NFL receptions, soccer 1+ shot on target. No points overs, no first basket / first goal / anytime goal legs. Fair = product of the leg chances (no correlation boost). Take only at the minimum price or longer (fair with a 10% cushion). Legs from the same game are correlated and marked.
 
 ### NBA
-- **2-leg #1:** Luka Doncic 3+ threes (78%, LAL @ HOU) + Michael Porter Jr. 3+ threes (65%, OKC @ BKN). Fair -104 (51%); take +116 or longer.
-- **2-leg #2:** Luka Doncic 3+ threes (78%, LAL @ HOU) + Brandon Miller 3+ threes (64%, WSH @ CHA). Fair +101 (50%); take +121 or longer.
-- **2-leg #3:** Michael Porter Jr. 3+ threes (65%, OKC @ BKN) + Brandon Miller 3+ threes (64%, WSH @ CHA). Fair +141 (41%); take +165 or longer.
+- **2-leg #1:** Luka Doncic 3+ threes (76%, LAL @ NO) + Michael Porter Jr. 3+ threes (66%, BKN @ OKC). Fair -101 (50%); take +118 or longer.
+- **2-leg #2:** Luka Doncic 3+ threes (76%, LAL @ NO) + Duncan Robinson 3+ threes (64%, MEM @ DET). Fair +106 (49%); take +126 or longer.
+- **2-leg #3:** Michael Porter Jr. 3+ threes (66%, BKN @ OKC) + Duncan Robinson 3+ threes (64%, MEM @ DET). Fair +137 (42%); take +161 or longer.
+- **3-leg #4:** Brandon Miller 3+ threes (62%, CHA @ BOS) + Nickeil Alexander-Walker 3+ threes (60%, IND @ ATL) + Darius Acuff Jr. 3+ threes (55%, SAC @ PHX). Fair +392 (20%); take +441 or longer.
+- **3-leg #5:** Grayson Allen 3+ threes (62%, CHA @ BOS) + Nickeil Alexander-Walker 3+ threes (60%, IND @ ATL) + Darius Acuff Jr. 3+ threes (55%, SAC @ PHX). Fair +397 (20%); take +447 or longer.
 
 <!-- parlays:end -->
