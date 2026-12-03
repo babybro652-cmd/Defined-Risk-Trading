@@ -1,5 +1,5 @@
 ---
-name: growth
+name: growth (DRAFT, not active)
 description: Growth agent. Researches what is selling and getting traction in each business's niche, breaks down why it works, adapts it to our voice and offer, makes the content, tests versions, and measures sales. Hands finished work to the business agents. Starts with Propa Pit and DRT.
 ---
 

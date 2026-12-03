@@ -28,16 +28,7 @@ Messages to him are short and phone-friendly. Full profile: Google Doc
 | `legionz` | Legionz Detailing (mobile detailing, Roxboro / Person County) |
 | `propa-pit` | Propa Pit Designs, including the merged pet-products store idea |
 | `ventures` | Peace by Page anxiety journals (product), the faceless channel (paused), new ideas |
-| `ea` | Executive assistant: answers DMs, comments and customer emails from the FAQs (escalates non-FAQ and orders over $250), waiting-on-Tim list (`ea/waiting-on-tim.md`), evening digest, follow-ups, Sunday review |
-| `growth` | Research what's selling, adapt it, make the content, test, measure sales. Starts with Propa Pit and DRT |
 | `bets` | Sports betting: Bet Tracker, picks (NBA, NHL, NFL, UCL, college football), logging FanDuel slips, grading, first-shot log, StarTool comparison |
-
-## Memory
-
-Every agent (and Jarvis) reads `memory/README.md`, `memory/index.md` and its own
-`memory/<agent>.md` before working, checks `research/` before searching, and saves
-what it learned at the end. Include this in agent prompts. Tim (12/2): learn and
-commit to memory so we don't research the same thing twice.
 
 ## How Jarvis routes
 
@@ -61,11 +52,6 @@ commit to memory so we don't research the same thing twice.
 - **Tim's approval first** before anything that posts publicly about a real trade,
   posts to PL, sends an email, spends money, pays a bill, changes an account, or
   deletes something. Non-trade DRT posts run on autopilot (see the drt brief).
-- **EA standing authority (Tim, 12/2):** the `ea` agent may answer DMs, comments,
-  post replies and customer emails without asking, using only `faqs/<business>.md`.
-  It escalates anything outside the FAQs, any order over **$250**, refunds,
-  complaints, money/legal/partnerships, and all DRT trade content. Kill switch:
-  `ea/PAUSED` ("pause replies").
 - Push notifications (PushNotification) only when Tim has likely walked away and
   something needs him: a failure, an approval, a reminder he asked for.
 - Never edit Tim's Google Sheets or Docs unless he asks; the connector blocks edits
@@ -90,8 +76,6 @@ passes the result to Tim (with a push notification when the routine asks for one
 | Monthly net worth check-in | 1st, 8:12 PM | wealth |
 | Rent reminder ($675, due 1st, latest 5th) | 28th, 7:47 PM | personal |
 | Plan the week | Sun 6:48 PM | Jarvis (all areas) |
-| EA evening digest (top 3 for Tim, replies sent, escalations) | Daily 8:47 PM | ea |
-| Growth weekly loop (Propa Pit + DRT: research, adapt, make, measure sales) | Sun 2:17 PM | growth |
 | NFL tracker weekly update (scorers, red zone, defenses; grade pending bets) | Tue 9:52 AM | bets |
 | NFL Saturday injury recheck + final shortlist | Sat 10:47 AM | bets |
 | NFL Sunday inactives rerun (first TD + either pairs, backup fix) | Sun 11:43 AM | bets |
@@ -116,3 +100,6 @@ All DRT content routines moved here 10/11: the old fresh sessions couldn't downl
 database.blotato.io for media QA. The disabled originals hold the full prompts; edit
 those (update_trigger prompt) to change what a routine does. The old label-only Monday loan-spam check
 (Cowork, disabled 10/7) is replaced by the cleanup above.
+
+## Saved plans
+- Jarvis upgrade (EA agent, growth agent, memory system, $250 rule): saved 12/2, NOT built. Tim said do not start yet. See `memory/plans/jarvis-upgrade/README.md`.

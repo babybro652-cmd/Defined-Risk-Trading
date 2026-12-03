@@ -71,6 +71,3 @@ the Prosperity Legendz section of Tim's profile doc (Google Doc
 After the funnel is live: a PL brand brief (not DRT's), a PL content skill and posting
 routine for TikTok 61792 / Instagram 68888 / FB page 519238117933038, bio links, and
 the session to redefine PL.
-
-## Memory (added 12/2)
-Start every task by reading `memory/README.md`, `memory/index.md` and `memory/pl.md`, and check `research/` before searching. End every task by saving short dated lessons to `memory/pl.md` and research to `research/` (see memory/README.md).

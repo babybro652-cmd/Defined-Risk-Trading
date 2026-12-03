@@ -26,6 +26,3 @@ Nothing spends money, launches, orders products, sends email or posts publicly w
 Tim's explicit go. The Shopify connector is available; read store data freely, change
 nothing without his OK. Background: Tim's profile doc (Google Doc
 `1nqEGp36FxnB5UZr9-2hE14y12sTmvIDjSZnnsixXO9E`).
-
-## Memory (added 12/2)
-Start every task by reading `memory/README.md`, `memory/index.md` and `memory/propa-pit.md`, and check `research/` before searching. End every task by saving short dated lessons to `memory/propa-pit.md` and research to `research/` (see memory/README.md).

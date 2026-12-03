@@ -1,3 +1,5 @@
+> Status: PLANNED, not active yet (Tim 12/2: don't build yet). See memory/plans/jarvis-upgrade/README.md.
+
 # Shared memory (all agents read this first)
 
 Every agent starts each chat with no memory. This folder is the memory.

@@ -163,6 +163,3 @@ Rule from here (Tim to confirm): TD bets on RBs/goal-line QBs only; WR/TE TDs on
 
 ## Timing (Tim, 11/19)
 Run picks about 1 hour before the first game of each sport (after injuries/lineups settle), always with a chart. CBB and NBA morning routines now schedule the real run for first tip minus 1 hour.
-
-## Memory (added 12/2)
-Start every task by reading `memory/README.md`, `memory/index.md` and `memory/bets.md`, and check `research/` before searching. End every task by saving short dated lessons to `memory/bets.md` and research to `research/` (see memory/README.md).
