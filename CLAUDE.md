@@ -90,6 +90,8 @@ passes the result to Tim (with a push notification when the routine asks for one
 | Monthly net worth check-in | 1st, 8:12 PM | wealth |
 | Rent reminder ($675, due 1st, latest 5th) | 28th, 7:47 PM | personal |
 | Plan the week | Sun 6:48 PM | Jarvis (all areas) |
+| EA evening digest (top 3 for Tim, replies sent, escalations) | Daily 8:47 PM | ea |
+| Growth weekly loop (Propa Pit + DRT: research, adapt, make, measure sales) | Sun 2:17 PM | growth |
 | NFL tracker weekly update (scorers, red zone, defenses; grade pending bets) | Tue 9:52 AM | bets |
 | NFL Saturday injury recheck + final shortlist | Sat 10:47 AM | bets |
 | NFL Sunday inactives rerun (first TD + either pairs, backup fix) | Sun 11:43 AM | bets |
