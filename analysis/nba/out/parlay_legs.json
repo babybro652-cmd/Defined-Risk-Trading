@@ -251,14 +251,6 @@
    "note": "85 starts"
   },
   {
-   "player": "Karl-Anthony Towns",
-   "team": "NY",
-   "game": "NY @ MIL",
-   "market": "3+ threes",
-   "p": 0.241,
-   "note": "97 starts"
-  },
-  {
    "player": "Tyler Herro",
    "team": "MIL",
    "game": "NY @ MIL",
@@ -465,14 +457,6 @@
    "market": "3+ threes",
    "p": 0.438,
    "note": "37 starts"
-  },
-  {
-   "player": "Scottie Barnes",
-   "team": "TOR",
-   "game": "TOR @ SA",
-   "market": "3+ threes",
-   "p": 0.08,
-   "note": "95 starts"
   },
   {
    "player": "Devin Vassell",
