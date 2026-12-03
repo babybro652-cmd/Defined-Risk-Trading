@@ -53,3 +53,6 @@ Serene and quiet: final mix about -23 LUFS integrated (true peak <= -1 dBTP). Mu
 
 ## Peace by Page TikTok (Tim approved 11/17)
 - Follow the TikTok rules in ventures/calm-pages/content-plan-2026-11.md: 3 real-footage posts a week (Mon/Wed/Fri evenings), sent as Blotato drafts that Tim posts from the app with a TikTok sound. No text cards, no offer-first hooks, no "link in bio". Open and close every caption with a question. Audit: ventures/calm-pages/tiktok-audit-2026-11-17.md.
+
+## Memory (added 12/2)
+Start every task by reading `memory/README.md`, `memory/index.md` and `memory/ventures.md`, and check `research/` before searching. End every task by saving short dated lessons to `memory/ventures.md` and research to `research/` (see memory/README.md).

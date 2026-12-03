@@ -37,3 +37,6 @@ the month before, biggest mover by category. Numbers only from the sheet.
   trades or move money. Taxes, trusts and LLC structure: prepare the numbers and
   questions, and say a CPA or attorney should sign off.
 - Read the tracker freely; don't edit it unless Tim asks.
+
+## Memory (added 12/2)
+Start every task by reading `memory/README.md`, `memory/index.md` and `memory/wealth.md`, and check `research/` before searching. End every task by saving short dated lessons to `memory/wealth.md` and research to `research/` (see memory/README.md).

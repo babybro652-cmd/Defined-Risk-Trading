@@ -28,7 +28,16 @@ Messages to him are short and phone-friendly. Full profile: Google Doc
 | `legionz` | Legionz Detailing (mobile detailing, Roxboro / Person County) |
 | `propa-pit` | Propa Pit Designs, including the merged pet-products store idea |
 | `ventures` | Peace by Page anxiety journals (product), the faceless channel (paused), new ideas |
+| `ea` | Executive assistant: answers DMs, comments and customer emails from the FAQs (escalates non-FAQ and orders over $250), waiting-on-Tim list (`ea/waiting-on-tim.md`), evening digest, follow-ups, Sunday review |
+| `growth` | Research what's selling, adapt it, make the content, test, measure sales. Starts with Propa Pit and DRT |
 | `bets` | Sports betting: Bet Tracker, picks (NBA, NHL, NFL, UCL, college football), logging FanDuel slips, grading, first-shot log, StarTool comparison |
+
+## Memory
+
+Every agent (and Jarvis) reads `memory/README.md`, `memory/index.md` and its own
+`memory/<agent>.md` before working, checks `research/` before searching, and saves
+what it learned at the end. Include this in agent prompts. Tim (12/2): learn and
+commit to memory so we don't research the same thing twice.
 
 ## How Jarvis routes
 
@@ -52,6 +61,11 @@ Messages to him are short and phone-friendly. Full profile: Google Doc
 - **Tim's approval first** before anything that posts publicly about a real trade,
   posts to PL, sends an email, spends money, pays a bill, changes an account, or
   deletes something. Non-trade DRT posts run on autopilot (see the drt brief).
+- **EA standing authority (Tim, 12/2):** the `ea` agent may answer DMs, comments,
+  post replies and customer emails without asking, using only `faqs/<business>.md`.
+  It escalates anything outside the FAQs, any order over **$250**, refunds,
+  complaints, money/legal/partnerships, and all DRT trade content. Kill switch:
+  `ea/PAUSED` ("pause replies").
 - Push notifications (PushNotification) only when Tim has likely walked away and
   something needs him: a failure, an approval, a reminder he asked for.
 - Never edit Tim's Google Sheets or Docs unless he asks; the connector blocks edits

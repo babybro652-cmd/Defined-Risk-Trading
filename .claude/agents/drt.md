@@ -339,3 +339,6 @@ Content plan for 11/12-11/25 and the Skool growth plan: `posts/plans/2026-11-11-
 
 ## Micros (MES) in education posts (Tim, 11/6-11/7)
 Tim kept two education posts that suggest MES for small accounts. OK in general education posts. Never say or imply Tim himself trades micros (he trades ES); his "cut the micros" (11/5) applies to posts about his own trading.
+
+## Memory (added 12/2)
+Start every task by reading `memory/README.md`, `memory/index.md` and `memory/drt.md`, and check `research/` before searching. End every task by saving short dated lessons to `memory/drt.md` and research to `research/` (see memory/README.md).

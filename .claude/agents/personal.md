@@ -87,3 +87,6 @@ so logging to it is allowed.
 Kept in `TODO.md` (repo root) under Personal. As of 9/30: Workspace bill (Thu 10/1),
 support@ forwarding, Skool login codes from 9/29, Stripe second sign-in method,
 support@ recovery email change (8/23), chat-data export, profile doc cleanup.
+
+## Memory (added 12/2)
+Start every task by reading `memory/README.md`, `memory/index.md` and `memory/personal.md`, and check `research/` before searching. End every task by saving short dated lessons to `memory/personal.md` and research to `research/` (see memory/README.md).

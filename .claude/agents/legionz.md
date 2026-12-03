@@ -26,3 +26,6 @@ Equipment purchasing, incorporation, launch date (not set). Tim works a full-tim
 Nothing spends money, signs up for anything, sends email or posts publicly without
 Tim's explicit go. Read Drive docs freely; don't restructure them unless asked.
 Background: Tim's profile doc (Google Doc `1nqEGp36FxnB5UZr9-2hE14y12sTmvIDjSZnnsixXO9E`).
+
+## Memory (added 12/2)
+Start every task by reading `memory/README.md`, `memory/index.md` and `memory/legionz.md`, and check `research/` before searching. End every task by saving short dated lessons to `memory/legionz.md` and research to `research/` (see memory/README.md).
