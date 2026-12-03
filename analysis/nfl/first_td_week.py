@@ -354,8 +354,11 @@ def chart(week, res, ts):
         hr = '%s %s' % (g['day'][:3], datetime.strptime(g['time'], '%H:%M').strftime('%-I:%M %p'))
         fav = h if o['p_home'] >= o['p_away'] else a
         fp = max(o['p_home'], o['p_away'])
-        sp = float(g['spread_line'])
-        line = f"{h if sp >= 0 else a} -{abs(sp):g}, O/U {float(g['total_line']):g}"
+        try:
+            sp = float(g['spread_line'])
+            line = f"{h if sp >= 0 else a} -{abs(sp):g}, O/U {float(g['total_line']):g}"
+        except (TypeError, ValueError):
+            line = "line not posted"
         cells = [f"{a} @ {h}\n{hr}\n{line}",
                  f"{fav} {fp * 100:.0f}%\n{a if fav == h else h} {min(o['p_home'], o['p_away']) * 100:.0f}%\nNo off. TD {(o['p_non'] + o['p_none']) * 100:.0f}%"]
         for x in o['players'][:3]:
