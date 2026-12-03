@@ -140,6 +140,15 @@ analysis/first_events/log.csv now has tip_jumpers, tip_winner, tip_winner_scored
 Anytime TD singles 18-22 (placed 8-6). RB/QB 16-10; WR/TE 2-12. Favorites (minus odds) 9-4; plus odds 2-8. Flat $1 on the 23 rows with odds: -$4.08. First TD 1-3; 2+ TDs 0-1; long TD parlays 0-6.
 Rule from here (Tim to confirm): TD bets on RBs/goal-line QBs only; WR/TE TDs only at +250 or longer and small stake; no TD parlays over 2 legs. Javonte Williams 3-0, McCaffrey 2-0; Henry 2-3 and slowing (BAL QB issues).
 
+## Underdog Streaks 2 (Tim, 12/3)
+Underdog Streaks starts with 2 picks, player props only, any sport (we skip esports: no model).
+Every NBA STEP 1 plan adds a "Streaks 2" section: our 2 strongest NBA player props that night
+(points, threes, rebounds, assists, PRA), Higher or Lower, where our projection sits furthest
+from the line. Give our projection plus Higher-at / Lower-at cutoffs when no Underdog line is
+known. Prefer props that don't hinge on the first possession; flag injury and minutes risk.
+A line well above our projection means consider Lower (11/27 lesson). Rerun in STEP 2 if a
+pick's player is out or his minutes change. Track results in the play list file.
+
 ## College basketball (Tim, 11/14: big games only)
 - Routine "CBB big games only" runs daily 8:43 AM ET and skips days with none; method in `analysis/ncaab/README.md`.
 - Tim, 11/15: sides and totals only. No player props on CBB.
