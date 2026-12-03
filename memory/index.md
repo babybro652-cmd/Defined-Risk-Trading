@@ -1,6 +1,8 @@
 # Memory index (one line each; newest first)
 
 
+- 2026-12-03 · Blotato reactivated on the Starter plan (5 account slots, 2 DM slots). Connected: DRT FB page, DRT YouTube, DRT IG, DRT TikTok, TikTok timothywilliams9902. PL and other accounts removed for now → no PL posting via Blotato.
+
 - 2026-12-02 · Jarvis upgrade plan (EA, growth agent, memory system, $250 rule): SAVED, NOT BUILT → `memory/plans/jarvis-upgrade/README.md`
 - 2026-11-29 · Agentic AI Academy (Skool) review: skip → `research/agentic-ai-academy.md`
 - 2026-11-29 · Hermes Agent (Nous Research): watch, borrow WhatsApp/Telegram idea → `research/hermes-agent.md`
