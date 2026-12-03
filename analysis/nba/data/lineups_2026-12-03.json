@@ -1,0 +1,56 @@
+{
+ "WSH": {
+  "five": [
+   "Kyshawn George",
+   "AJ Dybantsa",
+   "Trae Young",
+   "Anthony Davis",
+   "Alex Sarr"
+  ]
+ },
+ "MIA": {
+  "five": [
+   "Klay Thompson",
+   "Pelle Larsson",
+   "Davion Mitchell",
+   "Giannis Antetokounmpo",
+   "Bam Adebayo"
+  ]
+ },
+ "CLE": {
+  "five": [
+   "Donovan Mitchell",
+   "Jaylon Tyson",
+   "James Harden",
+   "Peyton Watson",
+   "Jarrett Allen"
+  ]
+ },
+ "CHI": {
+  "five": [
+   "Buddy Hield",
+   "Isaac Okoro",
+   "Josh Giddey",
+   "Matas Buzelis",
+   "Jalen Smith"
+  ]
+ },
+ "UTAH": {
+  "five": [
+   "Darryn Peterson",
+   "Brice Sensabaugh",
+   "Keyonte George",
+   "Ace Bailey",
+   "Jusuf Nurkic"
+  ]
+ },
+ "POR": {
+  "five": [
+   "Sidy Cissoko",
+   "Toumani Camara",
+   "Ja Morant",
+   "Deni Avdija",
+   "Donovan Clingan"
+  ]
+ }
+}
