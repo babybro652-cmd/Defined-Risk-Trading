@@ -179,7 +179,7 @@ def run(chain_variants):
                         extra['slots'] = slots
                 tmof = {p[0]: p[1] for v in st.values() for p in v}
                 recs.append(dict(d=d, g=g, win=win, probs=probs, book=book, tmof=tmof,
-                                 tp=OP[g['id']].get('tp', {}), **extra))
+                                 tp=OP[g['id']].get('tp', {}), pt=pt, **extra))
         for g in day:   # update with this day's results
             op = OP.get(g['id'], {})
             ch = CHN.get(g['id'], {})
