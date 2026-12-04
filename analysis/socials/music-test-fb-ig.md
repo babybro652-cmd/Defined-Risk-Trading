@@ -64,3 +64,4 @@ return no views (a sync gap, not zero).
 | 2026-11-26 | 1:30 PM | Instagram reel | 7579962 (sub c58523ec-3123-48b2-b144-abc19cae7596) | Rendered Happy Thanksgiving card (autumn palette, Tim's request) | music | happy_sadie | | |
 | 2026-11-26 | 2:00 PM | Facebook reel | 7579965 (sub dba2d5f5-bc1b-4794-9530-b04ee69757f2) | Rendered Happy Thanksgiving card (autumn palette, Tim's request) | music | happy_sadie | | |
 | 2026-11-26 | 8:10 PM | Facebook reel | 7604077 (sub 6308cfdc-2d71-41b5-a16d-fa3424e7c1c2) | Thu lifestyle reel, rendered moving drawn chart, ember palette (the market humbled me and I kept showing up) | music | cliff_road_chill | | |
+| 2026-12-03 | 8:10 PM | facebook | 7991256 (sub 9aabda15-d8f1-4dcd-be7f-f2b83111a12d) | Thu lifestyle reel, rendered moving drawn chart, midnight palette (nights: review after son's bedtime vs a show) | music | soft_as_a_dry_pillow | | |
