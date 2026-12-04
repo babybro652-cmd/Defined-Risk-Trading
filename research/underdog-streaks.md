@@ -6,5 +6,9 @@ Researched: 2026-12-03 · Recheck by: 2027-01-03 · By: jarvis (from Tim)
 ## Details
 - Higher/Lower player props; a miss resets the streak. 11 correct picks to win (2 to start, then 9 more), seen on Tim's 12/3 entry. Prizes not yet verified.
 - Our model coverage: NBA (first basket, points/threes), NFL (TDs), NHL (goals, SOG), UCL, CBB (sides only, no player model yet). No esports model.
+## Tim's entries
+- 12/3 7:14 PM: NBA streak, Sensabaugh O15.5 pts, Klay U3.5 threes (grade 12/4).
+- 12/4 4:11 AM: separate $1 streak (CS2, FUT vs Spirit): magixx O25.5 kills maps 1+2 (33) W, dem0n O19.5 headshots maps 1+2 (21) W. 2-0. Payout shown: $1 streak to ~$773.50 (~773.5x) at the full length. Underdog balance $16.
+- Streaks can be $1 paid entries (not only free). "Champions" picks.
 ## Sources
 - Tim, chat 12/3/2026
