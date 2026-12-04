@@ -76,6 +76,7 @@ def still_png(path, ov, secs):
 
 HOOK = (400, "MY ES WEEK", "2 real trades, 2 wins", AMBER)
 T = P("2026-12-03-trade", "trade-2026-12-03-music.mp4")
+TPNL = P("2026-12-03-trade", "trade-2026-12-03-pnl.mp4")  # same cut, P&L unblurred (Tim 12/4)
 PAPER = P("2026-12-03-paper", "trailing-stop-fbig.mp4")
 
 
@@ -83,8 +84,8 @@ def seg_short():  # end card of the approved 12/3 reel = the short's chart (no P
     return clip_tail(T, 3.0, overlay("THU  SHORT 4 ES (eval)", "+13.62 pts", GREEN, "Avg 7,358.00, covered 7,344.38", top=HOOK))
 
 
-def seg_long():  # long section, P&L pills already blurred in the approved reel
-    fr = read_clip(T, 44.0, 3.0); ov = overlay("THU  LONG 4 ES (eval)", "+7.25 pts", GREEN, "4 ES, before fees")
+def seg_long():  # long section, open P&L shown unblurred (Tim 12/4)
+    fr = read_clip(TPNL, 44.0, 3.0); ov = overlay("THU  LONG 4 ES (eval)", "+7.25 pts", GREEN, "4 ES, before fees")
     out = []
     for a in fr:
         im = Image.fromarray(a).convert("RGBA"); im.alpha_composite(ov); out.append(np.array(im.convert("RGB")))
@@ -120,15 +121,15 @@ def card_eval():
     c(d, 720, "PASSED", f(B, 120), GREEN)
     d.line((360, 860, 720, 860), fill=TEAL, width=3)
     c(d, 980, "Same rules every trade:", f(B, 54), MUTED)
-    c(d, 1080, "wait for the label,", f(B, 62))
-    c(d, 1170, "hard stop 3.5 to 4 pts", f(B, 62))
+    c(d, 1080, "Define your risk.", f(B, 62))
+    c(d, 1170, "Hard stop 3.5 to 4 pts.", f(B, 62))
     return im
 
 
 def card_sign():
     im, d = base()
-    c(d, 780, "Define your risk.", f(B, 84))
-    c(d, 910, "Wait for your setup.", f(B, 84))
+    c(d, 780, "Wait for your setup.", f(B, 84))
+    c(d, 910, "Same rules next week.", f(B, 84))
     return im
 
 
