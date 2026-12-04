@@ -149,6 +149,14 @@ known. Prefer props that don't hinge on the first possession; flag injury and mi
 A line well above our projection means consider Lower (11/27 lesson). Rerun in STEP 2 if a
 pick's player is out or his minutes change. Track results in the play list file.
 
+## CS2 (Tim 12/4)
+- Underdog Streaks CS2 props: kills and headshots on maps 1+2. Read `analysis/cs2/README.md` first.
+- Refresh `python3 analysis/cs2/fetch_data.py --days 150`, then per prop
+  `python3 analysis/cs2/project.py --match "<A> vs <B>" --player <name> --prop kills|hs --line <L> [--odds <A dec> <B dec>]`.
+- Call Higher / Lower only at 58%+; HS above 65% counts as about 65%. Pass otherwise. Give projection plus Higher-at / Lower-at.
+- Pass the match odds with `--odds` when known (bo3.gg finished-match odds leak results; the model uses Elo without them).
+- Check stand-ins and roster changes by hand (no role data). Log results to the README log.
+
 ## College basketball (Tim, 11/14: big games only)
 - Routine "CBB big games only" runs daily 8:43 AM ET and skips days with none; method in `analysis/ncaab/README.md`.
 - Tim, 11/15: sides and totals only. No player props on CBB.

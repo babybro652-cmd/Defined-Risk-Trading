@@ -10,3 +10,4 @@ analysis/mlb/raw/
 posts/media/**/fr_*/
 analysis/nfl/raw/
 analysis/ncaaf/raw/
+analysis/cs2/data/backtest.csv

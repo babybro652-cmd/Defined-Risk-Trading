@@ -1,0 +1,565 @@
+match_id,slug,date,tier,bo,team1_id,team1,team2_id,team2,team1_rank,team2_rank,odds1,odds2,score1,score2
+134449,fut-cs2-vs-spirit-04-12-2026,2026-12-04,s,3,20832,FUT,654,Spirit,8,5,1.04,8.0,2,1
+134455,astralis-vs-betboom-team-04-12-2026,2026-12-04,s,3,794,Astralis,7498,BetBoom,14,6,4.4,1.17,1,2
+134453,falcons-esports-vs-nip-04-12-2026,2026-12-04,s,3,2713,Falcons,785,Ninjas in Pyjamas,7,15,10.0,1.02,0,2
+134450,natus-vincere-vs-vitality-04-12-2026,2026-12-04,s,3,787,Natus Vincere,667,Vitality,13,2,4.4,1.12,1,2
+134452,mouz-cs2-vs-nemiga-04-12-2026,2026-12-04,s,3,765,MOUZ,655,Nemiga,1,10,1.12,5.3,2,1
+134451,g2-vs-legacy-br-04-12-2026,2026-12-04,s,3,793,G2,8118,Legacy,11,9,1.001,12.0,2,1
+134442,aurora-gaming-vs-nip-03-12-2026,2026-12-03,s,3,3598,Aurora,785,Ninjas in Pyjamas,4,15,12.0,1.001,1,2
+134445,furia-vs-natus-vincere-03-12-2026,2026-12-03,s,3,648,FURIA,787,Natus Vincere,3,13,1.001,12.0,2,1
+134440,vitality-vs-astralis-03-12-2026,2026-12-03,s,3,667,Vitality,794,Astralis,2,14,1.001,12.0,2,0
+134446,falcons-esports-vs-1win-03-12-2026,2026-12-03,s,3,2713,Falcons,238,1win,7,12,3.5,1.25,0,2
+134443,betboom-team-vs-legacy-br-03-12-2026,2026-12-03,s,3,7498,BetBoom,8118,Legacy,6,9,5.0,1.13,1,2
+134447,fut-cs2-vs-g2-03-12-2026,2026-12-03,s,3,20832,FUT,793,G2,8,11,1.003,12.0,2,0
+134444,spirit-vs-nemiga-03-12-2026,2026-12-03,s,3,654,Spirit,655,Nemiga,5,10,1.02,10.0,2,0
+134441,mouz-cs2-vs-100-thieves-03-12-2026,2026-12-03,s,3,765,MOUZ,464,100 Thieves,1,23,1.01,11.0,2,1
+134435,furia-vs-nip-02-12-2026,2026-12-02,s,3,648,FURIA,785,Ninjas in Pyjamas,3,15,1.001,12.0,2,0
+134434,aurora-gaming-vs-1win-02-12-2026,2026-12-02,s,3,3598,Aurora,238,1win,4,12,4.0,1.2,0,2
+134433,vitality-vs-g2-02-12-2026,2026-12-02,s,3,667,Vitality,793,G2,2,11,2.1,1.65,1,2
+134439,legacy-br-vs-natus-vincere-02-12-2026,2026-12-02,s,3,8118,Legacy,787,Natus Vincere,9,13,12.0,1.001,0,2
+134436,spirit-vs-astralis-02-12-2026,2026-12-02,s,3,654,Spirit,794,Astralis,5,14,1.003,12.0,2,0
+134432,mouz-cs2-vs-fut-cs2-02-12-2026,2026-12-02,s,3,765,MOUZ,20832,FUT,1,8,8.0,1.04,0,2
+134437,betboom-team-vs-nemiga-02-12-2026,2026-12-02,s,3,7498,BetBoom,655,Nemiga,6,10,12.0,1.001,1,2
+134438,falcons-esports-vs-100-thieves-02-12-2026,2026-12-02,s,3,2713,Falcons,464,100 Thieves,7,23,1.001,12.0,2,1
+134430,the-mongolz-vs-natus-vincere-01-12-2026,2026-12-01,s,3,736,The MongolZ,787,Natus Vincere,17,13,,,1,2
+134431,100-thieves-vs-flyquest-01-12-2026,2026-12-01,s,3,464,100 Thieves,10398,FlyQuest,23,48,1.001,12.0,2,1
+134429,nemiga-vs-mibr-01-12-2026,2026-12-01,s,3,655,Nemiga,755,MIBR,10,19,1.12,5.3,2,0
+134427,nip-vs-natus-vincere-30-11-2026,2026-11-30,s,3,785,Ninjas in Pyjamas,787,Natus Vincere,15,13,1.32,3.1,2,1
+134428,100-thieves-vs-parivision-30-11-2026,2026-11-30,s,3,464,100 Thieves,8171,PARIVISION,23,16,1.22,4.0,2,0
+134426,astralis-vs-the-mongolz-30-11-2026,2026-11-30,s,3,794,Astralis,736,The MongolZ,14,17,,,2,1
+134425,flyquest-vs-eternal-fire-30-11-2026,2026-11-30,s,3,10398,FlyQuest,1527,Eternal Fire,48,22,1.2,4.0,2,1
+134423,liquid-vs-mibr-30-11-2026,2026-11-30,s,3,790,Liquid,755,MIBR,21,19,3.8,1.22,0,2
+134424,1win-vs-nemiga-30-11-2026,2026-11-30,s,3,238,1win,655,Nemiga,12,10,1.003,12.0,2,1
+134422,fut-cs2-vs-astralis-29-11-2026,2026-11-29,s,3,20832,FUT,794,Astralis,8,14,1.001,12.0,2,0
+134421,imperial-vs-parivision-29-11-2026,2026-11-29,s,3,1430,Imperial,8171,PARIVISION,35,16,6.3,1.08,1,2
+134419,eternal-fire-vs-lynn-vision-29-11-2026,2026-11-29,s,3,1527,Eternal Fire,476,Lynn Vision,22,56,1.001,12.0,2,0
+134420,g2-vs-1win-29-11-2026,2026-11-29,s,3,793,G2,238,1win,11,12,1.003,12.0,2,0
+134418,natus-vincere-vs-liquid-29-11-2026,2026-11-29,s,1,787,Natus Vincere,790,Liquid,13,21,1.001,12.0,1,0
+134417,the-mongolz-vs-flyquest-29-11-2026,2026-11-29,s,1,736,The MongolZ,10398,FlyQuest,17,48,,,1,0
+134415,nip-vs-mibr-29-11-2026,2026-11-29,s,1,785,Ninjas in Pyjamas,755,MIBR,15,19,1.15,4.8,1,0
+134416,100-thieves-vs-nemiga-29-11-2026,2026-11-29,s,1,464,100 Thieves,655,Nemiga,23,10,4.8,1.15,0,1
+134413,flyquest-vs-parivision-28-11-2026,2026-11-28,s,1,10398,FlyQuest,8171,PARIVISION,48,16,1.28,2.9,1,0
+134414,natus-vincere-vs-astralis-28-11-2026,2026-11-28,s,1,787,Natus Vincere,794,Astralis,13,14,1.95,1.75,0,1
+134411,mibr-vs-imperial-28-11-2026,2026-11-28,s,1,755,MIBR,1430,Imperial,19,35,2.15,1.62,1,0
+134412,fut-cs2-vs-100-thieves-28-11-2026,2026-11-28,s,1,20832,FUT,464,100 Thieves,8,23,1.03,9.0,1,0
+134410,1win-vs-the-mongolz-28-11-2026,2026-11-28,s,1,238,1win,736,The MongolZ,12,17,,,1,0
+134409,liquid-vs-eternal-fire-28-11-2026,2026-11-28,s,1,790,Liquid,1527,Eternal Fire,21,22,1.17,4.4,1,0
+134407,nemiga-vs-lynn-vision-28-11-2026,2026-11-28,s,1,655,Nemiga,476,Lynn Vision,10,56,1.001,12.0,1,0
+134408,g2-vs-nip-28-11-2026,2026-11-28,s,1,793,G2,785,Ninjas in Pyjamas,11,15,1.22,3.8,1,0
+134406,mibr-vs-100-thieves-28-11-2026,2026-11-28,s,1,755,MIBR,464,100 Thieves,19,23,6.3,1.08,0,1
+134404,natus-vincere-vs-parivision-28-11-2026,2026-11-28,s,1,787,Natus Vincere,8171,PARIVISION,13,16,1.13,5.0,1,0
+134401,g2-vs-liquid-28-11-2026,2026-11-28,s,1,793,G2,790,Liquid,11,21,1.02,10.0,1,0
+134402,1win-vs-eternal-fire-28-11-2026,2026-11-28,s,1,238,1win,1527,Eternal Fire,12,22,1.05,7.5,1,0
+134403,astralis-vs-imperial-28-11-2026,2026-11-28,s,1,794,Astralis,1430,Imperial,14,35,1.08,6.3,1,0
+134400,nemiga-vs-nip-28-11-2026,2026-11-28,s,1,655,Nemiga,785,Ninjas in Pyjamas,10,15,5.3,1.12,0,1
+134405,the-mongolz-vs-lynn-vision-28-11-2026,2026-11-28,s,1,736,The MongolZ,476,Lynn Vision,17,56,,,1,0
+134399,fut-cs2-vs-flyquest-28-11-2026,2026-11-28,s,1,20832,FUT,10398,FlyQuest,8,48,1.003,10.0,1,0
+134398,m80-cs-go-vs-100-thieves-27-11-2026,2026-11-27,s,3,7430,M80,464,100 Thieves,25,23,12.0,1.001,1,2
+134397,imperial-vs-wildcard-gaming-27-11-2026,2026-11-27,s,3,1430,Imperial,6062,Wildcard,35,38,1.001,12.0,2,1
+134396,lynn-vision-vs-heroic-27-11-2026,2026-11-27,s,3,476,Lynn Vision,759,HEROIC,56,18,1.003,12.0,2,0
+134394,wildcard-gaming-vs-chinggis-warriors-26-11-2026,2026-11-26,s,3,6062,Wildcard,9974,Chinggis Warriors,38,55,1.17,4.4,2,1
+134395,imperial-vs-liquid-26-11-2026,2026-11-26,s,3,1430,Imperial,790,Liquid,35,21,11.0,1.01,0,2
+134392,100-thieves-vs-9z-26-11-2026,2026-11-26,s,3,464,100 Thieves,324,9z,23,24,1.008,11.0,2,1
+134393,lynn-vision-vs-parivision-26-11-2026,2026-11-26,s,3,476,Lynn Vision,8171,PARIVISION,56,16,10.0,1.02,0,2
+134391,heroic-vs-faze-26-11-2026,2026-11-26,s,3,759,HEROIC,791,FaZe,18,20,1.003,12.0,2,1
+134390,m80-cs-go-vs-eternal-fire-26-11-2026,2026-11-26,s,3,7430,M80,1527,Eternal Fire,25,22,12.0,1.001,1,2
+134388,nip-vs-liquid-25-11-2026,2026-11-25,s,3,785,Ninjas in Pyjamas,790,Liquid,15,21,1.003,12.0,2,0
+134389,bc-game-vs-chinggis-warriors-25-11-2026,2026-11-25,s,3,10844,BC.Game,9974,Chinggis Warriors,45,55,7.5,1.05,1,2
+134387,imperial-vs-flyquest-25-11-2026,2026-11-25,s,3,1430,Imperial,10398,FlyQuest,35,48,8.0,1.04,0,2
+134386,9z-vs-dendele-cs-25-11-2026,2026-11-25,s,3,324,9z,24956,DENDELE,24,29,1.001,12.0,2,0
+134384,parivision-vs-faze-25-11-2026,2026-11-25,s,1,8171,PARIVISION,791,FaZe,16,20,1.2,4.0,1,0
+134385,wildcard-gaming-vs-lynn-vision-25-11-2026,2026-11-25,s,1,6062,Wildcard,476,Lynn Vision,38,56,10.0,1.02,0,1
+134382,heroic-vs-m80-cs-go-25-11-2026,2026-11-25,s,1,759,HEROIC,7430,M80,18,25,7.0,1.06,0,1
+134383,eternal-fire-vs-100-thieves-25-11-2026,2026-11-25,s,1,1527,Eternal Fire,464,100 Thieves,22,23,1.08,6.3,1,0
+134380,faze-vs-bc-game-24-11-2026,2026-11-24,s,1,791,FaZe,10844,BC.Game,20,45,1.001,12.0,1,0
+134381,liquid-vs-wildcard-gaming-24-11-2026,2026-11-24,s,1,790,Liquid,6062,Wildcard,21,38,1.06,7.0,1,0
+134379,parivision-vs-flyquest-24-11-2026,2026-11-24,s,1,8171,PARIVISION,10398,FlyQuest,16,48,7.0,1.06,0,1
+134378,eternal-fire-vs-dendele-cs-24-11-2026,2026-11-24,s,1,1527,Eternal Fire,24956,DENDELE,22,29,1.03,9.0,1,0
+134377,100-thieves-vs-imperial-24-11-2026,2026-11-24,s,1,464,100 Thieves,1430,Imperial,23,35,1.85,1.85,0,1
+134376,9z-vs-m80-cs-go-24-11-2026,2026-11-24,s,1,324,9z,7430,M80,24,25,10.0,1.02,0,1
+134375,nip-vs-lynn-vision-24-11-2026,2026-11-24,s,1,785,Ninjas in Pyjamas,476,Lynn Vision,15,56,1.12,5.3,1,0
+134374,heroic-vs-chinggis-warriors-24-11-2026,2026-11-24,s,1,759,HEROIC,9974,Chinggis Warriors,18,55,1.001,12.0,1,0
+133422,eternal-fire-vs-flyquest-24-11-2026,2026-11-24,s,1,1527,Eternal Fire,10398,FlyQuest,22,48,12.0,1.02,0,1
+133421,faze-vs-wildcard-gaming-24-11-2026,2026-11-24,s,1,791,FaZe,6062,Wildcard,20,38,6.3,1.08,0,1
+133418,parivision-vs-dendele-cs-24-11-2026,2026-11-24,s,1,8171,PARIVISION,24956,DENDELE,16,29,1.001,12.0,1,0
+133417,liquid-vs-bc-game-24-11-2026,2026-11-24,s,1,790,Liquid,10844,BC.Game,21,45,1.001,12.0,1,0
+133424,100-thieves-vs-chinggis-warriors-24-11-2026,2026-11-24,s,1,464,100 Thieves,9974,Chinggis Warriors,23,55,1.03,9.0,1,0
+133419,nip-vs-m80-cs-go-24-11-2026,2026-11-24,s,1,785,Ninjas in Pyjamas,7430,M80,15,25,1.06,7.0,1,0
+133420,heroic-vs-imperial-24-11-2026,2026-11-24,s,1,759,HEROIC,1430,Imperial,18,35,12.0,1.003,0,1
+133423,9z-vs-lynn-vision-24-11-2026,2026-11-24,s,1,324,9z,476,Lynn Vision,24,56,4.8,1.15,0,1
+133492,sangal-vs-luminosity-cs-go-20-11-2026,2026-11-20,a,5,36,Sangal,776,Luminosity,44,40,12.0,1.001,1,3
+133491,luminosity-cs-go-vs-big-20-11-2026,2026-11-20,a,3,776,Luminosity,756,BIG,40,32,1.003,10.0,2,1
+133490,gamerlegion-vs-big-19-11-2026,2026-11-19,a,3,594,GamerLegion,756,BIG,37,32,5.8,1.1,1,2
+133489,sangal-vs-luminosity-cs-go-19-11-2026,2026-11-19,a,3,776,Luminosity,36,Sangal,40,44,11.0,1.01,0,2
+133488,gamerlegion-vs-inner-circle-esports-19-11-2026,2026-11-19,a,3,19186,Inner Circle,594,GamerLegion,30,37,10.0,1.02,1,2
+133485,nip-vs-luminosity-cs-go-18-11-2026,2026-11-18,a,3,776,Luminosity,785,Ninjas in Pyjamas,40,15,1.06,7.0,2,0
+133486,inner-circle-esports-vs-sangal-18-11-2026,2026-11-18,a,3,19186,Inner Circle,36,Sangal,30,44,12.0,1.001,0,2
+133483,unity-vs-gamerlegion-18-11-2026,2026-11-18,a,3,594,GamerLegion,3829,UNiTY,37,64,1.003,12.0,2,1
+133484,betclic-apogee-esports-vs-big-18-11-2026,2026-11-18,a,3,11101,Betclic,756,BIG,50,32,9.0,1.03,0,2
+133482,gamerlegion-vs-luminosity-cs-go-17-11-2026,2026-11-17,a,3,594,GamerLegion,776,Luminosity,37,40,9.0,1.03,1,2
+133481,nip-vs-unity-17-11-2026,2026-11-17,a,3,785,Ninjas in Pyjamas,3829,UNiTY,15,64,1.003,12.0,2,0
+133480,big-vs-sangal-17-11-2026,2026-11-17,a,3,756,BIG,36,Sangal,32,44,2.8,1.38,0,2
+133479,inner-circle-esports-vs-betclic-apogee-esports-17-11-2026,2026-11-17,a,3,19186,Inner Circle,11101,Betclic,30,50,1.01,11.0,2,0
+132600,spirit-vs-furia-15-11-2026,2026-11-15,s,5,654,Spirit,648,FURIA,5,3,12.0,1.003,0,3
+132599,furia-vs-falcons-esports-14-11-2026,2026-11-14,s,3,648,FURIA,2713,Falcons,3,7,1.001,12.0,2,0
+132598,spirit-vs-mouz-cs2-14-11-2026,2026-11-14,s,3,654,Spirit,765,MOUZ,5,1,1.08,5.0,2,0
+132597,g2-vs-falcons-esports-13-11-2026,2026-11-13,s,3,793,G2,2713,Falcons,11,7,11.0,1.01,1,2
+132596,vitality-vs-mouz-cs2-13-11-2026,2026-11-13,s,3,667,Vitality,765,MOUZ,2,1,2.9,1.35,0,2
+132595,spirit-vs-g2-12-11-2026,2026-11-12,s,3,654,Spirit,793,G2,5,11,1.001,12.0,2,1
+132594,fut-cs2-vs-mouz-cs2-12-11-2026,2026-11-12,s,3,20832,FUT,765,MOUZ,8,1,12.0,1.001,1,2
+132591,furia-vs-vitality-12-11-2026,2026-11-12,s,3,648,FURIA,667,Vitality,3,2,1.001,12.0,2,1
+132590,legacy-br-vs-falcons-esports-12-11-2026,2026-11-12,s,3,8118,Legacy,2713,Falcons,9,7,12.0,1.003,0,2
+132593,mouz-cs2-vs-g2-11-11-2026,2026-11-11,s,3,765,MOUZ,793,G2,1,11,12.0,1.001,1,2
+132592,spirit-vs-fut-cs2-11-11-2026,2026-11-11,s,3,654,Spirit,20832,FUT,5,8,1.008,11.0,2,1
+132589,vitality-vs-falcons-esports-11-11-2026,2026-11-11,s,3,667,Vitality,2713,Falcons,2,7,1.003,12.0,2,0
+132588,legacy-br-vs-furia-11-11-2026,2026-11-11,s,3,8118,Legacy,648,FURIA,9,3,11.0,1.008,0,2
+133057,the-mongolz-vs-mouz-cs2-08-11-2026,2026-11-08,s,5,736,The MongolZ,765,MOUZ,17,1,25.0,1.01,0,3
+133056,natus-vincere-vs-betboom-team-08-11-2026,2026-11-08,s,3,787,Natus Vincere,7498,BetBoom,13,6,1.06,24.0,2,0
+133055,mouz-cs2-vs-betboom-team-07-11-2026,2026-11-07,s,3,765,MOUZ,7498,BetBoom,1,6,1.01,19.0,2,0
+133054,the-mongolz-vs-natus-vincere-07-11-2026,2026-11-07,s,3,736,The MongolZ,787,Natus Vincere,17,13,1.53,2.34,2,0
+133053,furia-vs-betboom-team-06-11-2026,2026-11-06,s,3,648,FURIA,7498,BetBoom,3,6,1.96,1.75,1,2
+133052,parivision-vs-natus-vincere-06-11-2026,2026-11-06,s,3,8171,PARIVISION,787,Natus Vincere,16,13,17.5,1.01,1,2
+133042,natus-vincere-vs-falcons-esports-04-11-2026,2026-11-04,s,3,787,Natus Vincere,2713,Falcons,13,7,1.01,25.0,2,1
+133043,the-mongolz-vs-furia-04-11-2026,2026-11-04,s,3,736,The MongolZ,648,FURIA,17,3,1.68,2.06,2,1
+133051,mouz-cs2-vs-parivision-04-11-2026,2026-11-04,s,3,765,MOUZ,8171,PARIVISION,1,16,1.01,25.0,2,0
+133050,liquid-vs-betboom-team-04-11-2026,2026-11-04,s,3,790,Liquid,7498,BetBoom,21,6,4.51,1.17,1,2
+133041,natus-vincere-vs-b8-04-11-2026,2026-11-04,s,3,787,Natus Vincere,1539,B8,13,28,1.04,8.1,2,0
+133040,heroic-vs-falcons-esports-04-11-2026,2026-11-04,s,3,759,HEROIC,2713,Falcons,18,7,25.0,1.01,0,2
+133049,liquid-vs-tyloo-cs-go-04-11-2026,2026-11-04,s,3,790,Liquid,757,TYLOO,21,59,1.001,12.0,2,0
+133048,betboom-team-vs-aurora-gaming-04-11-2026,2026-11-04,s,3,7498,BetBoom,3598,Aurora,6,4,1.03,25.0,2,0
+133039,legacy-br-vs-b8-03-11-2026,2026-11-03,s,3,8118,Legacy,1539,B8,9,28,11.0,1.008,1,2
+133036,furia-vs-natus-vincere-03-11-2026,2026-11-03,s,3,648,FURIA,787,Natus Vincere,3,13,1.02,10.0,2,1
+133037,the-mongolz-vs-heroic-03-11-2026,2026-11-03,s,3,736,The MongolZ,759,HEROIC,17,18,,,2,0
+133038,faze-vs-falcons-esports-03-11-2026,2026-11-03,s,3,791,FaZe,2713,Falcons,20,7,12.0,1.001,1,2
+133045,mouz-cs2-vs-betboom-team-03-11-2026,2026-11-03,s,3,765,MOUZ,7498,BetBoom,1,6,1.05,7.5,2,0
+133047,tyloo-cs-go-vs-9z-03-11-2026,2026-11-03,s,3,757,TYLOO,324,9z,59,24,1.06,7.0,2,0
+133046,aurora-gaming-vs-g2-03-11-2026,2026-11-03,s,3,3598,Aurora,793,G2,4,11,1.25,3.5,2,1
+133044,liquid-vs-parivision-03-11-2026,2026-11-03,s,3,790,Liquid,8171,PARIVISION,21,16,8.0,1.04,0,2
+132575,natus-vincere-vs-falcons-esports-02-11-2026,2026-11-02,s,3,787,Natus Vincere,2713,Falcons,13,7,1.02,10.0,2,0
+132580,mouz-cs2-vs-tyloo-cs-go-02-11-2026,2026-11-02,s,3,765,MOUZ,757,TYLOO,1,59,1.001,12.0,2,0
+132576,furia-vs-faze-02-11-2026,2026-11-02,s,3,648,FURIA,791,FaZe,3,20,1.001,12.0,2,1
+132579,9z-vs-betboom-team-02-11-2026,2026-11-02,s,3,324,9z,7498,BetBoom,24,6,10.0,1.02,1,2
+132577,parivision-vs-g2-02-11-2026,2026-11-02,s,3,8171,PARIVISION,793,G2,16,11,1.04,8.0,2,1
+132578,aurora-gaming-vs-liquid-02-11-2026,2026-11-02,s,3,3598,Aurora,790,Liquid,4,21,12.0,1.001,0,2
+132573,heroic-vs-b8-02-11-2026,2026-11-02,s,3,759,HEROIC,1539,B8,18,28,1.001,12.0,2,0
+132574,legacy-br-vs-the-mongolz-02-11-2026,2026-11-02,s,3,8118,Legacy,736,The MongolZ,9,17,,,1,2
+132254,nemiga-vs-furia-31-10-2026,2026-10-31,s,5,655,Nemiga,648,FURIA,10,3,11.0,1.01,2,3
+132253,vitality-vs-mouz-cs2-31-10-2026,2026-10-31,s,3,667,Vitality,765,MOUZ,2,1,12.0,1.003,0,2
+132145,fnatic-vs-eternal-fire-30-10-2026,2026-10-30,a,5,786,fnatic,1527,Eternal Fire,27,22,9.0,1.03,2,3
+132252,mouz-cs2-vs-furia-30-10-2026,2026-10-30,s,3,765,MOUZ,648,FURIA,1,3,9.0,1.02,1,2
+132144,mibr-vs-eternal-fire-30-10-2026,2026-10-30,a,3,755,MIBR,1527,Eternal Fire,19,22,9.0,1.06,0,2
+132251,nemiga-vs-vitality-30-10-2026,2026-10-30,s,3,655,Nemiga,667,Vitality,10,2,1.02,10.0,2,0
+132143,eternal-fire-vs-astralis-29-10-2026,2026-10-29,a,3,1527,Eternal Fire,794,Astralis,22,14,1.13,5.0,2,1
+132142,fnatic-vs-mibr-29-10-2026,2026-10-29,a,3,786,fnatic,755,MIBR,27,19,1.02,10.0,2,0
+132250,betboom-team-vs-furia-29-10-2026,2026-10-29,s,3,7498,BetBoom,648,FURIA,6,3,12.0,1.003,0,2
+132249,aurora-gaming-vs-mouz-cs2-29-10-2026,2026-10-29,s,3,3598,Aurora,765,MOUZ,4,1,12.0,1.001,0,2
+132141,inner-circle-esports-vs-astralis-29-10-2026,2026-10-29,a,3,19186,Inner Circle,794,Astralis,30,14,11.0,1.008,1,2
+132140,big-vs-eternal-fire-29-10-2026,2026-10-29,a,3,756,BIG,1527,Eternal Fire,32,22,12.0,1.001,0,2
+132248,vitality-vs-natus-vincere-29-10-2026,2026-10-29,s,3,667,Vitality,787,Natus Vincere,2,13,1.003,12.0,2,1
+132192,fut-cs2-vs-nemiga-29-10-2026,2026-10-29,s,3,20832,FUT,655,Nemiga,8,10,5.3,1.12,0,2
+132139,inner-circle-esports-vs-mibr-28-10-2026,2026-10-28,a,3,19186,Inner Circle,755,MIBR,30,19,12.0,1.001,0,2
+132138,fnatic-vs-big-28-10-2026,2026-10-28,a,3,786,fnatic,756,BIG,27,32,1.3,3.2,2,0
+132247,spirit-vs-natus-vincere-28-10-2026,2026-10-28,s,3,654,Spirit,787,Natus Vincere,5,13,11.0,1.008,1,2
+132137,team-nemesis-cs-vs-eternal-fire-28-10-2026,2026-10-28,a,3,21388,Nemesis,1527,Eternal Fire,39,22,12.0,1.001,1,2
+132246,liquid-vs-furia-28-10-2026,2026-10-28,s,3,790,Liquid,648,FURIA,21,3,12.0,1.001,0,2
+132136,astralis-vs-magic-ru-28-10-2026,2026-10-28,a,3,794,Astralis,22218,magic,14,41,1.15,4.8,2,1
+132245,the-mongolz-vs-nemiga-28-10-2026,2026-10-28,s,3,736,The MongolZ,655,Nemiga,17,10,,,0,2
+132135,mibr-vs-eternal-fire-27-10-2026,2026-10-27,a,3,755,MIBR,1527,Eternal Fire,19,22,1.003,12.0,2,1
+132243,vitality-vs-natus-vincere-27-10-2026,2026-10-27,s,3,667,Vitality,787,Natus Vincere,2,13,1.02,10.0,2,0
+132244,furia-vs-tyloo-cs-go-27-10-2026,2026-10-27,s,3,648,FURIA,757,TYLOO,3,59,1.001,12.0,2,0
+132134,astralis-vs-fnatic-27-10-2026,2026-10-27,a,3,794,Astralis,786,fnatic,14,27,10.0,1.02,0,2
+132241,spirit-vs-mouz-cs2-27-10-2026,2026-10-27,s,3,654,Spirit,765,MOUZ,5,1,1.85,1.85,1,2
+132133,inner-circle-esports-vs-team-nemesis-cs-27-10-2026,2026-10-27,a,3,19186,Inner Circle,21388,Nemesis,30,39,1.001,12.0,2,0
+132242,the-mongolz-vs-legacy-br-27-10-2026,2026-10-27,s,3,736,The MongolZ,8118,Legacy,17,9,,,2,0
+132240,liquid-vs-aurora-gaming-27-10-2026,2026-10-27,s,3,790,Liquid,3598,Aurora,21,4,5.3,1.08,1,2
+132132,magic-ru-vs-big-27-10-2026,2026-10-27,a,3,22218,magic,756,BIG,41,32,4.0,1.2,1,2
+132239,nemiga-vs-dendele-cs-27-10-2026,2026-10-27,s,3,655,Nemiga,24956,DENDELE,10,29,1.001,12.0,2,0
+132238,betboom-team-vs-natus-vincere-26-10-2026,2026-10-26,s,3,7498,BetBoom,787,Natus Vincere,6,13,1.01,9.0,2,0
+132237,g2-vs-dendele-cs-26-10-2026,2026-10-26,s,3,793,G2,24956,DENDELE,11,29,12.0,1.001,1,2
+132236,liquid-vs-legacy-br-26-10-2026,2026-10-26,s,3,790,Liquid,8118,Legacy,21,9,1.008,11.0,2,0
+132235,spirit-vs-furia-26-10-2026,2026-10-26,s,3,654,Spirit,648,FURIA,5,3,1.17,4.4,2,1
+132233,9z-vs-tyloo-cs-go-26-10-2026,2026-10-26,s,3,324,9z,757,TYLOO,24,59,11.0,1.008,1,2
+132234,vitality-vs-fut-cs2-26-10-2026,2026-10-26,s,3,667,Vitality,20832,FUT,2,8,3.1,1.32,1,2
+132231,nemiga-vs-aurora-gaming-26-10-2026,2026-10-26,s,3,655,Nemiga,3598,Aurora,10,4,12.0,1.001,0,2
+132232,the-mongolz-vs-mouz-cs2-26-10-2026,2026-10-26,s,3,736,The MongolZ,765,MOUZ,17,1,,,0,2
+132229,furia-vs-natus-vincere-25-10-2026,2026-10-25,s,3,648,FURIA,787,Natus Vincere,3,13,12.0,1.003,0,2
+132230,legacy-br-vs-dendele-cs-25-10-2026,2026-10-25,s,3,8118,Legacy,24956,DENDELE,9,29,1.02,11.0,2,0
+132228,g2-vs-aurora-gaming-25-10-2026,2026-10-25,s,3,793,G2,3598,Aurora,11,4,5.3,1.12,0,2
+132227,mouz-cs2-vs-9z-25-10-2026,2026-10-25,s,3,765,MOUZ,324,9z,1,24,1.001,15.0,2,0
+132226,betboom-team-vs-nemiga-25-10-2026,2026-10-25,s,3,7498,BetBoom,655,Nemiga,6,10,1.03,9.0,2,0
+132225,vitality-vs-the-mongolz-25-10-2026,2026-10-25,s,3,667,Vitality,736,The MongolZ,2,17,,,2,0
+132223,spirit-vs-tyloo-cs-go-25-10-2026,2026-10-25,s,3,654,Spirit,757,TYLOO,5,59,1.001,12.0,2,0
+132224,fut-cs2-vs-liquid-25-10-2026,2026-10-25,s,3,20832,FUT,790,Liquid,8,21,1.001,12.0,2,0
+132177,g2-vs-natus-vincere-24-10-2026,2026-10-24,s,3,793,G2,787,Natus Vincere,11,13,9.0,1.03,0,2
+132176,furia-vs-dendele-cs-24-10-2026,2026-10-24,s,3,648,FURIA,24956,DENDELE,3,29,1.008,10.0,2,0
+132174,vitality-vs-9z-24-10-2026,2026-10-24,s,3,667,Vitality,324,9z,2,24,1.02,10.0,2,0
+132175,legacy-br-vs-nemiga-24-10-2026,2026-10-24,s,3,8118,Legacy,655,Nemiga,9,10,7.5,1.05,0,2
+132173,spirit-vs-betboom-team-24-10-2026,2026-10-24,s,3,654,Spirit,7498,BetBoom,5,6,2.4,1.5,1,2
+132172,mouz-cs2-vs-liquid-24-10-2026,2026-10-24,s,3,765,MOUZ,790,Liquid,1,21,2.1,1.65,1,2
+132170,aurora-gaming-vs-the-mongolz-24-10-2026,2026-10-24,s,3,3598,Aurora,736,The MongolZ,4,17,,,1,2
+132171,fut-cs2-vs-tyloo-cs-go-24-10-2026,2026-10-24,s,3,20832,FUT,757,TYLOO,8,59,1.001,12.0,2,0
+131875,parivision-vs-the-mongolz-22-10-2026,2026-10-22,a,5,8171,PARIVISION,736,The MongolZ,16,17,,,0,3
+131874,big-vs-the-mongolz-22-10-2026,2026-10-22,a,3,756,BIG,736,The MongolZ,32,17,,,1,2
+131873,the-mongolz-vs-private-21-10-2026,2026-10-21,a,3,25382,PRIVATE,736,The MongolZ,46,17,,,0,2
+131872,big-vs-parivision-21-10-2026,2026-10-21,a,3,756,BIG,8171,PARIVISION,32,16,12.0,1.003,0,2
+131871,private-vs-fnatic-21-10-2026,2026-10-21,a,3,786,fnatic,25382,PRIVATE,27,46,4.4,1.17,0,2
+131870,magic-ru-vs-the-mongolz-21-10-2026,2026-10-21,a,3,736,The MongolZ,22218,magic,17,41,,,2,0
+131869,fnatic-vs-parivision-20-10-2026,2026-10-20,a,3,8171,PARIVISION,786,fnatic,16,27,1.28,3.3,2,1
+131868,the-mongolz-vs-big-20-10-2026,2026-10-20,a,3,756,BIG,736,The MongolZ,32,17,,,2,0
+131867,liquid-vs-magic-ru-20-10-2026,2026-10-20,a,3,22218,magic,790,Liquid,41,21,1.06,7.0,2,0
+131866,alliance-cs-vs-private-20-10-2026,2026-10-20,a,3,25382,PRIVATE,8221,Alliance,46,52,1.17,4.4,2,0
+131865,parivision-vs-magic-ru-19-10-2026,2026-10-19,a,3,8171,PARIVISION,22218,magic,16,41,1.001,12.0,2,0
+131864,fnatic-vs-liquid-19-10-2026,2026-10-19,a,3,786,fnatic,790,Liquid,27,21,1.003,12.0,2,0
+131862,big-vs-private-19-10-2026,2026-10-19,a,3,756,BIG,25382,PRIVATE,32,46,1.01,11.0,2,0
+131863,alliance-cs-vs-the-mongolz-19-10-2026,2026-10-19,a,3,8221,Alliance,736,The MongolZ,52,17,2.62,1.44,0,2
+131674,furia-vs-betboom-team-18-10-2026,2026-10-18,s,5,648,FURIA,7498,BetBoom,3,6,1.003,12.0,3,2
+131673,aurora-gaming-vs-falcons-esports-18-10-2026,2026-10-18,s,3,3598,Aurora,2713,Falcons,4,7,1.003,10.0,2,1
+131672,falcons-esports-vs-betboom-team-17-10-2026,2026-10-17,s,3,2713,Falcons,7498,BetBoom,7,6,7.0,1.05,1,2
+131671,furia-vs-aurora-gaming-17-10-2026,2026-10-17,s,3,648,FURIA,3598,Aurora,3,4,1.04,8.0,2,0
+131665,legacy-br-vs-betboom-team-16-10-2026,2026-10-16,s,3,8118,Legacy,7498,BetBoom,9,6,2.8,1.38,1,2
+131670,aurora-gaming-vs-9z-16-10-2026,2026-10-16,s,3,3598,Aurora,324,9z,4,24,1.001,12.0,2,0
+131663,legacy-br-vs-furia-15-10-2026,2026-10-15,s,3,8118,Legacy,648,FURIA,9,3,10.0,1.02,1,2
+131664,parivision-vs-betboom-team-15-10-2026,2026-10-15,s,3,8171,PARIVISION,7498,BetBoom,16,6,10.0,1.02,1,2
+131668,9z-vs-falcons-esports-15-10-2026,2026-10-15,s,3,324,9z,2713,Falcons,24,7,20.0,1.01,1,2
+131669,aurora-gaming-vs-nip-15-10-2026,2026-10-15,s,3,3598,Aurora,785,Ninjas in Pyjamas,4,15,1.001,12.0,2,0
+131662,furia-vs-betboom-team-14-10-2026,2026-10-14,s,3,648,FURIA,7498,BetBoom,3,6,1.02,10.0,2,0
+131661,legacy-br-vs-parivision-14-10-2026,2026-10-14,s,3,8118,Legacy,8171,PARIVISION,9,16,1.03,9.0,2,0
+131667,falcons-esports-vs-nip-14-10-2026,2026-10-14,s,3,2713,Falcons,785,Ninjas in Pyjamas,7,15,1.001,12.0,2,0
+131666,9z-vs-aurora-gaming-14-10-2026,2026-10-14,s,3,324,9z,3598,Aurora,24,4,1.003,12.0,2,0
+130754,vitality-vs-mouz-cs2-11-10-2026,2026-10-11,s,5,667,Vitality,765,MOUZ,2,1,1.008,16.0,3,0
+130753,aurora-gaming-vs-spirit-11-10-2026,2026-10-11,s,3,3598,Aurora,654,Spirit,4,5,1.01,15.0,2,0
+130752,mouz-cs2-vs-spirit-10-10-2026,2026-10-10,s,3,765,MOUZ,654,Spirit,1,5,1.075,8.2,2,1
+130751,aurora-gaming-vs-vitality-10-10-2026,2026-10-10,s,3,3598,Aurora,667,Vitality,4,2,15.0,1.02,1,2
+130750,falcons-esports-vs-spirit-09-10-2026,2026-10-09,s,3,2713,Falcons,654,Spirit,7,5,2.23,1.656,0,2
+130749,furia-vs-mouz-cs2-09-10-2026,2026-10-09,s,3,648,FURIA,765,MOUZ,3,1,9.95,1.05,0,2
+130748,vitality-vs-parivision-09-10-2026,2026-10-09,s,3,667,Vitality,8171,PARIVISION,2,16,1.01,15.0,2,0
+130747,1win-vs-aurora-gaming-09-10-2026,2026-10-09,s,3,238,1win,3598,Aurora,12,4,14.5,1.016,0,2
+130785,spirit-vs-m80-cs-go-07-10-2026,2026-10-07,s,3,654,Spirit,7430,M80,5,25,1.008,16.0,2,0
+130787,parivision-vs-natus-vincere-07-10-2026,2026-10-07,s,3,8171,PARIVISION,787,Natus Vincere,16,13,2.83,1.43,2,1
+130786,furia-vs-9z-07-10-2026,2026-10-07,s,3,648,FURIA,324,9z,3,24,1.008,15.0,2,0
+130783,falcons-esports-vs-natus-vincere-06-10-2026,2026-10-06,s,3,2713,Falcons,787,Natus Vincere,7,13,1.6,2.336,2,1
+130784,legacy-br-vs-m80-cs-go-06-10-2026,2026-10-06,s,3,8118,Legacy,7430,M80,9,25,15.0,1.01,1,2
+130782,furia-vs-aurora-gaming-06-10-2026,2026-10-06,s,3,648,FURIA,3598,Aurora,3,4,1.75,2.08,1,2
+130781,9z-vs-betboom-team-06-10-2026,2026-10-06,s,3,324,9z,7498,BetBoom,24,6,2.216,1.66,2,0
+130779,spirit-vs-1win-06-10-2026,2026-10-06,s,3,654,Spirit,238,1win,5,12,3.55,1.296,0,2
+130780,g2-vs-parivision-06-10-2026,2026-10-06,s,3,793,G2,8171,PARIVISION,11,16,5.85,1.135,1,2
+130778,aurora-gaming-vs-betboom-team-05-10-2026,2026-10-05,s,3,3598,Aurora,7498,BetBoom,4,6,1.008,16.0,2,1
+130777,vitality-vs-falcons-esports-05-10-2026,2026-10-05,s,3,667,Vitality,2713,Falcons,2,7,1.025,13.0,2,1
+130775,spirit-vs-mouz-cs2-05-10-2026,2026-10-05,s,3,654,Spirit,765,MOUZ,5,1,4.33,1.216,0,2
+130776,m80-cs-go-vs-tyloo-cs-go-05-10-2026,2026-10-05,s,3,7430,M80,757,TYLOO,25,59,1.025,13.0,2,1
+130773,9z-vs-natus-vincere-05-10-2026,2026-10-05,s,3,324,9z,787,Natus Vincere,24,13,16.0,1.008,0,2
+130774,legacy-br-vs-1win-05-10-2026,2026-10-05,s,3,8118,Legacy,238,1win,9,12,9.9,1.05,0,2
+130771,shinden-vs-g2-05-10-2026,2026-10-05,s,3,11174,ShindeN,793,G2,83,11,16.0,1.008,0,2
+130772,parivision-vs-furia-05-10-2026,2026-10-05,s,3,8171,PARIVISION,648,FURIA,16,3,12.0,1.03,1,2
+130769,betboom-team-vs-m80-cs-go-04-10-2026,2026-10-04,s,3,7498,BetBoom,7430,M80,6,25,1.048,10.0,2,0
+130770,vitality-vs-natus-vincere-04-10-2026,2026-10-04,s,3,667,Vitality,787,Natus Vincere,2,13,1.008,16.0,2,1
+129381,nemiga-vs-astralis-04-10-2026,2026-10-04,a,5,655,Nemiga,794,Astralis,10,14,,,1,3
+130768,furia-vs-mouz-cs2-04-10-2026,2026-10-04,s,3,648,FURIA,765,MOUZ,3,1,15.0,1.01,0,2
+130767,g2-vs-1win-04-10-2026,2026-10-04,s,3,793,G2,238,1win,11,12,13.0,1.025,1,2
+130765,falcons-esports-vs-aurora-gaming-04-10-2026,2026-10-04,s,3,2713,Falcons,3598,Aurora,7,4,1.016,14.5,2,0
+129380,luminosity-cs-go-vs-astralis-04-10-2026,2026-10-04,a,3,776,Luminosity,794,Astralis,40,14,2.97,1.395,1,2
+130766,9z-vs-tyloo-cs-go-04-10-2026,2026-10-04,s,3,324,9z,757,TYLOO,24,59,1.008,16.0,2,0
+130763,shinden-vs-legacy-br-04-10-2026,2026-10-04,s,3,11174,ShindeN,8118,Legacy,83,9,14.5,1.016,0,2
+130764,spirit-vs-parivision-04-10-2026,2026-10-04,s,3,654,Spirit,8171,PARIVISION,5,16,1.008,16.0,2,1
+130759,furia-vs-betboom-team-03-10-2026,2026-10-03,s,3,648,FURIA,7498,BetBoom,3,6,1.445,2.77,2,0
+129379,astralis-vs-fnatic-03-10-2026,2026-10-03,a,3,794,Astralis,786,fnatic,14,27,1.025,12.7,2,0
+130761,g2-vs-natus-vincere-03-10-2026,2026-10-03,s,3,793,G2,787,Natus Vincere,11,13,16.0,1.008,0,2
+130757,mousesports-vs-m80-cs-go-03-10-2026,2026-10-03,s,3,765,MOUZ,7430,M80,1,25,1.2,4.485,2,0
+129378,luminosity-cs-go-vs-nemiga-03-10-2026,2026-10-03,a,3,776,Luminosity,655,Nemiga,40,10,13.5,1.02,0,2
+130762,aurora-gaming-vs-9z-03-10-2026,2026-10-03,s,3,3598,Aurora,324,9z,4,24,1.025,13.0,2,0
+129377,fnatic-vs-alliance-cs-03-10-2026,2026-10-03,a,3,786,fnatic,8221,Alliance,27,52,1.02,13.5,2,0
+130756,spirit-vs-shinden-03-10-2026,2026-10-03,s,3,654,Spirit,11174,ShindeN,5,83,1.008,16.0,2,1
+130755,vitality-vs-1win-03-10-2026,2026-10-03,s,3,667,Vitality,238,1win,2,12,1.008,16.0,2,0
+129376,astralis-vs-big-03-10-2026,2026-10-03,a,3,794,Astralis,756,BIG,14,32,1.01,15.7,2,1
+130760,legacy-br-vs-parivision-03-10-2026,2026-10-03,s,3,8118,Legacy,8171,PARIVISION,9,16,1.784,2.03,1,2
+130758,falcons-esports-vs-tyloo-cs-go-03-10-2026,2026-10-03,s,3,2713,Falcons,757,TYLOO,7,59,1.008,16.0,2,0
+129374,nemiga-vs-alliance-cs-02-10-2026,2026-10-02,a,3,8221,Alliance,655,Nemiga,52,10,14.5,1.016,0,2
+129375,luminosity-cs-go-vs-big-02-10-2026,2026-10-02,a,3,776,Luminosity,756,BIG,40,32,1.92,1.88,2,1
+129372,faze-vs-astralis-02-10-2026,2026-10-02,a,3,791,FaZe,794,Astralis,20,14,1.735,2.1,1,2
+129373,b8-vs-fnatic-02-10-2026,2026-10-02,a,3,1539,B8,786,fnatic,28,27,,,0,2
+129371,faze-vs-nemiga-01-10-2026,2026-10-01,a,3,791,FaZe,655,Nemiga,20,10,3.98,1.248,0,2
+129370,astralis-vs-alliance-cs-01-10-2026,2026-10-01,a,3,794,Astralis,8221,Alliance,14,52,11.8,1.032,1,2
+129369,big-vs-fnatic-01-10-2026,2026-10-01,a,3,756,BIG,786,fnatic,32,27,1.01,15.7,2,1
+129368,b8-vs-luminosity-cs-go-01-10-2026,2026-10-01,a,3,1539,B8,776,Luminosity,28,40,9.5,1.056,0,2
+129838,nip-vs-gamerlegion-28-09-2026,2026-09-28,a,5,785,Ninjas in Pyjamas,594,GamerLegion,15,37,2.08,1.71,3,1
+129837,magic-ru-vs-gamerlegion-28-09-2026,2026-09-28,a,3,22218,magic,594,GamerLegion,41,37,9.5,1.056,0,2
+129836,gamerlegion-vs-sinners-27-09-2026,2026-09-27,a,3,594,GamerLegion,200,SINNERS,37,33,1.62,2.286,2,0
+129835,nip-vs-magic-ru-27-09-2026,2026-09-27,a,3,785,Ninjas in Pyjamas,22218,magic,15,41,1.544,2.465,2,1
+129833,gamerlegion-vs-3dmax-27-09-2026,2026-09-27,a,3,594,GamerLegion,696,3DMAX,37,,1.05,9.95,2,1
+129834,sinners-vs-k27-27-09-2026,2026-09-27,a,3,200,SINNERS,10718,K27,33,34,1.11,6.59,2,0
+129832,magic-ru-vs-gamerlegion-26-09-2026,2026-09-26,a,3,22218,magic,594,GamerLegion,41,37,1.168,4.7,2,1
+129831,sinners-vs-nip-26-09-2026,2026-09-26,a,3,200,SINNERS,785,Ninjas in Pyjamas,33,15,11.5,1.02,1,2
+129830,eyeballers-vs-k27-26-09-2026,2026-09-26,a,3,3254,EYEBALLERS,10718,K27,63,34,8.73,1.048,0,2
+129829,alliance-cs-vs-3dmax-26-09-2026,2026-09-26,a,3,8221,Alliance,696,3DMAX,52,,4.1,1.235,0,2
+129687,gamerlegion-vs-k27-25-09-2026,2026-09-25,a,3,594,GamerLegion,10718,K27,37,34,1.76,2.05,2,0
+129686,magic-ru-vs-eyeballers-25-09-2026,2026-09-25,a,3,22218,magic,3254,EYEBALLERS,41,63,1.36,3.02,2,1
+129685,nip-vs-3dmax-25-09-2026,2026-09-25,a,3,785,Ninjas in Pyjamas,696,3DMAX,15,,1.893,1.885,2,0
+129684,alliance-cs-vs-sinners-25-09-2026,2026-09-25,a,3,8221,Alliance,200,SINNERS,52,33,12.5,1.01,1,2
+129355,luminosity-cs-go-vs-3dmax-23-09-2026,2026-09-23,a,5,776,Luminosity,696,3DMAX,40,,7.1,1.096,2,3
+129354,inner-circle-esports-vs-3dmax-22-09-2026,2026-09-22,a,3,19186,Inner Circle,696,3DMAX,30,,15.0,1.016,1,2
+129353,b8-vs-luminosity-cs-go-22-09-2026,2026-09-22,a,3,1539,B8,776,Luminosity,28,40,8.73,1.064,0,2
+129609,aurora-gaming-vs-vitality-20-09-2026,2026-09-20,s,5,3598,Aurora,667,Vitality,4,2,15.0,1.016,1,3
+129608,vitality-vs-furia-20-09-2026,2026-09-20,s,3,667,Vitality,648,FURIA,2,3,1.056,9.43,2,0
+129607,mibr-vs-furia-19-09-2026,2026-09-19,s,3,755,MIBR,648,FURIA,19,3,16.0,1.008,0,2
+129606,aurora-gaming-vs-vitality-19-09-2026,2026-09-19,s,3,667,Vitality,3598,Aurora,2,4,9.95,1.05,1,2
+129351,3dmax-vs-m80-cs-go-19-09-2026,2026-09-19,a,3,696,3DMAX,7430,M80,,25,1.02,13.5,2,1
+129604,mousesports-vs-furia-19-09-2026,2026-09-19,s,3,648,FURIA,765,MOUZ,3,1,1.03,12.2,2,1
+129352,luminosity-cs-go-vs-bbl-19-09-2026,2026-09-19,a,3,776,Luminosity,25251,BBL,40,42,1.035,11.0,2,0
+129605,mibr-vs-nrg-19-09-2026,2026-09-19,s,3,751,NRG,755,MIBR,47,19,14.5,1.016,0,2
+129603,vitality-vs-furia-18-09-2026,2026-09-18,s,3,667,Vitality,648,FURIA,2,3,1.42,2.875,2,0
+129349,infinite-gaming-vs-3dmax-18-09-2026,2026-09-18,a,1,1024,INFINITE,696,3DMAX,72,,2.885,1.39,0,1
+129350,inner-circle-esports-vs-eyeballers-18-09-2026,2026-09-18,a,1,19186,Inner Circle,3254,EYEBALLERS,30,63,8.73,1.064,0,1
+129348,infinite-gaming-vs-eyeballers-18-09-2026,2026-09-18,a,1,1024,INFINITE,3254,EYEBALLERS,72,63,15.0,1.016,0,1
+129347,bbl-vs-liquid-18-09-2026,2026-09-18,a,1,25251,BBL,790,Liquid,42,21,2.31,1.616,1,0
+129345,eyeballers-vs-bbl-18-09-2026,2026-09-18,a,1,3254,EYEBALLERS,25251,BBL,63,42,11.0,1.035,0,1
+129346,liquid-vs-3dmax-18-09-2026,2026-09-18,a,1,790,Liquid,696,3DMAX,21,,1.92,1.88,1,0
+129602,nrg-vs-aurora-gaming-18-09-2026,2026-09-18,s,3,751,NRG,3598,Aurora,47,4,12.7,1.025,0,2
+129343,bbl-vs-3dmax-18-09-2026,2026-09-18,a,1,25251,BBL,696,3DMAX,42,,15.7,1.01,0,1
+129344,infinite-gaming-vs-inner-circle-esports-18-09-2026,2026-09-18,a,1,1024,INFINITE,19186,Inner Circle,72,30,2.974,1.37,0,1
+129342,3dmax-vs-inner-circle-esports-18-09-2026,2026-09-18,a,1,696,3DMAX,19186,Inner Circle,,30,2.02,1.74,0,1
+129341,eyeballers-vs-liquid-18-09-2026,2026-09-18,a,1,3254,EYEBALLERS,790,Liquid,63,21,2.355,1.59,1,0
+129601,magic-ru-vs-mibr-18-09-2026,2026-09-18,s,3,22218,magic,755,MIBR,41,19,14.5,1.016,1,2
+129340,inner-circle-esports-vs-liquid-18-09-2026,2026-09-18,a,1,19186,Inner Circle,790,Liquid,30,21,1.8,1.9,1,0
+129338,3dmax-vs-eyeballers-18-09-2026,2026-09-18,a,1,696,3DMAX,3254,EYEBALLERS,,63,8.39,1.07,1,0
+129339,bbl-vs-infinite-gaming-18-09-2026,2026-09-18,a,1,25251,BBL,1024,INFINITE,42,72,1.02,13.5,1,0
+129600,mousesports-vs-natus-vincere-18-09-2026,2026-09-18,s,3,765,MOUZ,787,Natus Vincere,1,13,1.025,13.0,2,1
+129337,liquid-vs-infinite-gaming-18-09-2026,2026-09-18,a,1,790,Liquid,1024,INFINITE,21,72,1.035,11.0,1,0
+129336,inner-circle-esports-vs-bbl-18-09-2026,2026-09-18,a,1,19186,Inner Circle,25251,BBL,30,42,1.016,14.5,1,0
+129334,b8-vs-m80-cs-go-17-09-2026,2026-09-17,a,1,1539,B8,7430,M80,28,25,1.664,2.215,1,0
+129335,luminosity-cs-go-vs-nip-17-09-2026,2026-09-17,a,1,776,Luminosity,785,Ninjas in Pyjamas,40,15,2.07,1.752,1,0
+129599,furia-vs-mibr-17-09-2026,2026-09-17,s,3,648,FURIA,755,MIBR,3,19,1.016,14.3,2,1
+129332,luminosity-cs-go-vs-m80-cs-go-17-09-2026,2026-09-17,a,1,776,Luminosity,7430,M80,40,25,1.9,1.9,1,0
+129333,metizport-vs-gamerlegion-17-09-2026,2026-09-17,a,1,1578,Metizport,594,GamerLegion,57,37,2.488,1.536,1,0
+129331,gamerlegion-vs-nip-17-09-2026,2026-09-17,a,1,594,GamerLegion,785,Ninjas in Pyjamas,37,15,2.1,1.735,1,0
+129330,m80-cs-go-vs-metizport-17-09-2026,2026-09-17,a,1,7430,M80,1578,Metizport,25,57,1.545,2.46,1,0
+129598,natus-vincere-vs-aurora-gaming-17-09-2026,2026-09-17,s,3,787,Natus Vincere,3598,Aurora,13,4,9.15,1.06,0,2
+129329,metizport-vs-nip-17-09-2026,2026-09-17,a,1,1578,Metizport,785,Ninjas in Pyjamas,57,15,2.74,1.455,0,1
+129328,luminosity-cs-go-vs-b8-17-09-2026,2026-09-17,a,1,776,Luminosity,1539,B8,40,28,2.22,1.66,0,1
+129597,vitality-vs-magic-ru-17-09-2026,2026-09-17,s,3,667,Vitality,22218,magic,2,41,1.016,14.5,2,0
+129326,nip-vs-b8-17-09-2026,2026-09-17,a,1,785,Ninjas in Pyjamas,1539,B8,15,28,4.04,1.24,0,1
+129327,m80-cs-go-vs-gamerlegion-17-09-2026,2026-09-17,a,1,7430,M80,594,GamerLegion,25,37,1.035,11.0,1,0
+129325,b8-vs-gamerlegion-17-09-2026,2026-09-17,a,1,1539,B8,594,GamerLegion,28,37,1.01,15.7,1,0
+129324,metizport-vs-luminosity-cs-go-17-09-2026,2026-09-17,a,1,1578,Metizport,776,Luminosity,57,40,11.8,1.032,0,1
+129596,mousesports-vs-nrg-17-09-2026,2026-09-17,s,3,765,MOUZ,751,NRG,1,47,12.7,1.025,1,2
+129323,gamerlegion-vs-luminosity-cs-go-17-09-2026,2026-09-17,a,1,594,GamerLegion,776,Luminosity,37,40,1.01,15.7,1,0
+129322,nip-vs-m80-cs-go-17-09-2026,2026-09-17,a,1,785,Ninjas in Pyjamas,7430,M80,15,25,13.5,1.02,0,1
+129321,b8-vs-metizport-17-09-2026,2026-09-17,a,1,1539,B8,1578,Metizport,28,57,1.032,11.8,1,0
+129214,virtus-pro-vs-hotu-13-09-2026,2026-09-13,a,5,720,Virtus.pro,2720,HOTU,31,26,,,3,0
+129212,virtus-pro-vs-heroic-13-09-2026,2026-09-13,a,3,720,Virtus.pro,759,HEROIC,31,18,3.0,1.39,2,1
+129018,g2-vs-legacy-br-13-09-2026,2026-09-13,s,5,8118,Legacy,793,G2,9,11,1.016,14.5,3,0
+129213,bbl-vs-hotu-13-09-2026,2026-09-13,a,3,25251,BBL,2720,HOTU,42,26,2.925,1.408,1,2
+129211,heroic-vs-1win-12-09-2026,2026-09-12,a,3,759,HEROIC,238,1win,18,12,1.656,2.23,2,1
+129210,hotu-vs-100-thieves-12-09-2026,2026-09-12,a,3,2720,HOTU,464,100 Thieves,26,23,2.09,1.74,2,0
+129209,bbl-vs-wildcard-gaming-12-09-2026,2026-09-12,a,3,25251,BBL,6062,Wildcard,42,38,2.22,1.66,2,0
+129017,betboom-team-vs-g2-12-09-2026,2026-09-12,s,3,7498,BetBoom,793,G2,6,11,2.54,1.515,1,2
+129208,fokus-cs-vs-virtus-pro-12-09-2026,2026-09-12,a,3,22184,FOKUS,720,Virtus.pro,51,31,1.784,2.03,1,2
+129016,legacy-br-vs-mibr-12-09-2026,2026-09-12,s,3,8118,Legacy,755,MIBR,9,19,1.32,3.38,2,1
+129192,1win-vs-nip-11-09-2026,2026-09-11,a,3,238,1win,785,Ninjas in Pyjamas,12,15,1.67,2.205,2,1
+129197,3dmax-vs-100-thieves-11-09-2026,2026-09-11,a,3,696,3DMAX,464,100 Thieves,,23,2.2,1.67,0,2
+129202,team-nemesis-cs-vs-wildcard-gaming-11-09-2026,2026-09-11,a,3,21388,Nemesis,6062,Wildcard,39,38,1.584,2.37,0,2
+129015,furia-vs-g2-11-09-2026,2026-09-11,s,3,648,FURIA,793,G2,3,11,9.95,1.05,0,2
+129207,k27-vs-virtus-pro-11-09-2026,2026-09-11,a,3,10718,K27,720,Virtus.pro,34,31,1.47,2.59,0,2
+129014,mibr-vs-alliance-cs-11-09-2026,2026-09-11,s,3,755,MIBR,8221,Alliance,19,52,1.035,11.0,2,0
+129191,fokus-cs-vs-1win-10-09-2026,2026-09-10,a,3,22184,FOKUS,238,1win,51,12,2.66,1.48,2,0
+129190,nip-vs-infinite-gaming-10-09-2026,2026-09-10,a,3,785,Ninjas in Pyjamas,1024,INFINITE,15,72,1.36,3.02,2,0
+129195,acend-cs2-vs-100-thieves-10-09-2026,2026-09-10,a,3,21980,Acend,464,100 Thieves,73,23,2.903,1.39,0,2
+129196,3dmax-vs-bbl-10-09-2026,2026-09-10,a,3,696,3DMAX,25251,BBL,,42,1.35,3.2,1,2
+129013,g2-vs-5star-esports-10-09-2026,2026-09-10,s,3,793,G2,23051,5star,11,68,1.065,8.6,2,0
+129005,alliance-cs-vs-magic-ru-10-09-2026,2026-09-10,s,3,8221,Alliance,22218,magic,52,41,1.02,13.5,2,0
+129201,hotu-vs-team-nemesis-cs-10-09-2026,2026-09-10,a,3,2720,HOTU,21388,Nemesis,26,39,1.84,1.968,2,1
+129200,wildcard-gaming-vs-eyeballers-10-09-2026,2026-09-10,a,3,6062,Wildcard,3254,EYEBALLERS,38,63,1.72,2.12,2,1
+129012,mibr-vs-betboom-team-10-09-2026,2026-09-10,s,3,755,MIBR,7498,BetBoom,19,6,2.12,1.72,0,2
+129004,legacy-br-vs-furia-10-09-2026,2026-09-10,s,3,8118,Legacy,648,FURIA,9,3,1.01,15.7,2,0
+129206,heroic-vs-k27-10-09-2026,2026-09-10,a,3,759,HEROIC,10718,K27,18,34,1.51,2.49,2,1
+129205,bestia-vs-virtus-pro-10-09-2026,2026-09-10,a,3,5701,BESTIA,720,Virtus.pro,49,31,2.59,1.5,0,2
+129011,astralis-vs-5star-esports-10-09-2026,2026-09-10,s,3,794,Astralis,23051,5star,14,68,2.06,1.765,1,2
+129003,parivision-vs-magic-ru-10-09-2026,2026-09-10,s,3,8171,PARIVISION,22218,magic,16,41,1.675,2.192,0,2
+129010,9z-vs-g2-10-09-2026,2026-09-10,s,3,324,9z,793,G2,24,11,11.0,1.035,1,2
+129002,alliance-cs-vs-tyloo-cs-go-10-09-2026,2026-09-10,s,3,8221,Alliance,757,TYLOO,52,59,1.11,6.6,2,0
+129188,nip-vs-fokus-cs-09-09-2026,2026-09-09,a,3,785,Ninjas in Pyjamas,22184,FOKUS,15,51,1.485,2.525,0,2
+129189,1win-vs-infinite-gaming-09-09-2026,2026-09-09,a,3,238,1win,1024,INFINITE,12,72,1.34,3.145,2,1
+129199,eyeballers-vs-team-nemesis-cs-09-09-2026,2026-09-09,a,3,3254,EYEBALLERS,21388,Nemesis,63,39,2.735,1.456,0,2
+129193,100-thieves-vs-bbl-09-09-2026,2026-09-09,a,3,464,100 Thieves,25251,BBL,23,42,1.32,3.36,1,2
+129001,parivision-vs-furia-09-09-2026,2026-09-09,s,3,8171,PARIVISION,648,FURIA,16,3,9.95,1.05,0,2
+129009,betboom-team-vs-astralis-09-09-2026,2026-09-09,s,3,794,Astralis,7498,BetBoom,14,6,14.5,1.016,0,2
+129203,heroic-vs-bestia-09-09-2026,2026-09-09,a,3,759,HEROIC,5701,BESTIA,18,49,1.16,4.8,2,0
+129194,3dmax-vs-acend-cs2-09-09-2026,2026-09-09,a,3,696,3DMAX,21980,Acend,,73,1.27,3.53,2,0
+129000,tyloo-cs-go-vs-gamerlegion-09-09-2026,2026-09-09,s,3,757,TYLOO,594,GamerLegion,59,37,1.848,1.955,2,0
+129008,big-vs-g2-09-09-2026,2026-09-09,s,3,793,G2,756,BIG,11,32,1.175,4.93,2,1
+129198,hotu-vs-wildcard-gaming-09-09-2026,2026-09-09,a,3,2720,HOTU,6062,Wildcard,26,38,1.52,2.43,2,0
+129204,k27-vs-virtus-pro-09-09-2026,2026-09-09,a,3,10718,K27,720,Virtus.pro,34,31,1.565,2.32,2,1
+128999,legacy-br-vs-alliance-cs-09-09-2026,2026-09-09,s,3,8221,Alliance,8118,Legacy,52,9,14.5,1.016,0,2
+129007,9z-vs-mibr-09-09-2026,2026-09-09,s,3,324,9z,755,MIBR,24,19,11.4,1.035,0,2
+128998,magic-ru-vs-faze-09-09-2026,2026-09-09,s,3,791,FaZe,22218,magic,20,41,5.85,1.135,1,2
+129006,5star-esports-vs-the-mongolz-09-09-2026,2026-09-09,s,3,23051,5star,736,The MongolZ,68,17,1.032,11.8,2,0
+128183,g2-vs-astralis-08-09-2026,2026-09-08,s,3,793,G2,794,Astralis,11,14,1.416,2.88,1,2
+128178,gamerlegion-vs-furia-08-09-2026,2026-09-08,s,3,594,GamerLegion,648,FURIA,37,3,14.3,1.01,1,2
+128180,parivision-vs-tyloo-cs-go-08-09-2026,2026-09-08,s,3,8171,PARIVISION,757,TYLOO,16,59,1.016,14.5,2,0
+128182,big-vs-betboom-team-08-09-2026,2026-09-08,s,3,756,BIG,7498,BetBoom,32,6,14.5,1.016,0,2
+128179,alliance-cs-vs-faze-08-09-2026,2026-09-08,s,3,8221,Alliance,791,FaZe,52,20,3.52,1.3,2,0
+128181,mibr-vs-the-mongolz-08-09-2026,2026-09-08,s,3,755,MIBR,736,The MongolZ,19,17,1.016,14.5,2,1
+128177,legacy-br-vs-magic-ru-08-09-2026,2026-09-08,s,3,8118,Legacy,22218,magic,9,41,1.088,7.5,2,1
+127994,9z-vs-5star-esports-08-09-2026,2026-09-08,s,3,324,9z,23051,5star,24,68,1.016,16.7,2,0
+127405,spirit-vs-mousesports-06-09-2026,2026-09-06,s,5,654,Spirit,765,MOUZ,5,1,1.008,16.0,3,1
+127404,mousesports-vs-vitality-05-09-2026,2026-09-05,s,3,765,MOUZ,667,Vitality,1,2,1.01,15.0,2,0
+127403,spirit-vs-falcons-esports-05-09-2026,2026-09-05,s,3,654,Spirit,2713,Falcons,5,7,1.06,9.0,2,0
+127512,nuclear-tigeres-vs-heroic-04-09-2026,2026-09-04,a,3,18539,Nuclear TigeRES,759,HEROIC,58,18,,,0,2
+127402,furia-vs-vitality-04-09-2026,2026-09-04,s,3,648,FURIA,667,Vitality,3,2,14.3,1.008,1,2
+127510,heroic-vs-eternal-fire-04-09-2026,2026-09-04,a,3,1527,Eternal Fire,759,HEROIC,22,18,2.374,1.57,1,2
+127511,b8-vs-nuclear-tigeres-04-09-2026,2026-09-04,a,3,18539,Nuclear TigeRES,1539,B8,58,28,2.09,1.73,0,2
+127401,falcons-esports-vs-g2-04-09-2026,2026-09-04,s,3,2713,Falcons,793,G2,7,11,1.625,2.288,2,0
+127509,k27-vs-eternal-fire-03-09-2026,2026-09-03,a,3,1527,Eternal Fire,10718,K27,22,34,,,2,0
+127507,nuclear-tigeres-vs-eternal-fire-03-09-2026,2026-09-03,a,3,1527,Eternal Fire,18539,Nuclear TigeRES,22,58,1.88,1.91,0,2
+127505,mibr-vs-k27-03-09-2026,2026-09-03,a,3,755,MIBR,10718,K27,19,34,,,0,2
+127506,b8-vs-hotu-03-09-2026,2026-09-03,a,3,2720,HOTU,1539,B8,26,28,2.103,1.73,0,2
+127504,heroic-vs-magic-ru-03-09-2026,2026-09-03,a,3,22218,magic,759,HEROIC,41,18,,,0,2
+127503,mibr-vs-eyeballers-03-09-2026,2026-09-03,a,3,3254,EYEBALLERS,755,MIBR,63,19,3.315,1.31,0,2
+127500,heroic-vs-color-03-09-2026,2026-09-03,a,3,759,HEROIC,25159,Color,18,76,1.43,2.763,2,0
+127501,magic-ru-vs-big-03-09-2026,2026-09-03,a,3,22218,magic,756,BIG,41,32,2.166,1.66,2,0
+127497,pain-gaming-vs-big-02-09-2026,2026-09-02,a,3,756,BIG,637,paiN,32,53,1.48,2.622,2,0
+127498,b8-vs-eyeballers-02-09-2026,2026-09-02,a,3,3254,EYEBALLERS,1539,B8,63,28,,,0,2
+127499,hotu-vs-nemiga-02-09-2026,2026-09-02,a,3,655,Nemiga,2720,HOTU,10,26,2.391,1.57,0,2
+127496,color-vs-dendele-cs-02-09-2026,2026-09-02,a,3,24956,DENDELE,25159,Color,29,76,,,1,2
+127495,eternal-fire-vs-heroic-02-09-2026,2026-09-02,a,3,1527,Eternal Fire,759,HEROIC,22,18,3.02,1.36,2,1
+127493,mibr-vs-3dmax-02-09-2026,2026-09-02,a,3,755,MIBR,696,3DMAX,19,,1.62,2.21,2,0
+127494,magic-ru-vs-nuclear-tigeres-02-09-2026,2026-09-02,a,3,22218,magic,18539,Nuclear TigeRES,41,58,1.585,2.275,0,2
+127492,k27-vs-gamerlegion-02-09-2026,2026-09-02,a,3,10718,K27,594,GamerLegion,34,37,2.689,1.44,2,1
+127489,dendele-cs-vs-eyeballers-02-09-2026,2026-09-02,a,3,24956,DENDELE,3254,EYEBALLERS,29,63,,,1,2
+127490,hotu-vs-pain-gaming-02-09-2026,2026-09-02,a,3,2720,HOTU,637,paiN,26,53,1.82,1.92,2,0
+127488,color-vs-b8-02-09-2026,2026-09-02,a,3,25159,Color,1539,B8,76,28,2.798,1.41,1,2
+127491,big-vs-nemiga-02-09-2026,2026-09-02,a,3,756,BIG,655,Nemiga,32,10,1.33,3.18,1,2
+127486,3dmax-vs-heroic-02-09-2026,2026-09-02,a,3,696,3DMAX,759,HEROIC,,18,2.367,1.56,1,2
+127487,mibr-vs-eternal-fire-02-09-2026,2026-09-02,a,3,755,MIBR,1527,Eternal Fire,19,22,1.58,2.311,1,2
+127485,magic-ru-vs-k27-02-09-2026,2026-09-02,a,3,22218,magic,10718,K27,41,34,1.51,2.49,2,0
+127399,fut-cs2-vs-vitality-31-08-2026,2026-08-31,s,3,667,Vitality,20832,FUT,2,8,1.408,2.925,2,0
+127400,mousesports-vs-falcons-esports-31-08-2026,2026-08-31,s,3,765,MOUZ,2713,Falcons,1,7,2.225,1.656,2,1
+127387,g2-vs-aurora-gaming-31-08-2026,2026-08-31,s,3,793,G2,3598,Aurora,11,4,1.656,2.23,2,1
+127388,spirit-vs-furia-31-08-2026,2026-08-31,s,3,654,Spirit,648,FURIA,5,3,1.47,2.69,2,0
+127397,vitality-vs-legacy-br-30-08-2026,2026-08-30,s,3,8118,Legacy,667,Vitality,9,2,3.47,1.3,1,2
+127398,inner-circle-esports-vs-fut-cs2-30-08-2026,2026-08-30,s,3,19186,Inner Circle,20832,FUT,30,8,3.175,1.35,0,2
+127385,m80-cs-go-vs-aurora-gaming-30-08-2026,2026-08-30,s,3,7430,M80,3598,Aurora,25,4,3.22,1.344,0,2
+127386,g2-vs-natus-vincere-30-08-2026,2026-08-30,s,3,793,G2,787,Natus Vincere,11,13,2.05,1.77,2,0
+127396,legacy-br-vs-falcons-esports-29-08-2026,2026-08-29,s,3,8118,Legacy,2713,Falcons,9,7,14.3,1.001,1,2
+127395,fut-cs2-vs-lynn-vision-29-08-2026,2026-08-29,s,3,20832,FUT,476,Lynn Vision,8,56,1.008,16.0,2,1
+127394,inner-circle-esports-vs-mousesports-29-08-2026,2026-08-29,s,3,19186,Inner Circle,765,MOUZ,30,1,18.0,1.001,0,2
+127393,vitality-vs-9z-29-08-2026,2026-08-29,s,3,667,Vitality,324,9z,2,24,1.001,18.0,2,0
+127384,m80-cs-go-vs-furia-28-08-2026,2026-08-28,s,3,7430,M80,648,FURIA,25,3,4.53,1.19,0,2
+127383,natus-vincere-vs-pain-gaming-28-08-2026,2026-08-28,s,3,787,Natus Vincere,637,paiN,13,53,1.016,14.5,2,0
+127382,g2-vs-spirit-28-08-2026,2026-08-28,s,3,793,G2,654,Spirit,11,5,2.999,1.39,0,2
+127381,aurora-gaming-vs-dendele-cs-28-08-2026,2026-08-28,s,3,3598,Aurora,24956,DENDELE,4,29,,,2,0
+127392,falcons-esports-vs-lynn-vision-27-08-2026,2026-08-27,s,3,2713,Falcons,476,Lynn Vision,7,56,1.01,15.0,2,1
+127391,legacy-br-vs-fut-cs2-27-08-2026,2026-08-27,s,3,8118,Legacy,20832,FUT,9,8,1.2,4.56,2,0
+127390,mousesports-vs-9z-27-08-2026,2026-08-27,s,3,765,MOUZ,324,9z,1,24,1.001,18.0,2,0
+127389,vitality-vs-inner-circle-esports-27-08-2026,2026-08-27,s,3,667,Vitality,19186,Inner Circle,2,30,5.37,1.152,0,2
+127380,furia-vs-pain-gaming-26-08-2026,2026-08-26,s,3,648,FURIA,637,paiN,3,53,1.2,4.485,2,0
+127379,natus-vincere-vs-m80-cs-go-26-08-2026,2026-08-26,s,3,787,Natus Vincere,7430,M80,13,25,1.22,4.21,1,2
+127378,spirit-vs-dendele-cs-26-08-2026,2026-08-26,s,3,654,Spirit,24956,DENDELE,5,29,,,2,0
+127377,aurora-gaming-vs-g2-26-08-2026,2026-08-26,s,3,3598,Aurora,793,G2,4,11,2.03,1.784,0,2
+126443,fut-cs2-vs-spirit-23-08-2026,2026-08-23,s,5,20832,FUT,654,Spirit,8,5,18.0,1.001,1,3
+126442,furia-vs-legacy-br-23-08-2026,2026-08-23,s,3,648,FURIA,8118,Legacy,3,9,9.0,1.06,1,2
+126441,legacy-br-vs-spirit-22-08-2026,2026-08-22,s,3,8118,Legacy,654,Spirit,9,5,15.0,1.01,0,2
+126440,furia-vs-fut-cs2-22-08-2026,2026-08-22,s,3,648,FURIA,20832,FUT,3,8,4.16,1.23,1,2
+126439,vitality-vs-spirit-21-08-2026,2026-08-21,s,3,667,Vitality,654,Spirit,2,5,15.0,1.01,1,2
+126438,legacy-br-vs-falcons-esports-21-08-2026,2026-08-21,s,3,8118,Legacy,2713,Falcons,9,7,1.01,15.7,2,0
+126437,fut-cs2-vs-mousesports-21-08-2026,2026-08-21,s,3,20832,FUT,765,MOUZ,8,1,1.01,15.0,2,0
+126436,g2-vs-furia-20-08-2026,2026-08-20,s,3,793,G2,648,FURIA,11,3,18.0,1.001,1,2
+126434,b8-vs-spirit-20-08-2026,2026-08-20,s,3,1539,B8,654,Spirit,28,5,15.0,1.016,0,2
+126435,faze-vs-vitality-20-08-2026,2026-08-20,s,3,791,FaZe,667,Vitality,20,2,18.0,1.001,0,2
+126433,natus-vincere-vs-legacy-br-20-08-2026,2026-08-20,s,3,787,Natus Vincere,8118,Legacy,13,9,14.5,1.016,0,2
+126432,falcons-esports-vs-the-mongolz-20-08-2026,2026-08-20,s,3,2713,Falcons,736,The MongolZ,7,17,1.01,16.0,2,0
+126428,furia-vs-aurora-gaming-19-08-2026,2026-08-19,s,3,648,FURIA,3598,Aurora,3,4,1.01,15.7,2,1
+126430,gamerlegion-vs-mousesports-19-08-2026,2026-08-19,s,3,594,GamerLegion,765,MOUZ,37,1,4.23,1.225,1,2
+126431,fut-cs2-vs-magic-ru-19-08-2026,2026-08-19,s,3,20832,FUT,22218,magic,8,41,1.025,12.7,2,1
+126429,g2-vs-astralis-19-08-2026,2026-08-19,s,3,793,G2,794,Astralis,11,14,1.01,15.7,2,1
+126427,legacy-br-vs-mibr-16-08-2026,2026-08-16,s,3,8118,Legacy,755,MIBR,9,19,1.001,18.0,2,0
+126426,astralis-vs-nip-16-08-2026,2026-08-16,s,3,794,Astralis,785,Ninjas in Pyjamas,14,15,1.064,8.73,2,1
+126413,9z-vs-magic-ru-16-08-2026,2026-08-16,s,3,324,9z,22218,magic,24,41,3.03,1.384,1,2
+126422,mousesports-vs-parivision-16-08-2026,2026-08-16,s,3,765,MOUZ,8171,PARIVISION,1,16,1.075,8.06,2,0
+126423,vitality-vs-lynn-vision-16-08-2026,2026-08-16,s,3,667,Vitality,476,Lynn Vision,2,56,1.001,16.7,2,0
+126412,the-mongolz-vs-pain-gaming-16-08-2026,2026-08-16,s,3,736,The MongolZ,637,paiN,17,53,1.01,15.0,2,0
+126403,big-vs-spirit-15-08-2026,2026-08-15,s,3,756,BIG,654,Spirit,32,5,5.05,1.168,1,2
+126402,jijiehao-vs-aurora-gaming-15-08-2026,2026-08-15,s,3,3869,JiJieHao,3598,Aurora,36,4,16.7,1.001,0,2
+126411,magic-ru-vs-3dmax-15-08-2026,2026-08-15,s,3,696,3DMAX,22218,magic,,41,18.0,1.001,0,2
+126408,furia-vs-9z-15-08-2026,2026-08-15,s,3,324,9z,648,FURIA,24,3,16.0,1.008,1,2
+126410,wildcard-gaming-vs-pain-gaming-15-08-2026,2026-08-15,s,3,637,paiN,6062,Wildcard,53,38,1.025,12.7,2,1
+126409,the-mongolz-vs-natus-vincere-15-08-2026,2026-08-15,s,3,787,Natus Vincere,736,The MongolZ,13,17,1.05,9.95,2,1
+126424,k27-vs-mibr-14-08-2026,2026-08-14,s,3,10718,K27,755,MIBR,34,19,18.0,1.001,0,2
+126421,parivision-vs-100-thieves-14-08-2026,2026-08-14,s,3,464,100 Thieves,8171,PARIVISION,23,16,14.5,1.016,0,2
+126418,fut-cs2-vs-mousesports-14-08-2026,2026-08-14,s,3,20832,FUT,765,MOUZ,8,1,1.305,3.48,2,1
+126419,b8-vs-vitality-14-08-2026,2026-08-14,s,3,667,Vitality,1539,B8,2,28,13.7,1.02,1,2
+126425,nip-vs-betboom-team-14-08-2026,2026-08-14,s,3,7498,BetBoom,785,Ninjas in Pyjamas,6,15,7.0,1.1,0,2
+126420,tyloo-cs-go-vs-lynn-vision-14-08-2026,2026-08-14,s,3,757,TYLOO,476,Lynn Vision,59,56,18.0,1.001,0,2
+126393,falcons-esports-vs-astralis-13-08-2026,2026-08-13,s,3,2713,Falcons,794,Astralis,7,14,1.035,11.0,2,0
+126392,legacy-br-vs-faze-13-08-2026,2026-08-13,s,3,791,FaZe,8118,Legacy,20,9,1.016,14.5,2,0
+126400,aurora-gaming-vs-m80-cs-go-13-08-2026,2026-08-13,s,3,7430,M80,3598,Aurora,25,4,3.54,1.296,0,2
+126398,big-vs-g2-13-08-2026,2026-08-13,s,3,793,G2,756,BIG,11,32,1.001,18.0,2,1
+126399,gamerlegion-vs-jijiehao-13-08-2026,2026-08-13,s,3,3869,JiJieHao,594,GamerLegion,36,37,16.0,1.008,0,2
+126401,luminosity-cs-go-vs-spirit-13-08-2026,2026-08-13,s,3,654,Spirit,776,Luminosity,5,40,1.001,18.0,2,0
+126407,9z-vs-pain-gaming-12-08-2026,2026-08-12,s,1,324,9z,637,paiN,24,53,1.001,18.0,1,0
+126416,lynn-vision-vs-mousesports-12-08-2026,2026-08-12,s,1,476,Lynn Vision,765,MOUZ,56,1,18.0,1.001,0,1
+126414,vitality-vs-100-thieves-12-08-2026,2026-08-12,s,1,667,Vitality,464,100 Thieves,2,23,1.001,18.0,1,0
+126406,wildcard-gaming-vs-furia-12-08-2026,2026-08-12,s,1,6062,Wildcard,648,FURIA,38,3,6.25,1.12,0,1
+126405,natus-vincere-vs-3dmax-12-08-2026,2026-08-12,s,1,787,Natus Vincere,696,3DMAX,13,,1.032,11.8,1,0
+126389,mibr-vs-astralis-12-08-2026,2026-08-12,s,1,755,MIBR,794,Astralis,19,14,15.7,1.01,0,1
+126391,betboom-team-vs-faze-12-08-2026,2026-08-12,s,1,7498,BetBoom,791,FaZe,6,20,3.2,1.35,0,1
+126415,parivision-vs-b8-12-08-2026,2026-08-12,s,1,8171,PARIVISION,1539,B8,16,28,1.67,2.205,0,1
+126388,falcons-esports-vs-k27-12-08-2026,2026-08-12,s,1,2713,Falcons,10718,K27,7,34,1.25,3.96,1,0
+126390,nip-vs-legacy-br-12-08-2026,2026-08-12,s,1,785,Ninjas in Pyjamas,8118,Legacy,15,9,15.7,1.01,0,1
+126396,g2-vs-m80-cs-go-12-08-2026,2026-08-12,s,1,793,G2,7430,M80,11,25,1.06,9.1,1,0
+126404,magic-ru-vs-the-mongolz-12-08-2026,2026-08-12,s,1,22218,magic,736,The MongolZ,41,17,2.185,1.68,0,1
+126395,spirit-vs-jijiehao-12-08-2026,2026-08-12,s,1,654,Spirit,3869,JiJieHao,5,36,9.0,1.06,0,1
+126417,fut-cs2-vs-tyloo-cs-go-12-08-2026,2026-08-12,s,1,20832,FUT,757,TYLOO,8,59,1.045,10.5,1,0
+126394,luminosity-cs-go-vs-gamerlegion-12-08-2026,2026-08-12,s,1,776,Luminosity,594,GamerLegion,40,37,15.7,1.01,0,1
+126397,big-vs-aurora-gaming-12-08-2026,2026-08-12,s,1,756,BIG,3598,Aurora,32,4,1.016,14.5,1,0
+124999,spirit-vs-mousesports-02-08-2026,2026-08-02,s,5,654,Spirit,765,MOUZ,5,1,9.5,1.056,1,3
+124998,astralis-vs-mousesports-01-08-2026,2026-08-01,s,3,794,Astralis,765,MOUZ,14,1,3.38,1.32,1,2
+124997,faze-vs-spirit-01-08-2026,2026-08-01,s,3,654,Spirit,791,FaZe,5,20,1.11,6.6,2,1
+124993,pain-gaming-vs-astralis-31-07-2026,2026-07-31,s,3,637,paiN,794,Astralis,53,14,3.17,1.355,1,2
+124994,faze-vs-the-mongolz-31-07-2026,2026-07-31,s,3,791,FaZe,736,The MongolZ,20,17,1.008,16.0,2,1
+124995,3dmax-vs-mousesports-30-07-2026,2026-07-30,s,3,696,3DMAX,765,MOUZ,,1,18.0,1.001,1,2
+124996,liquid-vs-spirit-30-07-2026,2026-07-30,s,3,790,Liquid,654,Spirit,21,5,18.0,1.001,0,2
+124991,100-thieves-vs-spirit-26-07-2026,2026-07-26,a,3,464,100 Thieves,654,Spirit,23,5,4.2,1.18,1,2
+124990,wildcard-gaming-vs-the-mongolz-26-07-2026,2026-07-26,a,3,6062,Wildcard,736,The MongolZ,38,17,2.55,1.512,0,2
+124989,3dmax-vs-fut-cs2-26-07-2026,2026-07-26,a,3,696,3DMAX,20832,FUT,,8,3.115,1.368,2,0
+124988,nip-vs-pain-gaming-26-07-2026,2026-07-26,a,3,785,Ninjas in Pyjamas,637,paiN,15,53,1.595,2.344,0,2
+124987,fokus-cs-vs-mousesports-25-07-2026,2026-07-25,a,3,22184,FOKUS,765,MOUZ,51,1,4.205,1.21,0,2
+124986,hotu-vs-astralis-25-07-2026,2026-07-25,a,3,2720,HOTU,794,Astralis,26,14,2.336,1.6,1,2
+124985,liquid-vs-g2-25-07-2026,2026-07-25,a,3,790,Liquid,793,G2,21,11,2.725,1.456,2,0
+124984,dendele-cs-vs-faze-25-07-2026,2026-07-25,a,3,24956,DENDELE,791,FaZe,29,20,,,1,2
+124983,dendele-cs-vs-furia-24-07-2026,2026-07-24,a,3,24956,DENDELE,648,FURIA,29,3,5.8,1.136,2,1
+124982,liquid-vs-vitality-24-07-2026,2026-07-24,a,3,790,Liquid,667,Vitality,21,2,7.3,1.09,2,0
+124981,heroic-vs-the-mongolz-24-07-2026,2026-07-24,a,3,759,HEROIC,736,The MongolZ,18,17,1.69,2.168,1,2
+124980,magic-ru-vs-3dmax-24-07-2026,2026-07-24,a,3,22218,magic,696,3DMAX,41,,1.6,2.298,1,2
+124979,spirit-vs-og-23-07-2026,2026-07-23,a,3,654,Spirit,395,OG,5,132,1.04,7.4,2,1
+124978,gentle-mates-cs-vs-pain-gaming-23-07-2026,2026-07-23,a,3,21396,Gentle Mates,637,paiN,,53,18.0,1.001,0,2
+124977,sinners-vs-fut-cs2-23-07-2026,2026-07-23,a,3,200,SINNERS,20832,FUT,33,8,11.8,1.032,1,2
+124976,aurora-gaming-vs-fokus-cs-23-07-2026,2026-07-23,a,3,3598,Aurora,22184,FOKUS,4,51,1.175,4.94,1,2
+124975,falcons-esports-vs-100-thieves-22-07-2026,2026-07-22,a,3,2713,Falcons,464,100 Thieves,7,23,1.1,6.82,1,2
+124974,hotu-vs-gamerlegion-22-07-2026,2026-07-22,a,3,2720,HOTU,594,GamerLegion,26,37,1.008,16.0,2,0
+124973,nemiga-vs-g2-22-07-2026,2026-07-22,a,3,655,Nemiga,793,G2,10,11,15.0,1.01,1,2
+124972,eyeballers-vs-faze-22-07-2026,2026-07-22,a,3,3254,EYEBALLERS,791,FaZe,63,20,3.86,1.26,0,2
+124971,alliance-cs-vs-wildcard-gaming-21-07-2026,2026-07-21,a,3,8221,Alliance,6062,Wildcard,52,38,16.0,1.008,0,2
+124970,nuclear-tigeres-vs-mousesports-21-07-2026,2026-07-21,a,3,18539,Nuclear TigeRES,765,MOUZ,58,1,14.5,1.016,0,2
+124969,team-nemesis-cs-vs-astralis-21-07-2026,2026-07-21,a,3,21388,Nemesis,794,Astralis,39,14,12.5,1.025,1,2
+124968,m80-cs-go-vs-nip-21-07-2026,2026-07-21,a,3,7430,M80,785,Ninjas in Pyjamas,25,15,15.0,1.01,0,2
+124218,heroic-vs-k27-18-07-2026,2026-07-18,a,5,759,HEROIC,10718,K27,18,34,,,3,0
+124217,nip-vs-k27-18-07-2026,2026-07-18,a,3,785,Ninjas in Pyjamas,10718,K27,15,34,9.95,1.05,1,2
+124216,3dmax-vs-k27-17-07-2026,2026-07-17,a,3,696,3DMAX,10718,K27,,34,14.5,1.016,0,2
+124215,nip-vs-heroic-17-07-2026,2026-07-17,a,3,759,HEROIC,785,Ninjas in Pyjamas,18,15,1.992,1.816,2,1
+124214,k27-vs-phantom-esports-17-07-2026,2026-07-17,a,3,19204,Phantom,10718,K27,61,34,2.005,1.805,0,2
+124213,3dmax-vs-gentle-mates-cs-17-07-2026,2026-07-17,a,3,21396,Gentle Mates,696,3DMAX,,,15.7,1.01,0,2
+124212,heroic-vs-phantom-esports-16-07-2026,2026-07-16,a,3,19204,Phantom,759,HEROIC,61,18,2.664,1.475,1,2
+124211,nip-vs-gentle-mates-cs-16-07-2026,2026-07-16,a,3,21396,Gentle Mates,785,Ninjas in Pyjamas,,15,2.59,1.5,0,2
+124210,pain-gaming-vs-3dmax-16-07-2026,2026-07-16,a,3,637,paiN,696,3DMAX,53,,15.0,1.016,0,2
+124209,k27-vs-wildcard-gaming-16-07-2026,2026-07-16,a,3,6062,Wildcard,10718,K27,38,34,13.5,1.02,0,2
+124208,pain-gaming-vs-phantom-esports-15-07-2026,2026-07-15,a,3,637,paiN,19204,Phantom,53,61,14.3,1.02,1,2
+124207,wildcard-gaming-vs-gentle-mates-cs-15-07-2026,2026-07-15,a,3,6062,Wildcard,21396,Gentle Mates,38,,6.6,1.11,0,2
+124206,3dmax-vs-heroic-15-07-2026,2026-07-15,a,3,696,3DMAX,759,HEROIC,,18,2.375,1.58,1,2
+124205,nip-vs-k27-15-07-2026,2026-07-15,a,3,785,Ninjas in Pyjamas,10718,K27,15,34,1.49,2.62,2,0
+123159,9z-vs-parivision-12-07-2026,2026-07-12,a,5,324,9z,8171,PARIVISION,24,16,1.01,14.3,3,0
+123158,parivision-vs-faze-11-07-2026,2026-07-11,a,3,8171,PARIVISION,791,FaZe,16,20,1.9,1.9,2,1
+123157,9z-vs-alliance-cs-11-07-2026,2026-07-11,a,3,324,9z,8221,Alliance,24,52,1.01,14.3,2,1
+123156,faze-vs-betboom-team-10-07-2026,2026-07-10,a,3,791,FaZe,7498,BetBoom,20,6,2.255,1.64,2,0
+123155,parivision-vs-big-10-07-2026,2026-07-10,a,3,8171,PARIVISION,756,BIG,16,32,1.635,2.264,2,1
+123154,alliance-cs-vs-team-nemesis-cs-09-07-2026,2026-07-09,a,3,8221,Alliance,21388,Nemesis,52,39,2.04,1.78,2,1
+123153,tyloo-cs-go-vs-9z-09-07-2026,2026-07-09,a,3,757,TYLOO,324,9z,59,24,14.5,1.016,1,2

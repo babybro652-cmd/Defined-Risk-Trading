@@ -1,5 +1,7 @@
 # Memory index (one line each; newest first)
 
+- 2026-12-04 · CS2 player prop model v1 (kills/HS maps 1+2, bo3.gg free API) → `research/cs2-model.md`, `analysis/cs2/README.md`
+
 
 - 2026-12-03 · Underdog Streaks: starts with 2 picks, player props only, all sports incl. esports → `research/underdog-streaks.md`
 
