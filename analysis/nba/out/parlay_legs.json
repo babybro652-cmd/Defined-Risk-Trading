@@ -1,206 +1,134 @@
 {
- "date": "2026-12-03",
+ "date": "2026-12-04",
  "sport": "NBA",
  "legs": [
   {
-   "player": "Kyshawn George",
-   "team": "WSH",
-   "game": "WSH @ MIA",
+   "player": "VJ Edgecombe",
+   "team": "PHI",
+   "game": "PHI @ ATL",
    "market": "3+ threes",
-   "p": 0.414,
-   "note": "69 starts"
-  },
-  {
-   "player": "Trae Young",
-   "team": "WSH",
-   "game": "WSH @ MIA",
-   "market": "3+ threes",
-   "p": 0.436,
-   "note": "36 starts"
-  },
-  {
-   "player": "Anthony Davis",
-   "team": "WSH",
-   "game": "WSH @ MIA",
-   "market": "3+ threes",
-   "p": 0.041,
-   "note": "38 starts"
-  },
-  {
-   "player": "Alex Sarr",
-   "team": "WSH",
-   "game": "WSH @ MIA",
-   "market": "3+ threes",
-   "p": 0.12,
-   "note": "68 starts"
-  },
-  {
-   "player": "Klay Thompson",
-   "team": "MIA",
-   "game": "WSH @ MIA",
-   "market": "3+ threes",
-   "p": 0.585,
-   "note": "27 starts"
-  },
-  {
-   "player": "Pelle Larsson",
-   "team": "MIA",
-   "game": "WSH @ MIA",
-   "market": "3+ threes",
-   "p": 0.141,
-   "note": "62 starts"
-  },
-  {
-   "player": "Davion Mitchell",
-   "team": "MIA",
-   "game": "WSH @ MIA",
-   "market": "3+ threes",
-   "p": 0.331,
-   "note": "90 starts"
-  },
-  {
-   "player": "Bam Adebayo",
-   "team": "MIA",
-   "game": "WSH @ MIA",
-   "market": "3+ threes",
-   "p": 0.158,
-   "note": "93 starts"
-  },
-  {
-   "player": "Donovan Mitchell",
-   "team": "CLE",
-   "game": "CLE @ CHI",
-   "market": "3+ threes",
-   "p": 0.446,
-   "note": "90 starts"
-  },
-  {
-   "player": "Jaylon Tyson",
-   "team": "CLE",
-   "game": "CLE @ CHI",
-   "market": "3+ threes",
-   "p": 0.426,
-   "note": "46 starts"
-  },
-  {
-   "player": "James Harden",
-   "team": "CLE",
-   "game": "CLE @ CHI",
-   "market": "3+ threes",
-   "p": 0.591,
-   "note": "89 starts"
-  },
-  {
-   "player": "Peyton Watson",
-   "team": "CLE",
-   "game": "CLE @ CHI",
-   "market": "3+ threes",
-   "p": 0.132,
-   "note": "57 starts"
-  },
-  {
-   "player": "Isaac Okoro",
-   "team": "CHI",
-   "game": "CLE @ CHI",
-   "market": "3+ threes",
-   "p": 0.184,
-   "note": "74 starts"
-  },
-  {
-   "player": "Josh Giddey",
-   "team": "CHI",
-   "game": "CLE @ CHI",
-   "market": "3+ threes",
-   "p": 0.167,
-   "note": "70 starts"
-  },
-  {
-   "player": "Matas Buzelis",
-   "team": "CHI",
-   "game": "CLE @ CHI",
-   "market": "3+ threes",
-   "p": 0.387,
+   "p": 0.262,
    "note": "97 starts"
   },
   {
-   "player": "Jalen Smith",
-   "team": "CHI",
-   "game": "CLE @ CHI",
+   "player": "Tyrese Maxey",
+   "team": "PHI",
+   "game": "PHI @ ATL",
    "market": "3+ threes",
-   "p": 0.278,
-   "note": "38 starts"
+   "p": 0.504,
+   "note": "95 starts"
   },
   {
-   "player": "Darryn Peterson",
-   "team": "UTAH",
-   "game": "UTAH @ POR",
+   "player": "LeBron James",
+   "team": "PHI",
+   "game": "PHI @ ATL",
    "market": "3+ threes",
-   "p": 0.364,
-   "note": "22 starts"
+   "p": 0.158,
+   "note": "80 starts"
   },
   {
-   "player": "Brice Sensabaugh",
-   "team": "UTAH",
-   "game": "UTAH @ POR",
+   "player": "Joel Embiid",
+   "team": "PHI",
+   "game": "PHI @ ATL",
    "market": "3+ threes",
-   "p": 0.5,
-   "note": "22 starts"
+   "p": 0.081,
+   "note": "54 starts"
   },
   {
-   "player": "Keyonte George",
-   "team": "UTAH",
-   "game": "UTAH @ POR",
+   "player": "Nickeil Alexander-Walker",
+   "team": "ATL",
+   "game": "PHI @ ATL",
    "market": "3+ threes",
-   "p": 0.41,
-   "note": "75 starts"
+   "p": 0.582,
+   "note": "92 starts"
   },
   {
-   "player": "Ace Bailey",
-   "team": "UTAH",
-   "game": "UTAH @ POR",
+   "player": "Dyson Daniels",
+   "team": "ATL",
+   "game": "PHI @ ATL",
    "market": "3+ threes",
-   "p": 0.347,
-   "note": "82 starts"
+   "p": 0.022,
+   "note": "97 starts"
   },
   {
-   "player": "Sidy Cissoko",
-   "team": "POR",
-   "game": "UTAH @ POR",
+   "player": "Jalen Johnson",
+   "team": "ATL",
+   "game": "PHI @ ATL",
    "market": "3+ threes",
-   "p": 0.242,
-   "note": "38 starts"
+   "p": 0.159,
+   "note": "90 starts"
   },
   {
-   "player": "Toumani Camara",
-   "team": "POR",
-   "game": "UTAH @ POR",
+   "player": "Onyeka Okongwu",
+   "team": "ATL",
+   "game": "PHI @ ATL",
    "market": "3+ threes",
-   "p": 0.497,
-   "note": "103 starts"
+   "p": 0.254,
+   "note": "84 starts"
   },
   {
-   "player": "Ja Morant",
-   "team": "POR",
-   "game": "UTAH @ POR",
+   "player": "Stephon Castle",
+   "team": "SA",
+   "game": "SA @ DAL",
    "market": "3+ threes",
-   "p": 0.079,
-   "note": "26 starts"
+   "p": 0.299,
+   "note": "90 starts"
   },
   {
-   "player": "Deni Avdija",
-   "team": "POR",
-   "game": "UTAH @ POR",
+   "player": "Devin Vassell",
+   "team": "SA",
+   "game": "SA @ DAL",
    "market": "3+ threes",
-   "p": 0.296,
+   "p": 0.333,
    "note": "87 starts"
   },
   {
-   "player": "Donovan Clingan",
-   "team": "POR",
-   "game": "UTAH @ POR",
+   "player": "De'Aaron Fox",
+   "team": "SA",
+   "game": "SA @ DAL",
    "market": "3+ threes",
-   "p": 0.121,
-   "note": "98 starts"
+   "p": 0.15,
+   "note": "93 starts"
+  },
+  {
+   "player": "Julian Champagnie",
+   "team": "SA",
+   "game": "SA @ DAL",
+   "market": "3+ threes",
+   "p": 0.465,
+   "note": "79 starts"
+  },
+  {
+   "player": "Victor Wembanyama",
+   "team": "SA",
+   "game": "SA @ DAL",
+   "market": "3+ threes",
+   "p": 0.333,
+   "note": "78 starts"
+  },
+  {
+   "player": "Cooper Flagg",
+   "team": "DAL",
+   "game": "SA @ DAL",
+   "market": "3+ threes",
+   "p": 0.169,
+   "note": "90 starts"
+  },
+  {
+   "player": "Zaccharie Risacher",
+   "team": "DAL",
+   "game": "SA @ DAL",
+   "market": "3+ threes",
+   "p": 0.157,
+   "note": "54 starts"
+  },
+  {
+   "player": "P.J. Washington",
+   "team": "DAL",
+   "game": "SA @ DAL",
+   "market": "3+ threes",
+   "p": 0.221,
+   "note": "70 starts"
   }
  ]
 }
