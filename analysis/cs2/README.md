@@ -48,3 +48,5 @@ python3 analysis/cs2/backtest.py                       # walk-forward check
   dem0n O19.5 HS, model 19.8 (PASS), hit 21. Both coin flips by the model.
 - 12/4 (Streaks board, 1 PM): LT = Lunacy, WBT, HT = Hype Tech, JS = Johnny Speeds, APOGEE = Betclic, B8 are tier B/C;
   added 131 of their matches (any tier) to data/. Picks in `picks-2026-12-04.md`: S1zzi U30.5 K, Alex666 U25.5 K. Grade here.
+- 12/4 (Streaks board, 5 PM): ShindeN/BARCA, paiN/Galorys, Isurus/REDA (tier B, Brazil); added 145 matches. Picks in
+  `picks-2026-12-04-5pm.md`: tom1jed U28.5 K, RivoCS O28.5 K. Note: bo3.gg slugs do not follow team1/team2 order; read ids.

@@ -694,3 +694,148 @@ match_id,slug,date,tier,bo,team1_id,team1,team2_id,team2,team1_rank,team2_rank,o
 125775,the-last-resort-vs-betclic-apogee-esports-01-08-2026,2026-08-01,b,3,2740,The Last Resort,11101,Betclic,114,50,,,1,2
 125774,liquid-vs-betclic-apogee-esports-01-08-2026,2026-08-01,b,3,790,Liquid,11101,Betclic,21,50,,,2,1
 123229,cybershoke-vs-wrotberry-19-07-2026,2026-07-19,c,3,7429,CYBERSHOKE,22734,WBT,95,70,1.048,10.0,2,0
+135424,shinden-vs-borracheiros-03-12-2026,2026-12-03,b,3,11174,ShindeN,24668,BORRACHEIROS,83,172,1.02,14.0,2,0
+132925,shinden-vs-isurus-gaming-cs-go-31-10-2026,2026-10-31,b,3,11174,ShindeN,591,Isurus,83,162,7.5,1.05,1,2
+132921,shinden-vs-isurus-gaming-cs-go-30-10-2026,2026-10-30,b,3,11174,ShindeN,591,Isurus,83,162,1.001,12.0,2,0
+129904,bestia-vs-shinden-19-09-2026,2026-09-19,b,3,11174,ShindeN,5701,BESTIA,83,49,1.7,2.134,0,2
+129901,shinden-vs-turma-do-pagode-18-09-2026,2026-09-18,b,3,11174,ShindeN,4122,Turma do Pagode,83,112,,,2,1
+129892,shinden-vs-fluxo-17-09-2026,2026-09-17,b,3,11174,ShindeN,3661,Fluxo,83,60,,,2,1
+129891,shinden-vs-ehisto-base-17-09-2026,2026-09-17,b,3,11174,ShindeN,22931,EHISTO BASE,83,251,1.31,3.33,2,0
+127756,shinden-vs-isurus-gaming-cs-go-29-08-2026,2026-08-29,b,3,11174,ShindeN,591,Isurus,83,162,1.016,11.8,2,0
+127754,shinden-vs-imperial-28-08-2026,2026-08-28,b,3,11174,ShindeN,1430,Imperial,83,35,16.0,1.008,0,2
+127745,shinden-vs-ex-mibr-academy-26-08-2026,2026-08-26,b,3,11174,ShindeN,25203,ex-MIBR Academy,83,,1.001,1.001,2,0
+127735,shinden-vs-alka-25-08-2026,2026-08-25,b,3,11174,ShindeN,23043,ALKA,83,195,1.008,16.0,2,0
+125191,shinden-vs-bestia-02-08-2026,2026-08-02,c,3,11174,ShindeN,5701,BESTIA,83,49,2.6,1.46,0,2
+125185,imperial-vs-shinden-30-07-2026,2026-07-30,c,3,11174,ShindeN,1430,Imperial,83,35,2.516,1.51,2,1
+125182,shinden-vs-galorys-cs-29-07-2026,2026-07-29,c,3,11174,ShindeN,10049,Galorys,83,87,1.01,12.4,2,0
+124267,shinden-vs-bounty-hunters-esports-16-07-2026,2026-07-16,b,3,11174,ShindeN,6282,Bounty Hunters,83,94,5.37,1.13,0,2
+132924,fluxo-vs-shinden-30-10-2026,2026-10-30,b,3,3661,Fluxo,11174,ShindeN,60,83,1.003,12.0,2,1
+132414,imperial-vs-shinden-22-10-2026,2026-10-22,c,3,1430,Imperial,11174,ShindeN,35,83,1.01,11.0,2,0
+132412,turma-do-pagode-vs-shinden-22-10-2026,2026-10-22,c,3,4122,Turma do Pagode,11174,ShindeN,112,83,9.0,1.03,1,2
+132410,bestia-vs-shinden-22-10-2026,2026-10-22,c,3,5701,BESTIA,11174,ShindeN,49,83,1.003,12.0,2,1
+129905,fluxo-vs-shinden-20-09-2026,2026-09-20,b,3,3661,Fluxo,11174,ShindeN,60,83,1.91,1.88,2,0
+127760,imperial-vs-shinden-31-08-2026,2026-08-31,b,3,1430,Imperial,11174,ShindeN,35,83,1.1,6.27,2,1
+127758,fluxo-vs-shinden-30-08-2026,2026-08-30,b,3,3661,Fluxo,11174,ShindeN,60,83,8.95,1.045,1,2
+125189,mibr-vs-shinden-01-08-2026,2026-08-01,c,3,755,MIBR,11174,ShindeN,19,83,1.23,3.9,2,0
+124272,imperial-vs-shinden-18-07-2026,2026-07-18,b,3,1430,Imperial,11174,ShindeN,35,83,1.01,12.4,2,0
+124271,rush-gaming-vs-shinden-17-07-2026,2026-07-17,b,3,24574,RUSH,11174,ShindeN,,83,7.95,1.06,0,2
+124186,largados_e_pelados-vs-shinden-09-07-2026,2026-07-09,b,3,3012,LP,11174,ShindeN,,83,2.333,1.56,2,1
+133204,barca-br-vs-borracheiros-13-11-2026,2026-11-13,b,3,25580,BARCA,24668,BORRACHEIROS,75,172,1.001,12.0,2,0
+132936,wildcard-gaming-vs-barca-br-01-11-2026,2026-11-01,b,3,25580,BARCA,6062,Wildcard,75,38,12.0,1.001,0,2
+132911,barca-br-vs-bounty-hunters-esports-29-10-2026,2026-10-29,b,3,25580,BARCA,6282,Bounty Hunters,75,94,3.4,1.26,1,2
+132407,barca-br-vs-galorys-cs-21-10-2026,2026-10-21,c,3,25580,BARCA,10049,Galorys,75,87,5.3,1.12,1,2
+135423,alka-vs-barca-br-03-12-2026,2026-12-03,b,3,23043,ALKA,25580,BARCA,195,75,14.0,1.01,0,2
+133211,galorys-cs-vs-barca-br-15-11-2026,2026-11-15,b,3,10049,Galorys,25580,BARCA,87,75,1.15,4.8,2,1
+133210,ex-yawara-vs-barca-br-15-11-2026,2026-11-15,b,3,25652,ex-Yawara,25580,BARCA,,75,12.0,1.001,1,2
+133208,tao-toma-vs-barca-br-14-11-2026,2026-11-14,b,3,25640,tao toma,25580,BARCA,,75,11.0,1.01,0,2
+132937,bestia-vs-barca-br-01-11-2026,2026-11-01,b,3,5701,BESTIA,25580,BARCA,49,75,1.001,12.0,2,1
+132931,fluxo-vs-barca-br-31-10-2026,2026-10-31,b,3,3661,Fluxo,25580,BARCA,60,75,5.3,1.12,0,2
+132915,bounty-hunters-esports-vs-barca-br-31-10-2026,2026-10-31,b,3,6282,Bounty Hunters,25580,BARCA,94,75,12.0,1.003,1,2
+132913,arena-pro-vs-barca-br-29-10-2026,2026-10-29,b,3,25607,Arena Pro,25580,BARCA,,75,,,0,2
+132406,pain-gaming-vs-barca-br-21-10-2026,2026-10-21,c,3,637,paiN,25580,BARCA,53,75,1.02,10.0,2,1
+135422,pain-gaming-vs-red-canids-academy-03-12-2026,2026-12-03,b,3,637,paiN,16743,RED Canids Academy,53,201,1.05,14.0,2,1
+132898,pain-gaming-vs-naocopulas-29-10-2026,2026-10-29,b,3,637,paiN,21686,NAOCOPULAS,53,149,1.01,14.0,2,1
+132416,pain-gaming-vs-imperial-23-10-2026,2026-10-23,c,3,637,paiN,1430,Imperial,53,35,10.0,1.02,1,2
+132408,pain-gaming-vs-fluxo-21-10-2026,2026-10-21,c,3,637,paiN,3661,Fluxo,53,60,1.003,12.0,2,1
+130394,pain-gaming-vs-galorys-cs-26-09-2026,2026-09-26,c,3,637,paiN,10049,Galorys,53,87,1.008,16.0,2,0
+130389,pain-gaming-vs-bounty-hunters-esports-24-09-2026,2026-09-24,c,3,637,paiN,6282,Bounty Hunters,53,94,1.008,16.0,2,0
+130388,pain-gaming-vs-turma-do-pagode-23-09-2026,2026-09-23,c,3,637,paiN,4122,Turma do Pagode,53,112,1.02,11.0,2,0
+129899,pain-gaming-vs-fluxo-18-09-2026,2026-09-18,b,3,637,paiN,3661,Fluxo,53,60,2.075,1.7,1,2
+129882,pain-gaming-vs-turma-do-pagode-16-09-2026,2026-09-16,b,3,637,paiN,4122,Turma do Pagode,53,112,,,2,0
+124191,pain-gaming-vs-sharks-11-07-2026,2026-07-11,b,3,637,paiN,747,Sharks,53,,1.001,1.001,0,2
+124189,largados_e_pelados-vs-pain-gaming-10-07-2026,2026-07-10,b,3,637,paiN,3012,LP,53,,1.01,12.4,2,1
+124185,pain-gaming-vs-metanoia-wolves-09-07-2026,2026-07-09,b,3,637,paiN,22729,METANOIA Wolves,53,,1.008,16.0,2,0
+132901,naocopulas-vs-pain-gaming-31-10-2026,2026-10-31,b,3,21686,NAOCOPULAS,637,paiN,149,53,1.05,7.3,2,0
+132900,imperial-vs-pain-gaming-30-10-2026,2026-10-30,b,3,1430,Imperial,637,paiN,35,53,1.01,20.0,2,0
+132420,imperial-vs-pain-gaming-25-10-2026,2026-10-25,c,3,1430,Imperial,637,paiN,35,53,1.008,11.0,2,0
+132419,pain-gaming-vs-bestia-25-10-2026,2026-10-25,c,3,5701,BESTIA,637,paiN,49,53,5.8,1.1,1,2
+132417,galorys-cs-vs-pain-gaming-24-10-2026,2026-10-24,c,3,10049,Galorys,637,paiN,87,53,8.0,1.04,0,2
+130396,imperial-vs-pain-gaming-27-09-2026,2026-09-27,c,5,1430,Imperial,637,paiN,35,53,1.48,2.526,3,0
+133209,galorys-cs-vs-axorfy-gaming-15-11-2026,2026-11-15,b,3,10049,Galorys,25666,AXORFY,87,,1.02,10.0,2,0
+133205,galorys-cs-vs-low-cortisol-br-14-11-2026,2026-11-14,b,3,10049,Galorys,25343,Low Cortisol BR,87,143,,,2,0
+133202,galorys-cs-vs-red-canids-academy-13-11-2026,2026-11-13,b,3,10049,Galorys,16743,RED Canids Academy,87,201,1.08,6.3,2,1
+132920,galorys-cs-vs-procyon-gaming-31-10-2026,2026-10-31,b,3,10049,Galorys,898,Procyon,87,140,9.0,1.03,1,2
+132916,galorys-cs-vs-procyon-gaming-29-10-2026,2026-10-29,b,3,10049,Galorys,898,Procyon,87,140,2.7,1.42,1,2
+132409,galorys-cs-vs-fluxo-21-10-2026,2026-10-21,c,3,10049,Galorys,3661,Fluxo,87,60,1.01,11.0,2,1
+131268,galorys-cs-vs-gremio-07-10-2026,2026-10-07,b,3,10049,Galorys,24856,Grêmio,87,229,5.15,1.14,0,2
+130465,galorys-cs-vs-turma-do-pagode-04-10-2026,2026-10-04,b,3,10049,Galorys,4122,Turma do Pagode,87,112,,,1,2
+130463,galorys-cs-vs-procyon-gaming-04-10-2026,2026-10-04,b,3,10049,Galorys,898,Procyon,87,140,1.01,12.4,2,0
+130458,galorys-cs-vs-gremio-02-10-2026,2026-10-02,b,3,10049,Galorys,24856,Grêmio,87,229,1.016,11.6,2,0
+130351,galorys-cs-vs-turma-do-pagode-28-09-2026,2026-09-28,b,3,10049,Galorys,4122,Turma do Pagode,87,112,16.0,1.008,0,2
+130350,galorys-cs-vs-procyon-gaming-27-09-2026,2026-09-27,b,3,10049,Galorys,898,Procyon,87,140,11.0,1.02,1,2
+130346,galorys-cs-vs-metanoia-wolves-25-09-2026,2026-09-25,b,3,10049,Galorys,22729,METANOIA Wolves,87,,1.008,16.0,2,0
+130392,galorys-cs-vs-keyd-stars-cs-go-25-09-2026,2026-09-25,c,3,10049,Galorys,778,Keyd Stars,87,249,1.3,3.344,2,0
+130338,galorys-cs-vs-low-cortisol-br-23-09-2026,2026-09-23,b,3,10049,Galorys,25343,Low Cortisol BR,87,143,,,2,0
+130383,galorys-cs-vs-yawara-esports-23-09-2026,2026-09-23,c,3,10049,Galorys,3625,Yawara,87,155,1.001,1.001,2,1
+130330,galorys-cs-vs-exodia-22-09-2026,2026-09-22,b,3,10049,Galorys,6228,EXODIA,87,376,,,2,0
+129900,galorys-cs-vs-bounty-hunters-esports-18-09-2026,2026-09-18,b,3,10049,Galorys,6282,Bounty Hunters,87,94,,,1,2
+129895,galorys-cs-vs-elementals-17-09-2026,2026-09-17,b,3,10049,Galorys,25322,Elementals,87,,1.02,11.6,2,0
+127571,bounty-hunters-esports-vs-galorys-cs-06-09-2026,2026-09-06,b,3,10049,Galorys,6282,Bounty Hunters,87,94,,,2,0
+127569,galorys-cs-vs-alka-06-09-2026,2026-09-06,b,3,10049,Galorys,23043,ALKA,87,195,1.008,14.3,2,0
+127761,galorys-cs-vs-imperial-01-09-2026,2026-09-01,b,3,10049,Galorys,1430,Imperial,87,35,15.0,1.01,0,2
+127759,galorys-cs-vs-imperial-30-08-2026,2026-08-30,b,3,10049,Galorys,1430,Imperial,87,35,1.015,14.3,2,0
+125923,galorys-cs-vs-borracheiros-14-08-2026,2026-08-14,c,3,10049,Galorys,24668,BORRACHEIROS,87,172,1.016,11.8,2,0
+125918,galorys-cs-vs-keyd-stars-cs-go-09-08-2026,2026-08-09,c,3,10049,Galorys,778,Keyd Stars,87,249,1.3,3.325,2,0
+125904,galorys-cs-vs-borracheiros-06-08-2026,2026-08-06,c,3,10049,Galorys,24668,BORRACHEIROS,87,172,1.37,2.944,2,0
+125895,galorys-cs-vs-meia-noite-04-08-2026,2026-08-04,c,3,10049,Galorys,25011,MEIA NOITE,87,222,1.01,14.3,2,1
+125186,bestia-vs-galorys-cs-30-07-2026,2026-07-30,c,3,10049,Galorys,5701,BESTIA,87,49,2.685,1.45,1,2
+135421,isurus-gaming-cs-go-vs-galorys-cs-03-12-2026,2026-12-03,b,3,591,Isurus,10049,Galorys,162,87,14.0,1.03,1,2
+132918,tactical-chaos-vs-galorys-cs-29-10-2026,2026-10-29,b,3,25608,Tactical Chaos,10049,Galorys,,87,12.0,1.001,0,2
+132415,bestia-vs-galorys-cs-23-10-2026,2026-10-23,c,3,5701,BESTIA,10049,Galorys,49,87,1.03,9.0,2,0
+132405,fluxo-vs-galorys-cs-21-10-2026,2026-10-21,c,3,3661,Fluxo,10049,Galorys,60,87,1.03,9.0,2,1
+131290,largados_e_pelados-vs-galorys-cs-14-10-2026,2026-10-14,b,3,3012,LP,10049,Galorys,,87,1.57,2.24,2,1
+131289,ex-keyd-stats-vs-galorys-cs-13-10-2026,2026-10-13,b,3,21424,ex-Keyd Stars,10049,Galorys,,87,14.0,1.01,0,2
+131287,galorys-cs-vs-bounty-hunters-esports-12-10-2026,2026-10-12,b,3,6282,Bounty Hunters,10049,Galorys,94,87,5.38,1.13,1,2
+131285,yawara-esports-vs-galorys-cs-11-10-2026,2026-10-11,b,3,3625,Yawara,10049,Galorys,155,87,1.001,1.001,0,2
+131282,galorys-cs-vs-meia-noite-10-10-2026,2026-10-10,b,3,25011,MEIA NOITE,10049,Galorys,222,87,,,1,2
+131277,turma-do-pagode-vs-galorys-cs-09-10-2026,2026-10-09,b,3,4122,Turma do Pagode,10049,Galorys,112,87,6.75,1.085,0,2
+130459,galorys-cs-vs-bestia-academy-03-10-2026,2026-10-03,b,3,18461,BESTIA Academy,10049,Galorys,264,87,12.4,1.01,0,2
+130395,bounty-hunters-esports-vs-galorys-cs-27-09-2026,2026-09-27,c,3,6282,Bounty Hunters,10049,Galorys,94,87,16.0,1.008,1,2
+130385,imperial-vs-galorys-cs-24-09-2026,2026-09-24,c,3,1430,Imperial,10049,Galorys,35,87,1.008,16.0,2,0
+129897,bestia-vs-galorys-cs-17-09-2026,2026-09-17,b,3,5701,BESTIA,10049,Galorys,49,87,,,0,2
+127565,galorys-cs-vs-oddik-05-09-2026,2026-09-05,b,3,3370,ODDIK,10049,Galorys,,87,10.5,1.025,0,2
+127755,fluxo-vs-galorys-cs-28-08-2026,2026-08-28,b,3,3661,Fluxo,10049,Galorys,60,87,11.0,1.02,0,2
+127746,bounty-hunters-esports-vs-galorys-cs-26-08-2026,2026-08-26,b,3,6282,Bounty Hunters,10049,Galorys,94,87,1.87,1.87,0,2
+127736,borracheiros-vs-galorys-cs-25-08-2026,2026-08-25,b,3,24668,BORRACHEIROS,10049,Galorys,172,87,16.0,1.008,1,2
+127200,keyd-stars-cs-go-vs-galorys-cs-15-08-2026,2026-08-15,c,3,778,Keyd Stars,10049,Galorys,249,87,1.064,7.61,2,1
+125908,imperial-vs-galorys-cs-07-08-2026,2026-08-07,c,3,1430,Imperial,10049,Galorys,35,87,2.26,1.592,2,1
+133192,isurus-gaming-cs-go-vs-red-canids-academy-10-11-2026,2026-11-10,b,3,591,Isurus,16743,RED Canids Academy,162,201,1.05,8.1,2,0
+133186,isurus-gaming-cs-go-vs-tao-toma-08-11-2026,2026-11-08,b,3,591,Isurus,25640,tao toma,162,,14.0,1.01,0,2
+133176,isurus-gaming-cs-go-vs-zetta-games-cs-06-11-2026,2026-11-06,b,3,591,Isurus,23468,Zetta,162,357,,,2,0
+133171,isurus-gaming-cs-go-vs-underworld-04-11-2026,2026-11-04,b,3,591,Isurus,25139,Underworld,162,,1.01,14.0,2,1
+132706,red-canids-academy-vs-isurus-gaming-cs-go-24-10-2026,2026-10-24,b,3,591,Isurus,16743,RED Canids Academy,162,201,7.8,1.05,0,2
+131279,isurus-gaming-cs-go-vs-procyon-gaming-09-10-2026,2026-10-09,b,3,591,Isurus,898,Procyon,162,140,16.0,1.008,0,2
+131275,isurus-gaming-cs-go-vs-ex-keyd-stats-08-10-2026,2026-10-08,b,3,591,Isurus,21424,ex-Keyd Stars,162,,2.09,1.7,0,2
+130457,isurus-gaming-cs-go-vs-procyon-gaming-02-10-2026,2026-10-02,b,3,591,Isurus,898,Procyon,162,140,10.3,1.03,0,2
+130333,isurus-gaming-cs-go-vs-gremio-23-09-2026,2026-09-23,b,3,591,Isurus,24856,Grêmio,162,229,1.87,1.87,1,2
+130328,isurus-gaming-cs-go-vs-metanoia-wolves-22-09-2026,2026-09-22,b,3,591,Isurus,22729,METANOIA Wolves,162,,5.66,1.12,1,2
+127563,isurus-gaming-cs-go-vs-peladona-04-09-2026,2026-09-04,b,3,591,Isurus,25189,Peladona,162,,11.0,1.02,1,2
+127740,isurus-gaming-cs-go-vs-pain-gaming-academy-26-08-2026,2026-08-26,b,3,591,Isurus,3838,paiN Academy,162,301,1.2,3.94,2,1
+127733,isurus-gaming-cs-go-vs-oddik-25-08-2026,2026-08-25,b,3,591,Isurus,3370,ODDIK,162,,4.4,1.185,0,2
+125921,isurus-gaming-cs-go-vs-gremio-10-08-2026,2026-08-10,c,3,591,Isurus,24856,Grêmio,162,229,1.1,6.21,2,0
+125889,isurus-gaming-cs-go-vs-oddik-academy-03-08-2026,2026-08-03,c,3,591,Isurus,10128,ODDIK Academy,162,,1.21,4.13,2,1
+124311,isurus-gaming-cs-go-vs-patins-da-ferrari-23-07-2026,2026-07-23,b,3,591,Isurus,1376,Patins da Ferrari,162,,1.001,1.001,2,1
+124094,isurus-gaming-cs-go-vs-fake-do-biru-09-07-2026,2026-07-09,b,3,591,Isurus,18899,Fake do Biru,162,254,2.577,1.46,2,0
+124092,isurus-gaming-cs-go-vs-uno-mille-08-07-2026,2026-07-08,b,3,591,Isurus,2756,UNO MILLE,162,228,1.032,9.86,2,1
+133198,ex-yawara-vs-isurus-gaming-cs-go-12-11-2026,2026-11-12,b,3,25652,ex-Yawara,591,Isurus,,162,1.42,2.7,2,1
+132933,100-thieves-vs-isurus-gaming-cs-go-31-10-2026,2026-10-31,b,3,464,100 Thieves,591,Isurus,23,162,1.001,12.0,2,0
+132923,signatus-vs-isurus-gaming-cs-go-30-10-2026,2026-10-30,b,3,7623,Signatus,591,Isurus,,162,12.0,1.001,0,2
+127752,turma-do-pagode-vs-isurus-gaming-cs-go-28-08-2026,2026-08-28,b,3,4122,Turma do Pagode,591,Isurus,112,162,1.001,1.001,1,2
+127748,keyd-stars-cs-go-vs-isurus-gaming-cs-go-27-08-2026,2026-08-27,b,3,778,Keyd Stars,591,Isurus,249,162,15.0,1.01,1,2
+125922,imperial-vs-isurus-gaming-cs-go-13-08-2026,2026-08-13,c,3,1430,Imperial,591,Isurus,35,162,1.01,12.4,2,0
+125916,bestia-vs-isurus-gaming-cs-go-09-08-2026,2026-08-09,c,3,5701,BESTIA,591,Isurus,49,162,1.05,8.5,2,1
+125902,yawara-esports-vs-isurus-gaming-cs-go-06-08-2026,2026-08-06,c,3,3625,Yawara,591,Isurus,155,162,1.264,3.6,2,1
+124322,oddik-vs-isurus-gaming-cs-go-26-07-2026,2026-07-26,b,3,3370,ODDIK,591,Isurus,,162,,,1,2
+124321,fluxo-vs-isurus-gaming-cs-go-26-07-2026,2026-07-26,b,3,3661,Fluxo,591,Isurus,60,162,8.22,1.056,1,2
+124319,isurus-gaming-cs-go-vs-bestia-academy-25-07-2026,2026-07-25,b,3,18461,BESTIA Academy,591,Isurus,264,162,16.0,1.008,0,2
+124174,imperial-vs-isurus-gaming-cs-go-11-07-2026,2026-07-11,b,3,1430,Imperial,591,Isurus,35,162,1.008,16.0,2,1
+123279,imperial-vs-isurus-gaming-cs-go-08-07-2026,2026-07-08,b,3,1430,Imperial,591,Isurus,35,162,1.032,9.86,2,0
+133195,red-canids-academy-vs-gremio-11-11-2026,2026-11-11,b,3,16743,RED Canids Academy,24856,Grêmio,201,229,1.003,12.0,2,0
+133185,red-canids-academy-vs-bestia-academy-08-11-2026,2026-11-08,b,3,16743,RED Canids Academy,18461,BESTIA Academy,201,264,1.05,8.0,2,1
+133174,damajuana-vs-red-canids-academy-05-11-2026,2026-11-05,b,3,22881,DAMAJUANA,16743,RED Canids Academy,353,201,,,0,2
+133166,quintessencia-vs-red-canids-academy-03-11-2026,2026-11-03,b,3,23217,QUINTESSÊNCIA,16743,RED Canids Academy,239,201,1.07,6.8,2,0
+132708,borracheiros-vs-red-canids-academy-25-10-2026,2026-10-25,b,3,24668,BORRACHEIROS,16743,RED Canids Academy,172,201,,,2,0
+132651,bestia-academy-vs-red-canids-academy-23-10-2026,2026-10-23,b,3,18461,BESTIA Academy,16743,RED Canids Academy,264,201,9.0,1.03,0,2
+132308,quintessencia-vs-red-canids-academy-18-10-2026,2026-10-18,b,3,23217,QUINTESSÊNCIA,16743,RED Canids Academy,239,201,,,0,2
+131915,ark-e-sports-vs-red-canids-academy-14-10-2026,2026-10-14,b,3,25490,ARK E-sports,16743,RED Canids Academy,,201,8.0,1.04,0,2
+134996,butterfly-vs-lunacy-team-04-12-2026,2026-12-04,b,3,24855,Butterfly,25636,Lunacy,113,,1.003,12.0,2,0
