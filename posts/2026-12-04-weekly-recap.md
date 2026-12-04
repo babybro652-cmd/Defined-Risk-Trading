@@ -1,0 +1,71 @@
+# Weekly trade recap, Mon 11/30 to Fri 12/4/2026 (TRADE POST, DRAFT: waiting on Tim's go, NOTHING scheduled)
+
+Routine: DRT Friday recap (prompt in disabled trig_01CgC1RonbscetrWJhFAWLZp), run Fri 12/4 ~5 PM ET. Steps 1-5 only.
+Sources: posts/2026-12-03-trade.md, posts/2026-12-04-trailing-stop-fbig.md, Blotato posts since 11/28. No other trades posted Mon-Wed or Fri.
+
+## Per-trade data (ES $50/pt)
+| # | Day | Account | Trade | Pts | $ | Check |
+|---|---|---|---|---|---|---|
+| A | Thu 12/3 | Apex 50k eval | Long 4 @ 7,331.00 > 7,338.25 | +7.25 | +$1,450 | OK (7.25 x 4 x 50). Video fill markers don't show these prices (noted 12/3); Tim's numbers used |
+| B | Thu 12/3 | Apex 50k eval | Short 2 @ 7,360.75 + 2 @ 7,355.25 (avg 7,358.00) > 4 @ 7,344.38 | +13.62 | ~+$2,724 | FLAG minor: 7,344.38 is not a tick; it's a 4-lot average 7,344.375, so exact is +13.625 = $2,725 |
+| P | Thu 12/3 lunch | PAPER | Short 2 @ 7,414 > 7,406.50 (trailing stop) | +7.5 | $750 paper | OK. Kept out of real totals |
+Totals real: 2 trades, 2W/0L/0BE, about +$4,174 before fees (exact $4,175 if B avg cover is 7,344.375). Paper 1W +7.5 pts.
+Eval APEX-694864-07 PASSED (email 12/4). No payout claims, firm not named. No week number (recent recaps used none).
+
+## Media (posts/media/2026-12-04-recap/, make_weekly_recap_1204.py, 0 credits)
+weekly-recap-1204-music.mp4: 19.0 s, 1080x1920, music soft_as_a_dry_pillow (CC0, Loyalty Freak Music; not one_cool_minute, not
+today's sugar_and_coffee/old_key, not 12/3's cliff_road_chill), AUDIO QA: PASS. md5 775178b8e814fd0a208a4d1929cb5c00.
+Hosted: https://database.blotato.io/storage/v1/object/public/public_media/246c6cef-6cbe-4b5b-81a9-7bb84481df9c/30b65865-dd0b-416b-8cb9-660c3d95d680.mp4 (md5 matches).
+Frame 0 = 12/3 short chart (end card of the approved 12/3 reel) with hook band. Then the long section (P&L already blurred),
+paper clip (PAPER ACCOUNT band; top table and bottom indicator panel covered), totals card, EVALUATION PASSED card, sign-off.
+QA (contact_sheet.png, first_frame.png, audio_sheet.png): PASS. No dates, no indicator names, no account numbers. Paper clip
+shows Tim's own paper P&L pills (+$550 to +$1,150 open, already public in the 12/4 FB/IG post). isAiGenerated true on TikTok (rendered cards).
+
+## Planned time
+Tonight 5:30 PM ET (22:30Z) if Tim says go in time; else Sat 12/5: FB 10:00, TikTok DRT 10:30, IG 11:00, personal TikTok 11:15 AM ET.
+Trending-audio draft flow: not used this week; offer for the DRT TikTok.
+
+## Captions (5-gram check OK vs each other and 177 sources 11/27-12/4, check_unique_recap.py)
+### Instagram 68887 (reel)
+```
+2 real ES trades this week. 2 wins. +$4,174 on my eval (before fees). The evaluation also passed.
+
+Thursday long: 4 ES, 7,331.00 to 7,338.25, +7.25 points.
+Thursday short: 2 ES at 7,360.75, 2 more at 7,355.25, all 4 bought back at 7,344.38, +13.62 points.
+
+A paper short the same day made +7.5 points on 2 ES. Kept apart from the real numbers.
+
+The pass didn't change the process. No entry before the label prints, and my hard stop is never wider than 3.5 to 4 points from entry.
+
+Point figures: per contract, fees not included.
+
+After passing a test, do you size up or keep the same size?
+
+#MyHobbyismyFREEDOM #definedrisktrading #esfutures #tradingrecap #daytrading
+```
+### TikTok DRT 58063 (132 chars before hashtags)
+```
+My ES week: 2 trades, both green, +$4,174 before fees, and the eval passed. Same 3.5-4 pt stop. Keep size or go bigger after a pass?
+
+#definedrisktrading #esfutures #tradingrecap #daytrading #futurestrading
+```
+### Facebook 50185 (page 993318963868124)
+```
+Thursday was my whole trading week, and it ended with an evaluation pass.
+
+I traded ES twice in the evaluation account, 4 contracts per trade. The long came first and closed 7.25 points higher, $1,450. Later I shorted, scaling in at two prices, and covered 13.62 points lower, about $2,724. Before fees, that's about $4,174.
+
+Each entry carried the stop I always use, fixed at 3.5 to 4 points off the fill. Neither trade got there.
+
+I also took a paper short that day with a trailing stop. It made 7.5 points, and it lives in a separate log so practice never blends into real results.
+
+The pass came through after that. The rules stay where they are.
+
+After a pass, which comes first for you: protecting the account, or growing it?
+```
+### Personal TikTok 59764 (126 chars)
+```
+Eval passed this week. 2 ES trades Thursday, both green, +$4,174 before fees. Same stop as always. Celebrate or keep grinding?
+
+#MyHobbyismyFREEDOM #esfutures #daytrading
+```
