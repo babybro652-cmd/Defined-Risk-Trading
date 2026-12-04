@@ -563,3 +563,134 @@ match_id,slug,date,tier,bo,team1_id,team1,team2_id,team2,team1_rank,team2_rank,o
 123155,parivision-vs-big-10-07-2026,2026-07-10,a,3,8171,PARIVISION,756,BIG,16,32,1.635,2.264,2,1
 123154,alliance-cs-vs-team-nemesis-cs-09-07-2026,2026-07-09,a,3,8221,Alliance,21388,Nemesis,52,39,2.04,1.78,2,1
 123153,tyloo-cs-go-vs-9z-09-07-2026,2026-07-09,a,3,757,TYLOO,324,9z,59,24,14.5,1.016,1,2
+135527,johnny-speeds-vs-pcific-esport-03-12-2026,2026-12-03,c,3,9847,Johnny Speeds,6255,PCIFIC,115,121,2.5,1.48,2,0
+134544,lunacy-team-vs-drama-esports-03-12-2026,2026-12-03,b,3,25636,Lunacy,22812,Drama,,188,1.001,12.0,2,1
+134987,johnny-speeds-vs-baks-esports-02-12-2026,2026-12-02,b,3,9847,Johnny Speeds,2924,BAKS,115,96,1.68,2.05,2,1
+134596,b8-vs-pure-01-12-2026,2026-12-01,b,3,1539,B8,23113,PURE,28,66,1.001,12.0,2,1
+134982,hype-tech-vs-basement-boys-01-12-2026,2026-12-01,b,3,25790,Hype Tech,19881,BASEMENT BOYS,,81,1.02,10.0,2,0
+134537,hype-tech-vs-lunacy-team-30-11-2026,2026-11-30,b,3,25790,Hype Tech,25636,Lunacy,,,1.1,7.0,2,0
+134594,betclic-apogee-esports-vs-alliance-cs-30-11-2026-1,2026-11-30,b,3,11101,Betclic,8221,Alliance,50,52,1.001,12.0,2,1
+134590,betclic-apogee-esports-vs-alliance-cs-30-11-2026,2026-11-30,b,3,11101,Betclic,8221,Alliance,50,52,4.0,1.2,1,2
+134528,hype-tech-vs-baks-esports-28-11-2026,2026-11-28,b,3,25790,Hype Tech,2924,BAKS,,96,1.9,1.8,2,1
+135046,lunacy-team-vs-megoshort-27-11-2026,2026-11-27,c,3,25636,Lunacy,1226,megoshort,,164,1.22,3.8,2,1
+134648,hype-tech-vs-pcific-esport-27-11-2026,2026-11-27,c,3,25790,Hype Tech,6255,PCIFIC,,121,,,1,2
+134519,hype-tech-vs-xmeta-26-11-2026,2026-11-26,b,3,25790,Hype Tech,25571,XMETA,,,1.001,12.0,2,1
+133880,virtus-pro-vs-betclic-apogee-esports-23-11-2026,2026-11-23,b,3,11101,Betclic,720,Virtus.pro,50,31,7.0,1.06,0,2
+133879,phantom-esports-vs-betclic-apogee-esports-23-11-2026,2026-11-23,b,3,11101,Betclic,19204,Phantom,50,61,1.04,8.0,2,1
+134580,lunacy-team-vs-mouz-nxt-22-11-2026,2026-11-22,c,3,25636,Lunacy,1455,MOUZ NXT,,145,12.0,1.001,0,2
+133873,betclic-apogee-esports-vs-forze-reload-21-11-2026,2026-11-21,b,3,11101,Betclic,10703,FORZE Reload,50,85,1.28,3.3,2,0
+133869,wbt-vs-phantom-esports-20-11-2026,2026-11-20,b,3,22734,WBT,19204,Phantom,70,61,12.0,1.003,0,2
+133943,wbt-vs-mouz-nxt-19-11-2026,2026-11-19,c,3,22734,WBT,1455,MOUZ NXT,70,145,1.02,10.0,2,1
+133397,hype-tech-vs-the-last-resort-17-11-2026,2026-11-17,b,3,25790,Hype Tech,2740,The Last Resort,,114,1.008,11.0,2,0
+133861,hype-tech-vs-ex-inox-division-17-11-2026,2026-11-17,b,3,25790,Hype Tech,25609,ex-INOX,,90,1.001,12.0,2,1
+133938,wbt-vs-ex-ence-17-11-2026,2026-11-17,c,3,22734,WBT,23119,ex-ENCE,70,,1.001,12.0,2,0
+133936,betclic-apogee-esports-vs-maybe-ukr-16-11-2026,2026-11-16,c,3,11101,Betclic,24681,MAYBE,50,182,,,1,2
+133247,betclic-apogee-esports-vs-l-g-13-11-2026,2026-11-13,b,3,11101,Betclic,5933,Leo,50,125,1.001,12.0,2,0
+133426,lunacy-team-vs-maybe-ukr-07-11-2026,2026-11-07,c,3,25636,Lunacy,24681,MAYBE,,182,,,2,0
+133102,johnny-speeds-vs-drama-esports-07-11-2026,2026-11-07,c,3,9847,Johnny Speeds,22812,Drama,115,188,,,1,2
+133099,johnny-speeds-vs-drama-esports-05-11-2026,2026-11-05,c,3,9847,Johnny Speeds,22812,Drama,115,188,,,2,0
+132007,betclic-apogee-esports-vs-fokus-cs-01-11-2026,2026-11-01,b,3,11101,Betclic,22184,FOKUS,50,51,1.04,8.3,2,0
+132005,betclic-apogee-esports-vs-phantom-esports-01-11-2026,2026-11-01,b,3,11101,Betclic,19204,Phantom,50,61,1.001,12.0,2,1
+131999,betclic-apogee-esports-vs-illyrians-30-10-2026,2026-10-30,b,3,11101,Betclic,3022,Illyrians,50,120,,,2,0
+132629,b8-vs-faze-29-10-2026,2026-10-29,b,3,1539,B8,791,FaZe,28,20,12.0,1.001,0,2
+132627,b8-vs-hotu-29-10-2026,2026-10-29,b,3,1539,B8,2720,HOTU,28,26,10.0,1.02,0,2
+132617,b8-vs-k27-27-10-2026,2026-10-27,b,3,1539,B8,10718,K27,28,34,12.0,1.001,1,2
+131692,wbt-vs-nexus-19-10-2026-1,2026-10-19,b,3,22734,WBT,326,Nexus,70,65,14.0,1.01,1,2
+131688,wbt-vs-nexus-19-10-2026,2026-10-19,b,1,22734,WBT,326,Nexus,70,65,1.08,5.8,1,0
+131785,wbt-vs-havu-17-10-2026,2026-10-17,c,3,22734,WBT,627,HAVU,70,117,4.0,1.2,1,2
+131777,wbt-vs-bojong-15-10-2026,2026-10-15,c,1,22734,WBT,22898,BOJONG,70,373,1.001,12.0,1,0
+131775,wbt-vs-ence-15-10-2026,2026-10-15,c,1,22734,WBT,754,ENCE,70,107,1.3,3.2,1,0
+131773,wbt-vs-esport-academy-copenhagen-15-10-2026,2026-10-15,c,1,22734,WBT,23942,EAC,70,124,1.001,12.0,1,0
+131010,betclic-apogee-esports-vs-private-08-10-2026,2026-10-08,b,3,11101,Betclic,25382,PRIVATE,50,46,1.61,2.21,0,2
+131124,wbt-vs-natus-vincere-junior-08-10-2026,2026-10-08,c,3,22734,WBT,441,NAVI Junior,70,80,4.75,1.165,0,2
+131045,johnny-speeds-vs-matrix-02-10-2026,2026-10-02,b,1,9847,Johnny Speeds,23062,MTX,115,308,1.07,6.78,0,1
+131036,johnny-speeds-vs-eac-extra-02-10-2026,2026-10-02,b,1,9847,Johnny Speeds,25008,EAC EXTRA,115,352,,,1,0
+129582,betclic-apogee-esports-vs-eternal-fire-24-09-2026,2026-09-24,b,3,11101,Betclic,1527,Eternal Fire,50,22,1.032,11.8,2,1
+129571,johnny-speeds-vs-virtus-pro-22-09-2026,2026-09-22,b,3,9847,Johnny Speeds,720,Virtus.pro,115,31,1.032,11.8,2,0
+129683,wbt-vs-eternal-fire-20-09-2026,2026-09-20,c,3,22734,WBT,1527,Eternal Fire,70,22,1.001,1.001,0,2
+129680,wbt-vs-saw-youngsters-20-09-2026,2026-09-20,c,3,22734,WBT,1582,SAW Youngsters,70,148,1.001,1.001,2,1
+129676,wbt-vs-rebels-gaming-cs-19-09-2026,2026-09-19,c,3,22734,WBT,9932,RBLS,70,86,1.001,1.001,2,1
+129659,wbt-vs-nice-try-cs2-17-09-2026,2026-09-17,c,3,22734,WBT,25265,NT,70,89,,,2,1
+129657,wbt-vs-7o7-esports-17-09-2026,2026-09-17,c,3,22734,WBT,25306,7o7,70,,,,2,0
+129309,wbt-vs-saw-11-09-2026,2026-09-11,c,3,22734,WBT,312,SAW,70,62,12.4,1.01,0,2
+128161,inner-circle-academy-vs-wbt-01-09-2026,2026-09-01,c,3,22734,WBT,22737,Inner Circle Academy,70,110,,,1,2
+128157,wbt-vs-baks-esports-31-08-2026,2026-08-31,c,3,22734,WBT,2924,BAKS,70,96,,,2,1
+127854,wbt-vs-saint-sinners-28-08-2026,2026-08-28,c,3,22734,WBT,25223,Saint Sinners,70,137,,,1,2
+127175,wbt-vs-noir-verse-23-08-2026,2026-08-23,c,3,22734,WBT,24506,Noir Verse,70,174,,,2,1
+127173,wbt-vs-mellren-22-08-2026,2026-08-22,c,3,22734,WBT,23102,mellren,70,135,1.001,1.001,0,2
+127157,wbt-vs-mai-tai-18-08-2026,2026-08-18,c,3,22734,WBT,24641,Mai Tai,70,315,,,2,0
+125792,betclic-apogee-esports-vs-liquid-05-08-2026,2026-08-05,b,3,11101,Betclic,790,Liquid,50,21,1.06,7.83,2,1
+125790,johnny-speeds-vs-betclic-apogee-esports-05-08-2026,2026-08-05,b,3,9847,Johnny Speeds,11101,Betclic,115,50,12.4,1.01,0,2
+126034,wbt-vs-l-g-03-08-2026,2026-08-03,c,3,22734,WBT,5933,Leo,70,125,,,1,2
+125785,johnny-speeds-vs-metizport-03-08-2026,2026-08-03,b,3,9847,Johnny Speeds,1578,Metizport,115,57,,,2,1
+125771,betclic-apogee-esports-vs-the-last-resort-01-08-2026,2026-08-01,b,3,11101,Betclic,2740,The Last Resort,50,114,1.01,12.4,2,1
+124182,b8-vs-virtus-pro-10-07-2026,2026-07-10,b,3,1539,B8,720,Virtus.pro,28,31,3.69,1.25,1,2
+123205,wrotberry-vs-just-players-10-07-2026,2026-07-10,c,3,22734,WBT,23107,Just Players,70,109,1.208,4.46,2,0
+124178,b8-vs-sangrija-09-07-2026,2026-07-09,b,3,1539,B8,6247,Sangrija,28,,1.008,16.0,2,0
+134548,tpudcatb-tpu-vs-hype-tech-04-12-2026,2026-12-04,b,3,22191,33,25790,Hype Tech,98,,1.08,8.0,2,0
+135530,magic-ru-vs-johnny-speeds-03-12-2026,2026-12-03,c,3,22218,magic,9847,Johnny Speeds,41,115,1.02,10.0,2,1
+134543,l-g-vs-lunacy-team-02-12-2026,2026-12-02,b,3,5933,Leo,25636,Lunacy,125,,1.001,12.0,2,0
+134986,forze-reload-vs-lunacy-team-02-12-2026,2026-12-02,b,3,10703,FORZE Reload,25636,Lunacy,85,,5.3,1.08,1,2
+134598,iberian-soul-vs-b8-01-12-2026,2026-12-01,b,3,19100,Iberian Soul,1539,B8,54,28,12.0,1.003,1,2
+135051,spirit-academy-vs-lunacy-team-30-11-2026,2026-11-30,c,3,1309,Spirit Academy,25636,Lunacy,97,,10.0,1.02,1,2
+135049,megoshort-vs-lunacy-team-29-11-2026,2026-11-29,c,3,1226,megoshort,25636,Lunacy,164,,5.8,1.1,1,2
+135048,maybe-ukr-vs-lunacy-team-28-11-2026,2026-11-28,c,3,24681,MAYBE,25636,Lunacy,182,,,,2,1
+134527,team-aces-vs-lunacy-team-28-11-2026,2026-11-28,b,3,25564,Aces,25636,Lunacy,,,12.0,1.001,0,2
+134515,butterfly-vs-lunacy-team-25-11-2026,2026-11-25,b,3,24855,Butterfly,25636,Lunacy,113,,1.88,1.82,1,2
+134583,sokerorg-vs-lunacy-team-24-11-2026,2026-11-24,c,3,25400,Sökerorg,25636,Lunacy,151,,7.5,1.05,1,2
+134581,infurity-gaming-vs-lunacy-team-23-11-2026,2026-11-23,c,3,5716,INFURITY,25636,Lunacy,176,,7.0,1.06,0,2
+133877,nuclear-tigeres-vs-betclic-apogee-esports-22-11-2026,2026-11-22,b,3,18539,Nuclear TigeRES,11101,Betclic,58,50,3.8,1.22,0,2
+133947,forze-reload-vs-wbt-22-11-2026,2026-11-22,c,5,10703,FORZE Reload,22734,WBT,85,70,1.001,12.0,3,0
+133413,ex-rustec-vs-hype-tech-21-11-2026,2026-11-21,b,3,24857,ex-RUSTEC,25790,Hype Tech,106,,1.01,11.0,2,1
+133870,nuclear-tigeres-vs-hype-tech-21-11-2026,2026-11-21,b,3,18539,Nuclear TigeRES,25790,Hype Tech,58,,1.003,12.0,2,0
+133407,lazer-cats-vs-hype-tech-20-11-2026,2026-11-20,b,3,5391,Lazer Cats,25790,Hype Tech,82,,12.0,1.003,0,2
+133945,ex-inox-division-vs-wbt-20-11-2026,2026-11-20,c,3,25609,ex-INOX,22734,WBT,90,70,7.5,1.05,1,2
+133392,butterfly-vs-hype-tech-15-11-2026,2026-11-15,b,3,24855,Butterfly,25790,Hype Tech,113,,1.02,10.0,2,0
+133253,betclic-apogee-esports-vs-private-15-11-2026,2026-11-15,b,3,25382,PRIVATE,11101,Betclic,46,50,1.1,7.0,2,1
+133255,virtus-pro-vs-hype-tech-15-11-2026,2026-11-15,b,3,720,Virtus.pro,25790,Hype Tech,31,,1.003,12.0,2,0
+133252,ww-vs-hype-tech-14-11-2026,2026-11-14,b,3,16748,WW,25790,Hype Tech,108,,3.1,1.32,0,2
+133856,phantom-esports-vs-hype-tech-14-11-2026,2026-11-14,b,3,19204,Phantom,25790,Hype Tech,61,,1.78,1.92,2,1
+133429,maybe-ukr-vs-lunacy-team-12-11-2026,2026-11-12,c,3,24681,MAYBE,25636,Lunacy,182,,,,2,0
+133428,g2-ares-vs-lunacy-team-11-11-2026,2026-11-11,c,3,10994,G2 Ares,25636,Lunacy,129,,1.01,14.0,2,0
+133100,basement-boys-vs-johnny-speeds-06-11-2026,2026-11-06,c,3,19881,BASEMENT BOYS,9847,Johnny Speeds,81,115,1.001,12.0,2,0
+132001,betclic-apogee-esports-vs-9ine-31-10-2026,2026-10-31,b,3,495,9INE,11101,Betclic,100,50,12.0,1.003,0,2
+132621,k27-vs-b8-28-10-2026,2026-10-28,b,3,10718,K27,1539,B8,34,28,12.0,1.001,1,2
+132327,unity-vs-betclic-apogee-esports-22-10-2026,2026-10-22,b,3,3829,UNiTY,11101,Betclic,64,50,1.001,12.0,2,1
+132325,betclic-apogee-esports-vs-aimclub-21-10-2026,2026-10-21,b,3,10014,aimclub,11101,Betclic,88,50,12.0,1.001,0,2
+131690,bc-game-vs-wbt-19-10-2026,2026-10-19,b,1,10844,BC.Game,22734,WBT,45,70,1.19,4.74,1,0
+132314,spirit-academy-vs-betclic-apogee-esports-19-10-2026,2026-10-19,b,3,1309,Spirit Academy,11101,Betclic,97,50,7.0,1.06,1,2
+131322,sangal-vs-betclic-apogee-esports-12-10-2026,2026-10-12,b,3,36,Sangal,11101,Betclic,44,50,,,2,0
+131320,nip-vs-betclic-apogee-esports-12-10-2026,2026-10-12,b,3,785,Ninjas in Pyjamas,11101,Betclic,15,50,1.01,14.0,2,1
+131130,wbt-vs-pure-09-10-2026,2026-10-09,c,3,23113,PURE,22734,WBT,66,70,,,2,0
+131125,infinite-gaming-vs-wbt-09-10-2026,2026-10-09,c,3,1024,INFINITE,22734,WBT,72,70,16.0,1.008,0,2
+131081,nip-vs-johnny-speeds-02-10-2026,2026-10-02,b,3,785,Ninjas in Pyjamas,9847,Johnny Speeds,15,115,,,2,0
+131043,fokus-cs-vs-johnny-speeds-02-10-2026,2026-10-02,b,1,22184,FOKUS,9847,Johnny Speeds,51,115,1.01,12.4,1,0
+131041,jijiehao-vs-johnny-speeds-02-10-2026,2026-10-02,b,1,3869,JiJieHao,9847,Johnny Speeds,36,115,1.01,12.4,1,0
+131033,9ine-vs-johnny-speeds-02-10-2026,2026-10-02,b,1,495,9INE,9847,Johnny Speeds,100,115,11.0,1.02,0,1
+129585,astralis-vs-betclic-apogee-esports-25-09-2026,2026-09-25,b,3,794,Astralis,11101,Betclic,14,50,1.01,15.7,2,1
+130613,eternal-fire-vs-wbt-25-09-2026,2026-09-25,b,3,1527,Eternal Fire,22734,WBT,22,70,1.192,4.31,2,0
+129581,jijiehao-vs-betclic-apogee-esports-24-09-2026,2026-09-24,b,3,3869,JiJieHao,11101,Betclic,36,50,,,2,0
+129572,bbl-vs-johnny-speeds-22-09-2026,2026-09-22,b,3,25251,BBL,9847,Johnny Speeds,42,115,1.025,12.7,2,0
+129569,heroic-vs-johnny-speeds-22-09-2026,2026-09-22,b,3,759,HEROIC,9847,Johnny Speeds,18,115,1.01,15.7,2,0
+129311,wbt-vs-largados_e_pelados-12-09-2026,2026-09-12,c,3,3012,LP,22734,WBT,,70,1.152,4.95,2,1
+129023,hotu-vs-betclic-apogee-esports-08-09-2026,2026-09-08,b,3,2720,HOTU,11101,Betclic,26,50,1.43,2.659,2,0
+128160,virtus-pro-vs-wbt-01-09-2026,2026-09-01,c,3,720,Virtus.pro,22734,WBT,31,70,1.064,7.61,2,1
+128138,permitta-vs-wbt-30-08-2026,2026-08-30,c,3,5109,Permitta,22734,WBT,,70,,,0,2
+128135,esport-berg-vs-wbt-30-08-2026,2026-08-30,c,3,22611,BERG,22734,WBT,252,70,1.001,1.001,1,2
+127852,ex-zero-tenacity-vs-wbt-27-08-2026,2026-08-27,c,3,22185,ex-Zero Tenacity,22734,WBT,77,70,1.64,2.187,2,0
+127176,mellren-vs-wbt-23-08-2026,2026-08-23,c,3,23102,mellren,22734,WBT,135,70,,,2,1
+127170,lph-gaming-vs-wbt-20-08-2026,2026-08-20,c,3,20582,LPH,22734,WBT,159,70,1.001,1.001,0,2
+127152,ence-vs-wbt-16-08-2026,2026-08-16,c,3,754,ENCE,22734,WBT,107,70,1.001,1.001,0,2
+126351,betclic-apogee-esports-vs-sashi-esport-09-08-2026,2026-08-09,b,3,3081,Sashi,11101,Betclic,105,50,,,2,0
+126340,prestige-vs-betclic-apogee-esports-09-08-2026,2026-08-09,b,3,20697,Prestige,11101,Betclic,170,50,4.35,1.19,0,2
+126273,infinite-gaming-vs-betclic-apogee-esports-07-08-2026,2026-08-07,b,3,1024,INFINITE,11101,Betclic,72,50,,,0,2
+126270,giant-pandas-vs-betclic-apogee-esports-07-08-2026,2026-08-07,b,3,25070,Giant Pandas,11101,Betclic,,50,5.0,1.12,0,2
+125787,acend-cs2-vs-betclic-apogee-esports-04-08-2026,2026-08-04,b,3,21980,Acend,11101,Betclic,73,50,7.61,1.064,0,2
+125786,g2-ares-vs-johnny-speeds-04-08-2026,2026-08-04,b,3,10994,G2 Ares,9847,Johnny Speeds,129,115,12.4,1.01,0,2
+125783,lilmix-vs-johnny-speeds-03-08-2026,2026-08-03,b,3,486,Lilmix,9847,Johnny Speeds,197,115,,,0,2
+125782,metizport-vs-johnny-speeds-03-08-2026,2026-08-03,b,3,1578,Metizport,9847,Johnny Speeds,57,115,1.045,8.95,2,0
+126015,misa-esports-cs-vs-wbt-02-08-2026,2026-08-02,c,3,20952,Misa,22734,WBT,146,70,,,0,2
+126013,mouz-nxt-vs-wbt-02-08-2026,2026-08-02,c,3,1455,MOUZ NXT,22734,WBT,145,70,1.001,1.001,1,2
+125775,the-last-resort-vs-betclic-apogee-esports-01-08-2026,2026-08-01,b,3,2740,The Last Resort,11101,Betclic,114,50,,,1,2
+125774,liquid-vs-betclic-apogee-esports-01-08-2026,2026-08-01,b,3,790,Liquid,11101,Betclic,21,50,,,2,1
+123229,cybershoke-vs-wrotberry-19-07-2026,2026-07-19,c,3,7429,CYBERSHOKE,22734,WBT,95,70,1.048,10.0,2,0

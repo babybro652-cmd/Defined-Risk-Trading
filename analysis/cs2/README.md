@@ -46,3 +46,5 @@ python3 analysis/cs2/backtest.py                       # walk-forward check
 ## Log
 - 12/4: v1 built. Tim's 12/4 entry (pre-match, Elo only): magixx O25.5 kills, model 25.1 (PASS, lean Lower), hit 33.
   dem0n O19.5 HS, model 19.8 (PASS), hit 21. Both coin flips by the model.
+- 12/4 (Streaks board, 1 PM): LT = Lunacy, WBT, HT = Hype Tech, JS = Johnny Speeds, APOGEE = Betclic, B8 are tier B/C;
+  added 131 of their matches (any tier) to data/. Picks in `picks-2026-12-04.md`: S1zzi U30.5 K, Alex666 U25.5 K. Grade here.
