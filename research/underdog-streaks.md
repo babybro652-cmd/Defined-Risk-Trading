@@ -11,6 +11,6 @@ Researched: 2026-12-03 · Recheck by: 2027-01-03 · By: jarvis (from Tim)
 - 12/4 4:11 AM: separate $1 streak (CS2, FUT vs Spirit): magixx O25.5 kills maps 1+2 (33) W, dem0n O19.5 headshots maps 1+2 (21) W. 2-0. Payout shown: $1 streak to ~$773.50 (~773.5x) at the full length. Underdog balance $16.
 - Streaks can be $1 paid entries (not only free). "Champions" picks.
 - 12/4 2:54 PM: new $1 streak (~$1,000 at full length): Rkzinho U28.5 kills (GLS@paiN), abizz O27.5 kills (BARCA@SHIN), both model backups. Pending.
-- 12/4: FUT/Spirit streak at 2-0; Jarvis suggested pick 3 tom1jed U28.5 kills, pick 4 RivoCS O28.5 kills (model top 2, 70% each).
+- 12/4: FUT/Spirit streak at 2-0; Tim added pick 3: RivoCS O28.5 kills (Isurus vs REDA, 5 PM; model 32.9, 70%). Pending.
 ## Sources
 - Tim, chat 12/3/2026
