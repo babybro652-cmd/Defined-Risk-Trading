@@ -7,3 +7,6 @@ Dated bullets. Newest first. Keep under ~150 lines.
   - Social: no posts 11/29-12/2 (Blotato expired). Prior week views: TikTok 3,183, FB 3,337, IG 2,770, YT 193 (0 subs).
   - What works: TikTok trade reels ~6:40 PM with exact time/price as first words (570-899 views). FB text-only reflections flop (1-3 views); stop them. Best 2-week post: FB "Tuesday night was an exception" (2,227).
   - Followers: Blotato only reports YouTube follows (0). Tim must read FB/IG/TikTok follower counts in the apps; log them weekly in posts/analytics/followers.csv.
+- 2026-12-05 · Followers (Tim screenshots): DRT TikTok 123 followers / 1,942 likes; IG 29 followers, 164 posts, 20.5K views last 30 days; FB page 39 followers, 30 posts; YouTube 0. Logged in posts/analytics/followers.csv.
+  - Bios on TikTok and IG say "options trading" but Tim trades ES futures (FB says "trading"). Flagged to Tim.
+  - TikTok views (app): 12/3 trade reel 173, trailing-stop 162, levels card 221; top recent 899 and 666 (trade reels with prices up top).
