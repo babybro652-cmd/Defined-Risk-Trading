@@ -10,3 +10,7 @@ Researched: 2026-12-04 · Recheck by: 2027-03-04 · By: bets
 - League (S/A, Jul-Dec 2026): KPR 0.652, HS% 51%, about 21 rounds per map (first to 13).
 ## Sources
 - api.bo3.gg (tested 12/4/26), Tim's 12/4 Underdog slip
+## Update 12/5
+- Tracking: `analysis/cs2/ledger.csv` (every model pick + Tim's own) and `grade.py` (fills actuals from data/maps.csv, prints record by prop / side / tier, calibration, streak). Record after 12/4: model 5-2, avg prob 68% vs hit 71% (tiny sample).
+- Form flags in `project.py`: last-5 vs last-20 per-map average (HOT +15%, COLD -15%), SLUMP = 3+ straight maps under line/2.
+- 12/5 1 AM: api.bo3.gg returned 403 to the fetcher (data current through 12/4). Elo gave Nemiga 72% over Legacy (#10 vs #9), so ran 50/50 instead; Vitality vs NiP Elo only 62%, ran 80/20 as the check.

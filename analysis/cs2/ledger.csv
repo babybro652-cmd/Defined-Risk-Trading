@@ -1,0 +1,17 @@
+date,match,tier,player,prop,line,side,projection,prob,rank,played_by_tim,actual,result,notes
+2026-12-04,B8 vs Lunacy (1 PM board),b,S1zzi,kills,30.5,Under,27.1,0.71,1,N,29,W,
+2026-12-04,B8 vs Lunacy (1 PM board),b,Alex666,kills,25.5,Under,23.1,0.69,2,N,23,W,
+2026-12-04,Betclic (1 PM board),b,Demho,kills,27.5,Under,25.4,0.65,3,N,30,L,
+2026-12-04,WBT (1 PM board),b,DemQQ,kills,32.5,Under,30.3,0.65,4,N,31,W,
+2026-12-04,Hype Tech (1 PM board),b,Dragon,hs,15.5,Over,17.7,0.65,5,N,15,void,bo3.gg shows 3+26 kills / 0+15 HS; partial map 1? left ungraded per coordinator
+2026-12-04,ShindeN vs BARCA,b,tom1jed,kills,28.5,Under,25.5,0.70,1,N,,,
+2026-12-04,Isurus vs RED Canids Academy,b,RivoCS,kills,28.5,Over,32.9,0.70,2,Y,32,W,
+2026-12-04,paiN vs Galorys,b,Rkzinho,kills,28.5,Under,25.8,0.68,3,Y,34,L,
+2026-12-04,paiN vs Galorys,b,tomate,kills,29.5,Over,33.2,0.65,4,N,,,
+2026-12-04,ShindeN vs BARCA,b,abizz,kills,27.5,Over,30.8,0.65,5,Y,32,W,
+2026-12-04,FUT vs Spirit,s,magixx,kills,25.5,Over,25.1,,Tim,Y,33,W,Tim's own pick; model PASS
+2026-12-04,FUT vs Spirit,s,dem0n,hs,19.5,Over,19.8,,Tim,Y,21,W,Tim's own pick; model PASS
+2026-12-05,Ninjas in Pyjamas vs Vitality,s,sjuush,kills,25.5,Over,29.9,0.71,1,N,,,P at NiP win 20%; 77% on Elo (38%)
+2026-12-05,Legacy vs Nemiga,s,ksloks,kills,27.5,Under,24.7,0.69,2,N,,,35 maps; 76% on Elo
+2026-12-05,Legacy vs Nemiga,s,KaiR0N-,kills,32.5,Under,29.3,0.70,3,N,,,P at 50/50 match
+2026-12-05,Legacy vs Nemiga,s,robo,kills,27.5,Under,24.6,0.70,4,N,,,66% on Elo (Nemiga 72%)

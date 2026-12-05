@@ -8,7 +8,14 @@ python3 analysis/cs2/fetch_data.py --days 150          # refresh (incremental, ~
 python3 analysis/cs2/project.py --match "FUT vs Spirit" --player magixx --prop kills --line 25.5
 python3 analysis/cs2/project.py --match "FUT vs Spirit" --player dem0n --prop hs --line 19.5 --odds 2.40 1.55
 python3 analysis/cs2/backtest.py                       # walk-forward check
+python3 analysis/cs2/grade.py                          # fill ledger actuals from data/, print record
 ```
+
+## Tracking (12/5)
+- `ledger.csv`: one row per model pick (rank 1-5) plus Tim's own picks (rank "Tim"); played_by_tim Y/N, actual, result W/L/void.
+- Add each board's top picks ungraded; after the match run `fetch_data.py` then `grade.py` (maps 1+2, first match on the pick date or next day).
+- `grade.py` prints all / model / Tim-played / top-2 records, by prop, Over vs Under, tier, calibration and current streak (slump at 3+ L).
+- `project.py` prints Form: last-5 vs last-20 per-map avg (HOT / COLD at 15%) and straight maps under the line's per-map pace (SLUMP at 3+).
 - `--odds A B`: decimal match odds in `--match` order (FanDuel / any book). Best input for team strength.
 - Without `--odds`: bo3.gg upcoming-match odds if listed, else our Elo (seeded from bo3.gg rank).
 - `--p 0.62` sets the player's team win prob directly. `--before YYYY-MM-DD` limits player history (testing).
@@ -50,3 +57,5 @@ python3 analysis/cs2/backtest.py                       # walk-forward check
   added 131 of their matches (any tier) to data/. Picks in `picks-2026-12-04.md`: S1zzi U30.5 K, Alex666 U25.5 K. Grade here.
 - 12/4 (Streaks board, 5 PM): ShindeN/BARCA, paiN/Galorys, Isurus/REDA (tier B, Brazil); added 145 matches. Picks in
   `picks-2026-12-04-5pm.md`: tom1jed U28.5 K, RivoCS O28.5 K. Note: bo3.gg slugs do not follow team1/team2 order; read ids.
+- 12/5 (1 AM board): NiP/Vitality, Legacy/Nemiga. bo3.gg 403 (no refresh, data through 12/4). Picks in `picks-2026-12-05.md`:
+  sjuush O25.5 K (pick 4); backups ksloks U27.5 K, KaiR0N- U32.5 K. Names in data: SYPH0, KaiR0N-.

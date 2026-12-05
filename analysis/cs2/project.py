@@ -105,6 +105,22 @@ def main():
     print(f"  KPR adj {kpr:.3f} (league {cal.kpr:.3f}), HS% {hs:.0%}")
     print(f"  Last 10 maps {prop}: {[r['kills'] if a.prop == 'kills' else r['headshots'] for r in last]}")
     print(f"  Projection {s['mean']:.1f} (median {s['median']:.0f}, 80% range {s['p10']:.0f}-{s['p90']:.0f})")
+    # Form flags (12/5): last-5 vs last-20 per-map average, slump vs the line's per-map pace.
+    key = "kills" if a.prop == "kills" else "headshots"
+    vals = [int(r[key]) for r in hist]
+    a5 = sum(vals[-5:]) / max(len(vals[-5:]), 1)
+    a20 = sum(vals[-20:]) / max(len(vals[-20:]), 1)
+    form = "HOT" if a20 and a5 >= 1.15 * a20 else "COLD" if a20 and a5 <= 0.85 * a20 else "steady"
+    msg = f"  Form: last-5 avg {a5:.1f}/map vs last-20 {a20:.1f} -> {form}"
+    if a.line is not None:
+        pace, streak = a.line / 2, 0
+        for v in reversed(vals):
+            if v < pace:
+                streak += 1
+            else:
+                break
+        msg += f"; under line pace ({pace:.2f}/map) {streak} straight maps" + (" -> SLUMP" if streak >= 3 else "")
+    print(msg)
     if a.line is not None:
         po = s["p_over"]
         call = "HIGHER" if po >= M.EDGE else "LOWER" if 1 - po >= M.EDGE else "PASS (no edge)"
