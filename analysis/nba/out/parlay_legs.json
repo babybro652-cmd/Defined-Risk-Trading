@@ -1,134 +1,118 @@
 {
- "date": "2026-12-04",
+ "date": "2026-12-05",
  "sport": "NBA",
  "legs": [
   {
-   "player": "VJ Edgecombe",
-   "team": "PHI",
-   "game": "PHI @ ATL",
+   "player": "Jayson Tatum",
+   "team": "BOS",
+   "game": "BOS @ DET",
    "market": "3+ threes",
-   "p": 0.262,
-   "note": "97 starts"
+   "p": 0.461,
+   "note": "36 starts"
   },
   {
-   "player": "Tyrese Maxey",
-   "team": "PHI",
-   "game": "PHI @ ATL",
+   "player": "Derrick White",
+   "team": "BOS",
+   "game": "BOS @ DET",
    "market": "3+ threes",
-   "p": 0.504,
-   "note": "95 starts"
+   "p": 0.393,
+   "note": "98 starts"
   },
   {
-   "player": "LeBron James",
-   "team": "PHI",
-   "game": "PHI @ ATL",
+   "player": "Paul George",
+   "team": "BOS",
+   "game": "BOS @ DET",
    "market": "3+ threes",
-   "p": 0.158,
-   "note": "80 starts"
+   "p": 0.527,
+   "note": "55 starts"
   },
   {
-   "player": "Joel Embiid",
-   "team": "PHI",
-   "game": "PHI @ ATL",
+   "player": "Duncan Robinson",
+   "team": "DET",
+   "game": "BOS @ DET",
    "market": "3+ threes",
-   "p": 0.081,
-   "note": "54 starts"
+   "p": 0.622,
+   "note": "91 starts"
   },
   {
-   "player": "Nickeil Alexander-Walker",
-   "team": "ATL",
-   "game": "PHI @ ATL",
+   "player": "Daniss Jenkins",
+   "team": "DET",
+   "game": "BOS @ DET",
    "market": "3+ threes",
-   "p": 0.582,
+   "p": 0.31,
+   "note": "32 starts"
+  },
+  {
+   "player": "John Collins",
+   "team": "DET",
+   "game": "BOS @ DET",
+   "market": "3+ threes",
+   "p": 0.193,
+   "note": "77 starts"
+  },
+  {
+   "player": "Cedric Coward",
+   "team": "MEM",
+   "game": "MEM @ POR",
+   "market": "3+ threes",
+   "p": 0.319,
+   "note": "69 starts"
+  },
+  {
+   "player": "Jaylen Wells",
+   "team": "MEM",
+   "game": "MEM @ POR",
+   "market": "3+ threes",
+   "p": 0.297,
    "note": "92 starts"
   },
   {
-   "player": "Dyson Daniels",
-   "team": "ATL",
-   "game": "PHI @ ATL",
+   "player": "Ty Jerome",
+   "team": "MEM",
+   "game": "MEM @ POR",
    "market": "3+ threes",
-   "p": 0.022,
-   "note": "97 starts"
+   "p": 0.377,
+   "note": "33 starts"
   },
   {
-   "player": "Jalen Johnson",
-   "team": "ATL",
-   "game": "PHI @ ATL",
+   "player": "Sidy Cissoko",
+   "team": "POR",
+   "game": "MEM @ POR",
    "market": "3+ threes",
-   "p": 0.159,
-   "note": "90 starts"
+   "p": 0.231,
+   "note": "39 starts"
   },
   {
-   "player": "Onyeka Okongwu",
-   "team": "ATL",
-   "game": "PHI @ ATL",
+   "player": "Toumani Camara",
+   "team": "POR",
+   "game": "MEM @ POR",
    "market": "3+ threes",
-   "p": 0.254,
-   "note": "84 starts"
+   "p": 0.507,
+   "note": "104 starts"
   },
   {
-   "player": "Stephon Castle",
-   "team": "SA",
-   "game": "SA @ DAL",
+   "player": "Ja Morant",
+   "team": "POR",
+   "game": "MEM @ POR",
    "market": "3+ threes",
-   "p": 0.299,
-   "note": "90 starts"
+   "p": 0.073,
+   "note": "27 starts"
   },
   {
-   "player": "Devin Vassell",
-   "team": "SA",
-   "game": "SA @ DAL",
+   "player": "Deni Avdija",
+   "team": "POR",
+   "game": "MEM @ POR",
    "market": "3+ threes",
-   "p": 0.333,
-   "note": "87 starts"
+   "p": 0.312,
+   "note": "88 starts"
   },
   {
-   "player": "De'Aaron Fox",
-   "team": "SA",
-   "game": "SA @ DAL",
+   "player": "Donovan Clingan",
+   "team": "POR",
+   "game": "MEM @ POR",
    "market": "3+ threes",
-   "p": 0.15,
-   "note": "93 starts"
-  },
-  {
-   "player": "Julian Champagnie",
-   "team": "SA",
-   "game": "SA @ DAL",
-   "market": "3+ threes",
-   "p": 0.465,
-   "note": "79 starts"
-  },
-  {
-   "player": "Victor Wembanyama",
-   "team": "SA",
-   "game": "SA @ DAL",
-   "market": "3+ threes",
-   "p": 0.333,
-   "note": "78 starts"
-  },
-  {
-   "player": "Cooper Flagg",
-   "team": "DAL",
-   "game": "SA @ DAL",
-   "market": "3+ threes",
-   "p": 0.169,
-   "note": "90 starts"
-  },
-  {
-   "player": "Zaccharie Risacher",
-   "team": "DAL",
-   "game": "SA @ DAL",
-   "market": "3+ threes",
-   "p": 0.157,
-   "note": "54 starts"
-  },
-  {
-   "player": "P.J. Washington",
-   "team": "DAL",
-   "game": "SA @ DAL",
-   "market": "3+ threes",
-   "p": 0.221,
-   "note": "70 starts"
+   "p": 0.119,
+   "note": "99 starts"
   }
  ]
 }

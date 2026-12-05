@@ -41,7 +41,8 @@ for g in games:
                     weight='bold' if b else 'normal', va='center', ha='center')
         y -= 0.5
     y -= 0.55
-ax.text(3, y, 'BETS ($1.00, ranked by likelihood)', color=GOLD, fontsize=9.5, weight='bold', va='center'); y -= 0.55
+_tot = sum(k['stake'] for k in J['picks'])
+ax.text(3, y, ('BETS ($%.2f, ranked by likelihood)' % _tot) if _tot else 'TRACKING ONLY ($0, ranked by likelihood)', color=GOLD, fontsize=9.5, weight='bold', va='center'); y -= 0.55
 for k in J['picks']:
     ax.text(4, y, f"{k['player']} - {k['method']}  ${k['stake']:.2f}   est {k['p'] * 100:.1f}%, fair {k['fair']}, "
             f"take {k['take']}", color=TXT, fontsize=8, va='center'); y -= 0.5
