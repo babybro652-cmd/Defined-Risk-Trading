@@ -12,6 +12,7 @@ Researched: 2026-12-03 · Recheck by: 2027-01-03 · By: jarvis (from Tim)
 - Streaks can be $1 paid entries (not only free). "Champions" picks.
 - 12/4 2:54 PM: new $1 streak (~$1,000 at full length): Rkzinho U28.5 kills (GLS@paiN), abizz O27.5 kills (BARCA@SHIN) 32 W; Rkzinho U28.5 got 34, L. Streak over (1-1).
 - 12/4: FUT/Spirit streak at 2-0; Tim added pick 3: Rivo O28.5 kills (Isurus vs REDA) got 32, W. Streak at 3-0 (8 more to win, ~$773.50).
+- 12/5 1 AM: main streak pick 4 sjuush O25.5 kills (NiP vs VIT). New $1 streak: KaiR0N U32.5 kills + ksloks U27.5 kills (LGC vs NEMI). Pending.
 ## CS2 model tally (12/4)
 - 1 PM top picks (not played): 3-1. Played: Rivo W (top pick), abizz W (backup), Rkzinho L (backup). Overall 5-2.
 ## Sources

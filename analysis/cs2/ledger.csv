@@ -11,7 +11,7 @@ date,match,tier,player,prop,line,side,projection,prob,rank,played_by_tim,actual,
 2026-12-04,ShindeN vs BARCA,b,abizz,kills,27.5,Over,30.8,0.65,5,Y,32,W,
 2026-12-04,FUT vs Spirit,s,magixx,kills,25.5,Over,25.1,,Tim,Y,33,W,Tim's own pick; model PASS
 2026-12-04,FUT vs Spirit,s,dem0n,hs,19.5,Over,19.8,,Tim,Y,21,W,Tim's own pick; model PASS
-2026-12-05,Ninjas in Pyjamas vs Vitality,s,sjuush,kills,25.5,Over,29.9,0.71,1,N,,,P at NiP win 20%; 77% on Elo (38%)
-2026-12-05,Legacy vs Nemiga,s,ksloks,kills,27.5,Under,24.7,0.69,2,N,,,35 maps; 76% on Elo
-2026-12-05,Legacy vs Nemiga,s,KaiR0N-,kills,32.5,Under,29.3,0.70,3,N,,,P at 50/50 match
+2026-12-05,Ninjas in Pyjamas vs Vitality,s,sjuush,kills,25.5,Over,29.9,0.71,1,Y,,,P at NiP win 20%; 77% on Elo (38%)
+2026-12-05,Legacy vs Nemiga,s,ksloks,kills,27.5,Under,24.7,0.69,2,Y,,,35 maps; 76% on Elo
+2026-12-05,Legacy vs Nemiga,s,KaiR0N-,kills,32.5,Under,29.3,0.70,3,Y,,,P at 50/50 match
 2026-12-05,Legacy vs Nemiga,s,robo,kills,27.5,Under,24.6,0.70,4,N,,,66% on Elo (Nemiga 72%)
