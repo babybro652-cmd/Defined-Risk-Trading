@@ -80,3 +80,13 @@ Eval passed this week. 2 ES trades Thursday, both green, +$4,174 before fees. Sa
 ## Tim 12/5: "make define your risk back as the final line"
 Final card now "Wait for your setup. / Define your risk." (motto last). Eval card: "Same rules every trade: / Hard stop 3.5 to 4 pts."
 Tim keeps the long at 7,331.00 / 7,338.25 (his "Keep" 12/3); P&L stays unblurred. Re-QA PASS (contact sheet, AUDIO QA PASS). Still NOT approved.
+
+## APPROVED by Tim ("Go", incl. eval pass public) and SCHEDULED Sat 12/5
+Media: .../4ca94a51-f69d-4f84-aa70-ec1e5ba81e9a.mp4 (md5 a38561e5984290e6df60f06d0a023944; Blotato's re-hosted copies checked).
+| Platform | Time ET | Schedule ID | Submission ID |
+|---|---|---|---|
+| Facebook 50185 / page 993318963868124 (reel) | 10:00 AM | 8045271 | 24cea417-41fc-4b64-bcb2-89f1c19cef11 |
+| TikTok DRT 58063 (isAiGenerated true) | 10:30 AM | 8045272 | 1aba27a5-a5f0-450b-8238-784a43400cef |
+| Instagram 68887 (reel) | 11:00 AM | 8045274 | d6a519f1-ec68-4c00-8174-2f87b392cd2f |
+| Personal TikTok 59764 (isAiGenerated true) | 11:15 AM | 8045276 | f8199305-f047-464a-9aba-708f7810a14e |
+All 4 confirmed in blotato_list_schedules with the final captions. Credits: 3,329. Music-test log window (11/12-11/25) closed, so no FB/IG log row.
