@@ -839,3 +839,80 @@ match_id,slug,date,tier,bo,team1_id,team1,team2_id,team2,team1_rank,team2_rank,o
 132308,quintessencia-vs-red-canids-academy-18-10-2026,2026-10-18,b,3,23217,QUINTESSÊNCIA,16743,RED Canids Academy,239,201,,,0,2
 131915,ark-e-sports-vs-red-canids-academy-14-10-2026,2026-10-14,b,3,25490,ARK E-sports,16743,RED Canids Academy,,201,8.0,1.04,0,2
 134996,butterfly-vs-lunacy-team-04-12-2026,2026-12-04,b,3,24855,Butterfly,25636,Lunacy,113,,1.003,12.0,2,0
+135306,coinstep-united-vs-sokerorg-04-12-2026,2026-12-04,c,3,25352,Coinstep,25400,Sökerorg,,151,14.0,1.01,0,2
+134550,wbt-vs-lunacy-team-04-12-2026,2026-12-04,b,3,22734,WBT,25636,Lunacy,70,,1.001,12.0,2,0
+134613,b8-vs-betclic-apogee-esports-04-12-2026,2026-12-04,b,3,1539,B8,11101,Betclic,28,50,1.001,12.0,2,0
+135534,private-vs-acend-cs2-04-12-2026,2026-12-04,c,3,25382,PRIVATE,21980,Acend,46,73,1.55,2.3,2,0
+135535,magic-ru-vs-infinite-gaming-04-12-2026,2026-12-04,c,3,22218,magic,1024,INFINITE,41,72,,,2,1
+135532,nice-try-cs2-vs-inner-circle-academy-04-12-2026,2026-12-04,c,3,25265,NT,22737,Inner Circle Academy,89,110,6.3,1.08,1,2
+135533,tpudcatb-tpu-vs-johnny-speeds-04-12-2026,2026-12-04,c,3,22191,33,9847,Johnny Speeds,98,115,6.3,1.08,1,2
+135304,leo-se-vs-xept-04-12-2026,2026-12-04,c,3,24576,LEO SE,24009,XEPT,,,4.86,1.14,0,2
+135305,crown-city-esport-vs-lilmix-04-12-2026,2026-12-04,c,3,25941,Crown City,486,Lilmix,,197,14.0,1.01,0,2
+134549,unity-vs-spirit-academy-04-12-2026,2026-12-04,b,3,3829,UNiTY,1309,Spirit Academy,64,97,1.22,3.8,2,1
+134612,envyus-vs-saw-04-12-2026,2026-12-04,b,3,781,Envy,312,SAW,43,62,8.0,1.04,1,2
+135521,infinite-gaming-vs-g2-ares-04-12-2026,2026-12-04,c,3,1024,INFINITE,10994,G2 Ares,72,129,1.003,12.0,2,1
+134448,furia-vs-1win-04-12-2026,2026-12-04,s,3,648,FURIA,238,1win,3,12,1.001,12.0,2,0
+135490,ex-alter-ego-vs-avengers-cn-04-12-2026,2026-12-04,c,3,25960,ex-Alter Ego,25948,Avengers,,,2.12,1.64,1,2
+135488,xi-antaichanggui-vs-yota-04-12-2026,2026-12-04,c,3,1148,TCG,25950,YOTA,,,,,2,1
+135486,revenge-kg-vs-blight-nv-04-12-2026,2026-12-04,c,3,11159,Revenge,25949,bLight NV,244,356,,,0,2
+135531,johnny-speeds-vs-saw-youngsters-04-12-2026,2026-12-04,c,3,9847,Johnny Speeds,1582,SAW Youngsters,115,148,1.008,11.0,2,0
+135489,morningstar-vs-nexvoid-04-12-2026,2026-12-04,c,3,22125,Morningstar,22560,NEXVOID,205,71,2.14,1.63,2,0
+135491,kaleido-vs-the-huns-esports-04-12-2026,2026-12-04,c,3,21032,Kaleido,9127,The Huns,160,104,,,2,0
+135526,private-vs-mouz-nxt-04-12-2026,2026-12-04,c,3,25382,PRIVATE,1455,MOUZ NXT,46,145,1.003,12.0,2,1
+135303,kappa-bar-vs-crown-city-esport-04-12-2026,2026-12-04,c,3,1602,Kappa Bar,25941,Crown City,,,1.01,14.0,2,0
+135487,wept-xyloid-melancholy-vs-legion-pk-04-12-2026,2026-12-04,c,3,25531,WXM,20962,Legion,337,271,,,2,0
+134454,aurora-gaming-vs-100-thieves-04-12-2026,2026-12-04,s,3,3598,Aurora,464,100 Thieves,4,23,1.01,11.0,2,0
+135302,xept-vs-sokerorg-04-12-2026,2026-12-04,c,3,24009,XEPT,25400,Sökerorg,,151,14.0,1.01,0,2
+134995,maybe-ukr-vs-nice-try-cs2-04-12-2026,2026-12-04,b,3,24681,MAYBE,25265,NT,182,89,,,0,2
+134611,big-vs-nexus-04-12-2026,2026-12-04,b,3,756,BIG,326,Nexus,32,65,1.001,12.0,2,0
+135404,killzone-vs-ground-zero-04-12-2026,2026-12-04,c,3,5719,KZG,584,Ground Zero,187,138,3.3,1.28,0,2
+135407,abyssal-vs-zylic-gaming-04-12-2026,2026-12-04,c,3,22732,Abyssal,25947,Zylic,126,,1.22,3.8,2,0
+135406,markandlarry-vs-5dads-04-12-2026,2026-12-04,c,3,23048,MARKandLARRY,25418,5dads,260,245,2.15,1.62,2,1
+135405,rooster-vs-staqued-04-12-2026,2026-12-04,c,3,151,Rooster,25258,Staqued,150,,1.05,7.5,2,0
+135301,lilmix-vs-minkens-finest-04-12-2026,2026-12-04,c,3,486,Lilmix,21989,Minkens finest,197,,,,1,2
+135300,leo-se-vs-coinstep-united-04-12-2026,2026-12-04,c,3,24576,LEO SE,25352,Coinstep,,,8.3,1.04,0,2
+134547,acend-cs2-vs-xmeta-04-12-2026,2026-12-04,b,3,21980,Acend,25571,XMETA,73,,12.0,1.001,0,2
+134994,phantom-esports-vs-donstu-esports-04-12-2026,2026-12-04,b,3,19204,Phantom,18843,DONSTU,61,173,1.001,12.0,2,0
+134610,fnatic-vs-sangal-04-12-2026,2026-12-04,b,3,786,fnatic,36,Sangal,27,44,1.06,6.3,2,1
+135455,detonate-vs-iowa-stormboar-04-12-2026,2026-12-04,b,3,1618,DETONATE,24126,Iowa Stormboar,186,184,1.5,2.4,2,0
+135453,straight2killin-vs-marsborne-04-12-2026,2026-12-04,b,3,22120,FarmVille,19187,Marsborne,243,123,6.3,1.08,0,2
+135451,kodex-esports-vs-regain-04-12-2026,2026-12-04,b,3,25112,Kodex,9655,regain,305,169,,,0,2
+135454,overtake-vs-team-villainous-04-12-2026,2026-12-04,b,3,23579,Overtake Sector,1475,Villainous,154,241,1.26,3.47,2,1
+135456,voca-vs-wanted-goons-04-12-2026,2026-12-04,b,3,21840,Voca,7536,Wanted Goons,78,283,1.01,14.0,2,0
+135449,club-333-vs-without-a-roof-04-12-2026,2026-12-04,b,3,22924,Club 333,4077,Without a Roof,266,91,7.0,1.06,0,2
+135450,desi-boyz-vs-empire-04-12-2026,2026-12-04,b,3,22599,Desi Boyz,331,EMPIRE,171,213,1.01,14.0,2,0
+135452,lag-gaming-vs-nutorious-04-12-2026,2026-12-04,b,3,5345,LAG,9018,NuTorious,101,248,1.18,4.25,2,1
+135420,turma-do-pagode-vs-low-cortisol-br-03-12-2026,2026-12-03,b,3,4122,Turma do Pagode,25343,Low Cortisol BR,112,143,1.39,2.85,2,1
+135425,axorfy-gaming-vs-procyon-gaming-03-12-2026,2026-12-03,b,3,25666,AXORFY,898,Procyon,,140,6.1,1.1,1,2
+135426,dendele-cs-vs-bth-03-12-2026,2026-12-03,b,3,24956,DENDELE,1570,BTH,29,,1.01,14.0,2,0
+135519,g2-ares-vs-velqor-03-12-2026,2026-12-03,c,3,10994,G2 Ares,25953,VELQOR,129,,,,2,1
+134546,butterfly-vs-noir-verse-03-12-2026,2026-12-03,b,3,24855,Butterfly,24506,Noir Verse,113,174,,,0,2
+135529,saw-youngsters-vs-pcific-esport-03-12-2026,2026-12-03,c,3,1582,SAW Youngsters,6255,PCIFIC,148,121,3.1,1.32,2,1
+134993,ex-astral-vs-spectre-esports-03-12-2026,2026-12-03,b,3,25939,ex-ASTRAL,25932,Spectre Esports,,,,,0,2
+135525,private-vs-inner-circle-academy-03-12-2026,2026-12-03,c,3,25382,PRIVATE,22737,Inner Circle Academy,46,110,1.25,3.5,0,2
+135524,mouz-nxt-vs-lavked-03-12-2026,2026-12-03,c,3,1455,MOUZ NXT,23078,Lavked,145,127,1.65,2.1,2,0
+135514,balkan-outlaws-vs-nice-try-cs2-03-12-2026,2026-12-03,c,3,25676,Balkan Outlaws,25265,NT,,89,2.2,1.58,1,2
+135520,tpudcatb-tpu-vs-infinite-gaming-03-12-2026,2026-12-03,c,3,22191,33,1024,INFINITE,98,72,1.58,2.2,2,1
+134609,gamerlegion-vs-saw-03-12-2026-1,2026-12-03,b,3,594,GamerLegion,312,SAW,37,62,12.0,1.003,0,2
+134545,maybe-ukr-vs-spectre-esports-03-12-2026,2026-12-03,b,3,24681,MAYBE,25932,Spectre Esports,182,,,,2,1
+134992,ex-rustec-vs-l-g-03-12-2026,2026-12-03,b,3,24857,ex-RUSTEC,5933,Leo,106,125,1.008,11.0,2,0
+135482,alter-ego-vs-wept-xyloid-melancholy-03-12-2026,2026-12-03,c,3,4170,Alter Ego,25531,WXM,92,337,,,2,1
+135484,kaleido-vs-xi-antaichanggui-03-12-2026,2026-12-03,c,3,21032,Kaleido,1148,TCG,160,,,,2,0
+135485,not-a-squad-esports-vs-the-grit-03-12-2026,2026-12-03,c,3,25197,Nas,25951,THE GRIT,238,,,,2,0
+135513,acend-cs2-vs-balkan-outlaws-03-12-2026,2026-12-03,c,3,21980,Acend,25676,Balkan Outlaws,73,,1.2,4.0,2,0
+135480,morningstar-vs-revenge-kg-03-12-2026,2026-12-03,c,3,22125,Morningstar,11159,Revenge,205,244,,,2,0
+134608,big-vs-gamerlegion-03-12-2026,2026-12-03,b,3,756,BIG,594,GamerLegion,32,37,1.001,12.0,2,1
+134607,eyeballers-vs-saw-03-12-2026,2026-12-03,b,3,3254,EYEBALLERS,312,SAW,63,62,10.0,1.008,1,2
+135517,tpudcatb-tpu-vs-g2-ares-03-12-2026,2026-12-03,c,3,22191,33,10994,G2 Ares,98,129,1.3,3.2,2,0
+135528,magic-ru-vs-saw-youngsters-03-12-2026,2026-12-03,c,3,22218,magic,1582,SAW Youngsters,41,148,1.05,7.5,2,0
+135518,infinite-gaming-vs-velqor-03-12-2026,2026-12-03,c,3,1024,INFINITE,25953,VELQOR,72,,,,2,0
+135479,blight-nv-vs-nexvoid-03-12-2026,2026-12-03,c,3,25949,bLight NV,22560,NEXVOID,356,71,12.0,1.02,1,2
+134608,big-vs-gamerlegion-03-12-2026,2026-12-03,b,3,756,BIG,594,GamerLegion,32,37,1.001,12.0,2,1
+135522,inner-circle-academy-vs-lavked-03-12-2026,2026-12-03,c,3,22737,Inner Circle Academy,23078,Lavked,110,127,1.45,2.6,2,0
+135518,infinite-gaming-vs-velqor-03-12-2026,2026-12-03,c,3,1024,INFINITE,25953,VELQOR,72,,,,2,0
+135485,not-a-squad-esports-vs-the-grit-03-12-2026,2026-12-03,c,3,25197,Nas,25951,THE GRIT,238,,,,2,0
+134991,baks-esports-vs-basement-boys-03-12-2026,2026-12-03,b,3,2924,BAKS,19881,BASEMENT BOYS,96,81,2.35,1.52,0,2
+134605,gamerlegion-vs-saw-03-12-2026,2026-12-03,b,3,594,GamerLegion,312,SAW,37,62,1.008,11.0,2,0
+134606,big-vs-eyeballers-03-12-2026,2026-12-03,b,3,756,BIG,3254,EYEBALLERS,32,63,1.008,11.0,2,0
+135403,zylic-gaming-vs-animus-victoria-03-12-2026,2026-12-03,c,3,25947,Zylic,21004,Animus Victoria,,,1.01,14.0,2,0
+134990,forze-reload-vs-mouz-nxt-03-12-2026,2026-12-03,b,3,10703,FORZE Reload,1455,MOUZ NXT,85,145,1.08,6.3,2,0
