@@ -121,15 +121,14 @@ def card_eval():
     c(d, 720, "PASSED", f(B, 120), GREEN)
     d.line((360, 860, 720, 860), fill=TEAL, width=3)
     c(d, 980, "Same rules every trade:", f(B, 54), MUTED)
-    c(d, 1080, "Define your risk.", f(B, 62))
-    c(d, 1170, "Hard stop 3.5 to 4 pts.", f(B, 62))
+    c(d, 1110, "Hard stop 3.5 to 4 pts.", f(B, 62))
     return im
 
 
 def card_sign():
     im, d = base()
     c(d, 780, "Wait for your setup.", f(B, 84))
-    c(d, 910, "Same rules next week.", f(B, 84))
+    c(d, 910, "Define your risk.", f(B, 84))
     return im
 
 

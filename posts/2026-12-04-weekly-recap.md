@@ -14,8 +14,8 @@ Eval APEX-694864-07 PASSED (email 12/4). No payout claims, firm not named. No we
 
 ## Media (posts/media/2026-12-04-recap/, make_weekly_recap_1204.py, 0 credits)
 weekly-recap-1204-music.mp4: 19.0 s, 1080x1920, music soft_as_a_dry_pillow (CC0, Loyalty Freak Music; not one_cool_minute, not
-today's sugar_and_coffee/old_key, not 12/3's cliff_road_chill), AUDIO QA: PASS. md5 e1f6364736b9285e0c7056c7d5e3bc23.
-Hosted: https://database.blotato.io/storage/v1/object/public/public_media/246c6cef-6cbe-4b5b-81a9-7bb84481df9c/381eb4b6-4767-4c5c-8b79-a6500d64a6d9.mp4 (md5 matches).
+today's sugar_and_coffee/old_key, not 12/3's cliff_road_chill), AUDIO QA: PASS. md5 a38561e5984290e6df60f06d0a023944.
+Hosted: https://database.blotato.io/storage/v1/object/public/public_media/246c6cef-6cbe-4b5b-81a9-7bb84481df9c/4ca94a51-f69d-4f84-aa70-ec1e5ba81e9a.mp4 (md5 matches).
 Frame 0 = 12/3 short chart (end card of the approved 12/3 reel) with hook band. Then the long section (P&L UNBLURRED per Tim 12/4, from trade-2026-12-03-pnl.mp4),
 paper clip (PAPER ACCOUNT band; top table and bottom indicator panel covered), totals card, EVALUATION PASSED card, sign-off.
 QA (contact_sheet.png, first_frame.png, audio_sheet.png): PASS. No dates, no indicator names, no account numbers. Paper clip
@@ -76,3 +76,7 @@ Eval passed this week. 2 ES trades Thursday, both green, +$4,174 before fees. Sa
 - Long clip P&L unblurred: open pills read +$1,625 to +$1,675 on 4 ES, position line 7,344.75. That doesn't match the caption's
   long (7,331.00 to 7,338.25 = $1,450); on screen the position sits about 13.75 pts above the stated entry. Tim to confirm.
 - Re-QA: contact sheet re-read PASS, AUDIO QA PASS, 5-gram check OK (177 sources).
+
+## Tim 12/5: "make define your risk back as the final line"
+Final card now "Wait for your setup. / Define your risk." (motto last). Eval card: "Same rules every trade: / Hard stop 3.5 to 4 pts."
+Tim keeps the long at 7,331.00 / 7,338.25 (his "Keep" 12/3); P&L stays unblurred. Re-QA PASS (contact sheet, AUDIO QA PASS). Still NOT approved.
