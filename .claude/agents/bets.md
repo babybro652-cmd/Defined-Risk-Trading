@@ -160,6 +160,7 @@ pick's player is out or his minutes change. Track results in the play list file.
 ## NBA first quarter (Tim 12/5: TRACKING ONLY, no money yet)
 - Each NBA STEP 1 night: 3-4 first quarter picks (1Q spread and/or 1Q total) at current FanDuel lines.
 - Our fair 1Q line from each team's 1Q scoring/allowed and pace (season + last 10), adjusted for confirmed starters and injuries (starters play most of Q1). Pick only gaps of 1+ pt on spread or 2+ pts on total.
+- Also 1Q player points (Tim 12/5): 2-4 starters' 1Q points Over/Under at FanDuel lines, from their 1Q points per game (season + last 10), Q1 minutes and usage with tonight's lineup; pick only gaps of 1+ pt.
 - Log in analysis/nba/out/q1_log.csv (date, game, pick, line, fair, edge, result), grade next day, report the running record. Stake $0 until Tim says it has proven out.
 
 ## College basketball (Tim, 11/14: big games only)
