@@ -20,3 +20,4 @@ Researched: 2026-12-03 · Recheck by: 2027-01-03 · By: jarvis (from Tim)
 
 ## 12/5 LGC slip (3-0 after KaiR0N- U32.5, ksloks U27.5, lack1 O14.5 HS)
 - Pick 4 (Tim): Deni Avdija Under 26.5 points, MEM @ POR 10 PM. Our projection 25 (Higher only at 22.5 or lower), so Under 26.5 is a lean with the model, about 1.5 pts of cushion. 7 more to win.
+- Avdija scored 23: W. LGC slip 4-0 (~765x now), 7 more to win.
