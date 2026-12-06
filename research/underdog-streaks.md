@@ -31,3 +31,4 @@ Researched: 2026-12-03 · Recheck by: 2027-01-03 · By: jarvis (from Tim)
 ## 12/6 Streak #3 (Tim placed 2:59 PM; streak #1 lost on Dragon)
 - Kevin Durant Over 17.5 pts (our proj 21, cutoff 19.5: 2 pts better than needed)
 - Kel'el Ware Over 10.5 reb (our proj 11, cutoff 9.5: line 1 past it, ~56%)
+- LGC pick 6 (Tim 6:19 PM 12/6): Donovan Mitchell Over 24.5 pts (our proj 26.5, cutoff 24.5: exactly at cutoff, ~62%). Took the backup over Towns. 5 more to win.
