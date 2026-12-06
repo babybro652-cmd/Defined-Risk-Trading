@@ -44,3 +44,10 @@ Source: ReStructure AI Europe FB reel, 51.2K views, 2 days old (screenshots/01-1
 
 ## Decision for Tim
 Build this as the upgrade (fold it into the saved Jarvis upgrade plan), starting with Phase 0 + 1? Or keep it as research only for now.
+
+## Tim follow-up (12/6): roles across ALL businesses + more apps
+- **Structure:** yes, the 4 roles should be functional and cover every business (DRT, PL, Propa Pit, Legionz, Peace by Page), not one agent per business. Each role reads a per-business knowledge folder (offer, brand voice, FAQ, prices, approval rules). Business agents become those knowledge folders (or thin "business briefs" the roles load). Jarvis = CEO. Wealth and bets stay personal, outside the company.
+- **Blotato, what we use vs. what it has:** we use scheduling, posting, analytics, comment listing. Not used yet: AI design/video templates (create_design, list_design_templates: faceless videos, slideshows, carousels), create_source (turn a URL, YouTube or article into content), DM automations (SKOOL ones built but inactive), comment replies/DMs (EA job). Plan limit: Starter = 5 accounts.
+- **Higgsfield:** AI video generation (text/image to video, effects, avatars). No Claude connector in the registry (checked 12/6). Options: its API via an API key (network secret) and a small script, or keep using the existing "generate" skill (kie.ai, cheapest-model routing, spend cap ledger) which already does AI video. Paid per generation either way: needs Tim's approval and a monthly cap.
+- **"Strike":** assumed Stripe (payments). Stripe connector exists in the registry (read balances, payments, refunds; write needs care). Useful for the CFO role once there are sales. Confirm with Tim.
+- **Others in the registry worth it later:** QuickBooks (books), Shopify (already connected; Propa Pit orders), Jotform (connected; forms/leads).
