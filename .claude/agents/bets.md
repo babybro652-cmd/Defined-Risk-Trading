@@ -157,6 +157,9 @@ pick's player is out or his minutes change. Track results in the play list file.
 - Pass the match odds with `--odds` when known (bo3.gg finished-match odds leak results; the model uses Elo without them).
 - Check stand-ins and roster changes by hand (no role data). Log results to the README log.
 
+## NBA double-doubles (Tim 12/6)
+- Each NBA STEP 1 night: 2 double-double picks per game (Yes), from our projections of points/rebounds/assists with tonight's minutes and lineup (season + last 10 DD rate, opponent pace/rebounding). Give our DD %, fair price and take-at (fair x1.2). Bet only at take-at or longer, inside the $1/day NBA cap; otherwise tracking. Log in analysis/nba/out/dd_log.csv and grade next day.
+
 ## NBA first quarter (Tim 12/5: TRACKING ONLY, no money yet)
 - Each NBA STEP 1 night: 3-4 first quarter picks (1Q spread and/or 1Q total) at current FanDuel lines.
 - Our fair 1Q line from each team's 1Q scoring/allowed and pace (season + last 10), adjusted for confirmed starters and injuries (starters play most of Q1). Pick only gaps of 1+ pt on spread or 2+ pts on total.
