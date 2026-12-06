@@ -1,0 +1,46 @@
+# AI company: "53 AI agents run your company" (investigation, 12/6/2026)
+
+Source: ReStructure AI Europe FB reel, 51.2K views, 2 days old (screenshots/01-12). Status: RESEARCH ONLY. Overlaps the saved Jarvis upgrade plan (memory/plans/jarvis-upgrade/), which Tim put on hold 12/2. Nothing here gets built until Tim says go.
+
+## What the video shows
+- **The Brain (AI CEO):** Claude Code. Every Monday 7:00 it runs `ceo plan --week N`, sets 4 weekly goals (e.g. 84 posts/wk, reply < 5 min, 0 open tickets, 98% paid on time) and hands ~17 tasks to 4 executives. Handoffs, "decides next".
+- **4 executives x 12 agents = 48 (+ CEO and helpers = 53):**
+  - **AI CMO** (content + ads): content manager, trend researcher, writer, video maker, voiceover, publisher (one post, every channel), growth manager, ad writer, ad creative, media buyer, budget guard, lead capture.
+  - **AI CRO** (sales): speed responder (every lead gets a lane: P0 reply, P1 book/follow up, P2 upsell/win back), call booker, voice agent, follow-up, proposal writer, onboarding, check-ins, upsell spotter, review requester, win-back.
+  - **AI COO** (delivery + support): ops manager, job starter, project tracker, vendor coordinator, QC, SOP writer, support manager, chat agent, phone support, ticket router, help center, escalation.
+  - **AI CFO** (money): billing, invoicer, reminders, payment matcher, refund desk, subscriptions, finance manager, bookkeeper, expense watcher, cash forecaster, tax prep, morning reporter.
+- **Shared data:** 12 signal tools (Meta ads, analytics, IG, Gmail, HubSpot, Calendly, Zendesk, Intercom, Stripe, QuickBooks, Asana, Drive) feed customers.db; every agent reads a "system of record" plus a 24-file knowledge base (/company /brand /offer /sales /operations /finance /compliance /reporting), indexed nightly.
+- **Human in the loop:** every action logged; a daily 8:00 "morning page" (leads, calls booked, jobs done, invoices paid, waiting on you); "what interrupts the loop" = ad spend over cap, hot lead replies, invoice 30 days late, refund over limit, angry customer.
+- 2nd video (screenshot 11-12): same idea for ads only: ad spy (competitor ads, days running), winner analyst, 48-hour tester, budget mover (EUR50/day, 33% on the winner), approval desk.
+
+## Honest take
+- The diagram is real architecture, but "53 agents" is mostly marketing. Most "agents" are one prompt + one tool call. In practice it is ~5 agents with checklists. The CTA ("free AI marketing PDF") is the actual product.
+- It assumes a business with traffic and a stack (HubSpot, Stripe, Zendesk, QuickBooks). Tim's businesses are pre-traction (DRT ~123 TikTok followers, PL/Propa Pit low or no orders). Agents amplify existing demand; they don't create it. Running 48 agents on 0 leads wastes usage.
+
+## How it maps to what we already have
+| Video | Ours today | Gap |
+|---|---|---|
+| AI CEO (Brain) | Jarvis + "Plan the week" Sun 6:48 PM routine | No weekly goals/numbers scored per business |
+| AI CMO | drt agent + daily content routine, Blotato (5 slots), Canva, analytics + followers.csv | No trend research loop, no ads, other businesses not posting |
+| AI CRO | Nothing live (EA agent drafted, on hold) | DM/comment replies, lead lanes, follow-ups |
+| AI COO | personal agent (Gmail, calendar), Jotform | No support inbox/tickets, no SOPs per business |
+| AI CFO | wealth agent, net worth check-in, bill reminders | No Stripe/QuickBooks; business money not tracked |
+| Knowledge base | memory/, research/, agent .md files | No per-business /offer /brand /faq files |
+| Morning page | Weekday morning brief (personal) | Not business numbers |
+| Interrupt rules | Tim-approval rules in CLAUDE.md, $250 rule (planned) | Fine as is |
+
+## How we could achieve it (Tim-sized version, phased)
+**Phase 0, free, no new tools:** one knowledge folder per business (offer, brand voice, FAQ, prices, shipping/refunds). This is what every agent reads. Tim fills blanks.
+**Phase 1, "CEO + scoreboard":** Monday goals per business (3-4 numbers each), handed to the existing agents; Friday score. Business numbers added to the morning brief ("morning page").
+**Phase 2, CMO for one business:** the growth agent draft (research what's working, adapt, make, test 2-3 versions, measure sales). Start with the business closest to sales.
+**Phase 3, CRO = the EA agent draft:** FAQ replies to DMs/comments via Blotato, escalate non-FAQ and orders over $250.
+**Phase 4, only after sales exist:** COO/CFO pieces (support inbox, Stripe/Shopify order + refund watch, payment matching). Ads with a hard daily cap and Tim approval (spends money).
+
+## Limits / costs to decide
+- Claude usage limits: dozens of agents per day won't fit the current plan; batch work into a few routines.
+- Blotato Starter = 5 accounts; adding PL/Propa Pit back needs a higher plan ($).
+- Voice/phone agents, HubSpot, Zendesk, QuickBooks: paid tools we don't need yet.
+- Tim's approval rules stay: money, public trade posts, PL posts, emails, deletes.
+
+## Decision for Tim
+Build this as the upgrade (fold it into the saved Jarvis upgrade plan), starting with Phase 0 + 1? Or keep it as research only for now.
