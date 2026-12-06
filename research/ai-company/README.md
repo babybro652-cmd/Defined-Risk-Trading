@@ -65,3 +65,11 @@ Planning notes, not built:
 - **Learn from outside too:** trend/competitor research per niche, adapted (never copied), logged in research/ with recheck dates so it isn't repeated.
 - **Tim's feedback is a lesson:** every "change this" from Tim gets written to memory so it's never repeated (already done for DRT: motto, CTAs, filler words).
 - Existing start: memory/drt.md learnings (6:40 PM trade reels with price/time first words do best; FB text-only flops).
+
+## Requirement (Tim 12/6): each business has its own content routine
+- No one-size routine. Each business brief defines its own content playbook: starting format, platforms, cadence, voice, what counts as a win (sales, leads, follows).
+- Two main shapes:
+  - **Long-form first, then repurpose:** one long piece (video, podcast, article, course module) cut into shorts, carousels, quotes, posts per platform (repurpose skill / Blotato create_source).
+  - **Short-native:** infographics, short videos, cards, carousels made directly.
+- Draft fits to confirm with Tim later (guesses): DRT = trade footage/screen recordings + course modules as long form; PL = long-form money explainers repurposed; Propa Pit = short product/lifestyle videos + graphics; Legionz = before/after short videos and photos; Peace by Page = short calming infographics/quote cards.
+- The learn/adjust/pivot loop runs per business, on that business's own playbook and numbers.
