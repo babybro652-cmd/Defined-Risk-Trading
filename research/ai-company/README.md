@@ -42,7 +42,10 @@ Source: ReStructure AI Europe FB reel, 51.2K views, 2 days old (screenshots/01-1
 - Voice/phone agents, HubSpot, Zendesk, QuickBooks: paid tools we don't need yet.
 - Tim's approval rules stay: money, public trade posts, PL posts, emails, deletes.
 
-## Decision for Tim
+## Status
+Tim 12/6: "Hold off. We still planning." Do not build any of this.
+
+## Decision for Tim (later)
 Build this as the upgrade (fold it into the saved Jarvis upgrade plan), starting with Phase 0 + 1? Or keep it as research only for now.
 
 ## Tim follow-up (12/6): roles across ALL businesses + more apps
