@@ -2,6 +2,7 @@
 
 Dated bullets. Newest first. Keep under ~150 lines.
 
+- 2026-12-06 · Daily: TikTok 7 AM reused 12/5 weekend card (8109121), IG 12:30 Sunday-prep reel (8109132), FB 5 PM day-job lunch-clock reel (8109140). No footage since 12/3, so no Short / night review. Forest palette week ends today; pick a new palette 12/7.
 - 2026-12-05 · Weekly check (full report posts/analytics/2026-12-05-weekly.md):
   - Indicators: CRT Pro ES, VMap, CRT+Divergence log all logging through 12/4. Volume Bubbles silent since 11/25 (TradingView alert off/expired; Tim to re-create; sheet script fine). CRT Setups idle since 9/28 (not in test).
   - Social: no posts 11/29-12/2 (Blotato expired). Prior week views: TikTok 3,183, FB 3,337, IG 2,770, YT 193 (0 subs).
