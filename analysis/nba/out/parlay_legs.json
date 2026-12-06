@@ -227,12 +227,12 @@
    "note": "69 starts"
   },
   {
-   "player": "Josh Hart",
+   "player": "Landry Shamet",
    "team": "NY",
    "game": "WSH @ NY",
    "market": "3+ threes",
-   "p": 0.212,
-   "note": "70 starts"
+   "p": 0.359,
+   "note": "21 starts"
   },
   {
    "player": "Mikal Bridges",
@@ -251,12 +251,12 @@
    "note": "100 starts"
   },
   {
-   "player": "OG Anunoby",
+   "player": "Josh Hart",
    "team": "NY",
    "game": "WSH @ NY",
    "market": "3+ threes",
-   "p": 0.352,
-   "note": "86 starts"
+   "p": 0.212,
+   "note": "70 starts"
   },
   {
    "player": "Karl-Anthony Towns",
@@ -321,14 +321,6 @@
    "market": "3+ threes",
    "p": 0.125,
    "note": "36 starts"
-  },
-  {
-   "player": "Jaden McDaniels",
-   "team": "MIN",
-   "game": "LAC @ MIN",
-   "market": "3+ threes",
-   "p": 0.197,
-   "note": "96 starts"
   },
   {
    "player": "Austin Reaves",

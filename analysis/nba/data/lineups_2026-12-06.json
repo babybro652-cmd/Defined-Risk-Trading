@@ -1,16 +1,128 @@
 {
- "PHX": {"five": ["Devin Booker", "Dillon Brooks", "Collin Gillespie", "Miles Bridges", "Oso Ighodaro"]},
- "HOU": {"five": ["Amen Thompson", "Kevin Durant", "Fred VanVleet", "Jabari Smith Jr.", "Alperen Sengun"]},
- "MIL": {"five": ["Tyler Herro", "Jaime Jaquez Jr.", "Ryan Rollins", "Kyle Kuzma", "Kel'el Ware"]},
- "UTAH": {"five": ["Darryn Peterson", "Brice Sensabaugh", "Keyonte George", "Ace Bailey", "Jusuf Nurkic"]},
- "ORL": {"five": ["Desmond Bane", "Franz Wagner", "Jalen Suggs", "Wendell Carter Jr.", "Goga Bitadze"]},
- "CLE": {"five": ["Donovan Mitchell", "Jaylon Tyson", "James Harden", "Peyton Watson", "Jarrett Allen"]},
- "WSH": {"five": ["Kyshawn George", "AJ Dybantsa", "Trae Young", "Anthony Davis", "Alex Sarr"]},
- "NY": {"five": ["Josh Hart", "Mikal Bridges", "Jalen Brunson", "OG Anunoby", "Karl-Anthony Towns"]},
- "LAC": {"five": ["Brandon Ingram", "Derrick Jones Jr.", "Darius Garland", "Rui Hachimura", "Brook Lopez"]},
- "MIN": {"five": ["Ayo Dosunmu", "Jonathan Kuminga", "Terrence Shannon Jr.", "Jaden McDaniels", "Rudy Gobert"]},
- "LAL": {"five": ["Austin Reaves", "Matisse Thybulle", "Luka Doncic", "Jake LaRavia", "Walker Kessler"]},
- "OKC": {"five": ["Bennett Stirtz", "Ajay Mitchell", "Shai Gilgeous-Alexander", "Kenrich Williams", "Isaiah Hartenstein"]},
- "SAC": {"five": ["Emanuel Sharp", "De'Andre Hunter", "Darius Acuff Jr.", "Keegan Murray", "Domantas Sabonis"]},
- "DEN": {"five": ["Christian Braun", "Cameron Johnson", "Jamal Murray", "Aaron Gordon", "Nikola Jokic"]}
+ "PHX": {
+  "five": [
+   "Devin Booker",
+   "Dillon Brooks",
+   "Collin Gillespie",
+   "Miles Bridges",
+   "Oso Ighodaro"
+  ]
+ },
+ "HOU": {
+  "five": [
+   "Amen Thompson",
+   "Kevin Durant",
+   "Fred VanVleet",
+   "Jabari Smith Jr.",
+   "Alperen Sengun"
+  ]
+ },
+ "MIL": {
+  "five": [
+   "Tyler Herro",
+   "Jaime Jaquez Jr.",
+   "Ryan Rollins",
+   "Kyle Kuzma",
+   "Kel'el Ware"
+  ]
+ },
+ "UTAH": {
+  "five": [
+   "Darryn Peterson",
+   "Brice Sensabaugh",
+   "Keyonte George",
+   "Ace Bailey",
+   "Jusuf Nurkic"
+  ]
+ },
+ "ORL": {
+  "five": [
+   "Desmond Bane",
+   "Franz Wagner",
+   "Jalen Suggs",
+   "Wendell Carter Jr.",
+   "Goga Bitadze"
+  ]
+ },
+ "CLE": {
+  "five": [
+   "Donovan Mitchell",
+   "Jaylon Tyson",
+   "James Harden",
+   "Peyton Watson",
+   "Jarrett Allen"
+  ]
+ },
+ "WSH": {
+  "five": [
+   "Kyshawn George",
+   "AJ Dybantsa",
+   "Trae Young",
+   "Anthony Davis",
+   "Alex Sarr"
+  ]
+ },
+ "NY": {
+  "five": [
+   "Landry Shamet",
+   "Mikal Bridges",
+   "Jalen Brunson",
+   "Josh Hart",
+   "Karl-Anthony Towns"
+  ]
+ },
+ "LAC": {
+  "five": [
+   "Brandon Ingram",
+   "Derrick Jones Jr.",
+   "Darius Garland",
+   "Rui Hachimura",
+   "Brook Lopez"
+  ]
+ },
+ "MIN": {
+  "five": [
+   "Ayo Dosunmu",
+   "Jonathan Kuminga",
+   "Terrence Shannon Jr.",
+   "Jaden McDaniels",
+   "Rudy Gobert"
+  ]
+ },
+ "LAL": {
+  "five": [
+   "Austin Reaves",
+   "Matisse Thybulle",
+   "Luka Doncic",
+   "Jake LaRavia",
+   "Walker Kessler"
+  ]
+ },
+ "OKC": {
+  "five": [
+   "Bennett Stirtz",
+   "Ajay Mitchell",
+   "Shai Gilgeous-Alexander",
+   "Kenrich Williams",
+   "Isaiah Hartenstein"
+  ]
+ },
+ "SAC": {
+  "five": [
+   "Emanuel Sharp",
+   "De'Andre Hunter",
+   "Darius Acuff Jr.",
+   "Keegan Murray",
+   "Domantas Sabonis"
+  ]
+ },
+ "DEN": {
+  "five": [
+   "Christian Braun",
+   "Cameron Johnson",
+   "Jamal Murray",
+   "Aaron Gordon",
+   "Nikola Jokic"
+  ]
+ }
 }
