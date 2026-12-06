@@ -17,3 +17,6 @@ Researched: 2026-12-03 · Recheck by: 2027-01-03 · By: jarvis (from Tim)
 - 1 PM top picks (not played): 3-1. Played: Rivo W (top pick), abizz W (backup), Rkzinho L (backup). Overall 5-2.
 ## Sources
 - Tim, chat 12/3/2026
+
+## 12/5 LGC slip (3-0 after KaiR0N- U32.5, ksloks U27.5, lack1 O14.5 HS)
+- Pick 4 (Tim): Deni Avdija Under 26.5 points, MEM @ POR 10 PM. Our projection 25 (Higher only at 22.5 or lower), so Under 26.5 is a lean with the model, about 1.5 pts of cushion. 7 more to win.
