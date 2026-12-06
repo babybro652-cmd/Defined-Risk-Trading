@@ -54,3 +54,14 @@ Build this as the upgrade (fold it into the saved Jarvis upgrade plan), starting
 - **Higgsfield:** AI video generation (text/image to video, effects, avatars). No Claude connector in the registry (checked 12/6). Options: its API via an API key (network secret) and a small script, or keep using the existing "generate" skill (kie.ai, cheapest-model routing, spend cap ledger) which already does AI video. Paid per generation either way: needs Tim's approval and a monthly cap.
 - **"Strike":** assumed Stripe (payments). Stripe connector exists in the registry (read balances, payments, refunds; write needs care). Useful for the CFO role once there are sales. Confirm with Tim.
 - **Others in the registry worth it later:** QuickBooks (books), Shopify (already connected; Propa Pit orders), Jotform (connected; forms/leads).
+
+## Requirement (Tim 12/6): agents learn, adjust, pivot (esp. content + social growth)
+Planning notes, not built:
+- **Measure every post:** views, watch time/retention, saves, shares, follows gained, profile visits, link clicks; pulled 24h and 7d after posting (Blotato analytics; followers.csv weekly).
+- **Tag every post** with hook type, format (footage, card, voiceover, carousel), topic, length, post time, platform, CTA. That makes patterns findable.
+- **Weekly review (CMO):** rank last week's posts, find what beat the account average and what flopped, write 3 lessons to memory/<business>.md with evidence (numbers).
+- **Adjust rules:** do more of what beat average 2+ weeks in a row; drop a format/hook after it trails average 2-3 weeks; always keep ~20% of slots for tests (new hooks, formats, trends from research).
+- **Pivot trigger:** if an account's follows/views are flat or down 3-4 weeks, stop and propose a new direction (niche angle, format, platform focus) to Tim with the data, instead of repeating.
+- **Learn from outside too:** trend/competitor research per niche, adapted (never copied), logged in research/ with recheck dates so it isn't repeated.
+- **Tim's feedback is a lesson:** every "change this" from Tim gets written to memory so it's never repeated (already done for DRT: motto, CTAs, filler words).
+- Existing start: memory/drt.md learnings (6:40 PM trade reels with price/time first words do best; FB text-only flops).
