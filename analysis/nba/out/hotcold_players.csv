@@ -9,21 +9,20 @@ Josh Okogie,UTAH,2,1,0.12,2.57,0.24,luck,1,0.31
 Lauri Markkanen,UTAH,8,3,0.85,2.48,0.087,watch,3,1.78
 Jalen Johnson,ATL,19,5,1.92,2.35,0.073,watch,5,3.73
 Scottie Barnes,TOR,15,5,1.95,2.35,0.071,watch,10,4.07
+Paul George,BOS,19,6,2.54,2.34,0.065,watch,8,5.53
 Jaime Jaquez Jr.,MIL,16,4,1.41,2.28,0.093,watch,2,3.28
 Buddy Hield,CHI,6,2,0.52,2.17,0.174,luck,1,1.39
 Ivica Zubac,IND,17,5,2.21,2.01,0.12,luck,4,3.44
 Dominick Barlow,PHI,3,1,0.19,1.91,0.359,luck,1,0.27
 Damian Lillard,POR,18,4,1.73,1.82,0.174,luck,3,4.15
-Paul George,BOS,18,5,2.4,1.81,0.161,luck,7,5.21
 Austin Reaves,LAL,16,4,1.84,1.7,0.205,luck,4,2.95
 De'Aaron Fox,SA,21,5,2.51,1.67,0.195,luck,5,4.42
 Jarrett Allen,CLE,19,6,3.3,1.63,0.194,luck,5,3.99
 Julian Champagnie,SA,10,2,0.7,1.62,0.302,luck,1,1.25
-John Collins,DET,21,5,2.58,1.61,0.211,luck,5,4.8
 Landry Shamet,NY,9,2,0.71,1.6,0.31,luck,3,1.66
 Sam Hauser,BOS,4,1,0.26,1.5,0.474,luck,1,0.63
+John Collins,DET,22,5,2.72,1.48,0.252,luck,5,5.03
 Cason Wallace,OKC,3,1,0.27,1.48,0.493,luck,1,0.76
-Isaiah Joe,DET,3,1,0.27,1.48,0.493,luck,2,0.65
 Tyrese Maxey,PHI,23,5,2.73,1.46,0.258,luck,7,6.07
 Dean Wade,PHI,6,1,0.27,1.43,0.487,luck,1,0.56
 Zion Williamson,NO,20,4,2.1,1.39,0.302,luck,2,3.63
@@ -37,11 +36,12 @@ Moussa Diabate,CHA,17,3,1.53,1.25,0.385,luck,2,2.04
 LeBron James,PHI,18,3,1.57,1.2,0.404,luck,7,2.92
 AJ Dybantsa,WSH,18,3,1.57,1.2,0.407,luck,4,3.51
 Matisse Thybulle,LAL,22,3,1.57,1.19,0.408,luck,3,3.11
-Zach Edey,MEM,17,4,2.32,1.18,0.389,luck,4,3.09
 Darius Acuff Jr.,SAC,20,3,1.58,1.18,0.415,luck,3,4.35
 Miles Bridges,PHX,21,3,1.63,1.11,0.442,luck,3,3.1
 Darius Garland,LAC,21,4,2.4,1.1,0.427,luck,6,5.7
+Isaiah Joe,DET,4,1,0.37,1.08,0.648,luck,3,0.9
 Tyler Herro,MIL,21,3,1.67,1.07,0.464,luck,4,3.96
+Zach Edey,MEM,18,4,2.46,1.06,0.45,luck,4,3.28
 Jaden McDaniels,MIN,23,4,2.45,1.05,0.45,luck,7,4.91
 Bennett Stirtz,OKC,4,1,0.39,1.04,0.668,luck,2,0.84
 Klay Thompson,MIA,20,3,1.72,1.02,0.491,luck,7,4.54
@@ -50,13 +50,13 @@ Brayden Burries,MIL,11,2,1.06,0.96,0.577,luck,4,2.7
 Braden Smith,IND,6,1,0.42,0.92,0.712,luck,1,0.96
 Amen Thompson,HOU,21,3,1.82,0.91,0.546,luck,5,3.3
 Brandin Podziemski,GS,19,3,1.83,0.91,0.549,luck,4,4.25
-Jaylen Wells,MEM,23,3,1.85,0.88,0.563,luck,5,3.71
 Jabari Walker,PHI,5,1,0.46,0.84,0.765,luck,1,0.74
-Jayson Tatum,BOS,20,4,2.73,0.83,0.574,luck,6,6.04
+Jaylen Wells,MEM,24,3,1.94,0.8,0.61,luck,5,3.9
 Mikel Brown Jr.,BKN,6,1,0.47,0.8,0.778,luck,2,1.27
 Hugo Gonzalez,BOS,7,1,0.48,0.78,0.785,luck,2,1.12
 Kelly Oubre Jr.,IND,14,2,1.19,0.77,0.675,luck,3,2.62
 Grayson Allen,CHA,5,1,0.5,0.75,0.814,luck,2,1.3
+Jayson Tatum,BOS,21,4,2.86,0.73,0.636,luck,6,6.31
 Trey Murphy III,NO,13,2,1.23,0.73,0.707,luck,4,3.21
 Oso Ighodaro,PHX,14,2,1.23,0.73,0.705,luck,2,1.92
 Kevin Huerter,DET,7,1,0.54,0.66,0.854,luck,2,1.28
@@ -93,16 +93,16 @@ Franz Wagner,ORL,20,3,2.75,0.16,1.0,luck,3,4.78
 RJ Barrett,TOR,14,2,1.81,0.16,1.0,luck,2,3.72
 Jakob Poeltl,TOR,16,2,1.81,0.15,1.0,luck,2,2.17
 Andrew Wiggins,MIA,9,1,0.89,0.13,1.0,luck,2,1.64
-Sidy Cissoko,POR,13,1,0.91,0.1,1.0,luck,1,2.16
 Christian Braun,DEN,19,1,0.93,0.08,1.0,luck,1,1.54
 Stephen Curry,GS,10,1,0.94,0.06,1.0,luck,2,2.4
+Sidy Cissoko,POR,14,1,0.96,0.04,1.0,luck,1,2.3
 VJ Edgecombe,PHI,23,2,1.96,0.03,1.0,luck,4,4.46
 Kenrich Williams,OKC,12,1,0.98,0.03,1.0,luck,4,2.12
 Herbert Jones,NO,15,1,0.97,0.03,1.0,luck,3,2.92
 Kingston Flemings,ATL,11,1,0.98,0.02,1.0,luck,3,2.23
 Jake LaRavia,LAL,16,1,1.01,-0.01,1.0,luck,1,1.66
-Duncan Robinson,DET,14,1,1.03,-0.03,1.0,luck,3,2.56
 Daniel Gafford,DAL,22,2,2.07,-0.05,1.0,luck,3,2.96
+Duncan Robinson,DET,15,1,1.12,-0.11,1.0,luck,3,2.75
 Jared McCain,OKC,12,1,1.11,-0.11,1.0,luck,3,2.71
 Pascal Siakam,IND,21,2,2.17,-0.12,1.0,luck,4,4.2
 Devin Vassell,SA,21,2,2.18,-0.13,1.0,luck,6,4.27
@@ -110,7 +110,6 @@ Stephon Castle,SA,22,2,2.2,-0.14,1.0,luck,4,3.6
 Ryan Rollins,MIL,14,1,1.14,-0.14,1.0,luck,3,3.05
 Jeremiah Fears,NO,23,2,2.22,-0.15,1.0,luck,8,5.74
 Keyonte George,UTAH,22,2,2.23,-0.17,1.0,luck,5,5.42
-Daniss Jenkins,DET,13,1,1.2,-0.19,1.0,luck,2,2.84
 Leaky Black,SAC,1,0,0.03,-0.19,1.0,luck,0,0.12
 Mike Conley,BOS,1,0,0.05,-0.22,1.0,luck,0,0.1
 Ousmane Dieng,MIL,1,0,0.05,-0.24,1.0,luck,1,0.17
@@ -120,6 +119,7 @@ Zach LaVine,SAC,15,1,1.26,-0.25,1.0,luck,2,3.13
 Jahmai Mashack,MEM,1,0,0.06,-0.25,1.0,luck,0,0.14
 Michael Porter Jr.,BKN,20,2,2.37,-0.26,1.0,luck,3,5.68
 Aaron Nesmith,IND,18,1,1.29,-0.26,1.0,luck,2,3.37
+Daniss Jenkins,DET,14,1,1.29,-0.26,1.0,luck,2,3.04
 Charles Bassey,GS,8,1,1.27,-0.26,1.0,luck,1,1.42
 Julius Randle,BKN,21,2,2.39,-0.27,1.0,luck,5,5.1
 Jaylin Williams,OKC,1,0,0.07,-0.27,1.0,luck,0,0.18
@@ -170,7 +170,7 @@ Nikola Jokic,DEN,20,3,3.67,-0.39,0.973,luck,5,5.57
 Tari Eason,HOU,2,0,0.14,-0.39,1.0,luck,0,0.28
 Clint Capela,HOU,1,0,0.13,-0.39,1.0,luck,0,0.19
 Dylan Cardwell,SAC,2,0,0.14,-0.39,1.0,luck,0,0.23
-Ausar Thompson,DET,20,1,1.49,-0.41,1.0,luck,2,2.9
+Cedric Coward,MEM,23,2,2.63,-0.41,1.0,luck,5,5.43
 Georges Niang,GS,2,0,0.15,-0.41,1.0,luck,1,0.33
 Thomas Bryant,CLE,1,0,0.15,-0.41,1.0,luck,0,0.21
 OG Anunoby,NY,18,1,1.5,-0.42,1.0,luck,2,2.92
@@ -191,6 +191,7 @@ Baylor Scheierman,BOS,3,0,0.19,-0.46,1.0,luck,1,0.48
 Luka Garza,BOS,2,0,0.19,-0.46,1.0,luck,0,0.35
 Jayson Kent,POR,2,0,0.19,-0.46,1.0,luck,0,0.41
 Aaron Wiggins,ATL,2,0,0.19,-0.46,1.0,luck,1,0.44
+Ausar Thompson,DET,21,1,1.56,-0.47,1.0,luck,2,3.03
 Joan Beringer,MIN,2,0,0.2,-0.47,1.0,luck,0,0.31
 Jamal Shead,TOR,3,0,0.21,-0.47,1.0,luck,0,0.55
 Mario Hezonja,CLE,2,0,0.2,-0.47,1.0,luck,0,0.38
@@ -201,7 +202,6 @@ Kyrie Irving,DAL,18,1,1.58,-0.48,1.0,luck,3,3.96
 Graham Ike,GS,2,0,0.21,-0.48,1.0,luck,0,0.4
 Myron Gardner,MIA,3,0,0.22,-0.48,1.0,luck,1,0.4
 LJ Cryer,GS,2,0,0.21,-0.48,1.0,luck,1,0.46
-Derrick White,BOS,21,1,1.59,-0.49,1.0,luck,3,3.7
 Rui Hachimura,LAC,18,1,1.59,-0.49,1.0,luck,3,3.55
 Will Richard,GS,4,0,0.23,-0.49,1.0,luck,1,0.59
 Adem Bona,PHI,3,0,0.22,-0.49,1.0,luck,0,0.27
@@ -210,22 +210,23 @@ Bobby Portis,MIA,2,0,0.22,-0.5,1.0,luck,1,0.43
 Dylan Harper,SA,17,1,1.62,-0.51,1.0,luck,2,2.56
 Chaney Johnson,BKN,4,0,0.25,-0.52,1.0,luck,1,0.51
 Javonte Green,DET,3,0,0.25,-0.52,1.0,luck,1,0.53
+Derrick White,BOS,22,1,1.66,-0.54,0.991,luck,3,3.88
 Jalen Duren,DET,2,0,0.26,-0.54,1.0,luck,0,0.43
 Ryan Kalkbrenner,CHA,3,0,0.27,-0.54,1.0,luck,0,0.27
 Jalen Williams,OKC,3,0,0.28,-0.56,1.0,luck,1,0.66
 Nic Claxton,CHI,2,0,0.28,-0.57,1.0,luck,0,0.37
 Alperen Sengun,HOU,20,2,2.91,-0.58,0.853,luck,3,5.37
-Toumani Camara,POR,22,1,1.72,-0.58,0.953,luck,5,4.05
 Nate Ament,MIL,4,0,0.31,-0.58,1.0,luck,0,0.71
 Micah Peavy,OKC,5,0,0.32,-0.59,1.0,luck,0,0.74
 Mikal Bridges,NY,22,1,1.77,-0.6,0.925,luck,2,4.06
-Kris Murray,MEM,6,0,0.34,-0.6,1.0,luck,1,0.68
 DeAndre Jordan,NO,4,0,0.35,-0.62,1.0,luck,0,0.51
 Dyson Daniels,ATL,22,1,1.81,-0.63,0.899,luck,5,3.52
 Kawhi Leonard,TOR,2,0,0.33,-0.63,1.0,luck,0,0.56
+Toumani Camara,POR,23,1,1.81,-0.63,0.897,luck,5,4.26
 Anthony Davis,WSH,19,2,3.02,-0.64,0.796,luck,6,5.14
 Cam Spencer,MEM,5,0,0.39,-0.65,1.0,luck,1,0.85
 Sam Merrill,CLE,4,0,0.39,-0.65,1.0,luck,2,0.81
+Kris Murray,MEM,7,0,0.4,-0.65,1.0,luck,1,0.8
 Chet Holmgren,OKC,3,0,0.38,-0.66,1.0,luck,0,0.62
 Gui Santos,GS,7,0,0.42,-0.67,1.0,luck,1,0.92
 Jaylon Tyson,CLE,5,0,0.41,-0.67,1.0,luck,0,0.81
@@ -252,7 +253,6 @@ Peyton Watson,CLE,18,1,2.02,-0.76,0.77,luck,4,3.97
 Pelle Larsson,MIA,9,0,0.54,-0.76,1.0,luck,0,0.89
 Jusuf Nurkic,UTAH,4,0,0.5,-0.76,1.0,luck,1,0.71
 Ziaire Williams,LAL,7,0,0.55,-0.77,1.0,luck,1,0.96
-Deni Avdija,POR,20,1,2.04,-0.77,0.761,luck,5,4.13
 Wendell Carter Jr.,ORL,20,2,3.3,-0.78,0.673,luck,3,4.38
 Isaiah Stewart,MEM,4,0,0.53,-0.78,1.0,luck,2,0.82
 Jase Richardson,ORL,7,0,0.57,-0.79,1.0,luck,1,1.15
@@ -261,6 +261,7 @@ Danny Wolf,BKN,11,0,0.59,-0.79,1.0,luck,0,1.31
 Jaylen Brown,PHI,16,1,2.07,-0.8,0.735,luck,1,4.37
 Brandon Miller,CHA,18,1,2.09,-0.8,0.728,luck,2,5.21
 Allen Graves,TOR,6,0,0.6,-0.82,1.0,luck,0,1.04
+Deni Avdija,POR,21,1,2.15,-0.83,0.7,luck,6,4.36
 Zaccharie Risacher,DAL,9,0,0.64,-0.83,1.0,luck,2,1.81
 Keegan Murray,SAC,11,0,0.67,-0.84,1.0,luck,2,1.65
 Kris Dunn,LAC,13,0,0.66,-0.84,1.0,luck,0,1.44
@@ -273,22 +274,21 @@ Dillon Brooks,PHX,21,1,2.32,-0.92,0.619,luck,5,5.32
 Caleb Wilson,CHI,10,0,0.79,-0.93,0.879,luck,1,1.91
 Isaiah Hartenstein,OKC,22,1,2.37,-0.94,0.597,luck,3,3.73
 Dejounte Murray,NO,9,0,0.82,-0.95,0.848,luck,2,1.9
-Ja Morant,POR,7,0,0.79,-0.95,0.859,luck,0,1.82
 Domantas Sabonis,SAC,19,1,2.36,-0.95,0.593,luck,7,4.08
 Saddiq Bey,NO,8,0,0.81,-0.95,0.852,luck,1,1.99
-Jordan Walsh,BOS,12,0,0.86,-0.96,0.822,luck,1,1.57
 CJ McCollum,ATL,9,0,0.86,-0.97,0.811,luck,2,1.96
+Jordan Walsh,BOS,13,0,0.92,-0.99,0.773,luck,1,1.69
 Onyeka Okongwu,ATL,22,1,2.46,-0.99,0.556,luck,2,4.4
-Donovan Clingan,POR,22,1,2.49,-1.01,0.54,luck,4,3.67
+Ja Morant,POR,8,0,0.9,-1.01,0.77,luck,0,2.06
 Josh Hart,NY,17,0,0.98,-1.02,0.725,luck,1,2.04
-Cedric Coward,MEM,22,1,2.51,-1.02,0.531,luck,4,5.19
 Donovan Mitchell,CLE,21,1,2.53,-1.02,0.524,luck,3,4.69
+Donovan Clingan,POR,23,1,2.61,-1.06,0.492,luck,4,3.85
 Paul Reed,DET,7,0,0.96,-1.06,0.709,luck,1,1.47
 Collin Murray-Boyles,TOR,8,0,0.98,-1.06,0.698,luck,2,1.74
 Jalen Suggs,ORL,11,0,1.03,-1.07,0.678,luck,1,2.13
-Ty Jerome,MEM,18,1,2.6,-1.07,0.487,luck,2,5.06
 Davion Mitchell,MIA,21,0,1.1,-1.08,0.644,luck,1,2.09
 Jaxson Hayes,UTAH,12,0,1.08,-1.09,0.647,luck,1,1.6
+Ty Jerome,MEM,19,1,2.72,-1.13,0.444,luck,2,5.31
 Anthony Black,ORL,13,0,1.17,-1.13,0.59,luck,3,2.11
 Karl-Anthony Towns,NY,20,1,2.79,-1.16,0.421,luck,5,4.27
 Josh Giddey,CHI,20,0,1.29,-1.18,0.525,luck,3,3.24
@@ -297,6 +297,6 @@ Immanuel Quickley,TOR,18,0,1.39,-1.23,0.471,luck,1,2.91
 Cade Cunningham,DET,15,0,1.51,-1.3,0.405,luck,3,3.53
 Kyshawn George,WSH,22,0,1.66,-1.34,0.355,luck,5,3.68
 Derrick Jones Jr.,LAC,20,0,1.69,-1.36,0.343,luck,2,3.36
-Neemias Queta,BOS,16,0,1.8,-1.43,0.296,luck,0,2.19
+Neemias Queta,BOS,17,0,1.9,-1.47,0.264,luck,0,2.3
 Yaxel Lendeborg,GS,21,0,2.2,-1.57,0.195,luck,3,4.32
 Alex Sarr,WSH,21,0,2.39,-1.64,0.158,luck,3,4.64

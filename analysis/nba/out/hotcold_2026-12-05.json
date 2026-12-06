@@ -1,0 +1,469 @@
+{
+ "through": "2026-12-05",
+ "d7_from": "2026-11-29",
+ "model": [
+  {
+   "cat": "Top 3 overall",
+   "d7": {
+    "n": 104,
+    "hits": 13,
+    "exp": 14.76,
+    "z": -0.5,
+    "pval": 0.745
+   },
+   "season": {
+    "n": 604,
+    "hits": 80,
+    "exp": 83.89,
+    "z": -0.46,
+    "pval": 0.697
+   }
+  },
+  {
+   "cat": "Rank 1",
+   "d7": {
+    "n": 35,
+    "hits": 3,
+    "exp": 6.12,
+    "z": -1.4,
+    "pval": 0.23
+   },
+   "season": {
+    "n": 202,
+    "hits": 25,
+    "exp": 33.92,
+    "z": -1.69,
+    "pval": 0.103
+   }
+  },
+  {
+   "cat": "Rank 2",
+   "d7": {
+    "n": 35,
+    "hits": 5,
+    "exp": 4.56,
+    "z": 0.22,
+    "pval": 0.973
+   },
+   "season": {
+    "n": 201,
+    "hits": 27,
+    "exp": 26.42,
+    "z": 0.12,
+    "pval": 0.967
+   }
+  },
+  {
+   "cat": "Rank 3",
+   "d7": {
+    "n": 34,
+    "hits": 5,
+    "exp": 4.08,
+    "z": 0.49,
+    "pval": 0.773
+   },
+   "season": {
+    "n": 201,
+    "hits": 28,
+    "exp": 23.56,
+    "z": 0.97,
+    "pval": 0.383
+   }
+  },
+  {
+   "cat": "Play list (bets)",
+   "d7": {
+    "n": 42,
+    "hits": 7,
+    "exp": 6.38,
+    "z": 0.27,
+    "pval": 0.92
+   },
+   "season": {
+    "n": 162,
+    "hits": 21,
+    "exp": 24.06,
+    "z": -0.68,
+    "pval": 0.581
+   }
+  },
+  {
+   "cat": "Team FB top 2",
+   "d7": {
+    "n": 139,
+    "hits": 31,
+    "exp": 35.15,
+    "z": -0.82,
+    "pval": 0.478
+   },
+   "season": {
+    "n": 802,
+    "hits": 188,
+    "exp": 203.29,
+    "z": -1.25,
+    "pval": 0.226
+   }
+  },
+  {
+   "cat": "Method longshots",
+   "d7": {
+    "n": 15,
+    "hits": 0,
+    "exp": 1.16,
+    "z": -1.13,
+    "pval": 0.596
+   },
+   "season": {
+    "n": 48,
+    "hits": 3,
+    "exp": 3.59,
+    "z": -0.33,
+    "pval": 1.0
+   }
+  }
+ ],
+ "games": 328,
+ "bench_first": 0,
+ "hot": [
+  {
+   "player": "Aday Mara",
+   "tm": "OKC",
+   "starts": 6,
+   "hits": 3,
+   "exp": 0.7,
+   "z": 2.95,
+   "pval": 0.047,
+   "tag": "watch",
+   "fs": 2,
+   "fs_exp": 1.04
+  },
+  {
+   "player": "Nolan Traore",
+   "tm": "BKN",
+   "starts": 10,
+   "hits": 3,
+   "exp": 0.72,
+   "z": 2.8,
+   "pval": 0.06,
+   "tag": "watch",
+   "fs": 3,
+   "fs_exp": 1.83
+  },
+  {
+   "player": "Lauri Markkanen",
+   "tm": "UTAH",
+   "starts": 8,
+   "hits": 3,
+   "exp": 0.85,
+   "z": 2.48,
+   "pval": 0.087,
+   "tag": "watch",
+   "fs": 3,
+   "fs_exp": 1.78
+  },
+  {
+   "player": "Jalen Johnson",
+   "tm": "ATL",
+   "starts": 19,
+   "hits": 5,
+   "exp": 1.92,
+   "z": 2.35,
+   "pval": 0.073,
+   "tag": "watch",
+   "fs": 5,
+   "fs_exp": 3.73
+  },
+  {
+   "player": "Scottie Barnes",
+   "tm": "TOR",
+   "starts": 15,
+   "hits": 5,
+   "exp": 1.95,
+   "z": 2.35,
+   "pval": 0.071,
+   "tag": "watch",
+   "fs": 10,
+   "fs_exp": 4.07
+  },
+  {
+   "player": "Paul George",
+   "tm": "BOS",
+   "starts": 19,
+   "hits": 6,
+   "exp": 2.54,
+   "z": 2.34,
+   "pval": 0.065,
+   "tag": "watch",
+   "fs": 8,
+   "fs_exp": 5.53
+  },
+  {
+   "player": "Jaime Jaquez Jr.",
+   "tm": "MIL",
+   "starts": 16,
+   "hits": 4,
+   "exp": 1.41,
+   "z": 2.28,
+   "pval": 0.093,
+   "tag": "watch",
+   "fs": 2,
+   "fs_exp": 3.28
+  },
+  {
+   "player": "Buddy Hield",
+   "tm": "CHI",
+   "starts": 6,
+   "hits": 2,
+   "exp": 0.52,
+   "z": 2.17,
+   "pval": 0.174,
+   "tag": "luck",
+   "fs": 1,
+   "fs_exp": 1.39
+  },
+  {
+   "player": "Ivica Zubac",
+   "tm": "IND",
+   "starts": 17,
+   "hits": 5,
+   "exp": 2.21,
+   "z": 2.01,
+   "pval": 0.12,
+   "tag": "luck",
+   "fs": 4,
+   "fs_exp": 3.44
+  },
+  {
+   "player": "Damian Lillard",
+   "tm": "POR",
+   "starts": 18,
+   "hits": 4,
+   "exp": 1.73,
+   "z": 1.82,
+   "pval": 0.174,
+   "tag": "luck",
+   "fs": 3,
+   "fs_exp": 4.15
+  }
+ ],
+ "cold": [
+  {
+   "player": "Alex Sarr",
+   "tm": "WSH",
+   "starts": 21,
+   "hits": 0,
+   "exp": 2.39,
+   "z": -1.64,
+   "pval": 0.158,
+   "tag": "luck",
+   "fs": 3,
+   "fs_exp": 4.64
+  },
+  {
+   "player": "Yaxel Lendeborg",
+   "tm": "GS",
+   "starts": 21,
+   "hits": 0,
+   "exp": 2.2,
+   "z": -1.57,
+   "pval": 0.195,
+   "tag": "luck",
+   "fs": 3,
+   "fs_exp": 4.32
+  },
+  {
+   "player": "Neemias Queta",
+   "tm": "BOS",
+   "starts": 17,
+   "hits": 0,
+   "exp": 1.9,
+   "z": -1.47,
+   "pval": 0.264,
+   "tag": "luck",
+   "fs": 0,
+   "fs_exp": 2.3
+  },
+  {
+   "player": "Derrick Jones Jr.",
+   "tm": "LAC",
+   "starts": 20,
+   "hits": 0,
+   "exp": 1.69,
+   "z": -1.36,
+   "pval": 0.343,
+   "tag": "luck",
+   "fs": 2,
+   "fs_exp": 3.36
+  },
+  {
+   "player": "Kyshawn George",
+   "tm": "WSH",
+   "starts": 22,
+   "hits": 0,
+   "exp": 1.66,
+   "z": -1.34,
+   "pval": 0.355,
+   "tag": "luck",
+   "fs": 5,
+   "fs_exp": 3.68
+  },
+  {
+   "player": "Cade Cunningham",
+   "tm": "DET",
+   "starts": 15,
+   "hits": 0,
+   "exp": 1.51,
+   "z": -1.3,
+   "pval": 0.405,
+   "tag": "luck",
+   "fs": 3,
+   "fs_exp": 3.53
+  },
+  {
+   "player": "Immanuel Quickley",
+   "tm": "TOR",
+   "starts": 18,
+   "hits": 0,
+   "exp": 1.39,
+   "z": -1.23,
+   "pval": 0.471,
+   "tag": "luck",
+   "fs": 1,
+   "fs_exp": 2.91
+  },
+  {
+   "player": "James Harden",
+   "tm": "CLE",
+   "starts": 20,
+   "hits": 0,
+   "exp": 1.38,
+   "z": -1.22,
+   "pval": 0.48,
+   "tag": "luck",
+   "fs": 4,
+   "fs_exp": 2.68
+  },
+  {
+   "player": "Josh Giddey",
+   "tm": "CHI",
+   "starts": 20,
+   "hits": 0,
+   "exp": 1.29,
+   "z": -1.18,
+   "pval": 0.525,
+   "tag": "luck",
+   "fs": 3,
+   "fs_exp": 3.24
+  },
+  {
+   "player": "Karl-Anthony Towns",
+   "tm": "NY",
+   "starts": 20,
+   "hits": 1,
+   "exp": 2.79,
+   "z": -1.16,
+   "pval": 0.421,
+   "tag": "luck",
+   "fs": 5,
+   "fs_exp": 4.27
+  }
+ ],
+ "flagged": [
+  {
+   "player": "Kobe Sanders",
+   "tm": "LAC",
+   "starts": 3,
+   "hits": 2,
+   "exp": 0.21,
+   "z": 4.07,
+   "pval": 0.027,
+   "tag": "watch",
+   "fs": 2,
+   "fs_exp": 0.5
+  },
+  {
+   "player": "Aday Mara",
+   "tm": "OKC",
+   "starts": 6,
+   "hits": 3,
+   "exp": 0.7,
+   "z": 2.95,
+   "pval": 0.047,
+   "tag": "watch",
+   "fs": 2,
+   "fs_exp": 1.04
+  },
+  {
+   "player": "Nolan Traore",
+   "tm": "BKN",
+   "starts": 10,
+   "hits": 3,
+   "exp": 0.72,
+   "z": 2.8,
+   "pval": 0.06,
+   "tag": "watch",
+   "fs": 3,
+   "fs_exp": 1.83
+  },
+  {
+   "player": "Lauri Markkanen",
+   "tm": "UTAH",
+   "starts": 8,
+   "hits": 3,
+   "exp": 0.85,
+   "z": 2.48,
+   "pval": 0.087,
+   "tag": "watch",
+   "fs": 3,
+   "fs_exp": 1.78
+  },
+  {
+   "player": "Jalen Johnson",
+   "tm": "ATL",
+   "starts": 19,
+   "hits": 5,
+   "exp": 1.92,
+   "z": 2.35,
+   "pval": 0.073,
+   "tag": "watch",
+   "fs": 5,
+   "fs_exp": 3.73
+  },
+  {
+   "player": "Scottie Barnes",
+   "tm": "TOR",
+   "starts": 15,
+   "hits": 5,
+   "exp": 1.95,
+   "z": 2.35,
+   "pval": 0.071,
+   "tag": "watch",
+   "fs": 10,
+   "fs_exp": 4.07
+  },
+  {
+   "player": "Paul George",
+   "tm": "BOS",
+   "starts": 19,
+   "hits": 6,
+   "exp": 2.54,
+   "z": 2.34,
+   "pval": 0.065,
+   "tag": "watch",
+   "fs": 8,
+   "fs_exp": 5.53
+  },
+  {
+   "player": "Jaime Jaquez Jr.",
+   "tm": "MIL",
+   "starts": 16,
+   "hits": 4,
+   "exp": 1.41,
+   "z": 2.28,
+   "pval": 0.093,
+   "tag": "watch",
+   "fs": 2,
+   "fs_exp": 3.28
+  }
+ ]
+}
