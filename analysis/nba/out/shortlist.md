@@ -37,9 +37,9 @@ Tip winner scores first 66% (25-26).
 - WSH @ NY 6:00: tip WSH 57% (Anthony Davis vs Karl-Anthony Towns); WSH scores first 52%
   - WSH: 1st-shot pick Anthony Davis 17% (fair +475; scores on WSH's first shot 14%); 2nd-chance pick Alex Sarr 10% (fair +943; after a miss 11%)
   - NY: 1st-shot pick Jalen Brunson 14% (fair +638; scores on NY's first shot 14%); 2nd-chance pick Karl-Anthony Towns 14% (fair +592; after a miss 17%)
-- LAC @ MIN 7:00: tip LAC 56% (Brook Lopez vs Rudy Gobert); LAC scores first 49%
-  - LAC: 1st-shot pick Brandon Ingram 12% (fair +767; scores on LAC's first shot 11%); 2nd-chance pick Brook Lopez 13% (fair +696; after a miss 12%)
-  - MIN: 1st-shot pick Jaden McDaniels 12% (fair +721; scores on MIN's first shot 12%); 2nd-chance pick Ayo Dosunmu 9% (fair +1015; after a miss 11%)
+- LAC @ MIN 7:00: tip LAC 56% (Brook Lopez vs Rudy Gobert); LAC scores first 50%
+  - LAC: 1st-shot pick Brandon Ingram 12% (fair +752; scores on LAC's first shot 11%); 2nd-chance pick Brook Lopez 13% (fair +684; after a miss 12%)
+  - MIN: 1st-shot pick Jonathan Kuminga 11% (fair +813; scores on MIN's first shot 11%); 2nd-chance pick Ayo Dosunmu 9% (fair +1007; after a miss 12%)
 - LAL @ OKC 7:00: tip LAL 77% (Walker Kessler vs Isaiah Hartenstein); LAL scores first 60%
   - LAL: 1st-shot pick Luka Doncic 23% (fair +329; scores on LAL's first shot 20%); 2nd-chance pick Austin Reaves 13% (fair +674; after a miss 13%)
   - OKC: 1st-shot pick Shai Gilgeous-Alexander 10% (fair +932; scores on OKC's first shot 11%); 2nd-chance pick Ajay Mitchell 7% (fair +1338; after a miss 11%)
@@ -55,7 +55,7 @@ Dunk/layup includes tip-ins and putbacks; 2pt jumper includes floaters and hooks
 - MIL @ UTAH 5:00: first points Dunk/layup 33% (+206), 2pt jumper 27% (+276), 3-pointer 31% (+219), Free throw 9% (+967); first basket Dunk/layup 36% (+181), 2pt jumper 31% (+226), 3-pointer 34% (+196)
 - ORL @ CLE 6:00: first points Dunk/layup 34% (+195), 2pt jumper 29% (+247), 3-pointer 25% (+292), Free throw 12% (+751); first basket Dunk/layup 37% (+172), 2pt jumper 31% (+226), 3-pointer 33% (+206)
 - WSH @ NY 6:00: first points Dunk/layup 33% (+203), 2pt jumper 26% (+289), 3-pointer 32% (+217), Free throw 10% (+930); first basket Dunk/layup 37% (+172), 2pt jumper 28% (+260), 3-pointer 36% (+182)
-- LAC @ MIN 7:00: first points Dunk/layup 30% (+229), 2pt jumper 32% (+217), 3-pointer 27% (+272), Free throw 11% (+791); first basket Dunk/layup 34% (+193), 2pt jumper 35% (+182), 3-pointer 30% (+229)
+- LAC @ MIN 7:00: first points Dunk/layup 30% (+230), 2pt jumper 32% (+216), 3-pointer 27% (+273), Free throw 11% (+793); first basket Dunk/layup 34% (+193), 2pt jumper 36% (+181), 3-pointer 30% (+229)
 - LAL @ OKC 7:00: first points Dunk/layup 30% (+236), 2pt jumper 31% (+226), 3-pointer 31% (+228), Free throw 9% (+1006); first basket Dunk/layup 32% (+210), 2pt jumper 33% (+204), 3-pointer 35% (+187)
 - SAC @ DEN 9:00: first points Dunk/layup 38% (+164), 2pt jumper 20% (+402), 3-pointer 31% (+219), Free throw 11% (+825); first basket Dunk/layup 45% (+124), 2pt jumper 22% (+364), 3-pointer 34% (+196)
 
@@ -65,8 +65,8 @@ Best player + method (fair price; bet only if the book pays more):
 - **Domantas Sabonis first basket: Dunk/layup** (SAC @ DEN 9:00). Est 12.5% (fair +699) = FB 15% x 82% if he scores first; his first-FG sample 27, made FGs 465
 - **Walker Kessler first basket: Dunk/layup** (LAL @ OKC 7:00). Est 10.5% (fair +853) = FB 11% x 93% if he scores first; his first-FG sample 7, made FGs 377
 - **Jarrett Allen first basket: Dunk/layup** (CLE vs ORL 6:00). Est 9.9% (fair +905) = FB 16% x 62% if he scores first; his first-FG sample 32, made FGs 631
+- **Rudy Gobert first basket: Dunk/layup** (MIN vs LAC 7:00). Est 9.3% (fair +978) = FB 10% x 96% if he scores first; his first-FG sample 29, made FGs 533
 - **Nikola Jokic first basket: 2pt jumper** (DEN vs SAC 9:00). Est 9.1% (fair +1004) = FB 19% x 47% if he scores first; his first-FG sample 35, made FGs 1200
-- **Rudy Gobert first basket: Dunk/layup** (MIN vs LAC 7:00). Est 9.0% (fair +1014) = FB 9% x 96% if he scores first; his first-FG sample 29, made FGs 533
 - **Anthony Davis first basket: 2pt jumper** (WSH @ NY 6:00). Est 9.0% (fair +1014) = FB 17% x 52% if he scores first; his first-FG sample 18, made FGs 712
 - **Jalen Brunson first basket: 2pt jumper** (NY vs WSH 6:00). Est 8.1% (fair +1139) = FB 14% x 60% if he scores first; his first-FG sample 45, made FGs 1293
 
@@ -80,7 +80,7 @@ Best player + method (fair price; bet only if the book pays more):
 - MIL @ UTAH 5:00 ET: Kel'el Ware vs Jusuf Nurkic; away wins tip 31%, away scores first 44%
 - ORL @ CLE 6:00 ET: Wendell Carter Jr. vs Jarrett Allen; away wins tip 51%, away scores first 50%
 - WSH @ NY 6:00 ET: Anthony Davis vs Karl-Anthony Towns; away wins tip 57%, away scores first 52%
-- LAC @ MIN 7:00 ET: Brook Lopez vs Rudy Gobert; away wins tip 56%, away scores first 49%
+- LAC @ MIN 7:00 ET: Brook Lopez vs Rudy Gobert; away wins tip 56%, away scores first 50%
 - LAL @ OKC 7:00 ET: Walker Kessler vs Isaiah Hartenstein; away wins tip 77%, away scores first 60%
 - SAC @ DEN 9:00 ET: Domantas Sabonis vs Nikola Jokic; away wins tip 31%, away scores first 41%
 
