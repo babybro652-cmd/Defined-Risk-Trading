@@ -27,3 +27,7 @@ Researched: 2026-12-03 · Recheck by: 2027-01-03 · By: jarvis (from Tim)
 - Justin Jefferson Over 6.5 receptions (4:25; proj 7.6; skip-if-Addison-active check)
 - Kaleb Johnson skipped: Underdog line 11.5 vs our proj 40 (book knows a role change).
 - LGC pick 5 (Tim 12:35 PM 12/6): Tucker Kraft Under 34.5 rec yds (our proj 27, cutoff 30.5: 4 yds of extra cushion). 6 more to win.
+
+## 12/6 Streak #3 (Tim placed 2:59 PM; streak #1 lost on Dragon)
+- Kevin Durant Over 17.5 pts (our proj 21, cutoff 19.5: 2 pts better than needed)
+- Kel'el Ware Over 10.5 reb (our proj 11, cutoff 9.5: line 1 past it, ~56%)
