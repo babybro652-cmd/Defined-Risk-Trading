@@ -76,3 +76,18 @@ Planning notes, not built:
 
 ## Link Tim sent 12/7 (facebook.com/share/1AAfccK8YS)
 Login wall; points to the restructureai.eu FB page (same creator as the 53-agent reel). Web search found nothing on the company. Waiting on Tim's screenshots.
+
+## Full video (Tim sent 12/7, 99 s screen recording; contact sheets in screenshots/video-sheet-*.png)
+Same ReStructure AI reel, full length. New details beyond the screenshots:
+- Built **"on Claude Code"** (the Brain / AI CEO).
+- **Morning page, 8:00 in your inbox, one page:** company status (new leads 37, calls booked 12, jobs done 9, invoices paid 8), cash in (EUR 38,400 vs 12,900 out), "needs your yes: 2" with Approve buttons (raise ad cap, refund EUR 640, EUR 4,900 vendor). Owner = "YOU" approving only exceptions.
+- **CMO before/after:** posts 0 -> 3 -> 5 -> 77 per week; languages 1 -> 6 (voiceover in EN/FR/DE/IT/ES/NL); one post goes to every channel (IG, TikTok, LinkedIn, YouTube).
+- **CRO before/after:** reply time 3 hours -> 2 min; repeat customers 0% -> 13% (upsell spotter + "no lead goes cold" follow-up).
+- **COO/CFO before/after:** open tickets 14 -> 6 -> 0; paid on time 71% (ledger, invoicer, payments-safe).
+- CTA: "AI agent guide PDF" (the product they sell).
+
+### What it adds to our plan (planning notes, not built)
+- The **morning page with Approve buttons** is the piece that fits Tim best: one 8:00 AM summary per business + a short "needs your yes" list (posts about real trades, refunds, spend, orders over $250). Our weekday morning brief could become this.
+- **Before/after scoreboard per role** (posts/wk, reply time, repeat %, open tickets) = the weekly numbers each role is judged on (matches the learn/adjust/pivot loop above).
+- Multi-language voiceover: low priority for Tim's US audience.
+- "77 posts/wk" is unrealistic on Blotato Starter (5 accounts) and our usage limits; quality > volume for Tim's size.
