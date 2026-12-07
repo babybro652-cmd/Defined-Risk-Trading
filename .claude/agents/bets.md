@@ -159,9 +159,12 @@ pick's player is out or his minutes change. Track results in the play list file.
 
 ## NBA double-doubles (Tim 12/6; tested model 12/6, `analysis/nba/dd_backtest.md`)
 - STEP 1 (after the NBA tab build refreshes games): `python3 analysis/nba/dd_data.py --season 2026-27` then `python3 analysis/nba/dd_model.py picks --date <today> --log`
-  (top 2 per game: DD %, fair, take-at = fair x1.2, proj pts/reb/ast, role, minutes). STEP 2: rerun `picks` after official
+  (top 2 per game: DD %, fair, bet chance, take-at, proj pts/reb/ast, role, minutes). STEP 2: rerun `picks` after official
   fives (lineups_<date>.json) --log again (replaces that date's ungraded rows). Grade next day: `dd_model.py grade --date <yesterday> --final`.
-- Backtest (2026-27 out of sample): calibrated within a few points in every bucket; Brier 0.167 vs 0.174 for the season DD rate.
+- Backtest (2024-25 + 2026-27 out of sample): calibrated within a few points in every bucket; Brier 0.183 vs 0.189 for the season DD rate.
+- 12/7 model update: favorites' per-minute boost, favored-big bump (10+ pt favorites), traded-in players take teammates' share.
+- TAKE-AT CHANGED 12/7: take-at = BET CHANCE fair x1.1 (bet chance = model DD % pulled halfway toward his recent DD rate; in the
+  note). Rule bets ran model 49% vs hit 39%; bet chance 40% vs hit 39%. Quote the bet chance to Tim as the honest hit chance.
 - BET only: bigs (rebound path), confirmed starters, model 35%+, spread under 10, at take-at or longer, never shorter than -300.
   Max 2 a night, $0.25 each, inside the $1 NBA cap. Guards / wings, bench players, DD parlays: tracking only.
 - Betting ROI in the backtest uses estimated prices (no DD odds history); real books are sharper. Log the real price in the play list.
