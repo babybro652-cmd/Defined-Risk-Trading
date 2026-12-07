@@ -12,7 +12,7 @@ ax=fig.add_axes([0,0,1,1]); ax.set_xlim(0,100); ax.set_ylim(88,200); ax.axis('of
 def card(x,y,w,h): ax.add_patch(FancyBboxPatch((x,y),w,h,boxstyle='round,pad=0.4,rounding_size=1.5',fc=CARD,ec='#2c3850',lw=1))
 ax.text(5,195,'NBA PLAN  •  '+DATE,color=TXT,fontsize=17,weight='bold',va='center')
 ax.text(5,190.5,'Plan $0.75 FB (NBA cap $1; $0.25 left for Zubac DD at +171 or longer)  •  two 8 PM games',color=MUTED,fontsize=8.6,va='center')
-ax.text(5,186.8,'Tip 70%+ only. Skip MIA 65 (Giannis doubtful), TOR 65.',color=MUTED,fontsize=8.4,va='center')
+ax.text(5,186.8,'Tip 70%+ only. Skip MIA 65 (Giannis OUT), TOR 65. 6:30 recheck: fives as expected.',color=MUTED,fontsize=8.4,va='center')
 ax.text(5,182,'FIRST BASKET  (top 3; fair / take-at; $ = play)',color=GOLD,fontsize=11,weight='bold',va='center')
 y=178
 for g,t,tip,picks,note in fb:
