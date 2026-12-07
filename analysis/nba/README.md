@@ -477,6 +477,14 @@ as StarTool: it never changes a pick, rank, fair price or the play list. It says
 - First run through 11/21: top 3 53 vs 52.0; rank 1 16 vs 21.0, rank 2 17 vs 16.5, rank 3 20 vs 14.5; play list 10 vs 10.9;
   team FB top 2 116 vs 126.1; method 1 vs 1.1. No player "real"; watch: Mara, Traore, Markkanen, P. George, Fox (all hot).
 
+## Double-double model (built 12/6/26, Tim: "lock in on the double double picks")
+- `dd_data.py` caches ESPN box scores (pts / reb / ast / min, team pace inputs, spread) to `data/box_<season>.json`.
+- `dd_model.py picks --date D --log`: top 2 DD per game from a correlated simulation (shared minutes, correlated game
+  multipliers), lineup / injury / pace / opponent / blowout aware, calibrated with his same-role DD rate. Writes
+  `out/dd_picks_<D>.csv` and the date's rows in `out/dd_log.csv`. `grade --date D --final` fills results.
+- Backtest and betting rules: `dd_backtest.md` (2026-27 out of sample Brier 0.167 vs 0.174 season rate; well calibrated).
+- Bet rule: bigs, confirmed starters, model 35%+, spread under 10, take-at (fair x1.2) or longer; max 2 a night, $0.25.
+
 ## Sources
 
 - ESPN `site.api.espn.com/apis/site/v2/sports/basketball/nba`: scoreboard, summary

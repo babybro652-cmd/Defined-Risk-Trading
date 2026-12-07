@@ -157,8 +157,14 @@ pick's player is out or his minutes change. Track results in the play list file.
 - Pass the match odds with `--odds` when known (bo3.gg finished-match odds leak results; the model uses Elo without them).
 - Check stand-ins and roster changes by hand (no role data). Log results to the README log.
 
-## NBA double-doubles (Tim 12/6)
-- Each NBA STEP 1 night: 2 double-double picks per game (Yes), from our projections of points/rebounds/assists with tonight's minutes and lineup (season + last 10 DD rate, opponent pace/rebounding). Give our DD %, fair price and take-at (fair x1.2). Bet only at take-at or longer, inside the $1/day NBA cap; otherwise tracking. Log in analysis/nba/out/dd_log.csv and grade next day.
+## NBA double-doubles (Tim 12/6; tested model 12/6, `analysis/nba/dd_backtest.md`)
+- STEP 1 (after the NBA tab build refreshes games): `python3 analysis/nba/dd_data.py --season 2026-27` then `python3 analysis/nba/dd_model.py picks --date <today> --log`
+  (top 2 per game: DD %, fair, take-at = fair x1.2, proj pts/reb/ast, role, minutes). STEP 2: rerun `picks` after official
+  fives (lineups_<date>.json) --log again (replaces that date's ungraded rows). Grade next day: `dd_model.py grade --date <yesterday> --final`.
+- Backtest (2026-27 out of sample): calibrated within a few points in every bucket; Brier 0.167 vs 0.174 for the season DD rate.
+- BET only: bigs (rebound path), confirmed starters, model 35%+, spread under 10, at take-at or longer, never shorter than -300.
+  Max 2 a night, $0.25 each, inside the $1 NBA cap. Guards / wings, bench players, DD parlays: tracking only.
+- Betting ROI in the backtest uses estimated prices (no DD odds history); real books are sharper. Log the real price in the play list.
 
 ## NBA first quarter (Tim 12/5: TRACKING ONLY, no money yet)
 - Each NBA STEP 1 night: 3-4 first quarter picks (1Q spread and/or 1Q total) at current FanDuel lines.

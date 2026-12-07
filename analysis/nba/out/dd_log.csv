@@ -1,12 +1,12 @@
 date,game,player,team,dd_pct,fair,take_at,proj_pts_reb_ast,note,result
-2026-12-06,PHX @ HOU,Alperen Sengun,HOU,45,+122,+166,22.5/8.7/6.8,DD 50% season 40% L10,
-2026-12-06,PHX @ HOU,Amen Thompson,HOU,18,+446,+556,18.1/6.6/3.3,longshot,
-2026-12-06,MIL @ UTAH,Kel'el Ware,MIL,48,+108,+150,17/11.5/2.5,starter since Turner out: 3 of 3 starts 11+ reb,
-2026-12-06,MIL @ UTAH,Jusuf Nurkic,UTAH,20,+390,+488,7.2/7.5/8.8,4-game sample,
-2026-12-06,ORL @ CLE,Franz Wagner,ORL,38,+165,+218,25.9/7.4/7.5,,
-2026-12-06,ORL @ CLE,Jarrett Allen,CLE,37,+172,+227,13.9/9.4/2.0,questionable (oblique),
-2026-12-06,WSH @ NY,Karl-Anthony Towns,NY,93,-1308,-343,21.8/13.1/4.9,shorter than -300: skip; 20 of 20 DD,
-2026-12-06,WSH @ NY,Anthony Davis,WSH,64,-179,-115,24.6/10.6/2.5,Ayton out,
+2026-12-06,PHX @ HOU,Alperen Sengun,HOU,45,+122,+166,22.5/8.7/6.8,DD 50% season 40% L10,W (35/12/8)
+2026-12-06,PHX @ HOU,Amen Thompson,HOU,18,+446,+556,18.1/6.6/3.3,longshot,L (11/7/4)
+2026-12-06,MIL @ UTAH,Kel'el Ware,MIL,48,+108,+150,17/11.5/2.5,starter since Turner out: 3 of 3 starts 11+ reb,L (8/9/1)
+2026-12-06,MIL @ UTAH,Jusuf Nurkic,UTAH,20,+390,+488,7.2/7.5/8.8,4-game sample,L (6/8/7)
+2026-12-06,ORL @ CLE,Franz Wagner,ORL,38,+165,+218,25.9/7.4/7.5,,L (37/7/7)
+2026-12-06,ORL @ CLE,Jarrett Allen,CLE,37,+172,+227,13.9/9.4/2.0,questionable (oblique),L (14/9/4)
+2026-12-06,WSH @ NY,Karl-Anthony Towns,NY,93,-1308,-343,21.8/13.1/4.9,shorter than -300: skip; 20 of 20 DD,W (20/13/2)
+2026-12-06,WSH @ NY,Anthony Davis,WSH,64,-179,-115,24.6/10.6/2.5,Ayton out,W (37/16/4)
 2026-12-06,LAC @ MIN,Rudy Gobert,MIN,28,+257,+329,8.9/9.5/2.2,McDaniels OUT (6:30 rerun; was 25%),
 2026-12-06,LAC @ MIN,Jonathan Kuminga,MIN,9,+1011,+1233,13.8/5.5/2.0,replaces McDaniels (OUT; DD dropped) 6:30 rerun,
 2026-12-06,LAL @ OKC,Walker Kessler,LAL,66,-195,-123,12.8/11.3/1.9,DD 9 of last 10,
