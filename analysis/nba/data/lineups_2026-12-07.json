@@ -1,0 +1,74 @@
+{
+  "MIA": {
+    "five": [
+      "Davion Mitchell",
+      "Klay Thompson",
+      "Pelle Larsson",
+      "Bobby Portis",
+      "Bam Adebayo"
+    ]
+  },
+  "IND": {
+    "five": [
+      "Tyrese Haliburton",
+      "Andrew Nembhard",
+      "Aaron Nesmith",
+      "Pascal Siakam",
+      "Ivica Zubac"
+    ]
+  },
+  "CHA": {
+    "five": [
+      "Coby White",
+      "Grayson Allen",
+      "Brandon Miller",
+      "Naz Reid",
+      "Moussa Diabate"
+    ]
+  },
+  "TOR": {
+    "five": [
+      "Immanuel Quickley",
+      "Ja'Kobe Walter",
+      "Allen Graves",
+      "Scottie Barnes",
+      "Jakob Poeltl"
+    ]
+  },
+  "BKN": {
+    "five": [
+      "Mikel Brown Jr.",
+      "Michael Porter Jr.",
+      "Danny Wolf",
+      "Julius Randle",
+      "Day'Ron Sharpe"
+    ]
+  },
+  "CHI": {
+    "five": [
+      "Josh Giddey",
+      "Buddy Hield",
+      "Isaac Okoro",
+      "Matas Buzelis",
+      "Jalen Smith"
+    ]
+  },
+  "GS": {
+    "five": [
+      "De'Anthony Melton",
+      "Brandin Podziemski",
+      "Yaxel Lendeborg",
+      "Draymond Green",
+      "Charles Bassey"
+    ]
+  },
+  "NO": {
+    "five": [
+      "Jeremiah Fears",
+      "Trey Murphy III",
+      "Herbert Jones",
+      "Zion Williamson",
+      "Yves Missi"
+    ]
+  }
+}
