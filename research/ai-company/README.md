@@ -73,3 +73,6 @@ Planning notes, not built:
   - **Short-native:** infographics, short videos, cards, carousels made directly.
 - Draft fits to confirm with Tim later (guesses): DRT = trade footage/screen recordings + course modules as long form; PL = long-form money explainers repurposed; Propa Pit = short product/lifestyle videos + graphics; Legionz = before/after short videos and photos; Peace by Page = short calming infographics/quote cards.
 - The learn/adjust/pivot loop runs per business, on that business's own playbook and numbers.
+
+## Link Tim sent 12/7 (facebook.com/share/1AAfccK8YS)
+Login wall; points to the restructureai.eu FB page (same creator as the 53-agent reel). Web search found nothing on the company. Waiting on Tim's screenshots.
