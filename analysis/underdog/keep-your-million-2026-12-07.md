@@ -59,3 +59,9 @@ news can change Jefferson, Mason, Stevenson.
 
 ## Results
 (grade Tuesday for DAL @ SEA, Friday for MIN @ NE)
+
+## Tim's entries (log)
+How it works (seen 12/7): ONE pick at a time; the next pick unlocks only after that game ends. 20 picks, contest ends in 60 days. So each pick should be our single best line on the next available game.
+| # | Date | Pick | Split (ours/other) | Our % | Result | Balance after |
+|---|---|---|---|---|---|---|
+| 1 | 12/7 DAL@SEA | Barner U24.5 rec yds | $800K / $200K | 70% | pending | |
