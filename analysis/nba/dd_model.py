@@ -8,7 +8,7 @@ P(DD) per player = P(at least two of pts, reb, ast reach 10), from a correlated 
   each stat = Poisson(rate x minutes x g), g = correlated lognormal game multipliers (fitted on 2025-26)
 
 Commands
-  python3 analysis/nba/dd_model.py backtest [--season 2026-27|2025-26|both]
+  python3 analysis/nba/dd_model.py backtest [--season 2026-27|2025-26|2024-25|both|all]  (both = 25-26 + 26-27, all = 24-25 too)
   python3 analysis/nba/dd_model.py picks --date 2026-12-07 [--per-game 2] [--log]
   python3 analysis/nba/dd_model.py grade --date 2026-12-06
 Data: data/box_<season>.json (dd_data.py), data/games_<season>.json (ET dates), rosters.json,
@@ -24,7 +24,10 @@ OUT = os.path.join(HERE, 'out')
 sys.path.insert(0, HERE)
 import dd_data  # noqa: E402
 
-SEASONS = ['2025-26', '2026-27']
+# history seasons in order; the last one is the live season. 2023-24 is prior rates only (12/7), 2024-25 is
+# the second out-of-sample test season (12/7). Seasons without a box cache are skipped.
+ALL_SEASONS = ['2023-24', '2024-25', '2025-26', '2026-27']
+SEASONS = [s for s in ALL_SEASONS if s == ALL_SEASONS[-1] or os.path.exists(os.path.join(DATA, f'box_{s}.json'))]
 K_PRIOR = 400.0      # minutes of prior weight on per-minute rates (sweep 12/6: 250-600 about equal)
 L10_W = 1.0          # extra weight on the last 10 games (they count twice)
 TEAM_SHRINK = 20.0   # games of shrink on opponent / pace factors
@@ -344,7 +347,7 @@ def run_backtest(season_sel):
     for i, g in enumerate(games):
         if i % 100 == 0:
             st.refresh_pos()
-        if season_sel == 'both' or g['season'] == season_sel:
+        if g['season'] == season_sel or (season_sel == 'both' and g['season'] in ('2025-26', '2026-27')):
             batch = []
             played = {r['id'] for r in g['rows'] if r['min'] > 0}
             for side, opp, home in ((g['away'], g['home'], False), (g['home'], g['away'], True)):
@@ -420,36 +423,64 @@ def bet_sim(recs, vig=0.05, cushion=1.2, filt=None):
     return dict(n=len(res), w=w, roi=units / len(res), units=units)
 
 
+def RULE(r):
+    """Current betting rule (dd_backtest.md): bigs, starters, model 35%+, spread under 10."""
+    return r['big'] and r['starter'] and r['p'] >= 0.35 and (r['spread'] is None or abs(r['spread']) < 10)
+
+
+TYPE_GROUPS = {'Bigs (reb path)': lambda r: r['big'], 'Guards/wings (ast path)': lambda r: not r['big'],
+               'Starters': lambda r: r['starter'], 'Bench': lambda r: not r['starter'],
+               'Spread 10+': lambda r: r['spread'] is not None and abs(r['spread']) >= 10,
+               'Spread under 10': lambda r: r['spread'] is not None and abs(r['spread']) < 10,
+               'Bigs, spread 10+': lambda r: r['big'] and r['spread'] is not None and abs(r['spread']) >= 10}
+
+
+def type_rows(rr0):
+    out = []
+    for nm, f in TYPE_GROUPS.items():
+        rr = [r for r in rr0 if f(r)]
+        if not rr:
+            continue
+        y = np.array([r['y'] for r in rr]); p = np.array([r['p'] for r in rr]); b = np.array([r['base'] for r in rr])
+        out.append(f'| {nm} | {len(rr)} | {p.mean():.1%} | {y.mean():.1%} | {np.mean((p-y)**2):.4f} | {np.mean((b-y)**2):.4f} |')
+    return out
+
+
 def cmd_backtest(a):
     out = []
     sets = {}
-    for s in (['2026-27', '2025-26'] if a.season == 'both' else [a.season]):
+    sel = {'both': ['2026-27', '2025-26'], 'all': ['2026-27', '2025-26', '2024-25']}.get(a.season, [a.season])
+    for s in sel:
         recs = run_backtest(s)
         sets[s] = recs
         out += report(recs, s) + ['']
         json.dump(recs, open(os.path.join(OUT, f'dd_backtest_{s}.json'), 'w'))
     allr = [r for v in sets.values() for r in v]
     if len(sets) > 1:
-        out += report(allr, 'Both seasons') + ['']
+        out += report(allr, 'All tested seasons') + ['']
     # by type
-    out += ['### By type (both seasons)', '', '| Group | n | Model avg | Hit | Brier model | Brier base |', '|---|---|---|---|---|---|']
-    groups = {'Bigs (reb path)': lambda r: r['big'], 'Guards/wings (ast path)': lambda r: not r['big'],
-              'Starters': lambda r: r['starter'], 'Bench': lambda r: not r['starter'],
-              'Spread 10+': lambda r: r['spread'] is not None and abs(r['spread']) >= 10}
-    for nm, f in groups.items():
+    for s, rr0 in list(sets.items()) + ([('all tested', allr)] if len(sets) > 1 else []):
+        out += [f'### By type ({s})', '', '| Group | n | Model avg | Hit | Brier model | Brier base |', '|---|---|---|---|---|---|']
+        out += type_rows(rr0) + ['']
+    out += ['### Bucket x type (all tested)', '', '| Group | Bucket | n | Model avg | Hit |', '|---|---|---|---|---|']
+    for nm, f in (('Bigs', lambda r: r['big']), ('Guards/wings', lambda r: not r['big'])):
         rr = [r for r in allr if f(r)]
-        if not rr:
-            continue
-        y = np.array([r['y'] for r in rr]); p = np.array([r['p'] for r in rr]); b = np.array([r['base'] for r in rr])
-        out.append(f'| {nm} | {len(rr)} | {p.mean():.1%} | {y.mean():.1%} | {np.mean((p-y)**2):.4f} | {np.mean((b-y)**2):.4f} |')
-    out += ['', '### Betting sim (ESTIMATED prices; see note)', '',
+        for lo, hi in BUCKETS:
+            m = [r for r in rr if lo <= r['p'] < hi]
+            if m:
+                out.append(f"| {nm} | {int(lo*100)}-{min(int(hi*100),100)}% | {len(m)} | {np.mean([r['p'] for r in m]):.1%} | {np.mean([r['y'] for r in m]):.1%} |")
+    out += ['']
+    out += ['### Betting sim (ESTIMATED prices; see note)', '',
             '| Filter | Vig | Bets | Won | Hit | ROI per $1 |', '|---|---|---|---|---|---|']
     filts = {'All at take-at': None, 'Bigs only': lambda r: r['big'], 'Guards only': lambda r: not r['big'],
              'Model 40%+': lambda r: r['p'] >= 0.4, 'Bigs, model 40%+': lambda r: r['big'] and r['p'] >= 0.4,
-             'Model 20-40%': lambda r: 0.2 <= r['p'] < 0.4}
+             'Model 20-40%': lambda r: 0.2 <= r['p'] < 0.4,
+             'RULE: bigs, starters, 35%+, spread <10': RULE,
+             'Rule but guards/wings': lambda r: (not r['big']) and r['starter'] and r['p'] >= 0.35
+             and (r['spread'] is None or abs(r['spread']) < 10)}
     for nm, f in filts.items():
         for vig in (0.04, 0.07):
-            for s, rr in list(sets.items()) + ([('both', allr)] if len(sets) > 1 else []):
+            for s, rr in list(sets.items()) + ([('all tested', allr)] if len(sets) > 1 else []):
                 b = bet_sim(rr, vig=vig, filt=f)
                 if b['n']:
                     out.append(f'| {nm} ({s}) | {int(vig*100)}% | {b["n"]} | {b["w"]} | {b["w"]/b["n"]:.0%} | {b["roi"]:+.1%} |')

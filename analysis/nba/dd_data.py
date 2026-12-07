@@ -98,6 +98,32 @@ def update(season, workers=16):
     return box
 
 
+CORE_ODDS = 'https://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/events/{0}/competitions/{0}/odds'
+
+
+def fill_odds(season, workers=16):
+    """Older seasons (2024-25) have an empty summary pickcenter: take the closing spread / total from the
+    ESPN core odds feed (first provider; spread from the home team's view, same as pickcenter)."""
+    box = load(season)
+    todo = [gid for gid, g in box.items() if g.get('spread') is None]
+
+    def one(gid):
+        try:
+            for it in get(CORE_ODDS.format(gid)).get('items', []):
+                if it.get('spread') is not None:
+                    return gid, float(it['spread']), it.get('overUnder')
+        except Exception:
+            pass
+        return gid, None, None
+    n = 0
+    with cf.ThreadPoolExecutor(workers) as ex:
+        for gid, sp, tot in ex.map(one, todo):
+            if sp is not None:
+                box[gid]['spread'] = sp; box[gid]['total'] = float(tot) if tot is not None else None; n += 1
+    json.dump(box, open(os.path.join(DATA, f'box_{season}.json'), 'w'), separators=(',', ':'))
+    print(f'{season}: odds filled for {n} of {len(todo)} games without a spread')
+
+
 def fetch_ids_for_date(date8):
     """Event ids on a date (YYYYMMDD), used by grading when games_<season>.json is stale."""
     s = get(SCORE.format(date8))
@@ -110,3 +136,5 @@ if __name__ == '__main__':
     a = ap.parse_args()
     for s in ([a.season] if a.season else ['2025-26', '2026-27']):
         update(s)
+        if s in ('2023-24', '2024-25'):
+            fill_odds(s)
