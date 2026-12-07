@@ -1,0 +1,61 @@
+# Underdog Keep Your Million, Mon 12/7/2026
+
+Built 4:30 AM ET. DAL @ SEA (MNF 8:15, SEA -6.5, total 51.5) and MIN @ NE (Thu 8:15, MIN -4.5, total 39.5).
+
+Sources: ESPN boxscores 2026 Weeks 1-13 (DAL and SEA through Week 12, MIN and NE through Week 13), ESPN injuries
+and depth charts this morning, analysis/nfl/out/anytime_status_wk13.csv. Outs: Jake Ferguson (DAL TE), Jonathan
+Mingo, KaVontae Turpin (DAL WR), Jadarian Price (SEA RB, ACL), Drew Lock (SEA QB, IR). Tyler Goodson (DAL RB) on
+reserve list, so Jashaun Corbin is RB2. Emanuel Wilson back as SEA RB2 (no games since Week 7). Cooper Kupp active.
+
+Method: median projection from season and last-4 game logs, adjusted for role with today's outs, opponent yards
+allowed, and game script. Chance from a skewed (lognormal) spread around the median plus a zero-game chance for
+low-volume players, capped near 70% for yardage props (12/6 rule).
+
+Matchup notes:
+- SEA pass defense allows 172 pass yds a game; no QB has topped 247 against them in 11 games. SEA run D 88 a game.
+- DAL defense allows 258 pass and 145 rush yds a game (worst of the four).
+- NE allows 247 pass yds; MIN run D 112. NE plays DeVito at QB (Maye out since Week 10) and leans on the run.
+
+Split rule: put about our chance on our side (that is the log-optimal split), rounded a bit stronger for the top
+picks. A 50/50 split always halves the balance, so lines with no edge cost money either way.
+
+## Ranked picks (best edge first)
+
+| # | Line | Side | Our median | Our prob | Split on our side | Data | Why |
+|---|---|---|---|---|---|---|---|
+| 1 | AJ Barner 24.5 rec yds | Under | 16 | 70% | 80/20 | 11 games | Over 24.5 in 2 of 11; 3-4 targets in a run-first offense |
+| 2 | Rashid Shaheed 21.5 rec yds | Under | 11 | 68% | 80/20 | 9 games | 1, 8, 0 yds his last 3; 1-2 targets. Risk: one deep ball |
+| 3 | Zach Charbonnet 12.5 rec yds | Under | 8 | 65% | 75/25 | THIN (3 catch games) | 6, 9, 12 and a 0; Price out adds maybe 1 target |
+| 4 | Dak Prescott 257.5 pass yds | Under | 240 | 63% | 75/25 | 12 games | Dak 285 median, but SEA allows 172 and no QB has hit 248; no Ferguson, Turpin, Mingo. Risk: trailing, 45+ attempts |
+| 5 | Javonte Williams 10.5 rec yds | Over | 16 | 63% | 70/30 | 11 games | 7 of 11 over; 22-24 in 3 of last 4; Ferguson out and DAL trailing means checkdowns |
+| 6 | Sam Darnold 5.5 rush yds | Over | 12 | 61% | 70/30 | 7 games | 17, 20, 26 lately; 5 of 7 over. Risk: kneel-downs if SEA leads late |
+| 7 | Emanuel Wilson 19.5 rush yds | Over | 28 | 61% | 70/30 | THIN (out since Week 7) | RB2 with Price out; Price got 8-10 carries for 24-36 yds in that role; DAL run D is bad. Risk: eased back in |
+| 8 | Sam Darnold 245.5 pass yds | Under | 232 | 59% | 65/35 | 8 games | 203 median, over 245.5 in 3 of 8; SEA favored, runs late. Risk: DAL pass D is soft |
+| 9 | Jashaun Corbin 9.5 rush yds | Over | 14 | 60% | 65/35 | THIN (2 games) | 5 carries, 32 and 21 yds as RB2; Goodson off the roster. Risk: trailing script cuts RB2 work |
+| 10 | Jordan Mason 47.5 rush yds (Thu) | Over | 53 | 59% | 65/35 | 8 games | 55-59 in 3 of last 4, 12-16 carries; MIN favored. Recheck injuries Thursday |
+| 11 | Javonte Williams 57.5 rush yds | Under | 52 | 58% | 60/40 | 12 games | SEA run D 88 a game; DAL a 6.5 pt dog. Risk: 29 carries last week. Same direction as #4 (DAL offense struggles) |
+| 12 | Brevyn Spann-Ford 12.5 rec yds | Over | 17 | 57% | 60/40 | 4 games as TE1 | TE1 with Ferguson out: 31, 26, 5, 15 in games Ferguson missed. Schoonmaker shares |
+
+## Near coin flips (no real edge; if the game forces an answer, lean lightly)
+
+| Line | Lean | Our median | Our prob | Split | Note |
+|---|---|---|---|---|---|
+| CeeDee Lamb 82.5 rec yds | Over | 84 | 51% | 50/50 | 133 last 4, Ferguson out, but SEA pass D |
+| Jaxon Smith-Njigba 113.5 rec yds | Over | 118 | 53% | 55/45 | 8 of 11 over, soft DAL D; SEA run script caps volume |
+| George Pickens 63.5 rec yds | Under | 63 | 51% | 50/50 | 7 of 11 over, SEA D offsets |
+| Zach Charbonnet 79.5 rush yds | Under | 76 | 54% | 55/45 | 18-20 carries vs bad DAL run D; Wilson takes some |
+| Cooper Kupp 24.5 rec yds | Over | 27 | 51% | 50/50 | 32-38 last 3, 3-5 targets |
+| Dak Prescott 7.5 rush yds | Over | 9 | 53% | 55/45 | 7 of 11 over, small numbers |
+| Ryan Flournoy 25.5 rec yds | Over | 30 | 53% | 55/45 | THIN: 1 target Week 11, no stats Week 12; WR3 again with Mingo and Turpin out |
+| Tory Horton 3.5 rec yds | Under | 6 | 60% | skip if allowed, else 55/45 | THIN: no stats Weeks 10-12; line says tiny role, one catch beats it |
+| Jashaun Corbin 0.5 rec yds | Under | 0 | 52% | 50/50 | THIN: 1 catch in 2 games |
+| Justin Jefferson 78.5 rec yds (Thu) | Over | 82 | 53% | 55/45 | 74, 86, 74, 219 with Cousins; NE allows 247 pass, but total 39.5 |
+| Rhamondre Stevenson 59.5 rush yds (Thu) | Over | 60 | 51% | 50/50 | 109 and 92 last 2 with DeVito; season median 45 |
+
+## Thin data flags
+Charbonnet (4 games, 3 with catches), Wilson (no games since Week 7), Corbin (2 games), Horton (out of the box
+score Weeks 10-12), Flournoy (role unclear last 2 weeks), Spann-Ford as TE1 (4 games). MIN @ NE is Thursday: injury
+news can change Jefferson, Mason, Stevenson.
+
+## Results
+(grade Tuesday for DAL @ SEA, Friday for MIN @ NE)
