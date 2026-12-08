@@ -40,8 +40,9 @@
 Only categories that beat their price season to date: NBA 3+ threes, NHL 3+ SOG, NFL receptions, soccer 1+ shot on target. No points overs, no first basket / first goal / anytime goal legs. Fair = product of the leg chances (no correlation boost). Take only at the minimum price or longer (fair with a 10% cushion). Legs from the same game are correlated and marked.
 
 ### NBA
-- **2-leg #1:** Michael Porter Jr. 3+ threes (67%, BKN @ CHI) + Brandon Miller 3+ threes (60%, CHA @ TOR). Fair +147 (41%); take +171 or longer.
-- **2-leg #2:** Michael Porter Jr. 3+ threes (67%, BKN @ CHI) + Klay Thompson 3+ threes (60%, MIA @ IND). Fair +148 (40%); take +172 or longer.
-- **2-leg #3:** Brandon Miller 3+ threes (60%, CHA @ TOR) + Klay Thompson 3+ threes (60%, MIA @ IND). Fair +174 (36%); take +202 or longer.
+- **2-leg #1:** Stephen Curry 3+ threes (78%, GS @ NO) + Michael Porter Jr. 3+ threes (67%, BKN @ CHI). Fair -108 (52%); take +112 or longer.
+- **2-leg #2:** Stephen Curry 3+ threes (78%, GS @ NO) + Brandon Miller 3+ threes (60%, CHA @ TOR). Fair +113 (47%); take +135 or longer.
+- **2-leg #3:** Michael Porter Jr. 3+ threes (67%, BKN @ CHI) + Brandon Miller 3+ threes (60%, CHA @ TOR). Fair +147 (41%); take +171 or longer.
+- **3-leg #4:** Klay Thompson 3+ threes (60%, MIA @ IND) + Immanuel Quickley 3+ threes (58%, CHA @ TOR) + Grayson Allen 3+ threes (57%, CHA @ TOR). Fair +400 (20%); take +450 or longer; same game, correlated, fair price is optimistic.
 
 <!-- parlays:end -->
