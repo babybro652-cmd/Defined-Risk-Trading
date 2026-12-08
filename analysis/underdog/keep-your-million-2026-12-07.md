@@ -65,3 +65,4 @@ How it works (seen 12/7): ONE pick at a time; the next pick unlocks only after t
 | # | Date | Pick | Split (ours/other) | Our % | Result | Balance after |
 |---|---|---|---|---|---|---|
 | 1 | 12/7 DAL@SEA | Barner U24.5 rec yds | $800K / $200K | 70% | pending | |
+| 1 (acct 2) | 12/7 DAL@SEA | Charbonnet U13.5 rec yds | $800K / $200K | ~67% | pending | |
