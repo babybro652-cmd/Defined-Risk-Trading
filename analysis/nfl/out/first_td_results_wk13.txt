@@ -1,0 +1,15 @@
+KC@LAR 17-10 | first TD: Max Klare 16 Yd pass from Matthew Stafford (Brandon McManus Kick) | top3 ['Kyren Williams', 'Emmett Johnson', 'Colby Parkinson'] | hit [] | combo L
+DET@ATL 20-12 | first TD: Isaac TeSlaa 38 Yd pass from Jared Goff (Jake Bates Kick) | top3 ['Jahmyr Gibbs', 'Bijan Robinson', 'Amon-Ra St. Brown'] | hit [] | combo L
+JAX@CHI 9-27 | first TD: Trevor Lawrence 9 Yd Rush (Cam Little PAT Failed) | top3 ["D'Andre Swift", 'Jakobi Meyers', 'Kyle Monangai'] | hit [] | combo L
+CIN@CLE 10-27 | first TD: Dylan Sampson 17 Yd Rush (Andre Szmyt Kick) | top3 ["Ja'Marr Chase", 'Chase Brown', 'Quinshon Judkins'] | hit [] | combo L
+WSH@TEN 20-27 | first TD: Carnell Tate 83 Yd pass from Cam Ward (Joey Slye Kick) | top3 ['Tony Pollard', 'Jacory Croskey-Merritt', 'Jayden Daniels'] | hit [] | combo L
+GB@NO 33-20 | first TD: Matthew Golden 9 Yd pass from Jordan Love (Trey Smack Kick) | top3 ['Kaleb Johnson', 'Matthew Golden', 'Tucker Kraft'] | hit ['Matthew Golden'] | combo L
+SF@NYG 33-23 | first TD: Luke Farrell 1 Yd pass from Brock Purdy (Eddy Pineiro PAT Failed) | top3 ['Christian McCaffrey', 'Devin Singletary', 'Malik Nabers'] | hit [] | combo L
+LAC@TB 12-20 | first TD: Bucky Irving 16 Yd pass from Baker Mayfield (Chase McLaughlin Kick) | top3 ['Bucky Irving', 'Omarion Hampton', 'Emeka Egbuka'] | hit ['Bucky Irving'] | combo W
+MIA@DEN 10-41 | first TD: Evan Engram 1 Yd Rush (Wil Lutz Kick) | top3 ['Jonah Coleman', 'Kyle McCord', 'Ollie Gordon II'] | hit [] | combo L
+PHI@ARI 38-39 | first TD: Tyler Allgeier 9 Yd Rush (Chad Ryland Kick) | top3 ['Saquon Barkley', 'Trey McBride', 'Tyler Allgeier'] | hit ['Tyler Allgeier'] | combo L
+CAR@MIN 17-30 | first TD: Justin Jefferson 64 Yd pass from Kirk Cousins (Will Reichard Kick) | top3 ['Justin Jefferson', 'Aaron Jones', 'Chuba Hubbard'] | hit ['Justin Jefferson'] | combo W
+BUF@NE 24-26 | first TD: Eli Raridon 1 Yd pass from Tommy DeVito (Andy Borregales Kick) | top3 ['James Cook', 'Josh Allen', 'DJ Moore'] | hit [] | combo L
+HOU@PIT 10-13 | first TD: Pat Freiermuth 5 Yd pass from Mason Rudolph (Chris Boswell Kick) | top3 ['Nico Collins', 'Jaylen Warren', 'Rico Dowdle'] | hit [] | combo L
+DAL@SEA 10-36 | first TD: CeeDee Lamb 67 Yd pass from Dak Prescott (Brandon Aubrey Kick) | top3 ['Javonte Williams', 'Zach Charbonnet', 'Jaxon Smith-Njigba'] | hit [] | combo L
+games 14 top pick 2 top3 4 combo 2

@@ -58,11 +58,26 @@ score Weeks 10-12), Flournoy (role unclear last 2 weeks), Spann-Ford as TE1 (4 g
 news can change Jefferson, Mason, Stevenson.
 
 ## Results
-(grade Tuesday for DAL @ SEA, Friday for MIN @ NE)
+DAL @ SEA final SEA 36, DAL 10 (graded 12/9 from ESPN box score).
+- Barner U24.5 rec yds: 1 catch for 34 (one 34-yard play on 2 targets; he also had 2 rushing TDs) -> L
+- Charbonnet U13.5 rec yds: 2 catches for 14 -> L by half a yard (app line was 13.5; our sheet had 12.5)
+- Shaheed U21.5: 22 L. Dak U257.5: 193 W. Javonte O10.5 rec: 14 W. Darnold O5.5 rush: 8 W. Wilson O19.5 rush: 87 W.
+  Darnold U245.5: 137 W. Javonte U57.5 rush: 32 W. Spann-Ford O12.5: 25 W. Corbin did not play.
+- Board went 8-2 on the ranked list; our top 2 (thin-volume receiving unders) were the two losses. Lesson: a low-target
+  receiving under can die on one catch; prefer volume-based lines (QB yds, RB rush) for the big 80/20 splits.
 
 ## Tim's entries (log)
 How it works (seen 12/7): ONE pick at a time; the next pick unlocks only after that game ends. 20 picks, contest ends in 60 days. So each pick should be our single best line on the next available game.
 | # | Date | Pick | Split (ours/other) | Our % | Result | Balance after |
 |---|---|---|---|---|---|---|
-| 1 | 12/7 DAL@SEA | Barner U24.5 rec yds | $800K / $200K | 70% | pending | |
-| 1 (acct 2) | 12/7 DAL@SEA | Charbonnet U13.5 rec yds | $800K / $200K | ~67% | pending | |
+| 1 | 12/7 DAL@SEA | Barner U24.5 rec yds | $800K / $200K | 70% | L (34 yds) | $200K |
+| 1 (acct 2) | 12/7 DAL@SEA | Charbonnet U13.5 rec yds | $800K / $200K | ~67% | L (14 yds) | $200K |
+
+## Pick 2 proposals (12/9, MIN @ NE Thu 8:15, MIN -4.5, total 39.5)
+Injuries 12/9: Drake Maye Out (DeVito starts), Addison listed Active for MIN (was off the roster 12/6), MIN LB Van Ginkel Out.
+| Acct | Line | Side | Our median | Our prob | Split (ours/other) | Why |
+|---|---|---|---|---|---|---|
+| 1 | Jordan Mason 47.5 rush yds | Over | 55 | ~58% | 60/40 ($120K/$80K) | Over in 5 of 8 (59, 68, 59, 58, 55); 11-16 carries last 4; MIN favored. Risk: Jones split (8c20 game W8) |
+| 2 | Rhamondre Stevenson 59.5 rush yds | Over | 70 | ~57% | 60/40 ($120K/$80K) | Lead back with DeVito: 18c109, 17c92 last 2; Henderson gone since W7; NE leans on the run. Risk: NE trailing, Kiner steals carries (W10 6c4) |
+| skip | Justin Jefferson 78.5 rec yds | Under lean | 74 | ~52% | 50/50 if forced | 219 last week came with Addison out; Addison now Active, total 39.5 |
+Recheck Thursday afternoon injuries (Mason, Stevenson, Addison). If either line moves 5+ yds above these, drop to 55/45.
