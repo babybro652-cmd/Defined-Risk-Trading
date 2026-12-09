@@ -97,3 +97,16 @@ date,scope,category,pick,pred,result,bets_row,note
 2026-11-07,Domestic,2+ SOT,Messi CLT at MIA,0.54,W,741,raw 0.68; MLS; 2 SOT
 2026-11-07,Domestic,anytime goal,Messi CLT at MIA,0.43,L,742,raw 0.54; MLS; 0 G, 3-3
 2026-11-07,Domestic,corners,LAFC at SEA o9.5 match,0.60,W,743,raw 0.75; MLS; 14 corners
+2026-12-08,UCL,over 2.5,SAB at VIL,0.68,W,file,4-2
+2026-12-08,UCL,corners,SAB at VIL o9.5 match,0.62,W,file,10 corners
+2026-12-08,UCL,1+ SOT,Christiansen FEY at VFK,0.70,W,file,2 SOT
+2026-12-08,UCL,anytime goal,Christiansen FEY at VFK,0.54,W,file,1 G
+2026-12-08,UCL,over 2.5,MNC at BAR,0.71,W,file,2-1
+2026-12-08,UCL,btts,MNC at BAR,0.58,W,file,2-1
+2026-12-08,UCL,anytime goal,Haaland MNC at BAR,0.46,W,file,1 G
+2026-12-08,UCL,corners,BRU at NAP o8.5 match,0.60,W,file,10 corners
+2026-12-08,UCL,1+ SOT,Olise SLP at MUN,0.68,W,file,extra list; 2 SOT
+2026-12-08,UCL,anytime goal,Tresoldi BRU at NAP,0.42,W,file,extra list; 1 G
+2026-12-08,UCL,anytime goal,Mikautadze SAB at VIL,0.41,W,file,extra list; came off bench, 1 G
+2026-12-08,UCL,first goal,Suarez SCP at ROMA,0.20,L,file,0-0
+2026-12-08,UCL,first goal,Ferran Torres PSG at AVL,0.11,L,file,tracking; bench
