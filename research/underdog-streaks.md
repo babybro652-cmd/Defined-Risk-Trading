@@ -39,3 +39,6 @@ Researched: 2026-12-03 · Recheck by: 2027-01-03 · By: jarvis (from Tim)
 - Streak A: Vedat Muriqi O0.5 SOT (80%) + Abde Ezzalzouli O0.5 SOT (76%). Both ~61%.
 - Streak B: Ayase Ueda O0.5 SOT (70%) + Serhou Guirassy O0.5 SOT (68%, confirm he starts). ~48%.
 - Backup: Ola Brynhildsen O0.5 SOT (59%, confirm XI). Skip any of these if Underdog's line is 1.5 SOT.
+- PLACED 12:04 PM (~720.9x): Abde Ezzalzouli O0.5 SOT (BET vs COMO 12:45) + Ayase Ueda O0.5 SOT (VFB vs LILL 3 PM).
+- Muriqi and Guirassy were 1.5 on Underdog: skipped per the cutoff rule.
+- Streak 2 suggestion: Brynhildsen O0.5 SOT + Hauge O0.5 SOT (BODO @ RCL 3 PM, both 59%, confirm XI); Douvikas O0.5 SOT as a swap if offered at 0.5 and starting.
