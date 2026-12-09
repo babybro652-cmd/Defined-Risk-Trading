@@ -81,3 +81,8 @@ Injuries 12/9: Drake Maye Out (DeVito starts), Addison listed Active for MIN (wa
 | 2 | Rhamondre Stevenson 59.5 rush yds | Over | 70 | ~57% | 60/40 ($120K/$80K) | Lead back with DeVito: 18c109, 17c92 last 2; Henderson gone since W7; NE leans on the run. Risk: NE trailing, Kiner steals carries (W10 6c4) |
 | skip | Justin Jefferson 78.5 rec yds | Under lean | 74 | ~52% | 50/50 if forced | 219 last week came with Addison out; Addison now Active, total 39.5 |
 Recheck Thursday afternoon injuries (Mason, Stevenson, Addison). If either line moves 5+ yds above these, drop to 55/45.
+
+## Accounts (confirmed 12/9)
+- Account 1 = Tim (pick 1 AJ Barner, lost, $200K). Pick 2 plan: Mason O47.5 rush, $120K over / $80K under.
+- Account 2 = Tim's girlfriend (pick 1 Zach Charbonnet, lost, $200K). Pick 2 plan: Stevenson O59.5 rush, $120K over / $80K under.
+- Thu MIN @ NE. Recheck lines + injuries Thursday before lock.
