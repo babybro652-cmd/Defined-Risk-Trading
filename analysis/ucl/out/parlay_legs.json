@@ -1,105 +1,16 @@
 {
  "date": [
-  "2026-12-08",
   "2026-12-09"
  ],
  "sport": "UCL",
  "legs": [
   {
-   "player": "Marcus Thuram",
-   "team": "INT",
+   "player": "Abde Ezzalzouli",
+   "team": "BET",
    "market": "1+ shot on target",
-   "p": 0.661,
-   "game": "INT @ DOR",
-   "note": "1.1 SOT per start"
-  },
-  {
-   "player": "Anis Hadj Moussa",
-   "team": "FEY",
-   "market": "1+ shot on target",
-   "p": 0.768,
-   "game": "FEY @ VFK",
-   "note": "1.4 SOT per start"
-  },
-  {
-   "player": "Lautaro Mart\u00ednez",
-   "team": "INT",
-   "market": "1+ shot on target",
-   "p": 0.684,
-   "game": "INT @ DOR",
-   "note": "1.8 SOT per start"
-  },
-  {
-   "player": "Erling Haaland",
-   "team": "MNC",
-   "market": "1+ shot on target",
-   "p": 0.856,
-   "game": "MNC @ BAR",
-   "note": "2.1 SOT per start"
-  },
-  {
-   "player": "Nicolo Tresoldi",
-   "team": "BRU",
-   "market": "1+ shot on target",
-   "p": 0.753,
-   "game": "BRU @ NAP",
-   "note": "1.6 SOT per start"
-  },
-  {
-   "player": "Michael Olise",
-   "team": "MUN",
-   "market": "1+ shot on target",
-   "p": 0.678,
-   "game": "SLP @ MUN",
-   "note": "1.7 SOT per start"
-  },
-  {
-   "player": "Ayase Ueda",
-   "team": "LILL",
-   "market": "1+ shot on target",
-   "p": 0.7,
-   "game": "LILL @ VFB",
-   "note": "1.3 SOT per start"
-  },
-  {
-   "player": "Peter Christiansen",
-   "team": "VFK",
-   "market": "1+ shot on target",
-   "p": 0.703,
-   "game": "FEY @ VFK",
-   "note": "1.4 SOT per start"
-  },
-  {
-   "player": "Mason Greenwood",
-   "team": "FEN",
-   "market": "1+ shot on target",
-   "p": 0.759,
-   "game": "FEN @ LAS",
-   "note": "1.7 SOT per start"
-  },
-  {
-   "player": "Anthony Gordon",
-   "team": "BAR",
-   "market": "1+ shot on target",
-   "p": 0.687,
-   "game": "MNC @ BAR",
-   "note": "1.6 SOT per start"
-  },
-  {
-   "player": "Vedat Muriqi",
-   "team": "FEN",
-   "market": "1+ shot on target",
-   "p": 0.804,
-   "game": "FEN @ LAS",
-   "note": "1.5 SOT per start"
-  },
-  {
-   "player": "Antoine Semenyo",
-   "team": "MNC",
-   "market": "1+ shot on target",
-   "p": 0.655,
-   "game": "MNC @ BAR",
-   "note": "1.1 SOT per start"
+   "p": 0.762,
+   "game": "COMO @ BET",
+   "note": "1.2 SOT per start"
   },
   {
    "player": "Serhou Guirassy",
@@ -110,36 +21,44 @@
    "note": "1.6 SOT per start"
   },
   {
-   "player": "Abde Ezzalzouli",
-   "team": "BET",
+   "player": "Marcus Thuram",
+   "team": "INT",
    "market": "1+ shot on target",
-   "p": 0.762,
-   "game": "COMO @ BET",
-   "note": "1.2 SOT per start"
+   "p": 0.661,
+   "game": "INT @ DOR",
+   "note": "1.1 SOT per start"
   },
   {
-   "player": "Luis Su\u00e1rez",
-   "team": "SCP",
+   "player": "Lautaro Mart\u00ednez",
+   "team": "INT",
    "market": "1+ shot on target",
-   "p": 0.734,
-   "game": "SCP @ ROMA",
-   "note": "1.6 SOT per start"
+   "p": 0.684,
+   "game": "INT @ DOR",
+   "note": "1.8 SOT per start"
   },
   {
-   "player": "Ferm\u00edn L\u00f3pez",
-   "team": "BAR",
+   "player": "Mason Greenwood",
+   "team": "FEN",
    "market": "1+ shot on target",
-   "p": 0.725,
-   "game": "MNC @ BAR",
+   "p": 0.759,
+   "game": "FEN @ LAS",
+   "note": "1.7 SOT per start"
+  },
+  {
+   "player": "Vedat Muriqi",
+   "team": "FEN",
+   "market": "1+ shot on target",
+   "p": 0.804,
+   "game": "FEN @ LAS",
+   "note": "1.5 SOT per start"
+  },
+  {
+   "player": "Ayase Ueda",
+   "team": "LILL",
+   "market": "1+ shot on target",
+   "p": 0.7,
+   "game": "LILL @ VFB",
    "note": "1.3 SOT per start"
-  },
-  {
-   "player": "Ousmane Demb\u00e9l\u00e9",
-   "team": "PSG",
-   "market": "1+ shot on target",
-   "p": 0.713,
-   "game": "PSG @ AVL",
-   "note": "1.4 SOT per start"
   }
  ]
 }

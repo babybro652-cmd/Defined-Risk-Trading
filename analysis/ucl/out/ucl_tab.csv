@@ -1,39 +1,27 @@
-"UCL props: goalscorers, shots, goals, corners (as of 12/7)",,,,,,,,,,,,,,,,
-Legend,"UCL 26 = Champions League 2026-27 so far, UCL 25 = 2025-26, Lg 26 = domestic league this season (since 8/1). Player rates are per START (bench minutes ignored). Blend = all starts pooled, each UCL 26 start counts as many starts as the weight in B3. Team goals and corners use every 2026-27 match we have (UCL + domestic). Sample: 90 UCL 2026-27 matches, 406 domestic matches, 189 UCL 2025-26 matches. Own goals do not count for any player. Nothing here is guaranteed. Small stakes.",,,,,,,,,,,,,,,
+"UCL props: goalscorers, shots, goals, corners (as of 12/9)",,,,,,,,,,,,,,,,
+Legend,"UCL 26 = Champions League 2026-27 so far, UCL 25 = 2025-26, Lg 26 = domestic league this season (since 8/1). Player rates are per START (bench minutes ignored). Blend = all starts pooled, each UCL 26 start counts as many starts as the weight in B3. Team goals and corners use every 2026-27 match we have (UCL + domestic). Sample: 99 UCL 2026-27 matches, 406 domestic matches, 189 UCL 2025-26 matches. Own goals do not count for any player. Nothing here is guaranteed. Small stakes.",,,,,,,,,,,,,,,
 UCL 26 start weight,3,Input. Change it and the Blend columns update.,,,,,,,,,,,,,,
 ,,,,,,,,,,,,,,,,
-Next matchday Tue 12/8 and Wed 12/9: shortlist (not guaranteed),,,,,,,,,,,,,,,,
+Next matchday Wed 12/9: shortlist (not guaranteed),,,,,,,,,,,,,,,,
 Bet,Player / match,Game,Why,Look for,Est %,Fair,,,,,,,,,,
-Anytime goal,Peter Christiansen,VFK vs FEY,"Scored in 67% of starts (blend); this season UCL 2 G in 3 starts, league 13 G in 15 starts; FEY concede 1.7/G this season",Anytime goal (confirmed XI only),0.537,-116,,,,,,,,,,
-Anytime goal,Ayase Ueda,LILL @ VFB,"Scored in 71% of starts (blend); this season UCL 2 G in 3 starts, league 6 G in 8 starts; VFB concede 1.6/G this season",Anytime goal (confirmed XI only),0.518,-108,,,,,,,,,,
-Anytime goal,Erling Haaland,MNC @ BAR,"Scored in 74% of starts (blend); this season UCL 5 G in 4 starts, league 12 G in 14 starts; BAR concede 1.2/G this season",Anytime goal (confirmed XI only),0.464,+116,,,,,,,,,,
-Anytime goal,Nicolo Tresoldi,BRU @ NAP,"Scored in 56% of starts (blend); this season UCL 5 G in 5 starts, league 10 G in 12 starts; NAP concede 1.5/G this season",Anytime goal (confirmed XI only),0.42,+138,,,,,,,,,,
-Anytime goal,Georges Mikautadze,VIL vs SAB,"Scored in 43% of starts (blend); this season UCL 2 G in 3 starts, league 4 G in 9 starts; SAB concede 2.8/G this season",Anytime goal (confirmed XI only),0.406,+146,,,,,,,,,,
-First goal,Luis Suárez,SCP @ ROMA,0.86 goals per start (blend); first goal of the match in 7 games; SCP scored first in 75% this season,"First goal (long odds, $0.10-0.25)",0.205,+387,,,,,,,,,,
-First goal,Tasos Douvikas,COMO @ BET,0.88 goals per start (blend); first goal of the match in 2 games; COMO scored first in 62% this season,"First goal (long odds, $0.10-0.25)",0.151,+562,,,,,,,,,,
-First goal,Ferran Torres,PSG @ AVL,0.78 goals per start (blend); first goal of the match in 2 games; PSG scored first in 65% this season,"First goal (long odds, $0.10-0.25)",0.107,+836,,,,,,,,,,
-1+ shot on target,Michael Olise,MUN vs SLP,1+ SOT in 74% of starts; 3.8 shots and 1.7 SOT per start,Over 0.5 SOT (confirmed XI only),0.678,-211,,,,,,,,,,
-1+ shot on target,Peter Christiansen,VFK vs FEY,1+ SOT in 79% of starts; 2.9 shots and 1.4 SOT per start,Over 0.5 SOT (confirmed XI only),0.703,-237,,,,,,,,,,
-1+ shot on target,Ayase Ueda,LILL @ VFB,1+ SOT in 82% of starts; 2.9 shots and 1.3 SOT per start,Over 0.5 SOT (confirmed XI only),0.7,-233,,,,,,,,,,
+Anytime goal,Ayase Ueda,LILL @ VFB,"Scored in 71% of starts (blend); this season UCL 2 G in 3 starts, league 6 G in 8 starts; VFB concede 1.6/G this season",Anytime goal (confirmed XI only),0.514,-106,,,,,,,,,,
+Anytime goal,Tasos Douvikas,COMO @ BET,"Scored in 56% of starts (blend); this season UCL 5 G in 4 starts, league 7 G in 13 starts; BET concede 1.4/G this season",Anytime goal (confirmed XI only),0.385,+160,,,,,,,,,,
+Anytime goal,Jens Petter Hauge,BODO @ RCL,"Scored in 36% of starts (blend); this season UCL 1 G in 4 starts, league 4 G in 10 starts; RCL concede 2.1/G this season",Anytime goal (confirmed XI only),0.357,+180,,,,,,,,,,
+Anytime goal,Serhou Guirassy,DOR vs INT,"Scored in 46% of starts (blend); this season UCL 4 G in 3 starts, league 4 G in 10 starts; INT concede 1.4/G this season",Anytime goal (confirmed XI only),0.332,+202,,,,,,,,,,
+Anytime goal,Gabri Veiga,FCP @ LIV,"Scored in 48% of starts (blend); this season UCL 2 G in 5 starts, league 7 G in 12 starts; LIV concede 1.3/G this season",Anytime goal (confirmed XI only),0.321,+212,,,,,,,,,,
+First goal,Mason Greenwood,FEN @ LAS,0.51 goals per start (blend); first goal of the match in 2 games; FEN scored first in 67% this season,"First goal (long odds, $0.10-0.25)",0.102,+884,,,,,,,,,,
+First goal,Ermedin Demirovic,VFB vs LILL,0.72 goals per start (blend); first goal of the match in 3 games; VFB scored first in 53% this season,"First goal (long odds, $0.10-0.25)",0.15,+569,,,,,,,,,,
+First goal,Vedat Muriqi,FEN @ LAS,0.47 goals per start (blend); first goal of the match in 3 games; FEN scored first in 67% this season,"First goal (long odds, $0.10-0.25)",0.088,+1038,,,,,,,,,,
 1+ shot on target,Ola Brynhildsen,BODO @ RCL,1+ SOT in 73% of starts; 2.3 shots and 1.1 SOT per start,Over 0.5 SOT (confirmed XI only),0.594,-146,,,,,,,,,,
-Over 2.5 goals,MNC @ BAR,Tue 12/8 3:00 PM,Over 2.5 in 79% of both teams' games this season (avg); BTTS 72%,Over 2.5,0.713,-248,,,,,,,,,,
-Over 2.5 goals,SAB @ VIL,Tue 12/8 12:45 PM,Over 2.5 in 75% of both teams' games this season (avg); BTTS 62%,Over 2.5,0.675,-208,,,,,,,,,,
-BTTS,MNC @ BAR,Tue 12/8 3:00 PM,Both scored in 72% of both teams' games this season (avg),BTTS yes ($0.25),0.578,-137,,,,,,,,,,
-Match corners,SAB @ VIL,Tue 12/8 12:45 PM,"Expected 11.5 corners (SAB 4.8, VIL 6.7); over 9.5 in 78% of their games, over 8.5 in 88%",Over 9.5 corners ($0.25),0.62,-163,,,,,,,,,,
-Match corners,BRU @ NAP,Tue 12/8 3:00 PM,"Expected 10.9 corners (BRU 6.4, NAP 4.6); over 9.5 in 68% of their games, over 8.5 in 76%",Over 8.5 corners ($0.25),0.605,-153,,,,,,,,,,
+1+ shot on target,Ayase Ueda,LILL @ VFB,1+ SOT in 82% of starts; 2.9 shots and 1.3 SOT per start,Over 0.5 SOT (confirmed XI only),0.7,-233,,,,,,,,,,
+1+ shot on target,Jens Petter Hauge,BODO @ RCL,1+ SOT in 64% of starts; 2.2 shots and 0.8 SOT per start,Over 0.5 SOT (confirmed XI only),0.592,-145,,,,,,,,,,
+1+ shot on target,Serhou Guirassy,DOR vs INT,1+ SOT in 75% of starts; 3.3 shots and 1.6 SOT per start,Over 0.5 SOT (confirmed XI only),0.679,-212,,,,,,,,,,
+Over 2.5 goals,FEN @ LAS,Wed 12/9 3:00 PM,Over 2.5 in 74% of both teams' games this season (avg); BTTS 55%,Over 2.5,0.663,-197,,,,,,,,,,
+Over 2.5 goals,BODO @ RCL,Wed 12/9 3:00 PM,Over 2.5 in 69% of both teams' games this season (avg); BTTS 64%,Over 2.5,0.625,-167,,,,,,,,,,
 How picked,"Anytime goal = blended share of starts with a goal (shrunk toward a typical starter so 1-2 hot games do not top the list) x opponent goals conceded per game vs the UCL-club average (capped at +35%). First goal = share of team goals x team scores-first rate. SOT = 1+ shot on target in 60%+ of starts; 2+ SOT only for 2.0+ SOT per start over 10+ starts. Goals and corners angles average the two teams' 2026-27 rates. Est % = calibrated chance (11/4 review: goals x0.80, 2+ SOT x0.80, over 2.5 x0.90, BTTS x0.80, corners x0.80; team corners dropped). Fair = no-vig price for Est %; bet only at fair or longer. Player props only once the XI is confirmed (about 1 hr before kickoff; ESPN has no soccer injury feed).",,,,,,,,,,,,,,,
 ,,,,,,,,,,,,,,,,
 Next matchday: games and angles,,,,,,,,,,,,,,,,
 Kickoff (ET),Match,Away GF/G,Away GA/G,Home GF/G,Home GA/G,BTTS% (avg),O2.5% (avg),Exp corners,Match O9.5 corners%,Away form,Home form,,,,,
-Tue 12/8 12:45 PM,FEY @ VFK,2.15,1.7,2.9,1.65,0.7,0.725,11.3,0.625,'LLLDL,'WLLWW,,,,,
-Tue 12/8 12:45 PM,SAB @ VIL,1.0,2.8,1.65,1.7,0.625,0.75,11.5,0.775,'LWLLL,'WLWWW,,,,,
-Tue 12/8 3:00 PM,GAL @ AEK,2.21,1.47,2.0,1.25,0.566,0.681,9.4,0.477,'WWWDW,'LWWLW,,,,,
-Tue 12/8 3:00 PM,SCP @ ROMA,2.06,1.17,2.74,1.16,0.569,0.674,8.7,0.349,'WWDLW,'WWDWL,,,,,
-Tue 12/8 3:00 PM,PSG @ AVL,2.83,1.06,1.74,1.58,0.623,0.703,9.4,0.431,'WWDWW,'DLDWD,,,,,
-Tue 12/8 3:00 PM,MNC @ BAR,2.16,1.37,3.81,1.19,0.723,0.792,9.7,0.58,'DDDWD,'WWWWW,,,,,
-Tue 12/8 3:00 PM,SLP @ MUN,1.0,2.0,2.59,1.0,0.624,0.653,10.6,0.594,'LLDLL,'WDLDW,,,,,
-Tue 12/8 3:00 PM,RBL @ MAN,2.53,1.82,1.47,2.11,0.584,0.728,10.2,0.452,'WWWDL,'LDLLW,,,,,
-Tue 12/8 3:00 PM,BRU @ NAP,2.44,1.28,1.42,1.47,0.569,0.654,10.9,0.675,'WDWLL,'DWDDL,,,,,
 Wed 12/9 12:45 PM,COMO @ BET,2.26,0.95,1.85,1.4,0.538,0.488,9.8,0.486,'LWWWL,'WDWLW,,,,,
 Wed 12/9 12:45 PM,SHK @ SLB,0.8,1.0,0.2,3.8,0.3,0.5,8.1,0.1,'DWLLL,'LLLLL,,,,,
 Wed 12/9 3:00 PM,RMA @ ARS,2.71,1.05,1.58,0.79,0.594,0.665,9.8,0.494,'WWLWD,'DDDDD,,,,,
@@ -46,101 +34,103 @@ Wed 12/9 3:00 PM,LILL @ VFB,1.22,1.22,1.53,1.65,0.542,0.487,10.4,0.52,'WLWLD,'WD
 ,,,,,,,,,,,,,,,,
 Goalscorers: top 60 by blended goal rate per start (UCL clubs only),,,,,,,,,,,,,,,,
 Player,Tm,Pos,Starts UCL 26,Games w/ G UCL 26,Starts UCL 25,Games w/ G UCL 25,Starts Lg 26,Games w/ G Lg 26,Blend goal%,Goals/start,Shots/start,SOT/start,1+ SOT%,2+ shots%,First goals (all),Next
-Gabriel Jesus,BAR,F,1,1,1,1,3,2,"=IF($B$3*D49+F49+H49=0,""-"",($B$3*E49+G49+I49)/($B$3*D49+F49+H49))",1.0,4.14,2.29,0.857,0.857,1,vs MNC
-Kylian Mbappé,RMA,F,5,5,10,7,15,9,"=IF($B$3*D50+F50+H50=0,""-"",($B$3*E50+G50+I50)/($B$3*D50+F50+H50))",1.175,5.4,2.98,0.925,0.975,8,@ ARS
-Erling Haaland,MNC,F,4,3,9,7,14,10,"=IF($B$3*D51+F51+H51=0,""-"",($B$3*E51+G51+I51)/($B$3*D51+F51+H51))",1.0,3.8,2.14,0.943,0.829,11,@ BAR
-Jamal Musiala,MUN,SUB,1,1,3,1,1,1,"=IF($B$3*D52+F52+H52=0,""-"",($B$3*E52+G52+I52)/($B$3*D52+F52+H52))",0.714,2.29,1.29,0.857,0.857,3,vs SLP
-Ayase Ueda,LILL,F,3,2,0,0,8,6,"=IF($B$3*D53+F53+H53=0,""-"",($B$3*E53+G53+I53)/($B$3*D53+F53+H53))",0.706,2.88,1.29,0.824,0.647,1,@ VFB
-Peter Christiansen,VFK,SUB,3,2,0,0,15,10,"=IF($B$3*D54+F54+H54=0,""-"",($B$3*E54+G54+I54)/($B$3*D54+F54+H54))",0.792,2.88,1.38,0.792,0.833,3,vs FEY
-Donyell Malen,ROMA,SUB,4,3,0,0,11,6,"=IF($B$3*D55+F55+H55=0,""-"",($B$3*E55+G55+I55)/($B$3*D55+F55+H55))",1.043,3.91,2.0,0.826,1.0,5,vs SCP
-Raphinha,BAR,SUB,3,2,6,2,13,10,"=IF($B$3*D56+F56+H56=0,""-"",($B$3*E56+G56+I56)/($B$3*D56+F56+H56))",1.214,3.11,1.75,0.893,0.929,6,vs MNC
-Assane Diao,COMO,AM-R,2,2,0,0,5,1,"=IF($B$3*D57+F57+H57=0,""-"",($B$3*E57+G57+I57)/($B$3*D57+F57+H57))",0.727,1.55,0.82,0.727,0.545,1,@ BET
-Harry Kane,MUN,F,4,3,12,9,9,3,"=IF($B$3*D58+F58+H58=0,""-"",($B$3*E58+G58+I58)/($B$3*D58+F58+H58))",0.879,4.36,1.64,0.788,0.909,4,vs SLP
-Luis Suárez,SCP,CF-L,5,4,10,3,10,7,"=IF($B$3*D59+F59+H59=0,""-"",($B$3*E59+G59+I59)/($B$3*D59+F59+H59))",0.857,3.37,1.57,0.8,0.857,7,@ ROMA
-Lamine Yamal,BAR,AM-R,4,3,10,6,15,8,"=IF($B$3*D60+F60+H60=0,""-"",($B$3*E60+G60+I60)/($B$3*D60+F60+H60))",0.73,4.68,1.59,0.757,0.973,5,vs MNC
-Ross Barkley,AVL,SUB,2,2,0,0,4,0,"=IF($B$3*D61+F61+H61=0,""-"",($B$3*E61+G61+I61)/($B$3*D61+F61+H61))",0.9,1.9,1.0,0.7,0.4,1,vs PSG
-Tasos Douvikas,COMO,F,4,3,0,0,13,5,"=IF($B$3*D62+F62+H62=0,""-"",($B$3*E62+G62+I62)/($B$3*D62+F62+H62))",0.88,2.32,1.36,0.64,0.72,2,@ BET
-Nicolo Tresoldi,BRU,F,5,3,7,3,12,7,"=IF($B$3*D63+F63+H63=0,""-"",($B$3*E63+G63+I63)/($B$3*D63+F63+H63))",0.824,3.47,1.56,0.824,0.824,6,@ NAP
-Alexander Sørloth,ATM,CF-L,2,1,5,3,0,0,"=IF($B$3*D64+F64+H64=0,""-"",($B$3*E64+G64+I64)/($B$3*D64+F64+H64))",0.727,2.55,1.36,0.636,0.636,3,@ PSV
-Karim Adeyemi,BAR,RF,2,2,5,2,6,1,"=IF($B$3*D65+F65+H65=0,""-"",($B$3*E65+G65+I65)/($B$3*D65+F65+H65))",0.529,2.71,0.94,0.706,0.706,1,vs MNC
-Cucho Hernández,BET,F,1,1,0,0,9,3,"=IF($B$3*D66+F66+H66=0,""-"",($B$3*E66+G66+I66)/($B$3*D66+F66+H66))",0.75,3.0,1.25,0.75,0.75,2,vs COMO
-Victor Osimhen,GAL,F,3,1,10,4,7,6,"=IF($B$3*D67+F67+H67=0,""-"",($B$3*E67+G67+I67)/($B$3*D67+F67+H67))",0.731,5.08,2.12,0.769,0.808,7,@ AEK
-Niccolò Pisilli,ROMA,CF-R,2,1,0,0,4,2,"=IF($B$3*D68+F68+H68=0,""-"",($B$3*E68+G68+I68)/($B$3*D68+F68+H68))",0.5,1.6,0.9,0.9,0.4,0,vs SCP
-Gabri Veiga,FCP,LM,5,2,0,0,12,7,"=IF($B$3*D69+F69+H69=0,""-"",($B$3*E69+G69+I69)/($B$3*D69+F69+H69))",0.481,2.19,0.81,0.519,0.519,4,@ LIV
-Désiré Doué,PSG,LF,3,3,9,2,7,1,"=IF($B$3*D70+F70+H70=0,""-"",($B$3*E70+G70+I70)/($B$3*D70+F70+H70))",0.52,2.92,1.4,0.76,0.72,3,@ AVL
-Ousmane Dembélé,PSG,SUB,3,2,11,5,5,1,"=IF($B$3*D71+F71+H71=0,""-"",($B$3*E71+G71+I71)/($B$3*D71+F71+H71))",0.68,3.76,1.44,0.8,0.6,3,@ AVL
-Luis Díaz,MUN,SUB,2,1,12,6,5,2,"=IF($B$3*D72+F72+H72=0,""-"",($B$3*E72+G72+I72)/($B$3*D72+F72+H72))",0.609,2.65,1.39,0.87,0.739,3,vs SLP
-Lautaro Martínez,INT,SUB,2,1,7,3,6,3,"=IF($B$3*D73+F73+H73=0,""-"",($B$3*E73+G73+I73)/($B$3*D73+F73+H73))",0.789,5.26,1.84,0.789,0.895,3,@ DOR
-Julián Álvarez,ATM,CF-R,5,2,15,9,6,2,"=IF($B$3*D74+F74+H74=0,""-"",($B$3*E74+G74+I74)/($B$3*D74+F74+H74))",0.5,2.86,1.36,0.694,0.889,5,@ PSV
-Serhou Guirassy,DOR,SUB,3,2,9,3,10,4,"=IF($B$3*D75+F75+H75=0,""-"",($B$3*E75+G75+I75)/($B$3*D75+F75+H75))",0.714,3.32,1.57,0.75,0.714,5,vs INT
-Rayan Cherki,MNC,AM-R,5,2,4,2,7,4,"=IF($B$3*D76+F76+H76=0,""-"",($B$3*E76+G76+I76)/($B$3*D76+F76+H76))",0.5,2.73,1.19,0.808,0.654,0,@ BAR
-Alexey Batrakov,GAL,AM,5,3,0,0,9,2,"=IF($B$3*D77+F77+H77=0,""-"",($B$3*E77+G77+I77)/($B$3*D77+F77+H77))",0.583,1.25,0.83,0.583,0.333,2,@ AEK
-Pio Esposito,INT,CF-R,2,1,5,2,9,4,"=IF($B$3*D78+F78+H78=0,""-"",($B$3*E78+G78+I78)/($B$3*D78+F78+H78))",0.55,2.5,1.05,0.8,0.65,2,@ DOR
-Ferran Torres,PSG,F,2,1,4,3,8,2,"=IF($B$3*D79+F79+H79=0,""-"",($B$3*E79+G79+I79)/($B$3*D79+F79+H79))",0.778,2.61,1.5,0.667,0.611,2,@ AVL
-Sasa Kalajdzic,LAS,SUB,1,1,0,0,6,1,"=IF($B$3*D80+F80+H80=0,""-"",($B$3*E80+G80+I80)/($B$3*D80+F80+H80))",0.444,0.67,0.67,0.333,0.333,1,vs FEN
-Antonio Nusa,RBL,AM-L,5,2,0,0,10,5,"=IF($B$3*D81+F81+H81=0,""-"",($B$3*E81+G81+I81)/($B$3*D81+F81+H81))",0.56,2.92,1.48,0.76,0.92,2,@ MAN
-Senny Mayulu,PSG,LF,2,1,5,1,5,3,"=IF($B$3*D82+F82+H82=0,""-"",($B$3*E82+G82+I82)/($B$3*D82+F82+H82))",0.438,2.06,0.75,0.688,0.562,1,@ AVL
-Anthony Gordon,BAR,LF,4,2,9,6,11,2,"=IF($B$3*D83+F83+H83=0,""-"",($B$3*E83+G83+I83)/($B$3*D83+F83+H83))",0.656,2.78,1.56,0.75,0.719,4,vs MNC
-Georges Mikautadze,VIL,SUB,3,2,5,1,9,3,"=IF($B$3*D84+F84+H84=0,""-"",($B$3*E84+G84+I84)/($B$3*D84+F84+H84))",0.478,2.0,0.96,0.565,0.609,3,vs SAB
-Bruno Fernandes,MAN,AM,5,3,0,0,13,3,"=IF($B$3*D85+F85+H85=0,""-"",($B$3*E85+G85+I85)/($B$3*D85+F85+H85))",0.607,3.21,1.11,0.679,0.821,0,vs RBL
-Matheus Cunha,MAN,AM-L,3,2,0,0,10,2,"=IF($B$3*D86+F86+H86=0,""-"",($B$3*E86+G86+I86)/($B$3*D86+F86+H86))",0.632,2.53,1.42,0.632,0.684,2,vs RBL
-Nicolas Jackson,AVL,F,5,2,3,2,13,5,"=IF($B$3*D87+F87+H87=0,""-"",($B$3*E87+G87+I87)/($B$3*D87+F87+H87))",0.548,2.81,1.45,0.613,0.677,2,vs PSG
-Lennart Karl,MUN,AM-R,3,1,6,4,7,2,"=IF($B$3*D88+F88+H88=0,""-"",($B$3*E88+G88+I88)/($B$3*D88+F88+H88))",0.409,2.32,0.77,0.545,0.636,3,vs SLP
-Samuel Adeniran,LAS,CF-R,3,1,0,0,6,3,"=IF($B$3*D89+F89+H89=0,""-"",($B$3*E89+G89+I89)/($B$3*D89+F89+H89))",0.467,1.47,0.33,0.267,0.333,1,vs FEN
-Rodrigo Zalazar,SCP,SUB,1,1,0,0,7,1,"=IF($B$3*D90+F90+H90=0,""-"",($B$3*E90+G90+I90)/($B$3*D90+F90+H90))",0.4,1.4,0.7,0.6,0.4,1,@ ROMA
-Olivier Giroud,LILL,SUB,0,0,0,0,5,2,"=IF($B$3*D91+F91+H91=0,""-"",($B$3*E91+G91+I91)/($B$3*D91+F91+H91))",0.4,1.0,0.8,0.6,0.4,1,@ VFB
-Mason Greenwood,FEN,AM,5,2,8,2,12,6,"=IF($B$3*D92+F92+H92=0,""-"",($B$3*E92+G92+I92)/($B$3*D92+F92+H92))",0.514,3.63,1.69,0.829,0.886,2,@ LAS
-Andreas Helmersen,BODO,SUB,4,1,0,0,8,5,"=IF($B$3*D93+F93+H93=0,""-"",($B$3*E93+G93+I93)/($B$3*D93+F93+H93))",0.5,2.45,0.8,0.55,0.8,2,@ RCL
-Alphonso Davies,MUN,AM-L,3,2,1,0,5,0,"=IF($B$3*D94+F94+H94=0,""-"",($B$3*E94+G94+I94)/($B$3*D94+F94+H94))",0.4,0.87,0.4,0.4,0.2,0,vs SLP
-Fermín López,BAR,RM,3,1,10,3,11,6,"=IF($B$3*D95+F95+H95=0,""-"",($B$3*E95+G95+I95)/($B$3*D95+F95+H95))",0.567,2.43,1.33,0.8,0.7,1,vs MNC
-Alexander Isak,LIV,F,2,1,4,0,13,6,"=IF($B$3*D96+F96+H96=0,""-"",($B$3*E96+G96+I96)/($B$3*D96+F96+H96))",0.565,2.74,1.04,0.652,0.826,3,vs FCP
-Emiliano Buendía,AVL,SUB,3,2,0,0,9,1,"=IF($B$3*D97+F97+H97=0,""-"",($B$3*E97+G97+I97)/($B$3*D97+F97+H97))",0.389,3.17,1.06,0.444,0.667,0,vs PSG
-Michael Olise,MUN,AM-R,3,1,12,4,10,5,"=IF($B$3*D98+F98+H98=0,""-"",($B$3*E98+G98+I98)/($B$3*D98+F98+H98))",0.581,3.84,1.71,0.742,0.839,1,vs SLP
-Abdallah Sima,RCL,F,2,1,0,0,7,2,"=IF($B$3*D99+F99+H99=0,""-"",($B$3*E99+G99+I99)/($B$3*D99+F99+H99))",0.692,1.92,1.0,0.615,0.462,0,vs BODO
-Flávio Gonçalves,SCP,SUB,0,0,0,0,8,3,"=IF($B$3*D100+F100+H100=0,""-"",($B$3*E100+G100+I100)/($B$3*D100+F100+H100))",0.375,1.62,0.75,0.625,0.5,2,@ ROMA
-Aboubakary Koita,AEK,RM,3,1,0,0,7,3,"=IF($B$3*D101+F101+H101=0,""-"",($B$3*E101+G101+I101)/($B$3*D101+F101+H101))",0.375,2.88,0.56,0.5,0.938,2,vs GAL
-Nico Paz,COMO,AM,5,2,0,0,12,4,"=IF($B$3*D102+F102+H102=0,""-"",($B$3*E102+G102+I102)/($B$3*D102+F102+H102))",0.481,4.3,1.52,0.63,1.0,2,@ BET
-Scott McTominay,NAP,CM-L,4,2,8,3,10,2,"=IF($B$3*D103+F103+H103=0,""-"",($B$3*E103+G103+I103)/($B$3*D103+F103+H103))",0.533,3.23,0.97,0.533,0.8,4,vs BRU
-Soriba Diaoune,LILL,SUB,2,1,0,0,5,1,"=IF($B$3*D104+F104+H104=0,""-"",($B$3*E104+G104+I104)/($B$3*D104+F104+H104))",0.636,2.18,1.0,0.455,0.818,1,@ VFB
-Jens Petter Hauge,BODO,LF,4,1,11,5,10,4,"=IF($B$3*D105+F105+H105=0,""-"",($B$3*E105+G105+I105)/($B$3*D105+F105+H105))",0.394,2.18,0.82,0.636,0.697,3,@ RCL
-Xavi Espart,BAR,RB,1,1,0,0,8,1,"=IF($B$3*D106+F106+H106=0,""-"",($B$3*E106+G106+I106)/($B$3*D106+F106+H106))",0.364,1.0,0.45,0.455,0.182,1,vs MNC
-Viktor Gyökeres,ARS,F,4,2,11,3,2,0,"=IF($B$3*D107+F107+H107=0,""-"",($B$3*E107+G107+I107)/($B$3*D107+F107+H107))",0.4,2.28,0.88,0.6,0.64,3,vs RMA
-Kai Havertz,ARS,F,1,0,2,2,12,4,"=IF($B$3*D108+F108+H108=0,""-"",($B$3*E108+G108+I108)/($B$3*D108+F108+H108))",0.353,1.53,0.65,0.588,0.412,3,vs RMA
-Ola Brynhildsen,BODO,F,1,0,0,0,8,2,"=IF($B$3*D109+F109+H109=0,""-"",($B$3*E109+G109+I109)/($B$3*D109+F109+H109))",0.182,2.27,1.09,0.727,0.727,1,@ RCL
+Gabriel Jesus,BAR,SUB,1,1,1,1,3,2,"=IF($B$3*D37+F37+H37=0,""-"",($B$3*E37+G37+I37)/($B$3*D37+F37+H37))",1.0,4.14,2.29,0.857,0.857,1,
+Kylian Mbappé,RMA,F,5,5,10,7,15,9,"=IF($B$3*D38+F38+H38=0,""-"",($B$3*E38+G38+I38)/($B$3*D38+F38+H38))",1.175,5.4,2.98,0.925,0.975,8,@ ARS
+Erling Haaland,MNC,F,5,4,9,7,14,10,"=IF($B$3*D39+F39+H39=0,""-"",($B$3*E39+G39+I39)/($B$3*D39+F39+H39))",1.0,3.66,2.13,0.947,0.842,11,
+Jamal Musiala,MUN,SUB,1,1,3,1,1,1,"=IF($B$3*D40+F40+H40=0,""-"",($B$3*E40+G40+I40)/($B$3*D40+F40+H40))",0.714,2.29,1.29,0.857,0.857,3,
+Ayase Ueda,LILL,F,3,2,0,0,8,6,"=IF($B$3*D41+F41+H41=0,""-"",($B$3*E41+G41+I41)/($B$3*D41+F41+H41))",0.706,2.88,1.29,0.824,0.647,1,@ VFB
+Peter Christiansen,VFK,RF,4,3,0,0,15,10,"=IF($B$3*D42+F42+H42=0,""-"",($B$3*E42+G42+I42)/($B$3*D42+F42+H42))",0.815,3.11,1.44,0.815,0.852,3,
+Raphinha,BAR,F,4,3,6,2,13,10,"=IF($B$3*D43+F43+H43=0,""-"",($B$3*E43+G43+I43)/($B$3*D43+F43+H43))",1.194,3.48,1.77,0.903,0.935,6,
+Harry Kane,MUN,F,4,3,12,9,9,3,"=IF($B$3*D44+F44+H44=0,""-"",($B$3*E44+G44+I44)/($B$3*D44+F44+H44))",0.879,4.36,1.64,0.788,0.909,4,
+Assane Diao,COMO,AM-R,2,2,0,0,5,1,"=IF($B$3*D45+F45+H45=0,""-"",($B$3*E45+G45+I45)/($B$3*D45+F45+H45))",0.727,1.55,0.82,0.727,0.545,1,@ BET
+Lamine Yamal,BAR,AM-R,4,3,10,6,15,8,"=IF($B$3*D46+F46+H46=0,""-"",($B$3*E46+G46+I46)/($B$3*D46+F46+H46))",0.73,4.68,1.59,0.757,0.973,5,
+Ross Barkley,AVL,SUB,2,2,0,0,4,0,"=IF($B$3*D47+F47+H47=0,""-"",($B$3*E47+G47+I47)/($B$3*D47+F47+H47))",0.9,1.9,1.0,0.7,0.4,1,
+Nicolo Tresoldi,BRU,F,6,4,7,3,12,7,"=IF($B$3*D48+F48+H48=0,""-"",($B$3*E48+G48+I48)/($B$3*D48+F48+H48))",0.838,3.92,1.68,0.838,0.838,6,
+Luis Suárez,SCP,F,6,4,10,3,10,7,"=IF($B$3*D49+F49+H49=0,""-"",($B$3*E49+G49+I49)/($B$3*D49+F49+H49))",0.789,3.26,1.45,0.737,0.868,7,
+Donyell Malen,ROMA,F,5,3,0,0,11,6,"=IF($B$3*D50+F50+H50=0,""-"",($B$3*E50+G50+I50)/($B$3*D50+F50+H50))",0.923,3.69,1.77,0.731,1.0,5,
+Leon Goretzka,AVL,LM,1,1,1,0,3,1,"=IF($B$3*D51+F51+H51=0,""-"",($B$3*E51+G51+I51)/($B$3*D51+F51+H51))",0.571,2.29,0.57,0.571,0.714,1,
+Tasos Douvikas,COMO,F,4,3,0,0,13,5,"=IF($B$3*D52+F52+H52=0,""-"",($B$3*E52+G52+I52)/($B$3*D52+F52+H52))",0.88,2.32,1.36,0.64,0.72,2,@ BET
+Alexander Sørloth,ATM,CF-L,2,1,5,3,0,0,"=IF($B$3*D53+F53+H53=0,""-"",($B$3*E53+G53+I53)/($B$3*D53+F53+H53))",0.727,2.55,1.36,0.636,0.636,3,@ PSV
+Niccolò Pisilli,ROMA,SUB,2,1,0,0,4,2,"=IF($B$3*D54+F54+H54=0,""-"",($B$3*E54+G54+I54)/($B$3*D54+F54+H54))",0.5,1.6,0.9,0.9,0.4,0,
+Victor Osimhen,GAL,F,3,1,10,4,7,6,"=IF($B$3*D55+F55+H55=0,""-"",($B$3*E55+G55+I55)/($B$3*D55+F55+H55))",0.731,5.08,2.12,0.769,0.808,7,
+Cucho Hernández,BET,F,1,1,0,0,9,3,"=IF($B$3*D56+F56+H56=0,""-"",($B$3*E56+G56+I56)/($B$3*D56+F56+H56))",0.75,3.0,1.25,0.75,0.75,2,vs COMO
+Gabri Veiga,FCP,LM,5,2,0,0,12,7,"=IF($B$3*D57+F57+H57=0,""-"",($B$3*E57+G57+I57)/($B$3*D57+F57+H57))",0.481,2.19,0.81,0.519,0.519,4,@ LIV
+Désiré Doué,PSG,LF,3,3,9,2,7,1,"=IF($B$3*D58+F58+H58=0,""-"",($B$3*E58+G58+I58)/($B$3*D58+F58+H58))",0.52,2.92,1.4,0.76,0.72,3,
+Lennart Karl,MUN,F,4,2,6,4,7,2,"=IF($B$3*D59+F59+H59=0,""-"",($B$3*E59+G59+I59)/($B$3*D59+F59+H59))",0.48,2.16,0.8,0.6,0.56,3,
+Lautaro Martínez,INT,SUB,2,1,7,3,6,3,"=IF($B$3*D60+F60+H60=0,""-"",($B$3*E60+G60+I60)/($B$3*D60+F60+H60))",0.789,5.26,1.84,0.789,0.895,3,@ DOR
+Julián Álvarez,ATM,CF-R,5,2,15,9,6,2,"=IF($B$3*D61+F61+H61=0,""-"",($B$3*E61+G61+I61)/($B$3*D61+F61+H61))",0.5,2.86,1.36,0.694,0.889,5,@ PSV
+Serhou Guirassy,DOR,SUB,3,2,9,3,10,4,"=IF($B$3*D62+F62+H62=0,""-"",($B$3*E62+G62+I62)/($B$3*D62+F62+H62))",0.714,3.32,1.57,0.75,0.714,5,vs INT
+Rayan Cherki,MNC,SUB,5,2,4,2,7,4,"=IF($B$3*D63+F63+H63=0,""-"",($B$3*E63+G63+I63)/($B$3*D63+F63+H63))",0.5,2.73,1.19,0.808,0.654,0,
+Fermín López,BAR,RM,4,2,10,3,11,6,"=IF($B$3*D64+F64+H64=0,""-"",($B$3*E64+G64+I64)/($B$3*D64+F64+H64))",0.606,2.39,1.3,0.818,0.727,2,
+Pio Esposito,INT,CF-R,2,1,5,2,9,4,"=IF($B$3*D65+F65+H65=0,""-"",($B$3*E65+G65+I65)/($B$3*D65+F65+H65))",0.55,2.5,1.05,0.8,0.65,2,@ DOR
+Karim Adeyemi,BAR,RF,3,2,5,2,6,1,"=IF($B$3*D66+F66+H66=0,""-"",($B$3*E66+G66+I66)/($B$3*D66+F66+H66))",0.45,2.75,0.95,0.75,0.75,1,
+Sasa Kalajdzic,LAS,SUB,1,1,0,0,6,1,"=IF($B$3*D67+F67+H67=0,""-"",($B$3*E67+G67+I67)/($B$3*D67+F67+H67))",0.444,0.67,0.67,0.333,0.333,1,vs FEN
+Ferran Torres,PSG,SUB,2,1,4,3,8,2,"=IF($B$3*D68+F68+H68=0,""-"",($B$3*E68+G68+I68)/($B$3*D68+F68+H68))",0.778,2.61,1.5,0.667,0.611,2,
+Michael Olise,MUN,AM-R,4,2,12,4,10,5,"=IF($B$3*D69+F69+H69=0,""-"",($B$3*E69+G69+I69)/($B$3*D69+F69+H69))",0.618,3.85,1.74,0.765,0.853,1,
+Georges Mikautadze,VIL,SUB,3,2,5,1,9,3,"=IF($B$3*D70+F70+H70=0,""-"",($B$3*E70+G70+I70)/($B$3*D70+F70+H70))",0.478,2.0,0.96,0.565,0.609,3,
+Ousmane Dembélé,PSG,F,4,2,11,5,5,1,"=IF($B$3*D71+F71+H71=0,""-"",($B$3*E71+G71+I71)/($B$3*D71+F71+H71))",0.607,3.57,1.29,0.714,0.643,3,
+Luis Díaz,MUN,AM-L,3,1,12,6,5,2,"=IF($B$3*D72+F72+H72=0,""-"",($B$3*E72+G72+I72)/($B$3*D72+F72+H72))",0.538,3.04,1.35,0.885,0.769,3,
+Alexey Batrakov,GAL,AM,6,3,0,0,9,2,"=IF($B$3*D73+F73+H73=0,""-"",($B$3*E73+G73+I73)/($B$3*D73+F73+H73))",0.519,1.22,0.74,0.519,0.296,2,
+Samuel Adeniran,LAS,CF-R,3,1,0,0,6,3,"=IF($B$3*D74+F74+H74=0,""-"",($B$3*E74+G74+I74)/($B$3*D74+F74+H74))",0.467,1.47,0.33,0.267,0.333,1,vs FEN
+Rodrigo Zalazar,SCP,SUB,1,1,0,0,7,1,"=IF($B$3*D75+F75+H75=0,""-"",($B$3*E75+G75+I75)/($B$3*D75+F75+H75))",0.4,1.4,0.7,0.6,0.4,1,
+Anthony Gordon,BAR,LF,5,2,9,6,11,2,"=IF($B$3*D76+F76+H76=0,""-"",($B$3*E76+G76+I76)/($B$3*D76+F76+H76))",0.6,2.63,1.51,0.771,0.657,4,
+Alphonso Davies,MUN,SUB,3,2,1,0,5,0,"=IF($B$3*D77+F77+H77=0,""-"",($B$3*E77+G77+I77)/($B$3*D77+F77+H77))",0.4,0.87,0.4,0.4,0.2,0,
+Mason Greenwood,FEN,AM,5,2,8,2,12,6,"=IF($B$3*D78+F78+H78=0,""-"",($B$3*E78+G78+I78)/($B$3*D78+F78+H78))",0.514,3.63,1.69,0.829,0.886,2,@ LAS
+Andreas Helmersen,BODO,SUB,4,1,0,0,8,5,"=IF($B$3*D79+F79+H79=0,""-"",($B$3*E79+G79+I79)/($B$3*D79+F79+H79))",0.5,2.45,0.8,0.55,0.8,2,@ RCL
+Olivier Giroud,LILL,SUB,0,0,0,0,5,2,"=IF($B$3*D80+F80+H80=0,""-"",($B$3*E80+G80+I80)/($B$3*D80+F80+H80))",0.4,1.0,0.8,0.6,0.4,1,@ VFB
+Antonio Nusa,RBL,AM-L,6,2,0,0,10,5,"=IF($B$3*D81+F81+H81=0,""-"",($B$3*E81+G81+I81)/($B$3*D81+F81+H81))",0.5,3.25,1.43,0.786,0.929,2,
+Alexander Isak,LIV,F,2,1,4,0,13,6,"=IF($B$3*D82+F82+H82=0,""-"",($B$3*E82+G82+I82)/($B$3*D82+F82+H82))",0.565,2.74,1.04,0.652,0.826,3,vs FCP
+Emiliano Buendía,AVL,SUB,3,2,0,0,9,1,"=IF($B$3*D83+F83+H83=0,""-"",($B$3*E83+G83+I83)/($B$3*D83+F83+H83))",0.389,3.17,1.06,0.444,0.667,0,
+Bruno Fernandes,MAN,AM-L,6,3,0,0,13,3,"=IF($B$3*D84+F84+H84=0,""-"",($B$3*E84+G84+I84)/($B$3*D84+F84+H84))",0.548,3.0,1.1,0.71,0.742,0,
+Abdallah Sima,RCL,F,2,1,0,0,7,2,"=IF($B$3*D85+F85+H85=0,""-"",($B$3*E85+G85+I85)/($B$3*D85+F85+H85))",0.692,1.92,1.0,0.615,0.462,0,vs BODO
+Nicolas Jackson,AVL,F,6,2,3,2,13,5,"=IF($B$3*D86+F86+H86=0,""-"",($B$3*E86+G86+I86)/($B$3*D86+F86+H86))",0.5,2.91,1.41,0.647,0.706,2,
+Aboubakary Koita,AEK,RM,3,1,0,0,7,3,"=IF($B$3*D87+F87+H87=0,""-"",($B$3*E87+G87+I87)/($B$3*D87+F87+H87))",0.375,2.88,0.56,0.5,0.938,2,
+Flávio Gonçalves,SCP,SUB,0,0,0,0,8,3,"=IF($B$3*D88+F88+H88=0,""-"",($B$3*E88+G88+I88)/($B$3*D88+F88+H88))",0.375,1.62,0.75,0.625,0.5,2,
+Ridle Baku,RBL,RB,6,2,0,0,6,3,"=IF($B$3*D89+F89+H89=0,""-"",($B$3*E89+G89+I89)/($B$3*D89+F89+H89))",0.375,2.0,1.04,0.792,0.792,1,
+Nico Paz,COMO,AM,5,2,0,0,12,4,"=IF($B$3*D90+F90+H90=0,""-"",($B$3*E90+G90+I90)/($B$3*D90+F90+H90))",0.481,4.3,1.52,0.63,1.0,2,@ BET
+Senny Mayulu,PSG,AM,3,1,5,1,5,3,"=IF($B$3*D91+F91+H91=0,""-"",($B$3*E91+G91+I91)/($B$3*D91+F91+H91))",0.368,1.89,0.63,0.579,0.474,1,
+Xavi Espart,BAR,RB,1,1,0,0,8,1,"=IF($B$3*D92+F92+H92=0,""-"",($B$3*E92+G92+I92)/($B$3*D92+F92+H92))",0.364,1.0,0.45,0.455,0.182,1,
+Matheus Cunha,MAN,F,4,2,0,0,10,2,"=IF($B$3*D93+F93+H93=0,""-"",($B$3*E93+G93+I93)/($B$3*D93+F93+H93))",0.545,2.32,1.23,0.545,0.591,2,
+Soriba Diaoune,LILL,SUB,2,1,0,0,5,1,"=IF($B$3*D94+F94+H94=0,""-"",($B$3*E94+G94+I94)/($B$3*D94+F94+H94))",0.636,2.18,1.0,0.455,0.818,1,@ VFB
+Jens Petter Hauge,BODO,LF,4,1,11,5,10,4,"=IF($B$3*D95+F95+H95=0,""-"",($B$3*E95+G95+I95)/($B$3*D95+F95+H95))",0.394,2.18,0.82,0.636,0.697,3,@ RCL
+Viktor Gyökeres,ARS,F,4,2,11,3,2,0,"=IF($B$3*D96+F96+H96=0,""-"",($B$3*E96+G96+I96)/($B$3*D96+F96+H96))",0.4,2.28,0.88,0.6,0.64,3,vs RMA
+Vedat Muriqi,FEN,F,4,1,0,0,7,3,"=IF($B$3*D97+F97+H97=0,""-"",($B$3*E97+G97+I97)/($B$3*D97+F97+H97))",0.474,3.16,1.53,0.947,0.632,3,@ LAS
+Ermedin Demirovic,VFB,F,3,1,0,0,9,2,"=IF($B$3*D98+F98+H98=0,""-"",($B$3*E98+G98+I98)/($B$3*D98+F98+H98))",0.722,3.0,1.28,0.611,0.722,3,vs LILL
+Ola Brynhildsen,BODO,F,1,0,0,0,8,2,"=IF($B$3*D99+F99+H99=0,""-"",($B$3*E99+G99+I99)/($B$3*D99+F99+H99))",0.182,2.27,1.09,0.727,0.727,1,@ RCL
 ,,,,,,,,,,,,,,,,
 "Teams: goals (2026-27 all comps; UCL 25-26 for reference), sorted by goals conceded",,,,,,,,,,,,,,,,
 Team,GP 26,GF/G 26,GA/G 26,BTTS% 26,O2.5% 26,Scores 1st% 26,UCL GP 26,UCL GF/G 26,UCL GA/G 26,UCL GP 25,UCL GF/G 25,UCL GA/G 25,UCL BTTS% 25,UCL O2.5% 25,Form (last 5),Next
 SLB Slovan Bratislava,5,0.2,3.8,0.2,0.8,0.0,5,0.2,3.8,0,-,-,-,-,'LLLLL,vs SHK
-SAB Sabah FK,5,1.0,2.8,0.6,0.8,0.4,5,1.0,2.8,0,-,-,-,-,'LWLLL,@ VIL
-MAN Manchester United,19,1.47,2.11,0.579,0.632,0.263,5,2.0,2.0,0,-,-,-,-,'LDLLW,vs RBL
+SAB Sabah FK,6,1.17,3.0,0.667,0.833,0.333,6,1.17,3.0,0,-,-,-,-,'WLLLL,
+SLP Slavia Prague,6,1.67,2.17,0.667,0.667,0.167,6,1.67,2.17,8,0.62,2.38,0.375,0.75,'LDLLW,
 RCL Lens,18,1.56,2.11,0.722,0.722,0.222,5,1.0,3.8,0,-,-,-,-,'LDLWL,vs BODO
-SLP Slavia Prague,5,1.0,2.0,0.6,0.6,0.2,5,1.0,2.0,8,0.62,2.38,0.375,0.75,'LLDLL,@ MUN
-RBL RB Leipzig,17,2.53,1.82,0.588,0.824,0.471,5,1.6,2.4,0,-,-,-,-,'WWWDL,@ MAN
-FEY Feyenoord Rotterdam,20,2.15,1.7,0.6,0.6,0.55,5,0.8,2.4,0,-,-,-,-,'LLLDL,@ VFK
-VIL Villarreal,20,1.65,1.7,0.65,0.7,0.45,5,1.8,2.8,8,0.62,2.25,0.375,0.625,'WLWWW,vs SAB
+MAN Manchester United,20,1.45,2.05,0.6,0.6,0.3,6,1.83,1.83,0,-,-,-,-,'DLLWD,
+RBL RB Leipzig,18,2.44,1.78,0.611,0.778,0.444,6,1.5,2.17,0,-,-,-,-,'WWDLD,
+FEY Feyenoord Rotterdam,21,2.14,1.76,0.619,0.619,0.524,6,1.0,2.5,0,-,-,-,-,'LLDLL,
+VIL Villarreal,21,1.76,1.71,0.667,0.714,0.476,6,2.17,2.67,8,0.62,2.25,0.375,0.625,'LWWWW,
+VFK Viking FK,21,2.9,1.67,0.81,0.857,0.571,6,2.0,2.33,0,-,-,-,-,'LLWWW,
 VFB VfB Stuttgart,17,1.53,1.65,0.529,0.529,0.529,5,1.4,1.2,0,-,-,-,-,'WDLDL,vs LILL
-VFK Viking FK,20,2.9,1.65,0.8,0.85,0.55,5,1.8,2.4,0,-,-,-,-,'WLLWW,vs FEY
-AVL Aston Villa,19,1.74,1.58,0.579,0.684,0.474,5,2.4,1.4,0,-,-,-,-,'DLDWD,vs PSG
-GAL Galatasaray,19,2.21,1.47,0.632,0.737,0.895,5,1.8,1.8,12,1.42,1.67,0.417,0.5,'WWWDW,@ AEK
-NAP Napoli,19,1.42,1.47,0.526,0.474,0.579,5,1.6,2.6,8,1.12,1.88,0.5,0.375,'DWDDL,vs BRU
+AVL Aston Villa,20,1.7,1.55,0.6,0.65,0.5,6,2.17,1.33,0,-,-,-,-,'LDWDD,
+GAL Galatasaray,20,2.25,1.55,0.65,0.75,0.85,6,2.0,2.0,12,1.42,1.67,0.417,0.5,'WWDWD,
+NAP Napoli,20,1.45,1.45,0.55,0.5,0.6,6,1.67,2.33,8,1.12,1.88,0.5,0.375,'WDDLW,
 INT Internazionale,19,2.63,1.42,0.579,0.737,0.526,5,2.0,1.2,10,1.7,1.2,0.5,0.7,'WDWWD,@ DOR
 LAS LASK Linz,19,2.16,1.42,0.579,0.684,0.474,5,2.0,2.0,0,-,-,-,-,'WWLDW,vs FEN
 BET Real Betis,20,1.85,1.4,0.55,0.45,0.6,5,2.0,1.2,0,-,-,-,-,'WDWLW,vs COMO
-MNC Manchester City,19,2.16,1.37,0.684,0.632,0.632,5,2.8,1.8,10,1.6,1.4,0.5,0.6,'DDDWD,@ BAR
+MNC Manchester City,20,2.1,1.4,0.7,0.65,0.6,6,2.5,1.83,10,1.6,1.4,0.5,0.6,'DDWDL,
+AEK AEK Athens,17,2.06,1.35,0.529,0.647,0.765,6,1.33,2.5,0,-,-,-,-,'WWLWD,
 BODO Bodo/Glimt,18,2.28,1.33,0.556,0.667,0.722,5,1.0,1.8,12,1.83,1.83,0.75,0.917,'WWWWW,@ RCL
+BRU Club Brugge,19,2.37,1.32,0.632,0.842,0.737,6,2.0,2.0,10,1.9,2.4,0.6,1.0,'DWLLL,
 FEN Fenerbahce,19,2.26,1.32,0.526,0.789,0.684,5,1.4,2.2,0,-,-,-,-,'WDWWD,@ LAS
 LIV Liverpool,19,2.0,1.32,0.526,0.684,0.526,5,3.4,2.0,12,2.0,1.08,0.25,0.5,'WWDWL,vs FCP
 PSV PSV Eindhoven,20,2.7,1.3,0.75,0.75,0.6,5,0.8,1.8,8,2.0,2.0,0.875,0.75,'WWLWW,vs ATM
-BRU Club Brugge,18,2.44,1.28,0.611,0.833,0.778,5,2.2,2.0,10,1.9,2.4,0.6,1.0,'WDWLL,@ NAP
-AEK AEK Athens,16,2.0,1.25,0.5,0.625,0.75,5,1.0,2.4,0,-,-,-,-,'LWWLW,vs GAL
 LILL Lille,18,1.22,1.22,0.556,0.444,0.5,5,1.2,2.2,0,-,-,-,-,'WLWLD,@ VFB
+MUN Bayern Munich,18,2.61,1.22,0.667,0.722,0.667,6,2.67,2.0,14,3.07,1.43,0.857,0.857,'DLDWL,
 ATM Atlético Madrid,21,1.95,1.19,0.476,0.619,0.81,5,1.2,1.0,16,2.19,1.75,0.812,0.75,'WWWLL,@ PSV
-BAR Barcelona,21,3.81,1.19,0.762,0.952,0.667,5,3.6,1.4,12,2.67,1.67,0.833,0.833,'WWWWW,vs MNC
-SCP Sporting CP,18,2.06,1.17,0.611,0.611,0.778,5,2.0,1.2,12,1.83,1.25,0.583,0.75,'WWDLW,@ ROMA
-ROMA AS Roma,19,2.74,1.16,0.526,0.737,0.737,5,2.4,2.0,0,-,-,-,-,'WWDWL,vs SCP
-PSG Paris Saint-Germain,18,2.83,1.06,0.667,0.722,0.667,5,4.4,1.4,17,2.65,1.35,0.706,0.647,'WWDWW,@ AVL
+BAR Barcelona,22,3.73,1.18,0.773,0.955,0.682,6,3.33,1.33,12,2.67,1.67,0.833,0.833,'WWWWW,
+SCP Sporting CP,19,1.95,1.11,0.579,0.579,0.737,6,1.67,1.0,12,1.83,1.25,0.583,0.75,'WDLWD,
+ROMA AS Roma,20,2.6,1.1,0.5,0.7,0.7,6,2.0,1.67,0,-,-,-,-,'WDWLD,
+PSG Paris Saint-Germain,19,2.74,1.05,0.684,0.684,0.632,6,3.83,1.33,17,2.65,1.35,0.706,0.647,'WDWWD,
 RMA Real Madrid,21,2.71,1.05,0.714,0.857,0.619,5,3.6,1.6,14,2.36,1.43,0.643,0.786,'WWLWD,@ ARS
-MUN Bayern Munich,17,2.59,1.0,0.647,0.706,0.647,5,2.6,1.4,14,3.07,1.43,0.857,0.857,'WDLDW,vs SLP
 SHK Shakhtar Donetsk,5,0.8,1.0,0.4,0.2,0.2,5,0.8,1.0,0,-,-,-,-,'DWLLL,@ SLB
 COMO Como,19,2.26,0.95,0.526,0.526,0.632,5,4.0,1.2,0,-,-,-,-,'LWWWL,@ BET
 DOR Borussia Dortmund,17,1.59,0.88,0.529,0.529,0.706,5,1.6,1.2,10,2.2,2.1,0.6,0.7,'WWDLW,vs INT
@@ -150,40 +140,40 @@ VIK Viking FK,0,-,-,-,-,-,0,-,-,0,-,-,-,-,,
 ,,,,,,,,,,,,,,,,
 Corners by team (2026-27 all comps; 1H from ESPN commentary),,,,,,,,,,,,,,,,
 Team,Games,Won/G,Conceded/G,Match total/G,Match O8.5%,Match O9.5%,Match O10.5%,Team O4.5%,Team O5.5%,1H total/G,1H O4.5%,1H games,UCL 25 won/G,UCL 25 total/G,Next,
-VFK Viking FK,20,6.9,6.1,13.0,0.85,0.75,0.65,0.75,0.6,5.2,0.6,5,-,-,vs FEY,
+VFK Viking FK,21,6.76,6.05,12.81,0.857,0.714,0.619,0.714,0.571,5.0,0.5,6,-,-,,
 VFB VfB Stuttgart,17,6.0,6.0,12.0,0.882,0.706,0.647,0.706,0.588,5.24,0.706,17,-,-,vs LILL,
-SAB Sabah FK,5,4.0,7.6,11.6,1.0,0.8,0.4,0.2,0.2,5.8,0.6,5,-,-,@ VIL,
-VIL Villarreal,20,5.8,5.7,11.5,0.75,0.75,0.6,0.6,0.6,6.25,0.9,20,3.38,6.75,vs SAB,
+VIL Villarreal,21,5.86,5.57,11.43,0.762,0.762,0.571,0.619,0.619,6.19,0.905,21,3.38,6.75,,
+SAB Sabah FK,6,3.83,7.5,11.33,1.0,0.833,0.333,0.167,0.167,5.67,0.667,6,-,-,,
 LIV Liverpool,19,6.89,4.32,11.21,0.737,0.737,0.632,0.684,0.579,6.0,0.842,19,6.58,10.33,vs FCP,
-BRU Club Brugge,18,7.39,3.72,11.11,0.722,0.667,0.5,0.722,0.611,5.0,0.8,5,3.0,8.2,@ NAP,
-RBL RB Leipzig,17,5.47,5.53,11.0,0.706,0.588,0.471,0.647,0.529,4.59,0.471,17,-,-,@ MAN,
-MUN Bayern Munich,17,7.35,3.53,10.88,0.647,0.588,0.588,0.765,0.647,5.0,0.529,17,5.43,9.29,vs SLP,
-NAP Napoli,19,5.42,5.32,10.74,0.789,0.684,0.526,0.579,0.368,5.05,0.526,19,6.12,9.38,vs BRU,
+MUN Bayern Munich,18,7.67,3.39,11.06,0.667,0.611,0.611,0.778,0.667,5.06,0.556,18,5.43,9.29,,
+BRU Club Brugge,19,7.32,3.74,11.05,0.737,0.684,0.474,0.737,0.632,5.0,0.833,6,3.0,8.2,,
+SLP Slavia Prague,6,5.83,5.17,11.0,0.667,0.667,0.5,0.667,0.5,4.83,0.5,6,3.38,9.25,,
+RBL RB Leipzig,18,5.44,5.33,10.78,0.667,0.556,0.444,0.667,0.5,4.56,0.444,18,-,-,,
+NAP Napoli,20,5.35,5.35,10.7,0.8,0.7,0.5,0.55,0.35,5.05,0.55,20,6.12,9.38,,
 FEN Fenerbahce,19,5.58,5.05,10.63,0.632,0.526,0.474,0.632,0.474,5.0,0.4,5,-,-,@ LAS,
 RMA Real Madrid,21,6.81,3.81,10.62,0.619,0.619,0.571,0.714,0.619,4.71,0.524,21,5.79,11.86,@ ARS,
 DOR Borussia Dortmund,17,5.76,4.82,10.59,0.647,0.647,0.529,0.588,0.471,4.53,0.353,17,4.1,7.3,vs INT,
-SLP Slavia Prague,5,6.8,3.6,10.4,0.6,0.6,0.4,0.8,0.6,4.6,0.4,5,3.38,9.25,@ MUN,
 RCL Lens,18,5.94,4.39,10.33,0.778,0.667,0.444,0.667,0.556,4.83,0.611,18,-,-,vs BODO,
 BET Real Betis,20,5.1,5.2,10.3,0.65,0.55,0.45,0.5,0.3,4.8,0.35,20,-,-,vs COMO,
-MNC Manchester City,19,6.16,4.05,10.21,0.789,0.684,0.526,0.737,0.632,4.84,0.632,19,6.3,9.6,@ BAR,
 INT Internazionale,19,6.32,3.84,10.16,0.684,0.474,0.474,0.632,0.579,4.79,0.579,19,6.1,9.6,@ DOR,
-AVL Aston Villa,19,5.26,4.74,10.0,0.684,0.474,0.474,0.579,0.474,5.32,0.737,19,-,-,vs PSG,
+MNC Manchester City,20,6.05,4.1,10.15,0.8,0.65,0.5,0.7,0.6,4.9,0.65,20,6.3,9.6,,
+AVL Aston Villa,20,5.35,4.75,10.1,0.7,0.5,0.5,0.6,0.5,5.25,0.7,20,-,-,,
 BODO Bodo/Glimt,18,6.11,3.61,9.72,0.556,0.389,0.389,0.722,0.444,2.6,0.2,5,3.42,12.0,@ RCL,
 FCP FC Porto,18,5.78,3.94,9.72,0.556,0.5,0.444,0.611,0.556,4.61,0.5,18,-,-,@ LIV,
-GAL Galatasaray,19,6.0,3.63,9.63,0.579,0.421,0.368,0.684,0.474,3.0,0.2,5,4.0,9.5,@ AEK,
-FEY Feyenoord Rotterdam,20,5.8,3.8,9.6,0.65,0.5,0.45,0.75,0.6,4.35,0.4,20,-,-,@ VFK,
+GAL Galatasaray,20,5.95,3.7,9.65,0.6,0.45,0.35,0.7,0.45,3.67,0.333,6,4.0,9.5,,
 PSV PSV Eindhoven,20,6.0,3.6,9.6,0.6,0.6,0.5,0.6,0.5,4.0,0.5,20,5.0,11.25,vs ATM,
-MAN Manchester United,19,5.32,4.0,9.32,0.526,0.316,0.263,0.579,0.368,3.84,0.421,19,-,-,vs RBL,
+FEY Feyenoord Rotterdam,21,5.76,3.81,9.57,0.667,0.476,0.429,0.762,0.571,4.33,0.381,21,-,-,,
+ROMA AS Roma,20,5.9,3.35,9.25,0.55,0.45,0.4,0.55,0.45,4.3,0.45,20,-,-,,
 COMO Como,19,5.37,3.84,9.21,0.579,0.421,0.316,0.632,0.474,4.0,0.474,19,-,-,@ BET,
-ROMA AS Roma,19,5.89,3.32,9.21,0.526,0.421,0.421,0.526,0.421,4.32,0.474,19,-,-,vs SCP,
-BAR Barcelona,21,6.0,3.14,9.14,0.476,0.476,0.381,0.571,0.429,5.0,0.429,21,4.92,8.33,vs MNC,
-AEK AEK Athens,15,4.87,4.27,9.13,0.533,0.533,0.4,0.533,0.4,3.4,0.2,5,-,-,vs GAL,
+MAN Manchester United,20,5.15,4.05,9.2,0.5,0.3,0.25,0.55,0.35,3.85,0.4,20,-,-,,
+AEK AEK Athens,16,4.88,4.31,9.19,0.562,0.562,0.375,0.562,0.375,4.0,0.333,6,-,-,,
+BAR Barcelona,22,5.95,3.18,9.14,0.5,0.455,0.364,0.591,0.409,5.05,0.455,22,4.92,8.33,,
 ARS Arsenal,19,5.32,3.63,8.95,0.474,0.368,0.316,0.579,0.474,4.16,0.316,19,5.27,9.0,vs RMA,
 ATM Atlético Madrid,21,5.29,3.67,8.95,0.429,0.381,0.333,0.524,0.429,4.24,0.333,21,5.31,9.69,@ PSV,
-PSG Paris Saint-Germain,18,5.61,3.17,8.78,0.5,0.389,0.278,0.667,0.556,4.56,0.5,18,5.94,9.29,@ AVL,
+PSG Paris Saint-Germain,19,5.58,3.37,8.95,0.526,0.421,0.316,0.684,0.526,4.53,0.474,19,5.94,9.29,,
 LILL Lille,18,3.89,4.83,8.72,0.5,0.333,0.222,0.333,0.222,3.61,0.278,18,-,-,@ VFB,
 SLB Slovan Bratislava,5,1.4,7.0,8.4,0.8,0.2,0.0,0.0,0.0,3.8,0.2,5,-,-,vs SHK,
-SCP Sporting CP,18,4.78,3.33,8.11,0.444,0.278,0.278,0.333,0.278,3.94,0.333,18,4.58,9.75,@ ROMA,
+SCP Sporting CP,19,4.74,3.47,8.21,0.474,0.316,0.263,0.316,0.263,3.95,0.316,19,4.58,9.75,,
 SHK Shakhtar Donetsk,5,4.4,3.4,7.8,0.4,0.0,0.0,0.4,0.2,3.8,0.2,5,-,-,@ SLB,
 LAS LASK Linz,19,2.79,1.79,4.58,0.316,0.316,0.211,0.211,0.211,5.0,0.4,5,-,-,vs FEN,
 VIK Viking FK,0,-,-,-,-,-,-,-,-,-,-,-,-,-,,
@@ -280,15 +270,15 @@ Wed 11/25/26,3:00 PM,MUN @ LILL,'1-2,'4-3,Dayot Upamecano (MUN),,,,,,,,,,,
 Wed 11/25/26,3:00 PM,ROMA @ PSG,'2-2,'4-3,Mario Hermoso (ROMA),,,,,,,,,,,
 Wed 11/25/26,3:00 PM,FEN @ SHK,'1-0,'5-3,Vedat Muriqi (FEN),,,,,,,,,,,
 Wed 11/25/26,3:00 PM,MAN @ SCP,'2-2,'2-3,Luis Suárez (SCP),,,,,,,,,,,
-Tue 12/8/26,12:45 PM,FEY @ VFK,,,,,,,,,,,,,,
-Tue 12/8/26,12:45 PM,SAB @ VIL,,,,,,,,,,,,,,
-Tue 12/8/26,3:00 PM,GAL @ AEK,,,,,,,,,,,,,,
-Tue 12/8/26,3:00 PM,SCP @ ROMA,,,,,,,,,,,,,,
-Tue 12/8/26,3:00 PM,PSG @ AVL,,,,,,,,,,,,,,
-Tue 12/8/26,3:00 PM,MNC @ BAR,,,,,,,,,,,,,,
-Tue 12/8/26,3:00 PM,SLP @ MUN,,,,,,,,,,,,,,
-Tue 12/8/26,3:00 PM,RBL @ MAN,,,,,,,,,,,,,,
-Tue 12/8/26,3:00 PM,BRU @ NAP,,,,,,,,,,,,,,
+Tue 12/8/26,12:45 PM,FEY @ VFK,'2-3,'5-4,Kristoffer Askildsen (VFK),,,,,,,,,,,
+Tue 12/8/26,12:45 PM,SAB @ VIL,'2-4,'3-7,Ayoze Pérez (VIL),,,,,,,,,,,
+Tue 12/8/26,3:00 PM,GAL @ AEK,'3-3,'5-5,Luka Jovic (AEK),,,,,,,,,,,
+Tue 12/8/26,3:00 PM,SCP @ ROMA,'0-0,'4-6,,,,,,,,,,,,
+Tue 12/8/26,3:00 PM,PSG @ AVL,'1-1,'5-7,Leon Goretzka (AVL),,,,,,,,,,,
+Tue 12/8/26,3:00 PM,MNC @ BAR,'1-2,'4-5,Fermín López (BAR),,,,,,,,,,,
+Tue 12/8/26,3:00 PM,SLP @ MUN,'5-3,'1-13,Hiroki Ito (MUN),,,,,,,,,,,
+Tue 12/8/26,3:00 PM,RBL @ MAN,'1-1,'5-2,Mason Mount (MAN),,,,,,,,,,,
+Tue 12/8/26,3:00 PM,BRU @ NAP,'1-2,'6-4,Rasmus Højlund (NAP),,,,,,,,,,,
 Wed 12/9/26,12:45 PM,COMO @ BET,,,,,,,,,,,,,,
 Wed 12/9/26,12:45 PM,SHK @ SLB,,,,,,,,,,,,,,
 Wed 12/9/26,3:00 PM,RMA @ ARS,,,,,,,,,,,,,,
@@ -336,4 +326,4 @@ Wed 1/27/27,3:00 PM,INT @ SLB,,,,,,,,,,,,,,
 Wed 1/27/27,3:00 PM,MAN @ VIL,,,,,,,,,,,,,,
 ,,,,,,,,,,,,,,,,
 Matchdays,9/8; 9/9; 9/10; 10/13; 10/14; 10/20; 10/21; 11/3; 11/4; 11/24; 11/25; 12/8; 12/9; 1/19; 1/20; 1/27,,,,,,,,,,,,,,,
-Sources,"ESPN soccer scoreboard and match summaries (uefa.champions, plus eng.1, esp.1, ita.1, ger.1, fra.1, por.1, ned.1, bel.1, tur.1, aut.1, gre.1, nor.1 for UCL clubs). Domestic data is missing for clubs whose league ESPN does not carry (Shakhtar, Slavia, Slovan, Sabah). Pulled 12/7 7:38 PM ET. Rebuilt by analysis/ucl/build_ucl_tab.py.",,,,,,,,,,,,,,,
+Sources,"ESPN soccer scoreboard and match summaries (uefa.champions, plus eng.1, esp.1, ita.1, ger.1, fra.1, por.1, ned.1, bel.1, tur.1, aut.1, gre.1, nor.1 for UCL clubs). Domestic data is missing for clubs whose league ESPN does not carry (Shakhtar, Slavia, Slovan, Sabah). Pulled 12/9 10:08 AM ET. Rebuilt by analysis/ucl/build_ucl_tab.py.",,,,,,,,,,,,,,,
