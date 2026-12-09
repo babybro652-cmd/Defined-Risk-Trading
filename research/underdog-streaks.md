@@ -34,3 +34,8 @@ Researched: 2026-12-03 · Recheck by: 2027-01-03 · By: jarvis (from Tim)
 - LGC pick 6 (Tim 6:19 PM 12/6): Donovan Mitchell Over 24.5 pts (our proj 26.5, cutoff 24.5: exactly at cutoff, ~62%). Took the backup over Towns. 5 more to win.
 - 12/6 evening results: Streak #3 (Durant O17.5, Ware O10.5) LOST. Streak #2 (Irving, Jefferson) LOST. 5-pick (3-2) LOST. Also a team pick'em SF/DET/WAS/DEN/PIT (5.54x, Tim's own, not ours) LOST. LGC streak still alive (5-0 + Mitchell pending).
 - LGC: Mitchell scored 28 (O24.5) W. Streak 6-0 (~612x), 5 more to win.
+
+## 12/9 two new streaks (suggested ~11:50 AM, UCL Wed; from analysis/ucl/picks-2026-12-09.md)
+- Streak A: Vedat Muriqi O0.5 SOT (80%) + Abde Ezzalzouli O0.5 SOT (76%). Both ~61%.
+- Streak B: Ayase Ueda O0.5 SOT (70%) + Serhou Guirassy O0.5 SOT (68%, confirm he starts). ~48%.
+- Backup: Ola Brynhildsen O0.5 SOT (59%, confirm XI). Skip any of these if Underdog's line is 1.5 SOT.
