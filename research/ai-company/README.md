@@ -91,3 +91,12 @@ Same ReStructure AI reel, full length. New details beyond the screenshots:
 - **Before/after scoreboard per role** (posts/wk, reply time, repeat %, open tickets) = the weekly numbers each role is judged on (matches the learn/adjust/pivot loop above).
 - Multi-language voiceover: low priority for Tim's US audience.
 - "77 posts/wk" is unrealistic on Blotato Starter (5 accounts) and our usage limits; quality > volume for Tim's size.
+
+## Blotato update (Tim forwarded 12/8 email, read 12/9)
+Relevant to the plan (not built):
+- DM automations now have a 24-hour automated follow-up DM (fits the CRO / EA "no lead goes cold").
+- New integrations: Google Business Profile (good for Legionz local SEO), Slack, Discord; WhatsApp, Reddit, Telegram coming.
+- ContentSkills video editor + cloud rendering in Blotato (faster, parallel, "zero cost", still hacky); 1000+ video effects. Could cover some of the Higgsfield/AI video need.
+- FB/IG optional ai_generated label parameter.
+- Free daily onboarding call Mon-Thu 7 PM ET.
+- New pricing goes live now for monthly non-agency plans: check what it does to the Starter plan (5 accounts) before renewal.
