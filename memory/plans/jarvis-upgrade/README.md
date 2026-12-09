@@ -23,12 +23,18 @@ Do not activate any of this until Tim says to build.
    - Weekly loop: research what sells, break it down, adapt (never copy), make, test 2-3 versions, measure SALES, keep or cut.
    - Starts with Propa Pit + DRT (proposed Sun 2:17 PM).
 4. **Cost and usage:** cheaper models for routine jobs, the top model for picks and content.
-5. **Later:** WhatsApp/Telegram access to Jarvis.
+5. **Home mini PC + file server** (Tim added 12/9; research: research/ai-company/mini-pc.md):
+   - One device, always on at home: runs Jarvis/agents with logged-in browsers (sites the cloud can't reach), edits trade videos, and is Tim's file server.
+   - Pick: Bosgame P6 Neo (Ryzen 7 6800H, 24GB, 1TB, Windows 11), about $485-520; about $565-600 with a UPS. Add a 2TB SSD later ($150-220).
+   - Phone videos auto-sync to it (Syncthing). Reach it from anywhere, phone and PC, with Tailscale (no router ports). Nightly copy to Google Drive for cloud agents + offsite backup.
+   - Before buying: recheck price, confirm auto power-on after outage, Tailscale plan (free tier is personal use).
+6. **Later:** WhatsApp/Telegram access to Jarvis.
 
 ## Needed before building
 - Blotato reactivated (comments, DMs and posting run through it).
 - Business FAQ drafts written, then Tim approves and fills in the blanks (shipping, refunds, prices, service area).
 - Claude plan upgrade decision (usage limits).
+- Mini PC bought and set up (6 steps in mini-pc.md).
 - Tim's go.
 
 ## When Tim says build
