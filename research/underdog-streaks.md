@@ -43,4 +43,4 @@ Researched: 2026-12-03 · Recheck by: 2027-01-03 · By: jarvis (from Tim)
 - Muriqi and Guirassy were 1.5 on Underdog: skipped per the cutoff rule.
 - Streak 2 suggestion: Brynhildsen O0.5 SOT + Hauge O0.5 SOT (BODO @ RCL 3 PM, both 59%, confirm XI); Douvikas O0.5 SOT as a swap if offered at 0.5 and starting.
 - RESULT: Abde 0 SOT (L), Ueda 2 SOT (W). Streak lost 1-1. Streak 2 (Brynhildsen/Hauge) never placed.
-- 12/9 4:56 PM new starter (NHL, analysis/nhl/out/shortlist.md): Jason Robertson O2.5 SOG (70%, TOR @ DAL 7:30) + Alex DeBrincat O2.5 SOG (70%, DET @ NJD 7:00). ~49%. Backup Jack Hughes O2.5 SOG (69%). Skip any at 3.5.
+- PLACED (Tim, ~5 PM). 12/9 4:56 PM new starter (NHL, analysis/nhl/out/shortlist.md): Jason Robertson O2.5 SOG (70%, TOR @ DAL 7:30) + Alex DeBrincat O2.5 SOG (70%, DET @ NJD 7:00). ~49%. Backup Jack Hughes O2.5 SOG (69%). Skip any at 3.5.
