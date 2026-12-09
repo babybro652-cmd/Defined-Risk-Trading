@@ -100,3 +100,5 @@ Relevant to the plan (not built):
 - FB/IG optional ai_generated label parameter.
 - Free daily onboarding call Mon-Thu 7 PM ET.
 - New pricing goes live now for monthly non-agency plans: check what it does to the Starter plan (5 accounts) before renewal.
+
+- Mini PC home base + home file server research (12/9): see `mini-pc.md` (pick: Bosgame P6 Neo, ~$485-520).
