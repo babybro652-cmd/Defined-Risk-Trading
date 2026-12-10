@@ -86,3 +86,6 @@ Recheck Thursday afternoon injuries (Mason, Stevenson, Addison). If either line 
 - Account 1 = Tim (pick 1 AJ Barner, lost, $200K). Pick 2 plan: Mason O47.5 rush, $120K over / $80K under.
 - Account 2 = Tim's girlfriend (pick 1 Zach Charbonnet, lost, $200K). Pick 2 plan: Stevenson O59.5 rush, $120K over / $80K under.
 - Thu MIN @ NE. Recheck lines + injuries Thursday before lock.
+
+## Pick 2 recheck (Thu 12/10, 6:10 PM)
+ESPN: Mason, A. Jones, Stevenson, Kiner all Active; DeVito full practice (chest), starts; Maye Out. MIN -4.5 / 39.5 unchanged. MIN LB Van Ginkel out (slight help to Stevenson). Underdog prop lines not visible from here: Tim confirms Mason 47.5 and Stevenson 59.5 in the app; if either moved 5+ yds up, drop to 55/45. No change to either pick.

@@ -24,22 +24,15 @@
 - No StarTool cards saved for this slate yet. Add lines to out/startool/star_bomb.txt (date|AWAY @ HOME|star,star|bomb,bomb) and rerun.
 
 <!-- parlays:begin -->
-## Parlays 2026-12-09 (2-3 legs, $0.10 to $0.20)
+## Parlays 2026-12-10 (2-3 legs, $0.10 to $0.20)
 
 Only categories that beat their price season to date: NBA 3+ threes, NHL 3+ SOG, NFL receptions, soccer 1+ shot on target. No points overs, no first basket / first goal / anytime goal legs. Fair = product of the leg chances (no correlation boost). Take only at the minimum price or longer (fair with a 10% cushion). Legs from the same game are correlated and marked.
 
-### NHL
-- **2-leg #1:** Alex DeBrincat 3+ SOG (70%, DET @ NJD) + Jason Robertson 3+ SOG (70%, TOR @ DAL). Fair +102 (50%); take +122 or longer.
-- **2-leg #2:** Jason Robertson 3+ SOG (70%, TOR @ DAL) + Jack Hughes 3+ SOG (70%, DET @ NJD). Fair +104 (49%); take +125 or longer.
-- **2-leg #3:** Alex DeBrincat 3+ SOG (70%, DET @ NJD) + Macklin Celebrini 3+ SOG (66%, SJS @ LAK). Fair +114 (47%); take +136 or longer.
-- **3-leg #4:** Jack Hughes 3+ SOG (70%, DET @ NJD) + Macklin Celebrini 3+ SOG (66%, SJS @ LAK) + Auston Matthews 3+ SOG (63%, TOR @ DAL). Fair +242 (29%); take +277 or longer.
-- **3-leg #5:** Timo Meier 3+ SOG (66%, DET @ NJD) + Auston Matthews 3+ SOG (63%, TOR @ DAL) + Artemi Panarin 3+ SOG (56%, SJS @ LAK). Fair +325 (24%); take +368 or longer.
-
-### UCL
-- **2-leg #1:** Vedat Muriqi 1+ shot on target (80%, FEN @ LAS) + Abde Ezzalzouli 1+ shot on target (76%, COMO @ BET). Fair -158 (61%); take -126 or longer.
-- **2-leg #2:** Abde Ezzalzouli 1+ shot on target (76%, COMO @ BET) + Mason Greenwood 1+ shot on target (76%, FEN @ LAS). Fair -137 (58%); take -111 or longer.
-- **2-leg #3:** Vedat Muriqi 1+ shot on target (80%, FEN @ LAS) + Ayase Ueda 1+ shot on target (70%, LILL @ VFB). Fair -129 (56%); take -105 or longer.
-- **3-leg #4:** Mason Greenwood 1+ shot on target (76%, FEN @ LAS) + Ayase Ueda 1+ shot on target (70%, LILL @ VFB) + Lautaro Martínez 1+ shot on target (68%, INT @ DOR). Fair +175 (36%); take +203 or longer.
-- **3-leg #5:** Lautaro Martínez 1+ shot on target (68%, INT @ DOR) + Serhou Guirassy 1+ shot on target (68%, INT @ DOR) + Marcus Thuram 1+ shot on target (66%, INT @ DOR). Fair +226 (31%); take +258 or longer; same game, correlated, fair price is optimistic.
+### NBA
+- **2-leg #1:** Stephen Curry 3+ threes (78%, DEN @ GS) + Michael Porter Jr. 3+ threes (68%, NO @ BKN). Fair -113 (53%); take +107 or longer.
+- **2-leg #2:** Stephen Curry 3+ threes (78%, DEN @ GS) + James Harden 3+ threes (61%, CLE @ MIA). Fair +109 (48%); take +130 or longer.
+- **2-leg #3:** Michael Porter Jr. 3+ threes (68%, NO @ BKN) + James Harden 3+ threes (61%, CLE @ MIA). Fair +142 (41%); take +166 or longer.
+- **3-leg #4:** Duncan Robinson 3+ threes (61%, DET @ PHI) + Brandon Miller 3+ threes (59%, NY @ CHA) + Klay Thompson 3+ threes (58%, CLE @ MIA). Fair +384 (21%); take +432 or longer.
+- **3-leg #5:** Duncan Robinson 3+ threes (61%, DET @ PHI) + Brandon Miller 3+ threes (59%, NY @ CHA) + Immanuel Quickley 3+ threes (57%, TOR @ MIL). Fair +392 (20%); take +442 or longer.
 
 <!-- parlays:end -->
