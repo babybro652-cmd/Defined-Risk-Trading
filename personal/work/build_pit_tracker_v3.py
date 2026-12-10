@@ -11,7 +11,9 @@ from openpyxl.workbook.defined_name import DefinedName
 
 OUT = sys.argv[1]
 TEST = "--test" in sys.argv
-N = 300            # pre-sized rows
+N = 1000           # pre-sized rows (tracker + corrections log)
+IN_ROWS = 2000     # pre-sized incident rows
+ILAST = IN_ROWS + 1
 LAST = N + 1       # last data row (301)
 GREEN = PatternFill("solid", fgColor="00B050")
 DKGREEN = PatternFill("solid", fgColor="375623")
@@ -211,11 +213,11 @@ def row_formulas(r):
     f["MISSING"] = f'=IF(OR({a}="",{rq}=""),"",MID({"&".join(mparts)},3,500))'
     f["SIGN-OFF CHECK"] = (f'=IF({a}="","",IF(AND(TRIM($K{r})="COMPLETED",$AJ{r}<>"",N($AK{r})<N($AJ{r})),'
                            f'"CHECK: "&$AM{r},IF(AND($AJ{r}<>"",$AK{r}=$AJ{r}),"All signed off","")))')
-    IR = f"INCIDENTS!$C$2:$C${LAST}"
+    IR = f"INCIDENTS!$C$2:$C${ILAST}"
     for h, ty in [("INCIDENTS", "Incident"), ("IMPACTS", "Impact"), ("NEAR MISSES", "Near Miss"),
                   ("CHECKLIST FAILS", "Checklist Failure")]:
-        f[h] = f'=IF({a}="","",COUNTIFS({IR},{a},INCIDENTS!$H$2:$H${LAST},"{ty}"))'
-    f["OPEN PAPERWORK"] = f'=IF({a}="","",COUNTIFS({IR},{a},INCIDENTS!$U$2:$U${LAST},"Open"))'
+        f[h] = f'=IF({a}="","",COUNTIFS({IR},{a},INCIDENTS!$H$2:$H${ILAST},"{ty}"))'
+    f["OPEN PAPERWORK"] = f'=IF({a}="","",COUNTIFS({IR},{a},INCIDENTS!$U$2:$U${ILAST},"Open"))'
     return f
 
 
@@ -277,14 +279,14 @@ I = S["INCIDENTS"]
 IH = ["INC ID", "DATE", "BADGE", "NAME", "TEAM", "BEG TRAINER", "END TRAINER", "TYPE", "LOCATION", "EQUIPMENT",
       "CHARGED TO", "PAPERWORK REQUIRED", "PAPERWORK DONE", "TRAINEE STATEMENT", "TRAINER STATEMENT",
       "TRAINEE: TAUGHT CHECKLIST CORRECTLY?", "TRAINER: TAUGHT CHECKLIST CORRECTLY?", "ANSWERS MATCH",
-      "ACTION TAKEN", "NOTES", "STATUS", "DAYS OPEN", "NOTIFIED"]
+      "ACTION TAKEN", "NOTES", "STATUS", "DAYS OPEN", "RETENTION"]
 assert CL(len(IH)) == "W"
 header(I, 1, 1, IH, height=48)
 for i, h in enumerate(IH):
     if h in ("DATE", "BADGE", "TYPE", "LOCATION", "EQUIPMENT", "PAPERWORK DONE", "TRAINEE STATEMENT", "TRAINER STATEMENT",
              "TRAINEE: TAUGHT CHECKLIST CORRECTLY?", "TRAINER: TAUGHT CHECKLIST CORRECTLY?", "ACTION TAKEN", "NOTES"):
         I.cell(1, i + 1).fill = DKGREEN   # dark green header = you type it
-for r in range(2, LAST + 1):
+for r in range(2, ILAST + 1):
     m = f"MATCH($C{r},{PT}$A$2:$A${LAST},0)"
     I[f"A{r}"] = f'=IF($C{r}="","","INC-"&TEXT(ROW()-1,"000"))'
     for col, src in [("D", "B"), ("E", "C"), ("F", "J"), ("G", "Q")]:
@@ -299,24 +301,25 @@ for r in range(2, LAST + 1):
     I[f"V{r}"] = f'=IF($U{r}="Open",TODAY()-INT(IF(ISNUMBER($B{r}),$B{r},TODAY())),"")'
     I[f"B{r}"].number_format = DATEF
     I[f"V{r}"].number_format = "0"
-    I[f"W{r}"].number_format = DTF
+    I[f"W{r}"] = (f'=IF($C{r}="","",IF(AND(ISNUMBER($B{r}),$B{r}<EDATE(TODAY(),-60)),'
+                  f'"Past 5 yrs - OK to clear","Keep"))')
     for col in "NOT":
         I[f"{col}{r}"].alignment = Alignment(wrap_text=True, vertical="top")
-tab = Table(displayName="IncidentsLog", ref=f"A1:W{LAST}")
+tab = Table(displayName="IncidentsLog", ref=f"A1:W{ILAST}")
 tab.tableStyleInfo = TableStyleInfo(name="TableStyleLight1", showRowStripes=False)
 I.add_table(tab)
 I.freeze_panes = "D2"
 for col, w in zip("ABCDEFGHIJKLMNOPQRSTUVW", [9, 11, 10, 20, 16, 14, 14, 16, 13, 15, 22, 14, 11, 45, 45, 16, 16,
-                                             13, 18, 30, 10, 8, 18]):
+                                             13, 18, 30, 10, 8, 22]):
     I.column_dimensions[col].width = w
-dv_list(I, f"{PT}$A$2:$A${LAST}", f"C2:C{LAST}")
-dv_list(I, "LIST!$AB$2:$AB$5", f"H2:H{LAST}")
-dv_list(I, "LIST!$AC$2:$AC$3", f"I2:I{LAST}")
-dv_list(I, "LIST!$AF$2:$AF$8", f"J2:J{LAST}")
-dv_list(I, "LIST!$AE$2:$AE$3", f"M2:M{LAST} P2:P{LAST} Q2:Q{LAST}")
-dv_list(I, "LIST!$AD$2:$AD$7", f"S2:S{LAST}")
+dv_list(I, f"{PT}$A$2:$A${LAST}", f"C2:C{ILAST}")
+dv_list(I, "LIST!$AB$2:$AB$5", f"H2:H{ILAST}")
+dv_list(I, "LIST!$AC$2:$AC$3", f"I2:I{ILAST}")
+dv_list(I, "LIST!$AF$2:$AF$8", f"J2:J{ILAST}")
+dv_list(I, "LIST!$AE$2:$AE$3", f"M2:M{ILAST} P2:P{ILAST} Q2:Q{ILAST}")
+dv_list(I, "LIST!$AD$2:$AD$7", f"S2:S{ILAST}")
 def ir(col):
-    return f"INCIDENTS!${col}$2:${col}${LAST}"
+    return f"INCIDENTS!${col}$2:${col}${ILAST}"
 
 # shorthand full-column refs on tracker
 def tr(h):
@@ -363,11 +366,11 @@ for j, e in enumerate(EQUIP):
                   f'(COUNTIFS(LIST!$Q$2:$Q$15,{tr("TEAM")},LIST!${lc}$2:${lc}$15,"X")>0))')
 for c, w in zip("ABCDE", [34, 18, 14, 26, 16]):
     D.column_dimensions[c].width = w
-header(D, 10, 7, ["INCIDENT TYPE", "ALL TIME", "LAST 30 DAYS", "OPEN"])
+header(D, 10, 7, ["INCIDENT TYPE", "LAST 5 YEARS", "LAST 30 DAYS", "OPEN"])
 for i, ty in enumerate(INCTYPES):
     r = 11 + i
     D[f"G{r}"] = ty
-    D[f"H{r}"] = f'=COUNTIFS({ir("H")},$G{r})'
+    D[f"H{r}"] = f'=COUNTIFS({ir("H")},$G{r},{ir("B")},">="&EDATE(TODAY(),-60))'
     D[f"I{r}"] = f'=COUNTIFS({ir("H")},$G{r},{ir("B")},">="&(TODAY()-30))'
     D[f"J{r}"] = f'=COUNTIFS({ir("H")},$G{r},{ir("U")},"Open")'
 D["G15"] = "TOTAL"; D["G15"].font = BOLD
@@ -412,10 +415,11 @@ for i in range(NT):
         "O": f'IFERROR(AVERAGEIFS({tr("PIT HOURS")},{end},$A{r},{tr("COMP STATUS")},"COMPLETED"),"")',
         "P": f'COUNTIFS({end},$A{r},{tr("PACE")},"Rushed")',
         "Q": f'COUNTIFS({end},$A{r},{tr("PACE")},"Held back")'}
-    chg = f'--((({ir("F")}=$A{r})+({ir("G")}=$A{r})*(TRIM({ir("I")})="Main"))>0)'
+    five = f'--({ir("B")}>=EDATE(TODAY(),-60))'
+    chg = f'--((({ir("F")}=$A{r})+({ir("G")}=$A{r})*(TRIM({ir("I")})="Main"))>0),{five}'
     for col, ty in zip("RSTU", ["Incident", "Impact", "Near Miss", "Checklist Failure"]):
         fx[col] = f'SUMPRODUCT({chg},--({ir("H")}="{ty}"))'
-    fx["V"] = (f'SUMPRODUCT(--({ir("F")}=$A{r}),--({ir("H")}="Checklist Failure"),'
+    fx["V"] = (f'SUMPRODUCT(--({ir("F")}=$A{r}),{five},--({ir("H")}="Checklist Failure"),'
                f'--((({ir("R")}="Teaching gap")+({ir("P")}="No"))>0))')
     fx["W"] = f'SUMPRODUCT({chg},--({ir("U")}="Open"))'
     for col, x in fx.items():
@@ -537,7 +541,7 @@ lines = [
     ("", None),
     ("A. LOAD YOUR DATA (one time)", BOLD),
     ("1. Upload this file to OneDrive/SharePoint and open it in Excel (browser). Keep the old file as a backup.", None),
-    ("2. PIT TRACKER: paste existing trainees into the first empty rows, VALUES ONLY (Ctrl+Shift+V). Rows 2-301 are pre-built.", None),
+    ("2. PIT TRACKER: paste existing trainees into the first empty rows, VALUES ONLY (Ctrl+Shift+V). Rows 2-1001 are pre-built.", None),
     ("   Paste only input columns: BADGE, NAME, TEAM, SCH, HIRE TYPE, PIT PHASE, PIT STATUS, HIRE DATE, BEGINNING TRAINER,", None),
     ("   COMP STATUS, SIGN OFF DATE, ENDING TRAINER. Never paste over WEEK or other formula columns (they already fill every row).", None),
     ("   Old ROAD TEST / ROAD TEST 2 text: put only the test DATES in RT1 DATE / RT2 DATE. The results become automatic.", None),
@@ -549,7 +553,7 @@ lines = [
     ("   NAME, BEG TRAINER, END TRAINER fill from the badge. Issues are 'Label: detail' text from the Road Test Corrections List.", None),
     ("5. Road Test Corrections List: paste the existing list from the old file into A2:J60 (values only).", None),
     ("6. LIST: type real trainer names over TRAINER 1..TRAINER 13 / BACKUP (column B). Trainer Analytics follows automatically.", None),
-    ("7. INCIDENTS: paste any old incidents (values only) into the input columns. Type any date in NOTIFIED for old ones so they do not post.", None),
+    ("7. INCIDENTS: paste any old incidents (values only) into the input columns. Incidents never post to Teams.", None),
     ("", None),
     ("B. SAVE THE SCRIPT (Power Automate part 1)", BOLD),
     ("1. Automate tab > New Script. Delete the sample code.", None),
@@ -582,30 +586,33 @@ flow = [
     ("   File: PIT_TRACKER_v3.xlsx, Script: StampAndNotify.", None),
     ("3. New step: Control > Apply to each. Select an output: dynamic content > result (from Run script).", None),
     ("4. Inside Apply to each: Microsoft Teams > Post message in a chat or channel. Post as: Flow bot. Post in: your channel or group chat.", None),
-    ("   Message: dynamic content > Current item. Nothing else: the script writes the whole message (sign-offs and new incidents).", None),
+    ("   Message: dynamic content > Current item. Nothing else: the script writes the whole sign-off message.", None),
     ("5. Save. Then Test > Manually > Test. When nothing is new, Apply to each runs zero times.", None),
     ("", None),
     ("D. TEST IT END TO END", BOLD),
     ("1. PIT TRACKER: test row: badge 99999, name TEST, any team, PIT PHASE 'PIT - End Rider', both trainers, COMP STATUS ACTIVE.", None),
     ("2. Run the flow. MOVED TO PIT fills, and badge 99999 appears in the first empty CORRECTIONS LOG row.", None),
     ("3. INCIDENTS: first empty row, BADGE 99999, TYPE Near Miss; leave DATE, LOCATION, EQUIPMENT blank. Run the flow:", None),
-    ("   DATE = today, LOCATION = Main, EQUIPMENT = END RIDER, NOTIFIED stamped, incident message posts. CHARGED TO shows both trainers.", None),
+    ("   DATE = today, LOCATION = Main, EQUIPMENT = END RIDER (no Teams message for incidents). CHARGED TO shows both trainers.", None),
     ("4. Set PIT STATUS and COMP STATUS to COMPLETED, add a sign-off date, run again. STATUS DATE fills, the row shows on", None),
     ("   COMPLETED, and the sign-off message posts with the incident counts line.", None),
     ("5. Clean up: clear the test row's cells (select the typed cells, press Delete). Do not delete table rows.", None),
     ("   Tracker: BADGE through ENDING TRAINER, MOVED TO PIT, STATUS DATE. Corrections Log: BADGE. Incidents: DATE, BADGE, TYPE,", None),
-    ("   LOCATION, EQUIPMENT, NOTIFIED.", None),
+    ("   LOCATION, EQUIPMENT.", None),
     ("", None),
     ("E. DAILY USE AND LIMITS", BOLD),
     ("- Type each new trainee once, in the next empty PIT TRACKER row (inside the table). Everything else updates itself.", None),
-    ("- Incident: pick BADGE and TYPE in the next empty INCIDENTS row. The flow fills date, location, equipment and posts to Teams.", None),
+    ("- Incident: pick BADGE and TYPE in the next empty INCIDENTS row. The flow fills date, location and equipment (no Teams post).", None),
     ("  Then fill what is not grey: paperwork done + both statements (Incident/Impact/Near Miss) or the two checklist answers", None),
     ("  (Checklist Failure), and ACTION TAKEN. STATUS turns Complete when all of that is in.", None),
     ("- Charging: beginning trainer for every event; ending trainer too when LOCATION = Main. Teaching gaps count against the beginning trainer.", None),
     ("- ROAD TEST: Auto Fail if any issue contains 'Auto Fail'; 4+ issues = Fail - 4+ Corrections; 1-3 = Pass w/ Corrections; 0 = Pass.", None),
     ("- WEEK, DAYS PIT, PIT HOURS stop at SIGN OFF DATE, else at STATUS DATE once COMPLETED/TERMINATED, else today.", None),
     ("- PIT HOURS = weekdays from the day after hire x 8. PACE: over 60 Held back; under 40 and signed off Rushed.", None),
-    ("- Formulas cover 300 rows on PIT TRACKER, CORRECTIONS LOG and INCIDENTS (rows 2-301). The flow runs 96 times a day (limit about 1,600).", None),
+    ("- Capacity: 1,000 trainees (PIT TRACKER, CORRECTIONS LOG) and 2,000 incidents. The flow runs 96 times a day (limit about 1,600).", None),
+    ("- 5-YEAR RESET (once a year): INCIDENTS > filter RETENTION = 'Past 5 yrs - OK to clear' > copy those rows to an archive file", None),
+    ("  if wanted > clear their typed cells (select, Delete). Do not delete rows. Nothing is deleted automatically.", None),
+    ("  Dashboard and Trainer Analytics incident counts already cover only the last 5 years.", None),
     ("- If your existing sign-off automation also posts, turn one off so the team does not get two messages.", None),
     ("- If the flow fails: open it > Run history > the failed run shows the step and the error.", None),
 ]
@@ -671,6 +678,7 @@ if TEST:
         (today, 1002, "Impact", "Campus South", "END RIDER", None, None, None, None, None, None),
         (d(8), 1003, "Checklist Failure", "Campus South", "END RIDER", None, None, None, "No", "No", "Retrained"),
         (d(4), 1004, "Checklist Failure", "Main", "CENTER RIDER", None, None, None, "No", "Yes", None),
+        (d(2200), 1003, "Incident", "Campus South", "END RIDER", None, None, None, None, None, None),
     ]
     for i, row in enumerate(incs):
         for col, v in zip("BCHIJMNOPQS", row):
@@ -776,16 +784,17 @@ for col in [C[h] for h in ["INCIDENTS", "IMPACTS", "NEAR MISSES", "CHECKLIST FAI
 op = C["OPEN PAPERWORK"]
 cf(T, f"{op}2:{op}{LAST}", f'AND($A2<>"",ISNUMBER({op}2),{op}2>0)', "red", True)
 for v, k in [("Incident", "red"), ("Impact", "red"), ("Near Miss", "orange"), ("Checklist Failure", "yellow")]:
-    cf(I, f"H2:H{LAST}", f'$H2="{v}"', k)
-cf(I, f"U2:U{LAST}", '$U2="Open"', "red", True)
-cf(I, f"U2:U{LAST}", '$U2="Complete"', "green")
-cf(I, f"R2:R{LAST}", '$R2="Teaching gap"', "red", True)
-cf(I, f"R2:R{LAST}", '$R2="Follow up"', "orange")
-cf(I, f"R2:R{LAST}", '$R2="OK"', "green")
-cf(I, f"V2:V{LAST}", 'AND(ISNUMBER($V2),$V2>=7)', "red", True)
-cf(I, f"V2:V{LAST}", 'AND(ISNUMBER($V2),$V2>=3)', "orange")
-cf(I, f"N2:O{LAST}", '$H2="Checklist Failure"', "gray")
-cf(I, f"P2:Q{LAST}", 'OR($H2="Incident",$H2="Impact",$H2="Near Miss")', "gray")
+    cf(I, f"H2:H{ILAST}", f'$H2="{v}"', k)
+cf(I, f"U2:U{ILAST}", '$U2="Open"', "red", True)
+cf(I, f"U2:U{ILAST}", '$U2="Complete"', "green")
+cf(I, f"R2:R{ILAST}", '$R2="Teaching gap"', "red", True)
+cf(I, f"R2:R{ILAST}", '$R2="Follow up"', "orange")
+cf(I, f"R2:R{ILAST}", '$R2="OK"', "green")
+cf(I, f"V2:V{ILAST}", 'AND(ISNUMBER($V2),$V2>=7)', "red", True)
+cf(I, f"V2:V{ILAST}", 'AND(ISNUMBER($V2),$V2>=3)', "orange")
+cf(I, f"W2:W{ILAST}", '$W2<>""', "gray")
+cf(I, f"N2:O{ILAST}", '$H2="Checklist Failure"', "gray")
+cf(I, f"P2:Q{ILAST}", 'OR($H2="Incident",$H2="Impact",$H2="Near Miss")', "gray")
 cf(A, f"R4:S{ta_last}", 'AND(ISNUMBER(R4),R4>0)', "red")
 cf(A, f"T4:T{ta_last}", 'AND(ISNUMBER(T4),T4>0)', "orange")
 cf(A, f"U4:U{ta_last}", 'AND(ISNUMBER(U4),U4>0)', "yellow")
@@ -820,7 +829,7 @@ team_cf(D, f"A11:E{10 + len(TEAMS)}", "$A11")
 team_cf(Y, f"A7:F{6 + len(TEAMS)}", "$A7")
 for nm in ["COMPLETED", "TERMINATED", "ON LEAVE"]:
     team_cf(S[nm], f"A2:{VIS_LAST}{LAST}", "$C2", '$A2<>""')
-team_cf(I, f"A2:W{LAST}", "$E2", '$C2<>""')
+team_cf(I, f"A2:W{ILAST}", "$E2", '$C2<>""')
 team_cf(L, "C2:C15", "C2")
 team_cf(L, "Q2:Q15", "Q2")
 assert D["A11"].value == TEAMS[0] and Y["A7"].value == TEAMS[0]

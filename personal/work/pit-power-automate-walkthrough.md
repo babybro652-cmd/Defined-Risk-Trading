@@ -4,15 +4,14 @@ For PIT_TRACKER_v3.xlsx. One flow does everything every 15 minutes:
 1. Stamps MOVED TO PIT when a trainee's phase changes from Campus South to PIT.
 2. Stamps STATUS DATE when COMP STATUS turns COMPLETED or TERMINATED (this drives the Completed/Terminated tabs and stops WEEK, DAYS PIT and PIT HOURS).
 3. Adds each new trainee's badge to the first empty Corrections Log row.
-4. INCIDENTS: fills DATE (today), LOCATION (Campus South or Main) and EQUIPMENT from the trainee's PIT PHASE at that moment, if you left them blank.
-5. Builds a ready-to-post Teams message for every newly completed trainee and every new incident (stamps NOTIFIED so each one posts once).
+4. INCIDENTS: fills DATE (today), LOCATION (Campus South or Main) and EQUIPMENT from the trainee's PIT PHASE at that moment, if you left them blank. Incidents do NOT post to Teams.
+5. Builds a ready-to-post Teams message for every newly completed trainee (once, when STATUS DATE is stamped).
 
 It only fills empty cells. It never overwrites, moves or deletes anything.
 
 ## Before you turn it on (one time)
 - Upload PIT_TRACKER_v3.xlsx to your OneDrive and paste your trainees in.
 - For trainees ALREADY completed or terminated: type their sign-off date into STATUS DATE. For trainees ALREADY at PIT: type the date they moved into MOVED TO PIT. Otherwise the first run stamps them all with today and announces every old completion in Teams.
-- Old incidents you paste into INCIDENTS: type any date into NOTIFIED so they do not post.
 
 ## Part 1. Save the script in the workbook
 1. Open the file in Excel (browser).
@@ -119,7 +118,7 @@ function main(workbook: ExcelScript.Workbook): string[] {
   if (inc) {
     const ih: string[] = inc.getHeaderRowRange().getValues()[0].map((h: string | number | boolean) => upper(h));
     const ic = (n: string): number => ih.indexOf(n);
-    ["BADGE", "DATE", "TYPE", "LOCATION", "EQUIPMENT", "NOTIFIED"].forEach((n: string) => {
+    ["BADGE", "DATE", "LOCATION", "EQUIPMENT"].forEach((n: string) => {
       if (ic(n) < 0) { throw new Error("Missing column on INCIDENTS: " + n); }
     });
     const ib: ExcelScript.Range = inc.getRangeBetweenHeaderAndTotal();
@@ -130,41 +129,19 @@ function main(workbook: ExcelScript.Workbook): string[] {
       const tr: number | undefined = byBadge.get(badge);
       const trow: Row | undefined = tr === undefined ? undefined : v[tr];
       const phase: string = trow === undefined ? "" : upper(trow[c("PIT PHASE")]);
-      let date: string | number | boolean = row[ic("DATE")];
-      if (date === "") {
-        date = today;
+      if (row[ic("DATE")] === "") {
         const cell: ExcelScript.Range = ib.getCell(r, ic("DATE"));
         cell.setValue(today); cell.setNumberFormat("m/d/yyyy");
       }
-      let loc: string = String(row[ic("LOCATION")]).trim();
-      if (loc === "" && phase !== "") {
-        loc = phase.startsWith("CAMPUS") ? "Campus South" : "Main";
-        ib.getCell(r, ic("LOCATION")).setValue(loc);
+      const loc0: string = String(row[ic("LOCATION")]).trim();
+      if (loc0 === "" && phase !== "") {
+        ib.getCell(r, ic("LOCATION")).setValue(phase.startsWith("CAMPUS") ? "Campus South" : "Main");
       }
-      let equip: string = String(row[ic("EQUIPMENT")]).trim();
-      if (equip === "" && phase !== "") {
-        equip = equipFromPhase(phase);
+      const equip0: string = String(row[ic("EQUIPMENT")]).trim();
+      if (equip0 === "" && phase !== "") {
+        const equip: string = equipFromPhase(phase);
         if (equip !== "") { ib.getCell(r, ic("EQUIPMENT")).setValue(equip); }
       }
-      const type: string = String(row[ic("TYPE")]).trim();
-      if (type === "" || String(row[ic("NOTIFIED")]).trim() !== "") { return; }
-      const cell: ExcelScript.Range = ib.getCell(r, ic("NOTIFIED"));
-      cell.setValue(now); cell.setNumberFormat("m/d/yyyy h:mm AM/PM");
-      const beg: string = trow === undefined ? "" : txt(trow, "BEGINNING TRAINER");
-      const end: string = trow === undefined ? "" : txt(trow, "ENDING TRAINER");
-      const charged: string = beg + (loc.toUpperCase() === "MAIN" && end !== "" && end !== beg ? " + " + end : "");
-      const n: number = r + 1;
-      const id: string = "INC-" + (n < 10 ? "00" + n : n < 100 ? "0" + n : String(n));
-      messages.push([
-        "PIT " + type.toUpperCase() + " REPORTED (" + id + ")",
-        "Trainee: " + (trow === undefined ? "" : txt(trow, "NAME")) + " (Badge " + badge + ")" +
-          "  |  Team: " + (trow === undefined ? "" : txt(trow, "TEAM")),
-        "Date: " + fmtDate(date) + "  |  Location: " + loc + "  |  Equipment: " + equip,
-        "Charged to: " + charged,
-        "Needed: " + (type.toUpperCase() === "CHECKLIST FAILURE"
-          ? "checklist questions from trainee and trainer"
-          : "paperwork + trainee and trainer statements")
-      ].join(BR));
     });
   }
   return messages;
@@ -186,20 +163,20 @@ function main(workbook: ExcelScript.Workbook): string[] {
 5. Inside Apply to each: Add an action > Microsoft Teams > Post message in a chat or channel.
    - Post as: Flow bot
    - Post in: Channel (training team channel) or Group chat (pick the chat)
-   - Message: dynamic content > Current item (under Apply to each). Nothing else; the script writes the whole message.
+   - Message: dynamic content > Current item (under Apply to each). Nothing else; the script writes the whole sign-off message.
 6. Save. Then Test > Manually > Test, to watch one run. When nothing is new, Apply to each simply runs zero times.
 
 ## Part 3. Test it end to end
 1. PIT TRACKER: add a test row: badge 99999, name TEST, any team, PIT PHASE "PIT - End Rider", BEGINNING TRAINER and ENDING TRAINER filled, COMP STATUS ACTIVE.
 2. Run the flow (Test). MOVED TO PIT fills, and badge 99999 appears in the first empty CORRECTIONS LOG row.
-3. INCIDENTS: in the first empty row pick BADGE 99999 and TYPE Near Miss. Leave DATE, LOCATION, EQUIPMENT blank. Run the flow: DATE = today, LOCATION = Main, EQUIPMENT = END RIDER, NOTIFIED is stamped, and the incident message posts in Teams. CHARGED TO shows both trainers.
+3. INCIDENTS: in the first empty row pick BADGE 99999 and TYPE Near Miss. Leave DATE, LOCATION, EQUIPMENT blank. Run the flow: DATE = today, LOCATION = Main, EQUIPMENT = END RIDER (no Teams message for incidents). CHARGED TO shows both trainers, RETENTION shows Keep.
 4. PIT TRACKER: set PIT STATUS and COMP STATUS to COMPLETED, add a sign-off date, run again. STATUS DATE fills, the row shows on the COMPLETED tab, and the sign-off message posts (with the incident counts line).
-5. Clean up: clear the test row's cells (select the typed cells, press Delete). Do not delete table rows; the formula columns must stay. Clear on PIT TRACKER: BADGE through ENDING TRAINER, MOVED TO PIT, STATUS DATE. On CORRECTIONS LOG: the BADGE cell. On INCIDENTS: DATE, BADGE, TYPE, LOCATION, EQUIPMENT, NOTIFIED.
+5. Clean up: clear the test row's cells (select the typed cells, press Delete). Do not delete table rows; the formula columns must stay. Clear on PIT TRACKER: BADGE through ENDING TRAINER, MOVED TO PIT, STATUS DATE. On CORRECTIONS LOG: the BADGE cell. On INCIDENTS: DATE, BADGE, TYPE, LOCATION, EQUIPMENT.
 
 ## Good to know
 - Your existing sign-off automation may also post. Turn one off if the team gets two messages.
 - Daylight time: change OFFSET_HOURS to -4 in March and back to -5 in November (one number at the top of the script).
-- An incident posts once it has a BADGE and a TYPE. Pick both in the same sitting.
-- Always add trainees and incidents inside the tables (the next empty row). Rows below row 301 are not read.
+- Always add trainees and incidents inside the tables (the next empty row). Capacity: 1,000 trainees (PIT TRACKER, CORRECTIONS LOG) and 2,000 incidents (INCIDENTS).
+- 5-year reset (once a year): on INCIDENTS, filter RETENTION = "Past 5 yrs - OK to clear", copy those rows to an archive file if you want them, then clear their typed cells (select, Delete). Do not delete rows. Nothing is deleted automatically. Dashboard and Trainer Analytics incident counts already cover only the last 5 years.
 - Power Automate allows about 1,600 script runs a day per user. Every 15 minutes is 96 a day.
 - If the flow fails, open it > Run history > the failed run shows the step and the error. Screenshot it to me.
