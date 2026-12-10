@@ -81,3 +81,8 @@ Research only. Nothing bought, no sign-ups.
 - TPT: 50K monthly price and PRO buffer size.
 - Topstep: min days; any TradingView route for new accounts.
 - Breakout S&P500: contract size, trading hours, spread vs ES.
+
+## Lucid 50K PRO, verified from Tim's screenshots (12/10/2026)
+- Eval: $3,000 target, $2,000 max loss EOD, daily loss limit $1,200 (toggle on/off), on-demand payouts on, 4 minis / 40 micros. $126 one-time with coupon ($180 list); reset $126.
+- Funded: $500 payout profit target, $2,000 max loss, DLL $1,200 below initial trail then 60% of peak EOD balance (LucidScale), 40% consistency, 4 minis, 3 days to payout, no scaling plan.
+- Gotcha: 40% consistency means no single day can be over 40% of profit at payout. A +$1,675 day needs about $4,190 total before you can withdraw. Flex (the pick) reportedly has no funded consistency rule; compare Flex's card before buying.
