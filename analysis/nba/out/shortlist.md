@@ -6,10 +6,10 @@ Tip winner scores first 66% (25-26).
 - **First basket: Bam Adebayo** (MIA vs CLE 7:30). Est 19% (fair +416; old model 15%; tip jumper x1.2 if his team wins the tip; chain model): MIA scores first 50%; first pts 23/73 and first shot 33/73 starts 25-26, 7/22 26-27, first 3 FGA 1.01 per start, FG 47%; CLE vs C x0.88
 - **First basket: Scottie Barnes** (TOR @ MIL 8:00). Est 18% (fair +456; old model 14%; chain model): TOR scores first 57%; first pts 12/80 and first shot 13/80 starts 25-26, 7/16 26-27, first 3 FGA 0.56 per start, FG 51%; MIL vs F x0.97
 - **First basket: Anthony Davis** (WSH vs IND 7:00). Est 18% (fair +470; old model 12%; tip jumper x1.2 if his team wins the tip; chain model): WSH scores first 52%; first pts 5/20 and first shot 7/20 starts 25-26, 6/20 26-27, first 3 FGA 0.93 per start, FG 52%; IND vs F x1.01
-- **First basket: Karl-Anthony Towns** (NY @ CHA 7:00). Est 17% (fair +487; old model 11%; tip jumper x1.2 if his team wins the tip; chain model): NY scores first 54%; first pts 17/77 and first shot 15/77 starts 25-26, 3/21 26-27, first 3 FGA 0.60 per start, FG 52%; CHA vs C x1.12
+- **First basket: Karl-Anthony Towns** (NY @ CHA 7:00). Est 17% (fair +491; old model 11%; tip jumper x1.2 if his team wins the tip; chain model): NY scores first 55%; first pts 17/77 and first shot 15/77 starts 25-26, 3/21 26-27, first 3 FGA 0.60 per start, FG 52%; CHA vs C x1.12
 - **First basket: Wendell Carter Jr.** (ORL vs CHI 7:00). Est 16% (fair +523; old model 14%; tip jumper x1.2 if his team wins the tip; chain model): ORL scores first 65%; first pts 18/78 and first shot 21/78 starts 25-26, 4/21 26-27, first 3 FGA 0.65 per start, FG 53%; CHI vs C x0.97
 - **First basket: Day'Ron Sharpe** (BKN vs NO 7:30). Est 16% (fair +524; old model 14%; tip jumper x1.2 if his team wins the tip; chain model): BKN scores first 60%; first pts 2/7 and first shot 2/7 starts 25-26, 6/22 26-27, first 3 FGA 0.59 per start, FG 57%; NO vs C x0.85
-- **First basket: Jalen Brunson** (NY @ CHA 7:00). Est 15% (fair +546; old model 16%; chain model): NY scores first 54%; first pts 20/78 and first shot 22/78 starts 25-26, 7/23 26-27, first 3 FGA 0.89 per start, FG 45%; CHA vs G x0.89
+- **First basket: Austin Reaves** (LAL vs UTAH 10:00). Est 15% (fair +552; old model 13%; chain model): LAL scores first 53%; first pts 10/45 and first shot 7/45 starts 25-26, 4/17 26-27, first 3 FGA 0.73 per start, FG 48%; UTAH vs G x1.11; Luka Doncic out (38% share spread to the rest)
 - **Team first basket: Bam Adebayo** (MIA vs CLE). Model share of MIA's first points 39% (old 31%); raw 25-26 23/73, first shot 33/73, FG 47%
 - **Team first basket: Anthony Davis** (WSH vs IND). Model share of WSH's first points 34% (old 22%); raw 25-26 5/20, first shot 7/20, FG 52%
 - **Team first basket: Nikola Jokic** (DEN @ GS). Model share of DEN's first points 32% (old 29%); raw 25-26 20/66, first shot 18/66, FG 54%
@@ -25,9 +25,9 @@ Tip winner scores first 66% (25-26).
 
 1st-shot pick = most likely to take and make (or draw FTs on) his team's first shot. 2nd-chance pick = most likely to score his team's first points after a miss (rebound, putback, FTs). Fair = his chance to score the GAME's first points (FanDuel first basket, FT included).
 
-- NY @ CHA 7:00: tip NY 60% (Karl-Anthony Towns vs Moussa Diabate); NY scores first 54%
-  - NY: 1st-shot pick Jalen Brunson 15% (fair +546; scores on NY's first shot 14%); 2nd-chance pick Karl-Anthony Towns 17% (fair +487; after a miss 17%)
-  - CHA: 1st-shot pick Grayson Allen 11% (fair +849; scores on CHA's first shot 11%); 2nd-chance pick Coby White 9% (fair +1003; after a miss 12%)
+- NY @ CHA 7:00: tip NY 60% (Karl-Anthony Towns vs Moussa Diabate); NY scores first 55%
+  - NY: 1st-shot pick Jalen Brunson 15% (fair +555; scores on NY's first shot 14%); 2nd-chance pick Karl-Anthony Towns 17% (fair +491; after a miss 17%)
+  - CHA: 1st-shot pick Grayson Allen 10% (fair +858; scores on CHA's first shot 11%); 2nd-chance pick Coby White 9% (fair +1015; after a miss 12%)
 - CHI @ ORL 7:00: tip ORL 83% (Jalen Smith vs Wendell Carter Jr.); CHI scores first 35%
   - ORL: 1st-shot pick Desmond Bane 14% (fair +616; scores on ORL's first shot 11%); 2nd-chance pick Wendell Carter Jr. 16% (fair +523; after a miss 12%)
   - CHI: 1st-shot pick Norman Powell 10% (fair +899; scores on CHI's first shot 14%); 2nd-chance pick Jalen Smith 9% (fair +975; after a miss 14%)
@@ -69,7 +69,7 @@ Tip winner scores first 66% (25-26).
 
 Dunk/layup includes tip-ins and putbacks; 2pt jumper includes floaters and hooks (book rules vary). First points counts free throws; first basket is the first made FG (FanDuel). Sample: 1235 games 25-26, 342 games 26-27.
 
-- NY @ CHA 7:00: first points Dunk/layup 38% (+161), 2pt jumper 24% (+319), 3-pointer 31% (+226), Free throw 7% (+1291); first basket Dunk/layup 40% (+152), 2pt jumper 26% (+291), 3-pointer 35% (+187)
+- NY @ CHA 7:00: first points Dunk/layup 38% (+162), 2pt jumper 24% (+318), 3-pointer 31% (+226), Free throw 7% (+1291); first basket Dunk/layup 40% (+153), 2pt jumper 26% (+290), 3-pointer 35% (+188)
 - CHI @ ORL 7:00: first points Dunk/layup 40% (+148), 2pt jumper 20% (+397), 3-pointer 28% (+255), Free throw 11% (+783); first basket Dunk/layup 45% (+125), 2pt jumper 22% (+355), 3-pointer 34% (+198)
 - IND @ WSH 7:00: first points Dunk/layup 41% (+144), 2pt jumper 26% (+289), 3-pointer 25% (+293), Free throw 8% (+1181); first basket Dunk/layup 44% (+125), 2pt jumper 27% (+272), 3-pointer 29% (+247)
 - DET @ PHI 7:00: first points Dunk/layup 39% (+158), 2pt jumper 24% (+315), 3-pointer 22% (+354), Free throw 15% (+560); first basket Dunk/layup 46% (+117), 2pt jumper 26% (+291), 3-pointer 28% (+254)
@@ -100,7 +100,7 @@ Best player + method (fair price; bet only if the book pays more):
 
 ## Tip-off
 
-- NY @ CHA 7:00 ET: Karl-Anthony Towns vs Moussa Diabate; away wins tip 60%, away scores first 54%
+- NY @ CHA 7:00 ET: Karl-Anthony Towns vs Moussa Diabate; away wins tip 60%, away scores first 55%
 - CHI @ ORL 7:00 ET: Jalen Smith vs Wendell Carter Jr.; away wins tip 17%, away scores first 35%
 - IND @ WSH 7:00 ET: Ivica Zubac vs Anthony Davis; away wins tip 44%, away scores first 48%
 - DET @ PHI 7:00 ET: John Collins vs Joel Embiid; away wins tip 38%, away scores first 45%

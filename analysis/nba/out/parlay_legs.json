@@ -27,6 +27,14 @@
    "note": "106 starts"
   },
   {
+   "player": "Landry Shamet",
+   "team": "NY",
+   "game": "NY @ CHA",
+   "market": "3+ threes",
+   "p": 0.359,
+   "note": "21 starts"
+  },
+  {
    "player": "Karl-Anthony Towns",
    "team": "NY",
    "game": "NY @ CHA",
@@ -321,6 +329,14 @@
    "market": "3+ threes",
    "p": 0.155,
    "note": "59 starts"
+  },
+  {
+   "player": "Evan Mobley",
+   "team": "CLE",
+   "game": "CLE @ MIA",
+   "market": "3+ threes",
+   "p": 0.212,
+   "note": "75 starts"
   },
   {
    "player": "Davion Mitchell",
