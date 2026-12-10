@@ -1,6 +1,8 @@
 # PL social ideas (starting point, Tim 12/10/2026)
 
 Tim: old-school money lessons (like the Scrooge McDuck clip) are where PL socials START. Every post still needs Tim's OK (PL rule). Never repost others' footage; retell in Tim's words with our own visuals. Funnel: every pillar points to the $1,000 Cushion Plan (comment LEGEND).
+Status: ON HOLD until Tim upgrades Blotato (Tim 12/10). Do not draft or post yet.
+
 
 ## Pillar 1 (lead): Old-School Money Lessons
 Timeless lessons retold in plain talk, each tied to one step of the PL path.
