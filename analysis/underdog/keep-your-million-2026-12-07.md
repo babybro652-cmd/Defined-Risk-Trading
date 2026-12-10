@@ -89,3 +89,7 @@ Recheck Thursday afternoon injuries (Mason, Stevenson, Addison). If either line 
 
 ## Pick 2 recheck (Thu 12/10, 6:10 PM)
 ESPN: Mason, A. Jones, Stevenson, Kiner all Active; DeVito full practice (chest), starts; Maye Out. MIN -4.5 / 39.5 unchanged. MIN LB Van Ginkel out (slight help to Stevenson). Underdog prop lines not visible from here: Tim confirms Mason 47.5 and Stevenson 59.5 in the app; if either moved 5+ yds up, drop to 55/45. No change to either pick.
+
+## Pick 2 final lines (Tim app screenshots, 6:29 PM 12/10)
+- Tim: Mason line moved to 50.5 (from 47.5). Proj 55, ~55%. Split 55/45 = $110K Over / $90K Under.
+- Girlfriend: Stevenson line moved to 53.5 (from 59.5). Proj 70, ~65%. Split 65/35 = $130K Over / $70K Under.
