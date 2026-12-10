@@ -36,7 +36,9 @@ DAYS CAMPUS SOUTH
 DAYS PIT
 `=IF([@[MOVED TO PIT]]="","",IF([@[SIGN OFF DATE]]="",TODAY(),[@[SIGN OFF DATE]])-INT([@[MOVED TO PIT]]))`
 
-PIT HOURS: open question (see bottom). Until then, type actual hours or leave blank.
+PIT HOURS (estimate: 8-hr shifts, day 1 = the day after hire)
+`=IF([@[HIRE DATE]]="","",NETWORKDAYS([@[HIRE DATE]]+1,IF([@[SIGN OFF DATE]]="",TODAY(),[@[SIGN OFF DATE]]))*8)`
+This counts Mon-Fri. If a schedule (A/B/C/D) works other days, use NETWORKDAYS.INTL with that schedule's days off.
 
 PACE (40 hr min, 60 hr max)
 `=IF([@[PIT HOURS]]="","",IF([@[PIT HOURS]]>60,"Held back",IF(AND([@[PIT HOURS]]<40,[@[SIGN OFF DATE]]<>""),"Rushed",IF([@[PIT HOURS]]<40,"In progress","On pace"))))`
@@ -155,12 +157,46 @@ TOP OPPORTUNITY: `=IF(MAX(B18:I18)=0,"None",XLOOKUP(INDEX(B$17:I$17,MATCH(MAX(B1
 
 ## Step 9. DAILY SUMMARY (layout like the training roster)
 - A1 title, A2 "LIVE VIEW", B4 REPORT DATE `=TODAY()`
-- Team table rows 7+: TEAM | IN TRAINING | CAMPUS SOUTH `COUNTIFS(TEAM,$A7,COMP,"ACTIVE",PIT PHASE,"Campus*")` | AT PIT `COUNTIFS(TEAM,$A7,COMP,"ACTIVE",PIT PHASE,"<>Campus*")` | ON HOLD `COUNTIFS(TEAM,$A7,PIT STATUS,"ON HOLD")` | SIGNED OFF TODAY `COUNTIFS(TEAM,$A7,SIGN OFF DATE,TODAY())`
+- Team table rows 7+: TEAM | IN TRAINING | CAMPUS SOUTH `COUNTIFS(TEAM,$A7,COMP,"ACTIVE",PIT PHASE,"Campus*")` | AT PIT `COUNTIFS(TEAM,$A7,COMP,"ACTIVE",PIT PHASE,"<>Campus*")` | ON LEAVE `COUNTIFS(TEAM,$A7,PIT STATUS,"ON LEAVE")` | SIGNED OFF TODAY `COUNTIFS(TEAM,$A7,SIGN OFF DATE,TODAY())`
 - Today's Activity: Road tests scheduled `=COUNTIFS(PITTrackerTable[RT1 DATE],TODAY())+COUNTIFS(PITTrackerTable[RT2 DATE],TODAY())`; passed `=COUNTIFS(PITTrackerTable[RT1 DATE],TODAY(),PITTrackerTable[ROAD TEST],"Pass*")+COUNTIFS(PITTrackerTable[RT2 DATE],TODAY(),PITTrackerTable[ROAD TEST 2],"Pass*")`; failed (same with "*Fail*")
 - Trainer board (one formula, spills): `=LET(t,FILTER(PITTrackerTable,PITTrackerTable[COMP STATUS]="ACTIVE"),SORT(CHOOSECOLS(t,XMATCH({"ENDING TRAINER","BEGINNING TRAINER","NAME","TEAM","PIT PHASE","WEEK","ROAD TEST"},PITTrackerTable[#Headers])),1))`
 
-## Open questions
-1. PIT HOURS: is there an hours source (timekeeping) or do we estimate from days x shift length? What shift length? Does the 40-60 count start at hire or at Campus South start?
-2. FZ PIT phases (Selection, Forklift, Road Test): Campus South or PIT for the MOVED TO PIT stamp? The script treats anything not starting with "Campus" as PIT.
-3. ON HOLD trainees: want a tab like Completed?
-4. Equipment SIGNED OFF counts: which equipment does a completed trainee count under?
+## Step 10. ON LEAVE tab
+1. LIST tab: add ON LEAVE to the PIT STATUS list.
+2. New tab ON LEAVE. A1 `=PITTrackerTable[#Headers]`, A2 `=FILTER(PITTrackerTable,TRIM(PITTrackerTable[PIT STATUS])="ON LEAVE","Nobody on leave")`
+This shows everyone on leave right now (a live list, not the 9 AM window). Nothing is moved or deleted.
+Note: leave days still count toward PIT HOURS in the estimate.
+
+## Step 11. Equipment sign-offs by position
+1. LIST tab: make a table named ReqTable. Column TEAM (every team), then one column per equipment in this order: END RIDER, CENTER RIDER, FORKLIFT, DOCK TRUCK, REACH TRUCK, CHERRY PICKER, SIT DOWN LIFT. Put X where that team needs that equipment.
+2. PIT TRACKER: add date columns in the same order: SO END RIDER, SO CENTER RIDER, SO FORKLIFT, SO DOCK TRUCK, SO REACH TRUCK, SO CHERRY PICKER, SO SIT DOWN LIFT. Type the date each one is signed off.
+3. Add these columns:
+
+REQUIRED
+`=LET(r,XMATCH([@TEAM],ReqTable[TEAM]),IF(ISNA(r),"",COUNTIF(INDEX(ReqTable[[END RIDER]:[SIT DOWN LIFT]],r,0),"X")))`
+
+SIGNED
+`=LET(r,XMATCH([@TEAM],ReqTable[TEAM]),IF(ISNA(r),"",SUM((INDEX(ReqTable[[END RIDER]:[SIT DOWN LIFT]],r,0)="X")*(PITTrackerTable[@[SO END RIDER]:[SO SIT DOWN LIFT]]<>""))))`
+
+EQUIP PROGRESS
+`=IF([@REQUIRED]="","",[@SIGNED]&" of "&[@REQUIRED])`
+
+MISSING
+`=LET(r,XMATCH([@TEAM],ReqTable[TEAM]),IF(ISNA(r),"",TEXTJOIN(", ",TRUE,IF((INDEX(ReqTable[[END RIDER]:[SIT DOWN LIFT]],r,0)="X")*(PITTrackerTable[@[SO END RIDER]:[SO SIT DOWN LIFT]]=""),ReqTable[[#Headers],[END RIDER]:[SIT DOWN LIFT]],""))))`
+
+SIGN-OFF CHECK (catches "Completed" with equipment still missing)
+`=IF(AND(TRIM([@[COMP STATUS]])="COMPLETED",[@SIGNED]<[@REQUIRED]),"CHECK: "&[@MISSING],IF(AND([@REQUIRED]<>"",[@SIGNED]=[@REQUIRED]),"All signed off",""))`
+Conditional format this column red when it starts with CHECK.
+
+Optional: SIGN OFF DATE can fill itself when the last required piece is signed:
+`=IF(AND([@REQUIRED]<>"",[@SIGNED]=[@REQUIRED]),MAX(PITTrackerTable[@[SO END RIDER]:[SO SIT DOWN LIFT]]),"")`
+
+4. DASHBOARD equipment table:
+- SIGNED OFF (Forklift row; swap the column per row) `=COUNT(PITTrackerTable[SO FORKLIFT])`
+- IN TRAINING (needs it, active, not signed yet) `=SUMPRODUCT((PITTrackerTable[COMP STATUS]="ACTIVE")*(PITTrackerTable[SO FORKLIFT]="")*ISNUMBER(XMATCH(PITTrackerTable[TEAM],FILTER(ReqTable[TEAM],ReqTable[FORKLIFT]="X"))))`
+
+## Answered 12/10
+- Hours: estimate, 8-hr shifts (6-2:30), day 1 = day after hire.
+- FZ phases count as PIT (freezer skips Campus South). The script already treats them that way.
+- No On Hold tab; On Leave tab added (Step 10).
+- Equipment varies by position (1, 2 or 6 pieces): Step 11 tracks each sign-off.
