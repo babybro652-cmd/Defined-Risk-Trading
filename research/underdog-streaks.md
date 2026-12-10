@@ -44,3 +44,10 @@ Researched: 2026-12-03 · Recheck by: 2027-01-03 · By: jarvis (from Tim)
 - Streak 2 suggestion: Brynhildsen O0.5 SOT + Hauge O0.5 SOT (BODO @ RCL 3 PM, both 59%, confirm XI); Douvikas O0.5 SOT as a swap if offered at 0.5 and starting.
 - RESULT: Abde 0 SOT (L), Ueda 2 SOT (W). Streak lost 1-1. Streak 2 (Brynhildsen/Hauge) never placed.
 - PLACED (Tim, ~5 PM). 12/9 4:56 PM new starter (NHL, analysis/nhl/out/shortlist.md): Jason Robertson O2.5 SOG (70%, TOR @ DAL 7:30) + Alex DeBrincat O2.5 SOG (70%, DET @ NJD 7:00). ~49%. Backup Jack Hughes O2.5 SOG (69%). Skip any at 3.5.
+- RESULT (Tim screenshot 12/10): DeBrincat/Robertson NHL streak LOST. Also lost: $1 soccer entry (ASK vs FEN, RCL vs BOD, Ueda, Demirovic, 9.38x). Underdog balance $4.49.
+
+## 12/10 Underdog promos (Tim screenshots)
+- $100K Pick-a-Prize Jackpot: $5+ cash entry today (needs a deposit; balance $4.49). Skip unless Tim deposits.
+- No Sweat: losing entry refunded in bonus funds up to $5. Best use of the $4.49.
+- 50% boost: $10 max, 3-pick min, 2 uses, 2 days. 20% Boost Builder: $5-100, 2-pick min.
+- Plan: build tonight's entry from the NBA plan (~6 PM) / TNF MIN @ NE, use No Sweat.
