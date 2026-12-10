@@ -27,6 +27,7 @@ Do not activate any of this until Tim says to build.
    - One device, always on at home: runs Jarvis/agents with logged-in browsers (sites the cloud can't reach), edits trade videos, and is Tim's file server.
    - Pick: Bosgame P6 Neo (Ryzen 7 6800H, 24GB, 1TB, Windows 11), about $485-520; about $565-600 with a UPS. Add a 2TB SSD later ($150-220).
    - Phone videos auto-sync to it (Syncthing). Reach it from anywhere, phone and PC, with Tailscale (no router ports). Nightly copy to Google Drive for cloud agents + offsite backup.
+   - Install the /learn skill on it (video/podcast to skill; review: research/ai-company/learn-skill.md).
    - Before buying: recheck price, confirm auto power-on after outage, Tailscale plan (free tier is personal use).
 6. **Later:** WhatsApp/Telegram access to Jarvis.
 
