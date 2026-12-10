@@ -86,3 +86,8 @@ Research only. Nothing bought, no sign-ups.
 - Eval: $3,000 target, $2,000 max loss EOD, daily loss limit $1,200 (toggle on/off), on-demand payouts on, 4 minis / 40 micros. $126 one-time with coupon ($180 list); reset $126.
 - Funded: $500 payout profit target, $2,000 max loss, DLL $1,200 below initial trail then 60% of peak EOD balance (LucidScale), 40% consistency, 4 minis, 3 days to payout, no scaling plan.
 - Gotcha: 40% consistency means no single day can be over 40% of profit at payout. A +$1,675 day needs about $4,190 total before you can withdraw. Flex (the pick) reportedly has no funded consistency rule; compare Flex's card before buying.
+
+## Lucid 50K FLEX, verified from Tim's screenshots (12/10/2026)
+- Eval: $3,000 target, $2,000 EOD max loss, DLL $1,200 (toggle), on-demand payouts, eval consistency 40% or 50% (toggle; 50% = 2-day pass, 40% = 3-day), 4 minis. $88.90 one-time with coupon ($127 list); reset $88.
+- Funded: $2,000 max loss, DLL $1,200, NO consistency, 4 minis, 5 days to payout, scaling plan yes.
+- vs Pro: Pro passes in 1 day ($126) but has 40% consistency on every funded payout. Flex is slower to pass (2-3 days) but no funded consistency, cheaper. Pick: Flex, 50% eval consistency.
