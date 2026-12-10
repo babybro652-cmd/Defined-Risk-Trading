@@ -169,6 +169,26 @@ Note: leave days still count toward PIT HOURS in the estimate.
 
 ## Step 11. Equipment sign-offs by position
 1. LIST tab: make a table named ReqTable. Column TEAM (every team), then one column per equipment in this order: END RIDER, CENTER RIDER, FORKLIFT, DOCK TRUCK, REACH TRUCK, CHERRY PICKER, SIT DOWN LIFT. Put X where that team needs that equipment.
+
+ReqTable (Tim 12/10, by job function). X = required.
+
+| TEAM | END RIDER | CENTER RIDER | FORKLIFT | DOCK TRUCK | REACH TRUCK | CHERRY PICKER | SIT DOWN LIFT |
+|---|---|---|---|---|---|---|---|
+| DRY INVENTORY | X | | X | | | X | |
+| DRY INVENTORY (3RD) | X | | X | | | X | |
+| DRY LOADER | X | | | X | | | |
+| DRY SANITATION | X | | | X | | | |
+| DRY TUGGER (F) | X | | | X | | | |
+| DRY TUGGER (M) | X | | | X | | | |
+| FULLCASE | | X | | | | | |
+| FULL CASE FL | | X | X | | | | |
+| FZ FL | X | | X | | | | |
+| FZ SELECTOR | X | | | | | | |
+| FZ INVENTORY | X | | X | | | X | |
+| FZ SANITATION | X | | | X | | | |
+| MAINTENANCE | X | X | X | X | X | X | X |
+| S&R DRY FL | X | | X | | | | |
+
 2. PIT TRACKER: add date columns in the same order: SO END RIDER, SO CENTER RIDER, SO FORKLIFT, SO DOCK TRUCK, SO REACH TRUCK, SO CHERRY PICKER, SO SIT DOWN LIFT. Type the date each one is signed off.
 3. Add these columns:
 
