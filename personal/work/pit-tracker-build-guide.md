@@ -121,9 +121,24 @@ function main(workbook: ExcelScript.Workbook) {
       const cell = body.getCell(r, iStat); cell.setValue(now); cell.setNumberFormat("m/d/yyyy h:mm AM/PM");
     }
   });
+
+  // New trainees: add their badge to the Corrections Log once (never deletes or reorders)
+  const iBadge = c("BADGE");
+  const cl = workbook.getTable("CorrectionsLog");
+  if (iBadge >= 0 && cl) {
+    const have = new Set(cl.getRangeBetweenHeaderAndTotal().getValues().map(x => String(x[0]).trim()));
+    v.forEach(row => {
+      const b = row[iBadge];
+      if (String(b).trim() !== "" && !have.has(String(b).trim())) {
+        cl.addRow();
+        cl.getRangeBetweenHeaderAndTotal().getLastRow().getCell(0, 0).setValue(b);
+        have.add(String(b).trim());
+      }
+    });
+  }
 }
 ```
-It only writes into empty MOVED TO PIT and STATUS DATE cells. It never overwrites or deletes. For trainees already past Campus South, type their real move date by hand once.
+It only writes into empty MOVED TO PIT and STATUS DATE cells, and adds missing badges to the Corrections Log. It never overwrites or deletes. For trainees already past Campus South, type their real move date by hand once.
 
 ## Step 7. DASHBOARD fixes
 - Top: Total Active `=COUNTIFS(PITTrackerTable[COMP STATUS],"ACTIVE")`; Total Signed Off `=COUNTIFS(PITTrackerTable[COMP STATUS],"COMPLETED")`
@@ -214,6 +229,14 @@ Optional: SIGN OFF DATE can fill itself when the last required piece is signed:
 4. DASHBOARD equipment table:
 - SIGNED OFF (Forklift row; swap the column per row) `=COUNT(PITTrackerTable[SO FORKLIFT])`
 - IN TRAINING (needs it, active, not signed yet) `=SUMPRODUCT((PITTrackerTable[COMP STATUS]="ACTIVE")*(PITTrackerTable[SO FORKLIFT]="")*ISNUMBER(XMATCH(PITTrackerTable[TEAM],FILTER(ReqTable[TEAM],ReqTable[FORKLIFT]="X"))))`
+
+## Step 12. Enter each trainee once
+You only type a new trainee on PIT TRACKER (in the next empty table row, so the table grows). Everything else follows:
+- Tracker formula columns (Week, results, summaries, hours, pace, progress, missing) fill down by themselves because it is a table.
+- Corrections Log: turn it into a table (click A1 > Insert > Table, headers on), name it CorrectionsLog (Table Design > Table Name). The script in Step 6 adds each new badge there within 15 minutes; Name and trainer columns fill from the badge. You only type corrections after a road test.
+- Dashboard, Trainer Analytics, Daily Summary, Completed, Terminated, On Leave all read the whole table, so new trainees show up with no extra steps.
+- Required equipment comes from TEAM + ReqTable, so nothing to enter there either. Only the sign-off dates get typed when each one happens.
+Rule: never type below the table or in a separate block; always add inside the table (Tab from the last cell, or type in the first empty row right under it).
 
 ## Answered 12/10
 - Hours: estimate, 8-hr shifts (6-2:30), day 1 = day after hire.
