@@ -3,6 +3,9 @@
 Status: on hold. Tim, 12/2/2026: "Dont start building yet. Just commit this to memory for now."
 Do not activate any of this until Tim says to build.
 
+## New name: Atlas (Tim, 12/10)
+"Atlas. Cuz you are my main assistant and friend." Rename Jarvis to Atlas as part of the upgrade.
+
 ## What Tim wants (his words, 12/2)
 - "look into upgrading you and get you more help and [create] an executive assistant agent"
 - "we need something to help growth these businesses... orders is stale so we need something that can go out and research, find whats working and tweak it for our business and do the content"
@@ -39,6 +42,7 @@ Do not activate any of this until Tim says to build.
 - Tim's go.
 
 ## When Tim says build
+- Rename Jarvis to Atlas everywhere: CLAUDE.md, agent files, routine prompts that say "As Jarvis" (update_trigger), session title.
 - Move the drafts to .claude/agents/ea.md and growth.md.
 - Add the EA authority + $250 rule to CLAUDE.md.
 - Add the memory rule to every agent.
