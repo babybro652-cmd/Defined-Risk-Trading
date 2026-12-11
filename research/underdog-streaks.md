@@ -60,6 +60,6 @@ Researched: 2026-12-03 · Recheck by: 2027-01-03 · By: jarvis (from Tim)
 ## 12/11 3:48 PM streak at 2-0, pick 3 (CS2 NA, 9 PM: Villainous vs LAG, Overtake Sector vs NuTorious)
 - Tim's screenshots: 2 green checks, "Make 1 pick", balance $0.49. Boards are CS2 (not CoD): VIL = Villainous, LAG, OT = Overtake Sector, NT = NuTorious. Tier C NA.
 - Data: only 3 maps per player (12/4: OT 2-1 VIL, LAG 2-1 NuT); bo3.gg 403, no refresh. Model needs 10 maps, so these are hand projections (KPR shrunk to league, ~45 rounds for maps 1+2). Low confidence.
-- PICK: DYLAN Higher 26.5 kills (VIL). Proj ~31 (12/4: 19, 18, 23 per map). Higher at 28.5 or lower. ~60%.
+- PICK: DYLAN Higher 26.5 kills (VIL). Proj ~31 (12/4: 19, 18, 23 per map). Higher at 28.5 or lower. ~60%. LOCKED IN by Tim 12/11 (pick #3, streak 2-0). Grade after the 9 PM match.
 - Backup: Bwills Higher 28.5 kills (LAG). Proj ~31.5 (21, 22, 17). Higher at 29.5 or lower. ~58%.
 - Passed: Dylan HS (73% HS in 3 maps, will regress), Kermi Lower 24.5 K (proj 23, thin edge), Sunk (no data; may be why VIL's 12/4 data shows 4 players).
