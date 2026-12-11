@@ -52,3 +52,6 @@ Researched: 2026-12-03 · Recheck by: 2027-01-03 · By: jarvis (from Tim)
 - 50% boost: $10 max, 3-pick min, 2 uses, 2 days. 20% Boost Builder: $5-100, 2-pick min.
 - Plan: build tonight's entry from the NBA plan (~6 PM) / TNF MIN @ NE, use No Sweat.
 - 12/10: $1 streak (880x) Grizz O18.5 HS W, Rkzinho U28.5 kills W, then Clingan O11.5 reb: 10, L (POR lost 129-95 at DAL, blowout minutes). Our cutoff was Higher at 10.5 or lower; 11.5 was past it. Lesson again: skip past the cutoff.
+
+## 12/11 CS2, three new $1 streaks (4 AM; analysis/cs2/picks-2026-12-11.md)
+- A: apEX U23.5 K (66%) + ayano U25.5 K (67%), ~44%. B: nafany O11.5 HS (65%) + nitzie O10.5 HS (65%), ~42%. C: FAME O24.5 K (65%) + flouzer U31.5 K (62%), ~40%. Backup ZywOo U36.5 K (HOT). Data through 12/4 (bo3.gg 403).
