@@ -317,6 +317,13 @@ not in my rules or how I trade." All 3 posts (TikTok, IG, YouTube) were pulled b
   small trade." Never write that he never trades before 10 or "before 10 I only watch"; say he
   mostly watches before 10 and only takes a small trade if his setup shows.
 
+## Friday recap: where the week's trades come from (12/11)
+Tim: all trades go in the Friday recap. The recap prompt (trig_01CgC1RonbscetrWJhFAWLZp Step 2) reads only blotato_list_posts,
+but trade posts approved that day are often scheduled for the evening, after the 4:57 PM recap. So the recap also reads
+every `posts/YYYY-MM-DD-trade*.md` file from Mon-Fri of that week (facts + Tim's answers) and `blotato_list_schedules`, and
+counts each trade once. Week of 12/7: 12/11 has TWO paper trades, posts/2026-12-11-trade.md (long 2 ES, +$375) and
+posts/2026-12-11-trade-2.md (short 2 ES, -$525, Tim: "Not following my strategy"); day net -$150.
+
 ## Trade uploads also go to Tim's personal TikTok (Tim, 11/2)
 For every trade recording Tim drops in DRT Phone, also build a personal TikTok reel for account 59764 (@timothywilliams9902): same cleaned trade reel (full-frame privacy QA), with music via drt/audio/add_audio.py (TikTok rule), and a caption in Tim's personal voice (first person, casual, short, under 150 chars before hashtags, 2-4 hashtags incl. #MyHobbyismyFREEDOM), unique vs the DRT captions (5-gram check). isAiGenerated false, PUBLIC_TO_EVERYONE. It's part of the same trade post: draft it with the others and schedule only on Tim's go, about 30-60 minutes after the DRT TikTok.
 
