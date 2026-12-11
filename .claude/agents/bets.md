@@ -53,7 +53,12 @@ chats, so read the files below that the task touches before acting.
   - Tip-edge filter stays: only games where our tip edge is 70%+. No exception games.
   - Run the picks about 1 hr before first tip as usual, then RERUN after official lineups (about 30 min before tip)
     and place only off the rerun. Use the confirmed five and the co-start jumper rule.
-  - Straights only, $0.20 to $0.50, and only at take-at (fair x1.2) or longer. No 3- to 5-leg first basket parlays.
+  - Straights only, $0.20 to $0.50, and only at take-at (fair x1.2) or longer.
+  - 3-leg first basket combos (Tim 12/10, replaces "no FB parlays"): every NBA night build 4 three-leg combos, each leg
+    a different game, from our model's top players (prefer the 70%+ tip-edge games, then the next-best tip edges).
+    Combined chance = product of the legs (different games, independent); fair = 1/combined; take-at = fair x1.2.
+    $0.10 each (4 x $0.10 = $0.40 a night). Show each combo with its legs, combined %, fair and take-at, in FanDuel
+    format, and add a combos chart or a section on the plan chart. Say the hit chance plainly (usually under 1%).
   - Team first basket: log our top 2 per team plus FanDuel's team first basket price for a week (from 11/20) before
     any money goes there.
   - Keep logging the top 3 per game as "Pick" rows and tracking top-3 coverage (`analysis/reports/top3_coverage.py`).

@@ -55,3 +55,4 @@ Researched: 2026-12-03 · Recheck by: 2027-01-03 · By: jarvis (from Tim)
 
 ## 12/11 CS2, three new $1 streaks (4 AM; analysis/cs2/picks-2026-12-11.md)
 - A: apEX U23.5 K (66%) + ayano U25.5 K (67%), ~44%. B: nafany O11.5 HS (65%) + nitzie O10.5 HS (65%), ~42%. C: FAME O24.5 K (65%) + flouzer U31.5 K (62%), ~40%. Backup ZywOo U36.5 K (HOT). Data through 12/4 (bo3.gg 403).
+- PLACED (Tim, ~11:45 PM 12/10): all 3 CS2 streaks A, B, C as listed in analysis/cs2/picks-2026-12-11.md.
