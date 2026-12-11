@@ -1,4 +1,4 @@
-# PIT Tracker: Power Automate walkthrough (v3, 12/10/2026)
+# PIT Tracker: Power Automate walkthrough (v3, updated 12/11/2026)
 
 For PIT_TRACKER_v3.xlsx. One flow does everything every 15 minutes:
 1. Stamps MOVED TO PIT when a trainee's phase changes from Campus South to PIT.
@@ -10,7 +10,7 @@ For PIT_TRACKER_v3.xlsx. One flow does everything every 15 minutes:
 It only fills empty cells. It never overwrites, moves or deletes anything.
 
 ## Before you turn it on (one time)
-- Upload PIT_TRACKER_v3.xlsx to your OneDrive and paste your trainees in.
+- Upload PIT_TRACKER_v3.xlsx to your team's SharePoint site (Documents > Upload > Files) or your OneDrive for work, open it in Excel in the browser, and paste your trainees in as values only. Use the 12/11 version (PIT STATUS includes ON SCHEDULE and NOT APPLICABLE). The flow does not read PIT STATUS, so those options need no flow changes.
 - For trainees ALREADY completed or terminated: type their sign-off date into STATUS DATE. For trainees ALREADY at PIT: type the date they moved into MOVED TO PIT. Otherwise the first run stamps them all with today and announces every old completion in Teams.
 
 ## Part 1. Save the script in the workbook
@@ -154,8 +154,8 @@ function main(workbook: ExcelScript.Workbook): string[] {
    - Name: PIT Tracker - Stamp and Notify
    - Starting: today. Repeat every: 15 Minute. Create.
 3. New step: Excel Online (Business) > Run script.
-   - Location: OneDrive for Business
-   - Document Library: OneDrive
+   - Location: the SharePoint site where you uploaded it (or OneDrive for Business if you kept it there)
+   - Document Library: Documents (SharePoint) or OneDrive
    - File: browse to PIT_TRACKER_v3.xlsx
    - Script: StampAndNotify
 4. New step: Control > Apply to each.
