@@ -42,7 +42,7 @@ SCH = ["A", "B", "C", "D"]
 HIRE = ["New Hire", "Rehire", "INTERNAL TRANSFER"]
 PSTAT = ["NOT STARTED", "IN PROGRESS", "ON SCHEDULE", "ON HOLD", "ON LEAVE", "COMPLETED", "NOT APPLICABLE"]
 CSTAT = ["ACTIVE", "COMPLETED", "TERMINATED"]
-RTCAT = ["Safety", "Coaching"]
+RTCAT = ["Safety", "Coaching", "Clean Pass"]
 PITTYPES = ["End_Rider_Pallet_Jack", "Center_Rider_Pallet_Jack", "Forklift", "Dock_Truck", "Sit_Down_Lift",
             "Cherry_Picker", "Reach_Truck"]
 LABELS = [("Pre-Trip", "Pre-Op & PPE"), ("PPE/Battery", "Battery, Door & Attendance"),
@@ -690,7 +690,8 @@ from openpyxl.formatting.rule import ColorScaleRule
 PAL = {"green": ("C6EFCE", "006100"), "yellow": ("FFEB9C", "9C5700"), "red": ("FFC7CE", "9C0006"),
        "orange": ("FCD5B4", "974706"), "blue": ("DDEBF7", "1F4E78"), "purple": ("E4DFEC", "5B2C6F"),
        "gray": ("EDEDED", "595959"), "ltred": ("FFE5E5", "9C0006"),
-       "teal": ("D9F2EE", "0E5E57"), "dkgray": ("D0D0D0", "262626")}
+       "teal": ("D9F2EE", "0E5E57"), "dkgray": ("D0D0D0", "262626"),
+       "clean": ("92D050", "0B3D0B")}
 def cf(ws, rng, formula, color, bold=False):
     bg, fg = PAL[color]
     ws.conditional_formatting.add(rng, FormulaRule(formula=[formula], fill=PatternFill("solid", fgColor=bg, bgColor=bg),
@@ -747,6 +748,7 @@ for col in ["E", "K"]:
     cf(G, rng, f'ISNUMBER(SEARCH("Auto Fail",{col}2))', "red")
     cf(G, rng, f'ISNUMBER(SEARCH("Fail - 4",{col}2))', "orange")
     cf(G, rng, f'ISNUMBER(SEARCH("Coaching",{col}2))', "blue")
+    cf(G, rng, f'TRIM({col}2)="Clean Pass"', "clean", True)
     cf(G, rng, f'LEFT({col}2,4)="Pass"', "green")
 
 # TRAINER ANALYTICS
@@ -840,7 +842,7 @@ U["C1"] = "COLOR LEGEND"; U["C1"].font = BOLD
 legend = [("green", "Pass / Completed / On pace / signed off"), ("yellow", "Pass w/ Corrections / 1-3 corrections / On Hold / partly signed / week 6-7"),
           ("orange", "Fail - 4+ Corrections / Rushed / week 8+ / coaching flags"), ("red", "Auto Fail / 4+ corrections / Terminated / Held back / CHECK"),
           ("ltred", "SO date required but still empty"), ("blue", "Active / In Progress / Campus South"),
-          ("purple", "On Leave"), ("teal", "On Schedule"), ("dkgray", "Not Applicable"), ("gray", "Not Started / PIT - COMPLETED / equipment not required"),
+          ("purple", "On Leave"), ("teal", "On Schedule"), ("clean", "Clean Pass (Corrections Log category, no issues at all)"), ("dkgray", "Not Applicable"), ("gray", "Not Started / PIT - COMPLETED / equipment not required"),
           (None, "Gray italic row = TERMINATED")]
 for i, (k, t) in enumerate(legend):
     c = U.cell(2 + i, 3, t)
