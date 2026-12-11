@@ -83,11 +83,15 @@ def main():
         bets = {k: Counter() for k in RULES}
         real = {k: [] for k in RULES}
         posc, winc = Counter(), Counter()
+        cal = defaultdict(lambda: [0, 0.0, 0])   # all starters by position: n, model chance, first points
         for r in rs:
             g, pr, win = r['g'], r['probs']['chain'], r['win']
             P, pos = picks(r)
             posc[pos[P['a rank 1'][0]]] += 1
             winc[pos.get(win, 'bench') if win in r['tmof'] else 'bench'] += 1
+            for p, v in pr.items():
+                for key in (pos[p], pos[p] + (' jumper' if p in {j for j, _ in g['tip']['j']} else ' other')):
+                    c = cal[key]; c[0] += 1; c[1] += v; c[2] += p == win
             for k, ps in P.items():
                 n = len(ps)
                 hit = sum(p == win for p in ps)
@@ -121,9 +125,14 @@ def main():
                           take_n=len(take), take_hits=sum(x[0] for x in take),
                           take_roi=(sum(x[0] * x[1] for x in take) / len(take) - 1) if take else None)
         res[sn] = out
-        ctx[sn] = dict(games=len(rs), rank1_pos=dict(posc), first_scorer_pos=dict(winc))
+        ctx[sn] = dict(games=len(rs), rank1_pos=dict(posc), first_scorer_pos=dict(winc),
+                       calib={k: dict(n=v[0], model=v[1], actual=v[2],
+                                      z=(v[2] - v[1]) / math.sqrt(max(1e-9, v[1] * (1 - v[1] / v[0]))))
+                              for k, v in sorted(cal.items())})
     for sn in seasons:
         print(f"\n== {sn}: {ctx[sn]['games']} games; rank-1 pos {ctx[sn]['rank1_pos']}; first scorer {ctx[sn]['first_scorer_pos']}")
+        print('calibration, all starters (model expected / actual first scorers, z):',
+              '; '.join(f"{k} {v['model']:.0f}/{v['actual']} ({v['z']:+.1f})" for k, v in ctx[sn]['calib'].items()))
         print(f"{'rule':15} {'bets':>5} {'hits':>5} {'hit%':>6} {'pred':>6} {'dHit vs a':>14} {'ROI fair':>15} "
               f"{'dROI vs a':>15} {'sim book':>8} {'real n/h/ROI':>16} {'take n/h/ROI':>16}  picks G/F/C")
         for k in RULES:

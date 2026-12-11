@@ -483,6 +483,39 @@ chain (SE); team LL = log loss of which team scores first; jumper = his first po
   turnovers and offensive rebounds, and the team-level target above shows no signal. Do not retest this idea before
   2026-27 has a full season of games.
 
+## Test 12/11/26: guards vs bigs (Tim: "does the model lean too heavy on bigs?"). No change
+
+Live check first (out/top3_log.csv): our rank-1 pick is a C 47% of the time, rank-1 hit rate is about 13% for C, F and G
+alike, actual first scorers are G 45% / F 39% / C 16% (ESPN lists some centers as F).
+Backtest `python3 analysis/nba/backtest_guards.py` (walk-forward chain probabilities via backtest_chain.run, no lookahead,
+actual starters and jumpers; 2025-26 from 12/1 = 933 games, 2026-27 to date = 354; bench first scorers kept as losses).
+$1 a bet. ROI at fair = paid at the model's own fair price (1/p). dROI / dHit = paired per game vs rank 1 (SE).
+
+| Rule (both seasons, 1,287 games) | Bets | Hit | Model said | dHit vs rank 1 | ROI at fair | dROI vs rank 1 | Sim book ROI |
+|---|---|---|---|---|---|---|---|
+| (a) Rank 1 (C 581 / F 403 / G 303) | 1,287 | 15.1% | 16.2% | | -7.4% (6.2) | | -15.8% |
+| (b) Top G in the game | 1,287 | 13.8% | 12.8% | -1.3 (1.3) | +9.5% (7.8) | +16.8 (9.8) | -6.6% |
+| (c) Top G per team (2 a game) | 2,571 | 11.7% | 11.0% | -3.4 (1.2) | +6.8% (5.6) | +14.2 (8.7) | -10.3% |
+| (d) Top non-C | 1,287 | 14.4% | 14.8% | -0.7 (1.0) | -2.8% (6.8) | +4.5 (7.0) | -14.7% |
+| (e) Top non-C, non-jumper | 1,287 | 13.7% | 14.0% | -1.4 (1.2) | -1.5% (7.0) | +5.8 (8.1) | -14.8% |
+
+By season (hit / ROI at fair): rank 1 14.9% / -7.0% (25-26), 15.5% / -8.3% (26-27); top G 13.7% / +9.0%, 13.8% / +10.7%;
+top G per team 11.6% / +4.9%, 11.9% / +11.9%; top non-C 14.8% / +1.3%, 13.3% / -13.7%.
+
+Calibration by position, all starters (model expected / actual first scorers): C 254 / 254, F 483 / 470, G 550 / 563
+(both seasons; 2026-27 alone C 70 / 57, z -1.6; F 135 / 142; G 150 / 155).
+
+- Verdict: the model does not overrate bigs as a group. Centers are priced right in total (254 / 254); they top the list
+  because the jumper concentrates his team's chance in one player, while guards split theirs 2-3 ways. Rank 1 still hits
+  the most (15.1%), more than the top guard (13.8%).
+- Top guard beats its own price a little (13.8% vs 12.8%) and rank 1 falls a little short (15.1% vs 16.2%). The ROI gap
+  (+16.8 points) is 1.7 SE: not significant. 2026-27 centers run slightly under the model (z -1.6): watch, not a change.
+- Real FanDuel prices: only 17 prices (11/14-11/15, out/top3_odds.csv); 5-8 bets per rule, far too few. None met take-at
+  (fair x1.2), so take-at ROI has no bets. Sim book (past first-FG share pricing, 30% overround) loses on every rule; top
+  G loses least (-6.6% vs -15.8%), which hints books price guards on their tip-less first-FG rate, not proof.
+- Action: no model or pick change. When a guard and a big are close, the guard at a price past take-at is fine.
+  Recheck with real board prices (log FanDuel prices for the top G each night) after 300+ more games.
+
 ## Diagnostic 11/19/26 (Tim: "What's missing?")
 
 Full write-up: `analysis/nba/reports/diagnostic-2026-11-19.md`. Scripts: `analysis/nba/reports/diagnostic.py` (live
