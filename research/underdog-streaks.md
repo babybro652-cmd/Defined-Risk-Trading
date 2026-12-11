@@ -51,3 +51,4 @@ Researched: 2026-12-03 · Recheck by: 2027-01-03 · By: jarvis (from Tim)
 - No Sweat: losing entry refunded in bonus funds up to $5. Best use of the $4.49.
 - 50% boost: $10 max, 3-pick min, 2 uses, 2 days. 20% Boost Builder: $5-100, 2-pick min.
 - Plan: build tonight's entry from the NBA plan (~6 PM) / TNF MIN @ NE, use No Sweat.
+- 12/10: $1 streak (880x) Grizz O18.5 HS W, Rkzinho U28.5 kills W, then Clingan O11.5 reb: 10, L (POR lost 129-95 at DAL, blowout minutes). Our cutoff was Higher at 10.5 or lower; 11.5 was past it. Lesson again: skip past the cutoff.
