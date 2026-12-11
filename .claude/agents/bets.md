@@ -59,6 +59,10 @@ chats, so read the files below that the task touches before acting.
     Combined chance = product of the legs (different games, independent); fair = 1/combined; take-at = fair x1.2.
     $0.10 each (4 x $0.10 = $0.40 a night). Show each combo with its legs, combined %, fair and take-at, in FanDuel
     format, and add a combos chart or a section on the plan chart. Say the hit chance plainly (usually under 1%).
+  - Top-guard tracking (Tim 12/11, TRACKING ONLY, no money): every NBA night log each game's model top guard (G) with
+    his model %, fair, take-at and FanDuel's first basket price, and grade it the next day, in out/guard_track.csv.
+    Backtest 12/11 (README "Test 12/11/26: guards vs bigs") showed +9.5% ROI at fair vs -7.4% for rank 1, not
+    significant. Report the running record and ROI at FanDuel prices weekly; never let it change a pick.
   - Team first basket: log our top 2 per team plus FanDuel's team first basket price for a week (from 11/20) before
     any money goes there.
   - Keep logging the top 3 per game as "Pick" rows and tracking top-3 coverage (`analysis/reports/top3_coverage.py`).
