@@ -448,6 +448,41 @@ Paired LL deltas on test (SE): kfg_w 1000 -.0000 (.0002), mk_w 10 -.0009 (.0021)
   (about 1 SE). The live 14% vs about 20% gap is mostly the live #1 being priced higher than the backtest's (projected
   fives, late scratches) plus noise, not stale make rates. Recheck at 400+ games.
 
+## Test 12/10/26: team-specific tip conversion (Tim approved). Not adopted
+
+Idea: replace the flat league rate that the tip winner scores first (64-66%) with each team's own record, from our game
+data only: P(team scores first | it won the tip) and P(opponent scores first | team lost the tip), shrunk toward the league
+rate with k pseudo games, 2026-27 games x3 plus 2025-26 (the model's season weighting), combined additive in logit (log5):
+logit c = logit lg + a x (offense term + opponent's allowed term). Applied to the live chain two ways: "repl" replaces the
+team first-points total, "adj" shifts the chain's own team total in logit by (team-specific minus flat). Player split
+inside each team unchanged. Walk-forward, time-ordered (only earlier games feed the rates), actual starters and jumpers,
+same games as backtest_chain.py. Script: `python3 analysis/nba/backtest_teamconv.py`. dLL = paired change vs the live
+chain (SE); team LL = log loss of which team scores first; jumper = his first points expected / actual.
+
+| Variant (chain) | LL 25-26 (933) | dLL (SE) | LL 26-27 (341) | dLL (SE) | Top pick 25 / 26 | Team LL 25 / 26 | Jumper 25-26; 26-27 |
+|---|---|---|---|---|---|---|---|
+| **Live chain (kept)** | **2.2552** | | **2.2498** | | 139 / 52 | .6836 / .6762 | 228.0 / 237; 86.4 / 73 |
+| repl k 10 | 2.2647 | +.0094 (.0051) | 2.2565 | +.0067 (.0089) | 138 / 52 | .6930 / .6829 | 228.2; 86.0 |
+| repl k 20 | 2.2610 | +.0058 (.0039) | 2.2540 | +.0042 (.0076) | 145 / 52 | .6894 / .6804 | 228.1; 86.0 |
+| repl k 40 | 2.2586 | +.0034 (.0027) | 2.2517 | +.0019 (.0060) | 145 / 52 | .6870 / .6780 | 227.9; 86.0 |
+| adj k 20 | 2.2600 | +.0047 (.0041) | 2.2545 | +.0047 (.0086) | 144 / 53 | .6884 / .6809 | 228.4; 86.3 |
+| adj k 40 | 2.2572 | +.0020 (.0028) | 2.2515 | +.0017 (.0068) | 144 / 53 | .6856 / .6779 | 228.3; 86.3 |
+| adj k 20, half weight (a 0.5) | 2.2557 | +.0005 (.0020) | 2.2494 | -.0004 (.0043) | 142 / 52 | .6841 / .6757 | 228.2; 86.4 |
+| repl flat league rate | 2.2576 | +.0024 (.0012) | 2.2529 | +.0031 (.0027) | 137 / 55 | .6860 / .6792 | 227.6; 86.2 |
+
+- Every full-weight version is worse on both seasons, and worse the less it is shrunk (k 10 worst, k 40 least bad). Half
+  weight or k 80 lands on the live chain within noise. Team-first log loss also gets worse, and calibration by favorite
+  bucket gets worse at the top (chain repl k 20, 25-26: teams priced 65-70% scored first 60%, 70%+ priced 71% hit 50%).
+- Why: in 2025-26 the spread of team tip conversion rates (observed variance .0077) is smaller than coin-flip noise alone
+  (.0124 for 1,230 games); 2026-27 is also at noise level (.0228 vs .0225). There is no real team-level conversion skill to
+  find, and the chain already prices team efficiency (make rates, FT trips, turnovers, offensive rebounds).
+- The flat league rate replacing the chain's own team totals is also worse (+.0024 / +.0031), so the chain's team term helps.
+- The same team rates on the 11/5 first points model (flat league rate) were within noise (k 80: -.0007 / -.0041, SE .0019
+  / .0053), and that model stays behind the chain anyway.
+- "FGA to first FG" (team possession efficiency) not tested separately: the chain already uses each team's make rates,
+  turnovers and offensive rebounds, and the team-level target above shows no signal. Do not retest this idea before
+  2026-27 has a full season of games.
+
 ## Diagnostic 11/19/26 (Tim: "What's missing?")
 
 Full write-up: `analysis/nba/reports/diagnostic-2026-11-19.md`. Scripts: `analysis/nba/reports/diagnostic.py` (live
