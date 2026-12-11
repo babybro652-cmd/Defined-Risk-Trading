@@ -1,4 +1,4 @@
-# Weekly trade recap, Mon 12/7 to Fri 12/11/2026 (TRADE POST, DRAFT: waiting on Tim's go, NOTHING scheduled)
+# Weekly trade recap, Mon 12/7 to Fri 12/11/2026 (TRADE POST). APPROVED by Tim ("Go", relayed by Jarvis 12/11) and SCHEDULED Sat 12/12.
 
 Routine: DRT Friday recap (prompt in disabled trig_01CgC1RonbscetrWJhFAWLZp), run Fri 12/11 ~5 PM ET. Steps 1-5 only.
 Sources: posts/2026-12-07-trade.md, 2026-12-09-trade.md, 2026-12-09-trade-2.md, 2026-12-11-trade.md, 2026-12-11-trade-2.md, blotato_list_posts since 12/5 (12/11 trades scheduled tonight). No trades Tue/Thu. All 6 PAPER.
@@ -27,3 +27,12 @@ Sat 12/12: FB 10:00, TikTok DRT 10:30, IG 11:00, personal TikTok 11:15 AM ET. Tr
 
 ## Captions (captions.json; check_unique_recap.py OK vs each other and 132 sources from 12/1-12/11; banned-word scan clean)
 See captions.json. TikTok DRT 130 chars, personal 136.
+
+## SCHEDULED Sat 12/12 (ET), captions exactly as in captions.json, video 42c824e6-...mp4
+| Time | Platform | Submission id |
+|---|---|---|
+| 10:00 AM | Facebook 50185 / page 993318963868124 (reel) | b1f0550b-6f62-4f47-8202-be5e37ff0199 |
+| 10:30 AM | TikTok DRT 58063 (PUBLIC_TO_EVERYONE, isAiGenerated true) | 306ccf83-c3db-4b05-9c9c-6cd86af078f4 |
+| 11:00 AM | Instagram 68887 (reel) | 1ad11bd6-0cd0-4e4b-8ade-fa4312458925 |
+| 11:15 AM | Personal TikTok 59764 (PUBLIC_TO_EVERYONE, isAiGenerated true) | 4c34e9cf-e2b6-4d55-97f2-4323e799f482 |
+No TikTok draft flow (Tim did not ask).
