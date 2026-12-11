@@ -56,3 +56,10 @@ Researched: 2026-12-03 · Recheck by: 2027-01-03 · By: jarvis (from Tim)
 ## 12/11 CS2, three new $1 streaks (4 AM; analysis/cs2/picks-2026-12-11.md)
 - A: apEX U23.5 K (66%) + ayano U25.5 K (67%), ~44%. B: nafany O11.5 HS (65%) + nitzie O10.5 HS (65%), ~42%. C: FAME O24.5 K (65%) + flouzer U31.5 K (62%), ~40%. Backup ZywOo U36.5 K (HOT). Data through 12/4 (bo3.gg 403).
 - PLACED (Tim, ~11:45 PM 12/10): all 3 CS2 streaks A, B, C as listed in analysis/cs2/picks-2026-12-11.md.
+
+## 12/11 3:48 PM streak at 2-0, pick 3 (CS2 NA, 9 PM: Villainous vs LAG, Overtake Sector vs NuTorious)
+- Tim's screenshots: 2 green checks, "Make 1 pick", balance $0.49. Boards are CS2 (not CoD): VIL = Villainous, LAG, OT = Overtake Sector, NT = NuTorious. Tier C NA.
+- Data: only 3 maps per player (12/4: OT 2-1 VIL, LAG 2-1 NuT); bo3.gg 403, no refresh. Model needs 10 maps, so these are hand projections (KPR shrunk to league, ~45 rounds for maps 1+2). Low confidence.
+- PICK: DYLAN Higher 26.5 kills (VIL). Proj ~31 (12/4: 19, 18, 23 per map). Higher at 28.5 or lower. ~60%.
+- Backup: Bwills Higher 28.5 kills (LAG). Proj ~31.5 (21, 22, 17). Higher at 29.5 or lower. ~58%.
+- Passed: Dylan HS (73% HS in 3 maps, will regress), Kermi Lower 24.5 K (proj 23, thin edge), Sunk (no data; may be why VIL's 12/4 data shows 4 players).

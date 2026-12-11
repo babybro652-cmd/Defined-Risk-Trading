@@ -58,4 +58,5 @@ python3 analysis/cs2/grade.py                          # fill ledger actuals fro
 - 12/4 (Streaks board, 5 PM): ShindeN/BARCA, paiN/Galorys, Isurus/REDA (tier B, Brazil); added 145 matches. Picks in
   `picks-2026-12-04-5pm.md`: tom1jed U28.5 K, RivoCS O28.5 K. Note: bo3.gg slugs do not follow team1/team2 order; read ids.
 - 12/5 (1 AM board): NiP/Vitality, Legacy/Nemiga. bo3.gg 403 (no refresh, data through 12/4). Picks in `picks-2026-12-05.md`:
+- 12/11 (9 PM NA tier C): Villainous/LAG, Overtake Sector/NuTorious. 3 maps each, hand projections. Ledger: DYLAN O26.5 K, backup Bwills O28.5 K.
   sjuush O25.5 K (pick 4); backups ksloks U27.5 K, KaiR0N- U32.5 K. Names in data: SYPH0, KaiR0N-.
