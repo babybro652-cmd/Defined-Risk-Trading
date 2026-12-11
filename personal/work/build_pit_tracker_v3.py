@@ -40,7 +40,7 @@ TEAMS = ["DRY INVENTORY", "DRY INVENTORY (3RD)", "DRY LOADER", "DRY SANITATION",
          "FULLCASE", "FULL CASE FL", "FZ FL", "FZ SELECTOR", "FZ INVENTORY", "FZ SANITATION", "MAINTENANCE", "S&R DRY FL"]
 SCH = ["A", "B", "C", "D"]
 HIRE = ["New Hire", "Rehire", "INTERNAL TRANSFER"]
-PSTAT = ["NOT STARTED", "IN PROGRESS", "ON HOLD", "ON LEAVE", "COMPLETED"]
+PSTAT = ["NOT STARTED", "IN PROGRESS", "ON SCHEDULE", "ON HOLD", "ON LEAVE", "COMPLETED", "NOT APPLICABLE"]
 CSTAT = ["ACTIVE", "COMPLETED", "TERMINATED"]
 RTCAT = ["Safety", "Coaching"]
 PITTYPES = ["End_Rider_Pallet_Jack", "Center_Rider_Pallet_Jack", "Forklift", "Dock_Truck", "Sit_Down_Lift",
@@ -248,7 +248,7 @@ dv_list(T, "LIST!$C$2:$C$15", f"C2:C{LAST}")
 dv_list(T, "LIST!$D$2:$D$5", f"D2:D{LAST}")
 dv_list(T, "LIST!$E$2:$E$10", f"E2:E{LAST}")
 dv_list(T, "LIST!$A$2:$A$18", f"G2:G{LAST}")
-dv_list(T, "LIST!$F$2:$F$6", f"H2:H{LAST}")
+dv_list(T, "LIST!$F$2:$F$8", f"H2:H{LAST}")
 dv_list(T, "LIST!$B$2:$B$30", f"J2:J{LAST} Q2:Q{LAST}")
 dv_list(T, "LIST!$G$2:$G$4", f"K2:K{LAST}")
 
@@ -689,7 +689,8 @@ if TEST:
 from openpyxl.formatting.rule import ColorScaleRule
 PAL = {"green": ("C6EFCE", "006100"), "yellow": ("FFEB9C", "9C5700"), "red": ("FFC7CE", "9C0006"),
        "orange": ("FCD5B4", "974706"), "blue": ("DDEBF7", "1F4E78"), "purple": ("E4DFEC", "5B2C6F"),
-       "gray": ("EDEDED", "595959"), "ltred": ("FFE5E5", "9C0006")}
+       "gray": ("EDEDED", "595959"), "ltred": ("FFE5E5", "9C0006"),
+       "teal": ("D9F2EE", "0E5E57"), "dkgray": ("D0D0D0", "262626")}
 def cf(ws, rng, formula, color, bold=False):
     bg, fg = PAL[color]
     ws.conditional_formatting.add(rng, FormulaRule(formula=[formula], fill=PatternFill("solid", fgColor=bg, bgColor=bg),
@@ -718,7 +719,7 @@ for col in ["U", "V"]:
     cf(T, rng, f'AND($A2<>"",ISNUMBER({col}2),{col}2>=1)', "yellow")
     cf(T, rng, f'AND($A2<>"",ISNUMBER({col}2),{col}2=0)', "green")
 for v, k in [("NOT STARTED", "gray"), ("IN PROGRESS", "blue"), ("ON HOLD", "yellow"), ("ON LEAVE", "purple"),
-             ("COMPLETED", "green")]:
+             ("COMPLETED", "green"), ("ON SCHEDULE", "teal"), ("NOT APPLICABLE", "dkgray")]:
     cf(T, f"H2:H{LAST}", f'TRIM(H2)="{v}"', k)
 for v, k in [("ACTIVE", "blue"), ("COMPLETED", "green"), ("TERMINATED", "red")]:
     cf(T, f"K2:K{LAST}", f'TRIM(K2)="{v}"', k)
@@ -839,7 +840,7 @@ U["C1"] = "COLOR LEGEND"; U["C1"].font = BOLD
 legend = [("green", "Pass / Completed / On pace / signed off"), ("yellow", "Pass w/ Corrections / 1-3 corrections / On Hold / partly signed / week 6-7"),
           ("orange", "Fail - 4+ Corrections / Rushed / week 8+ / coaching flags"), ("red", "Auto Fail / 4+ corrections / Terminated / Held back / CHECK"),
           ("ltred", "SO date required but still empty"), ("blue", "Active / In Progress / Campus South"),
-          ("purple", "On Leave"), ("gray", "Not Started / PIT - COMPLETED / equipment not required"),
+          ("purple", "On Leave"), ("teal", "On Schedule"), ("dkgray", "Not Applicable"), ("gray", "Not Started / PIT - COMPLETED / equipment not required"),
           (None, "Gray italic row = TERMINATED")]
 for i, (k, t) in enumerate(legend):
     c = U.cell(2 + i, 3, t)
