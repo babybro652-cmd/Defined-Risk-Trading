@@ -121,6 +121,14 @@ analysis/first_events/log.csv now has tip_jumpers, tip_winner, tip_winner_scored
 - Caution (11/8 report): our team-level top-2 hit rate is about random (42% vs 40%), so lean only on teams where the first basket is concentrated and the model has been consistent (UTAH Markkanen, SA Wemby/Fox, MIL Jaquez, DEN, TOR); skip POR, CHA, CHI, DET, IND, LAC until that changes. Recheck weekly with analysis/reports/model_consistency_by_team.py.
 - FanDuel team first basket counts free throws (Tim confirmed 11/8): grade on the team's first points.
 
+## NFL Week 18 rest rule (Tim approved 12/11, from analysis/nfl/playoff_motivation.md)
+- Week 18 only: for any team that has clinched with nothing left to gain (seed locked), do NOT pick its starters
+  (QB, RB1, WR1, TE1) for first TD, anytime TD, either-player pairs, props or Keep Your Million until the team's
+  rest plan is announced. Flag those teams at the top of the Week 18 report. Once rest is announced, use the
+  backups through the normal backup shift. If they confirm starters play a full game, treat them as normal.
+- Why: clinched teams cut QB1 snaps 35% and RB1/WR1 25% in the final week (2012-2025). No "team needs a win"
+  filter on sides or totals: the 12/10 test found no edge (in-the-hunt teams 48.8% ATS vs eliminated).
+
 ## NFL Either Player - First Touchdown Scorer (Tim, 11/27)
 - FanDuel pair market ("A or B"). P = pA + pB from the first TD chain model; fair = 1/P; take-at = fair decimal x1.2.
 - `analysis/nfl/first_td_week.py` writes `out/first_td_either_wk<N>.csv` and `out/charts/first_td_either_wk<N>.png`: top-2 combo,
