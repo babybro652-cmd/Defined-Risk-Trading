@@ -94,3 +94,4 @@ ESPN: Mason, A. Jones, Stevenson, Kiner all Active; DeVito full practice (chest)
 - Tim: Mason line moved to 50.5 (from 47.5). Proj 55, ~55%. Split 55/45 = $110K Over / $90K Under.
 - Girlfriend: Stevenson line moved to 53.5 (from 59.5). Proj 70, ~65%. Split 65/35 = $130K Over / $70K Under.
 - RESULT pick 2 (Tim's account): Mason 38 rush yds, UNDER won. Tim's app shows $110K on Under / $90K Over (reverse of the plan), so balance is $110K. Girlfriend's Stevenson result: pending Tim's screenshot.
+- Girlfriend's account: Stevenson pick not locked in time (no play). Balance should still be $200K; pick 2 still open.
