@@ -119,3 +119,4 @@ Projections: 2026 game logs, current QB, opponent yards allowed vs league, today
 Checked, no edge: Henry 60.5 (proj 60), Irving 85.5 (81), Taylor 77.5 (84), Coleman 68.5 (68), Barkley 56.5 (53), Bijan 89.5 (80, under lean 57%),
 Pollard 67.5 (57 but 20-37 carries lately), G. Wilson 53.5 (68 but 5 targets last 2), DeVonta Smith 70.5 (~70 with Milton), Tate 77.5 (volatile).
 Nothing on the 1 PM board reaches 65%. London is a fair 60% spot; using it unlocks the next pick sooner than waiting for 4 PM.
+- 12/12 1:03 PM: Tim placed KYM pick 3 London 56.5 rec yds as OVER $44,000 / UNDER $66,000 (plan was Over 60/40 = $66K/$44K, reversed; same reversal happened on Mason pick 2). Flagged to Tim.
