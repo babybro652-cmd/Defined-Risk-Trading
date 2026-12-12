@@ -237,9 +237,12 @@ Run picks about 1 hour before the first game of each sport (after injuries/lineu
     scorers per team, chance | fair | take-at, the favored side bold), plus a combo chart with 2-, 3- and 4-leg first TD
     combos, legs from different games, using the top 2 first TD scorers per game (every one in at least one combo),
     combined %, fair, take-at (fair x1.2), $0.10 each. NFL has no FanDuel method market, so the "method" chart is
-    2-leg ANYTIME TD combos from our top anytime scorers (different games). These combos override the old
+    2+ TOUCHDOWNS (Tim 12/12): per game the 2 best 2+ TD candidates (different players), and 2-leg 2+ TD combos
+    from the top games (3-leg only if every leg's edge is really strong). These combos override the old
     "singles or 2-leg max" NFL rule only for these $0.10 combos (Tim asked); straights and other bets keep that rule.
   - MLB (when the season starts): cards for first HR / anytime HR per game (top 2 per team), 2/3/4-leg anytime HR
-    combos (different games), same pricing and $0.10 each.
+    combos (different games), same pricing and $0.10 each. The "method" chart for MLB is TOTAL BASES 2+ to 4+
+    (Tim 12/12): per game the 2 best total-bases candidates with their best tier (2+, 3+ or 4+), and 2-leg combos
+    (3-leg only if every leg's edge is really strong).
   - Reuse the card/combo drawing in analysis/nba/make_fb_chart.py and make_combo_chart.py (copy into analysis/nfl/ and
     analysis/mlb/ with the sport's input files) so the look is identical.
