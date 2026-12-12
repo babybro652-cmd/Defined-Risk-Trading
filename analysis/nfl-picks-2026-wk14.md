@@ -1,0 +1,54 @@
+# NFL Week 14 picks (Saturday recheck 12/12/2026)
+
+Week check: Sunday 12/13 is Week 14 (TNF MIN @ NE was Week 14; Week 15 starts Thu 12/17). The incentives sheet
+(`analysis/nfl/inputs/2026-12-11-incentives-milestones.md`) is labeled Week 15 but covers this Sunday's games.
+
+Runs: `build_tracker.py --week 14 --slate 14` (TNF stats in), `first_td_data.py --download` (nflverse lines, rosters,
+depth were stale since 11/28; Week 14 lines were blank in the Thursday first TD run), `first_td_week.py --week 14`,
+then `build_tracker.py --week 14 --slate 14 --injuries-only` with the fresh roster (fixed Kenneth Walker III and
+Josh Jacobs being dropped as "roster inactive"). Pushed Injuries, Week Shortlist, Notes, Defense to the NFL Scorer
+Tracker. Game-day inactives: not posted (Sunday 11:43 run sees them).
+
+Bet Tracker Bets tab is full at row 1935 (last row 11/22), so no 12/13 Pick rows exist there. This file is the log.
+
+## Anytime TD shortlist (TD model v2; RB/QB only per the 11/8 rule)
+Opp rank = 2026 TDs allowed to the position, #1 softest.
+| Player | Game | Opp rank | Chance | Fair | Take-at | Note |
+|---|---|---|---|---|---|---|
+| Christian McCaffrey SF | LAR @ SF 4:25 | 32 | 69.6% | -229 | -191 | Play; 115 career TD milestone |
+| James Cook III BUF | BUF @ GB 8:20 | 4 | 57.9% | -138 | -115 | Play |
+| Derrick Henry BAL | TB @ BAL 1:00 | 23 | 57.5% | -135 | -113 | Play; 12th rush TD milestone |
+| Kenneth Walker III KC | KC @ CIN 1:00 | 23 | 55.4% | -124 | -103 | Play |
+| Omarion Hampton LAC | LAC @ LV 4:05 | 7 | 55.1% | -123 | -102 | Play; Vidal out |
+| Bucky Irving TB | TB @ BAL 1:00 | 10 | 50.9% | -103 | +116 | Play |
+| Jonathan Taylor IND | IND @ PHI 1:00 | 16 | 47.3% | +112 | +134 | Play; Richardson at QB (cut applied) |
+| Jahmyr Gibbs DET (Q) | TEN @ DET 1:00 | 9 | 68.1% | -213 | -178 | Q ankle; confirm active Sunday |
+| Josh Jacobs GB (Q) | BUF @ GB 8:20 | 13 | 63.1% | -171 | -143 | Q finger/ankle |
+| D'Andre Swift CHI (Q) | CHI @ MIA 1:00 | 7 | 52.9% | -113 | +107 | Q knee |
+
+## Receptions shortlist (2026 catches per game; opp = WR/TE catches allowed rank, #1 softest)
+| Player | Game | Opp rank | Avg | Over 4.5 | Over 5.5 | Note |
+|---|---|---|---|---|---|---|
+| Amon-Ra St. Brown DET | vs TEN | 1 | 6.9 | 10/12 | 9/12 | Best matchup; 7 rec to 90 for season |
+| Jaxon Smith-Njigba SEA | vs NYG | 17 | 7.3 | 11/12 | 9/12 | 72 yds to 5,000 career |
+| Chris Olave NO | at CAR | 2 | 6.3 | 8/12 | 8/12 | Floor 1; Shough out |
+| Matthew Golden GB | vs BUF | 19 | 5.4 | 9/12 | 7/12 | |
+| Brock Bowers LV (Q) | vs LAC | 16 (TE) | 6.2 | 6/8 | 6/8 | Q ankle, expected to play; Mendoza at QB |
+Pass: Ja'Marr Chase vs KC (rank 32, floor 1); DeVonta Smith (Milton at QB).
+
+## Drop / do not bet (injury)
+Puka Nacua (season over; ESPN feed still shows Active, sheet hand-fixed), Quinshon Judkins Out (Sampson / Sanders lead),
+Dallas Goedert Out (Stowers TE1), Rashod Bateman Doubtful, Ollie Gordon II Doubtful (Jaylen Wright lead), Colston Loveland Out,
+Kimani Vidal Out, Kayshon Boutte Out. Check Sunday: Gibbs, Swift, Jacobs, Tuten (Mon), Bowers, Deebo, Mike Evans, Malik Nabers (DNP Fri, no designation).
+QB changes: Dalton (ATL), McCord (MIA), Milton (PHI), Richardson (IND), Mendoza (LV), Rudolph (PIT, Mon).
+
+## Week 18 rest rule
+Not in force (Week 14). No team has announced resting starters.
+
+## Incentives tiebreakers (comparison only)
+Henry 1 rush TD / 106 rush yds (proj about 60, no), McCaffrey 1 TD, Taylor 1 rush TD, Gibbs 1 TD (Q), Pollard 1 rush TD (34%, small stake tier),
+Watson 16 rec yds (low bar, already priced), Ty Johnson 8 rec yds (0.8 touches a game, no).
+
+## First TD either pairs, top-2 combo per game (Saturday run)
+TB@BAL Henry or Irving 32.2% (fair +211, take +273); TEN@DET Gibbs (Q) or St. Brown 34.0% (+194, +253); CHI@MIA Swift (Q) or Monangai 33.4% (+199, +259);
+IND@PHI Taylor or Barkley 29.6% (+238, +305); NO@CAR Hubbard or McMillan 28.9% (+246, +316). Full list `analysis/nfl/out/first_td_either_wk14.csv`.

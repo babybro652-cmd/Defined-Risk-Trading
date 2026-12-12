@@ -95,3 +95,13 @@ ESPN: Mason, A. Jones, Stevenson, Kiner all Active; DeVito full practice (chest)
 - Girlfriend: Stevenson line moved to 53.5 (from 59.5). Proj 70, ~65%. Split 65/35 = $130K Over / $70K Under.
 - RESULT pick 2 (Tim's account): Mason 38 rush yds, UNDER won. Tim's app shows $110K on Under / $90K Over (reverse of the plan), so balance is $110K. Girlfriend's Stevenson result: pending Tim's screenshot.
 - Girlfriend's account: Stevenson pick not locked in time (no play). Balance should still be $200K; pick 2 still open.
+
+## Sunday 12/13 proposals (Sat 12/12 recheck; Underdog lines not visible from here, Tim sends the board)
+Method: 2026 rush logs, last 4, opponent RB rush yds allowed vs league (93/g), today's injuries. Volume-based rush lines per the 12/9 lesson.
+| Acct | Line | Side | Our proj | Take side if line is | Our prob at that line | Split | Why |
+|---|---|---|---|---|---|---|---|
+| Girlfriend (pick 2, $200K) | James Cook rush yds (BUF @ GB 8:20) | Higher | 110 | 95.5 or lower | ~62% | 65/35 | 22 carries a game; GB allowed 230 and 221 to RBs last 2; BUF -2.5. Pass if line 105+ |
+| Tim (pick 3, $110K) | Omarion Hampton rush yds (LAC @ LV 4:05) | Higher | 80 | 69.5 or lower | ~60% | 60/40 | Vidal out; 22, 14, 22, 16 carries last 4; LV allows 1.33x league to RBs. Pass if line 78+ |
+| Backup (either) | Christian McCaffrey rush yds (LAR @ SF) | Lower | 52 | 61.5 or higher | ~60% | 60/40 | Over 75 in 1 of 12; LAR allows 0.73x to RBs |
+| Backup (either) | Kyren Williams rush yds (LAR @ SF) | Lower | 40 | 48.5 or higher | ~60% | 60/40 | 23, 46, 14 last 3 (4 carries W13); SF tough run D. Risk: full workload back |
+Gibbs (Q) and Jacobs (Q) avoided. Henry milestone (106 rush yds) is a reason not to take his Higher (proj ~60).
