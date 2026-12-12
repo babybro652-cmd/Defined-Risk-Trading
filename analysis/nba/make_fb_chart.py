@@ -1,33 +1,71 @@
-"""Tim's phone chart: tip % + top 2 FB per team per game. Usage: python3 make_fb_chart.py DATE 'AWAY,HOME,TIME,AWAYTIP;...' [note]"""
-import json,collections,sys
+"""Tim's phone chart: tip % + top 2 FB per team + longshot, one card per game (portrait, big text).
+Usage: python3 analysis/nba/make_fb_chart.py DATE 'AWAY,HOME,TIME,AWAYTIP;...' [note] [outname]
+12/11 (Tim): old wide table was unreadable on the phone (Vassell longshot text overlapped). Rebuilt as cards."""
+import json, collections, sys, textwrap
 import matplotlib; matplotlib.use('Agg')
 import matplotlib.pyplot as plt
-plt.rcParams['text.parse_math']=False
-date=sys.argv[1]; games=[(a,h,t,int(p)) for a,h,t,p in (g.split(',') for g in sys.argv[2].split(';'))]
-note=sys.argv[3] if len(sys.argv)>3 else ""
-d=json.load(open('analysis/nba/out/fb_candidates.json'))
-t=collections.defaultdict(list)
-d=[r for r in d if r.get('inj')!='Out']
+from matplotlib.patches import FancyBboxPatch
+plt.rcParams['text.parse_math'] = False
+
+date = sys.argv[1]
+games = [(a, h, t, int(p)) for a, h, t, p in (g.split(',') for g in sys.argv[2].split(';'))]
+note = sys.argv[3] if len(sys.argv) > 3 else ""
+out = sys.argv[4] if len(sys.argv) > 4 else "latest"
+
+d = [r for r in json.load(open('analysis/nba/out/fb_candidates.json')) if r.get('inj') != 'Out']
+t = collections.defaultdict(list)
 for r in d: t[r['tm']].append(r)
-for v in t.values(): v.sort(key=lambda r:-r['p_v2'])
-take=lambda f: f"+{round(((int(f)/100+1)*1.2-1)*100)}"
-def cell(tm):
-    return tm+"\n"+"\n".join(f"{r['player']}{' (Q)' if r['inj'] else ''}  {r['p_v2']*100:.0f}%  {r['fair_v2']} / take {take(r['fair_v2'].strip('+'))}" for r in t[tm][:2])
-def ls(a,h):
-    g=sorted(t[a]+t[h],key=lambda r:-r['p_v2'])
-    r=g[2]
-    return f"{r['player']} ({r['tm']})\n{r['p_v2']*100:.0f}%  {r['fair_v2']}\ntake {take(r['fair_v2'].strip('+'))}"
-rows=[[f"{a} @ {h}\n{tm} PM",f"{a} {ap}%\n{h} {100-ap}%",cell(a),cell(h),ls(a,h)] for a,h,tm,ap in games]
-fig,ax=plt.subplots(figsize=(17,1.6*len(games)+1.6)); ax.axis('off')
-ax.set_title(f"NBA First Basket, {date} (our chain model)\nTop 2 per team + longshot: chance, fair price / take-at (fair x1.2). (Q) = questionable, Out players removed",fontsize=15,fontweight='bold',pad=12)
-tb=ax.table(cellText=rows,colLabels=["Game","Tip win","Away: top 2","Home: top 2","Longshot (#3 game FB)"],colWidths=[0.1,0.09,0.31,0.31,0.19],loc='upper center',cellLoc='left')
-tb.auto_set_font_size(False); tb.set_fontsize(10.5)
-for (r,c),cl in tb.get_celld().items():
-    cl.set_height(0.098 if r>0 else 0.035)
-    if r==0: cl.set_facecolor('#1f3a5f'); cl.get_text().set_color('white'); cl.get_text().set_fontweight('bold')
-    elif r%2==0: cl.set_facecolor('#eef2f7')
-    if r>0 and c in (2,3):
-        ap=games[r-1][3]
-        if (c==2 and ap>50) or (c==3 and ap<50): cl.set_facecolor('#dff3e3')
-plt.figtext(0.5,0.035,"Green = team favored to win the tip. "+note,ha='center',fontsize=10.5)
-plt.savefig(f'analysis/nba/out/charts/fb_{sys.argv[4] if len(sys.argv)>4 else "latest"}.png',dpi=110,bbox_inches='tight')
+for v in t.values(): v.sort(key=lambda r: -r['p_v2'])
+take = lambda f: f"+{round(((int(f.strip('+')) / 100 + 1) * 1.2 - 1) * 100)}"
+
+GREEN, NAVY, GRAY = '#1e7b34', '#1f3a5f', '#555555'
+LINE = 0.55            # inches per text line
+lines_per_game = 12
+H = 1.6 + lines_per_game * LINE * len(games) + (0.6 if note else 0.3)
+W = 8.0
+fig = plt.figure(figsize=(W, H)); ax = fig.add_axes([0, 0, 1, 1]); ax.axis('off')
+ax.set_xlim(0, W); ax.set_ylim(0, H)
+
+y = H - 0.55
+ax.text(W / 2, y, f"NBA First Basket  {date}", ha='center', va='center', fontsize=22, fontweight='bold', color=NAVY)
+y -= 0.5
+ax.text(W / 2, y, "Our model. Chance | fair | TAKE-AT (bet only at this or longer)", ha='center', va='center', fontsize=12.5, color=GRAY)
+y -= 0.55
+
+def player_line(r, y, bold=False):
+    q = ' (Q)' if r.get('inj') else ''
+    ax.text(0.55, y, f"{r['player']}{q}", ha='left', va='center', fontsize=17, fontweight='bold' if bold else 'normal')
+    ax.text(W - 0.45, y, f"{r['p_v2']*100:.0f}%  |  {r['fair_v2']}  |  take {take(r['fair_v2'])}",
+            ha='right', va='center', fontsize=15.5, fontweight='bold' if bold else 'normal')
+
+for a, h, tm, ap in games:
+    top = y; bottom = y - lines_per_game * LINE + 0.15
+    ax.add_patch(FancyBboxPatch((0.2, bottom), W - 0.4, top - bottom, boxstyle="round,pad=0.02,rounding_size=0.15",
+                                fc='#f6f8fb', ec=NAVY, lw=1.5))
+    y -= 0.45
+    ax.text(W / 2, y, f"{a} @ {h}   {tm} PM", ha='center', va='center', fontsize=20, fontweight='bold', color=NAVY)
+    y -= LINE
+    fav = a if ap >= 50 else h
+    ax.text(W / 2, y, f"Tip: {a} {ap}%  /  {h} {100-ap}%   ({fav} favored)", ha='center', va='center', fontsize=15, color=GREEN)
+    for team, pct in ((a, ap), (h, 100 - ap)):
+        y -= LINE * 1.15
+        ax.text(0.45, y, f"{team} top 2" + ("  (tip favorite)" if team == fav else ""), ha='left', va='center',
+                fontsize=15, fontweight='bold', color=GREEN if team == fav else NAVY)
+        for i, r in enumerate(t[team][:2]):
+            y -= LINE
+            player_line(r, y, bold=(team == fav and i == 0))
+    g = sorted(t[a] + t[h], key=lambda r: -r['p_v2'])
+    shown = {r['player'] for r in t[a][:2] + t[h][:2]}
+    lsr = next((r for r in g if r['player'] not in shown), None)
+    if lsr:
+        y -= LINE * 1.15
+        ax.text(0.45, y, "Longshot (next best in game)", ha='left', va='center', fontsize=15, fontweight='bold', color='#8a4b00')
+        y -= LINE
+        player_line(lsr, y)
+    y = bottom - 0.3
+
+if note:
+    for i, ln in enumerate(textwrap.wrap(note, 70)):
+        ax.text(W / 2, 0.35 - i * 0.3 + 0.15, ln, ha='center', va='center', fontsize=11.5, color=GRAY)
+plt.savefig(f'analysis/nba/out/charts/fb_{out}.png', dpi=150, bbox_inches='tight')
+print(f'analysis/nba/out/charts/fb_{out}.png')
