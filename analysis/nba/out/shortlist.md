@@ -5,7 +5,7 @@ Tip winner scores first 66% (25-26).
 - **First basket: Bam Adebayo** (MIA vs NY 8:30). Est 23% (fair +339; old model 19%; tip jumper x1.2 if his team wins the tip; chain model): MIA scores first 59%; first pts 23/73 and first shot 33/73 starts 25-26, 8/23 26-27, first 3 FGA 1.02 per start, FG 48%; NY vs C x0.85
 - **First basket: Anthony Davis** (WSH vs CHA 7:00). Est 19% (fair +430; old model 12%; tip jumper x1.2 if his team wins the tip; chain model): WSH scores first 57%; first pts 5/20 and first shot 7/20 starts 25-26, 6/21 26-27, first 3 FGA 0.90 per start, FG 52%; CHA vs F x1.06
 - **First basket: Nikola Jokic** (DEN @ UTAH 9:30). Est 15% (fair +579; old model 14%; tip jumper x1.2 if his team wins the tip; chain model): DEN scores first 46%; first pts 20/66 and first shot 18/66 starts 25-26, 7/22 26-27, first 3 FGA 0.70 per start, FG 54%; UTAH vs C x1.03
-- **First basket: Zach Edey** (MEM vs MIL 5:00). Est 14% (fair +595; old model 14%; tip jumper x1.2 if his team wins the tip; chain model): MEM scores first 52%; first pts 1/11 and first shot 1/11 starts 25-26, 6/19 26-27, first 3 FGA 0.53 per start, FG 56%; MIL vs C x0.90
+- **First basket: Zach Edey** (MEM vs MIL 5:00). Est 14% (fair +602; old model 14%; tip jumper x1.2 if his team wins the tip; chain model): MEM scores first 51%; first pts 1/11 and first shot 1/11 starts 25-26, 6/19 26-27, first 3 FGA 0.53 per start, FG 56%; MIL vs C x0.90
 - **First basket: Jarrett Allen** (CLE vs GS 8:00). Est 14% (fair +604; old model 14%; tip jumper x1.2 if his team wins the tip; chain model): CLE scores first 51%; first pts 19/56 and first shot 11/56 starts 25-26, 7/21 26-27, first 3 FGA 0.62 per start, FG 62%; GS vs C x1.03
 - **First basket: Deni Avdija** (POR vs ATL 10:00). Est 14% (fair +630; old model 13%; chain model): POR scores first 54%; first pts 19/68 and first shot 10/68 starts 25-26, 7/22 26-27, first 3 FGA 0.59 per start, FG 48%; ATL vs F x0.88
 - **First basket: Giannis Antetokounmpo** (MIA vs NY 8:30). Est 13% (fair +644; old model 13%; chain model): MIA scores first 59%; first pts 11/36 and first shot 5/36 starts 25-26, 6/20 26-27, first 3 FGA 0.62 per start, FG 60%; NY vs F x0.99
@@ -25,9 +25,9 @@ Tip winner scores first 66% (25-26).
 
 1st-shot pick = most likely to take and make (or draw FTs on) his team's first shot. 2nd-chance pick = most likely to score his team's first points after a miss (rebound, putback, FTs). Fair = his chance to score the GAME's first points (FanDuel first basket, FT included).
 
-- MIL @ MEM 5:00: tip MIL 53% (Kel'el Ware vs Zach Edey); MIL scores first 48%
-  - MIL: 1st-shot pick Ryan Rollins 9% (fair +981; scores on MIL's first shot 10%); 2nd-chance pick Kel'el Ware 12% (fair +719; after a miss 15%)
-  - MEM: 1st-shot pick Cedric Coward 13% (fair +664; scores on MEM's first shot 13%); 2nd-chance pick Zach Edey 14% (fair +595; after a miss 14%)
+- MIL @ MEM 5:00: tip MIL 53% (Kel'el Ware vs Zach Edey); MIL scores first 49%
+  - MIL: 1st-shot pick Ryan Rollins 10% (fair +941; scores on MIL's first shot 10%); 2nd-chance pick Kel'el Ware 13% (fair +694; after a miss 15%)
+  - MEM: 1st-shot pick Cedric Coward 13% (fair +673; scores on MEM's first shot 13%); 2nd-chance pick Zach Edey 14% (fair +602; after a miss 14%)
 - CHA @ WSH 7:00: tip WSH 69% (Moussa Diabate vs Anthony Davis); CHA scores first 43%
   - WSH: 1st-shot pick Anthony Davis 19% (fair +430; scores on WSH's first shot 13%); 2nd-chance pick AJ Dybantsa 11% (fair +798; after a miss 11%)
   - CHA: 1st-shot pick Grayson Allen 10% (fair +942; scores on CHA's first shot 11%); 2nd-chance pick Coby White 9% (fair +1021; after a miss 12%)
@@ -54,7 +54,7 @@ Tip winner scores first 66% (25-26).
 
 Dunk/layup includes tip-ins and putbacks; 2pt jumper includes floaters and hooks (book rules vary). First points counts free throws; first basket is the first made FG (FanDuel). Sample: 1235 games 25-26, 356 games 26-27.
 
-- MIL @ MEM 5:00: first points Dunk/layup 33% (+206), 2pt jumper 27% (+270), 3-pointer 32% (+215), Free throw 9% (+1067); first basket Dunk/layup 36% (+179), 2pt jumper 31% (+220), 3-pointer 33% (+204)
+- MIL @ MEM 5:00: first points Dunk/layup 33% (+206), 2pt jumper 27% (+270), 3-pointer 32% (+215), Free throw 9% (+1064); first basket Dunk/layup 36% (+179), 2pt jumper 31% (+220), 3-pointer 33% (+204)
 - CHA @ WSH 7:00: first points Dunk/layup 38% (+163), 2pt jumper 26% (+281), 3-pointer 28% (+261), Free throw 8% (+1151); first basket Dunk/layup 43% (+135), 2pt jumper 27% (+268), 3-pointer 30% (+230)
 - ORL @ PHI 7:30: first points Dunk/layup 40% (+153), 2pt jumper 26% (+282), 3-pointer 25% (+301), Free throw 9% (+972); first basket Dunk/layup 43% (+130), 2pt jumper 27% (+277), 3-pointer 30% (+233)
 - GS @ CLE 8:00: first points Dunk/layup 31% (+224), 2pt jumper 28% (+262), 3-pointer 32% (+213), Free throw 10% (+940); first basket Dunk/layup 33% (+202), 2pt jumper 29% (+242), 3-pointer 38% (+166)
@@ -80,7 +80,7 @@ Best player + method (fair price; bet only if the book pays more):
 
 ## Tip-off
 
-- MIL @ MEM 5:00 ET: Kel'el Ware vs Zach Edey; away wins tip 53%, away scores first 48%
+- MIL @ MEM 5:00 ET: Kel'el Ware vs Zach Edey; away wins tip 53%, away scores first 49%
 - CHA @ WSH 7:00 ET: Moussa Diabate vs Anthony Davis; away wins tip 31%, away scores first 43%
 - ORL @ PHI 7:30 ET: Wendell Carter Jr. vs Joel Embiid; away wins tip 62%, away scores first 55%
 - GS @ CLE 8:00 ET: Charles Bassey vs Jarrett Allen; away wins tip 47%, away scores first 49%
