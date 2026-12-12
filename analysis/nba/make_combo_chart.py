@@ -1,0 +1,134 @@
+"""First basket combo charts (Tim 12/12): 2-, 3- and 4-leg first basket combos + 2-leg method combos.
+Legs come from different games. Card style like make_fb_chart.py (big text, 2 columns).
+Usage: python3 analysis/nba/make_combo_chart.py DATE 'AWAY,HOME,TIME,AWAYTIP;...' [outname] [--method3]
+  reads analysis/nba/out/fb_candidates.json and analysis/nba/out/method_longshots_<DATE>.json
+  writes analysis/nba/out/charts/combos_fb_<out>.png and combos_method_<out>.png
+Leg pool: best player per game, ranked by our chance, tip-edge games (70%+) first. Combined = product
+(different games, independent), fair = 1/combined, take-at = fair x 1.2. $0.10 each."""
+import json, collections, sys, itertools
+import matplotlib; matplotlib.use('Agg')
+import matplotlib.pyplot as plt
+from matplotlib.patches import FancyBboxPatch
+plt.rcParams['text.parse_math'] = False
+
+args = [a for a in sys.argv[1:] if not a.startswith('--')]
+date = args[0]
+games = [(a, h, t, int(p)) for a, h, t, p in (g.split(',') for g in args[1].split(';'))]
+out = args[2] if len(args) > 2 else date
+METHOD3 = '--method3' in sys.argv
+
+NAVY, GREEN, GRAY, PURPLE = '#1f3a5f', '#1e7b34', '#555555', '#6a1b9a'
+MNAME = {'dunk': 'Dunk', 'layup': 'Layup', 'other': 'Other', '3': 'Three Point FG', 'ft': 'Free Throw'}
+
+
+def am(p):
+    """American odds string for probability p."""
+    if p >= 0.5:
+        return f"-{round(p / (1 - p) * 100)}"
+    return f"+{round((1 / p - 1) * 100)}"
+
+
+def take(p):
+    dec = (1 / p) * 1.2
+    return f"+{round((dec - 1) * 100)}" if dec >= 2 else f"-{round(100 / (dec - 1))}"
+
+
+# ---------- leg pools ----------
+fb = [r for r in json.load(open('analysis/nba/out/fb_candidates.json')) if r.get('inj') != 'Out']
+byteam = collections.defaultdict(list)
+for r in fb: byteam[r['tm']].append(r)
+fb_legs = []
+for a, h, tm, ap in games:
+    pool = byteam[a] + byteam[h]
+    if not pool: continue
+    best = max(pool, key=lambda r: r['p_v2'])
+    edge = max(ap, 100 - ap)
+    fb_legs.append(dict(game=f"{a}@{h}", time=tm, label=best['player'], p=best['p_v2'], edge=edge))
+fb_legs.sort(key=lambda L: (L['edge'] < 70, -L['p']))
+
+m_legs = []
+try:
+    for g in json.load(open(f'analysis/nba/out/method_longshots_{date}.json'))['games']:
+        c = [(p['p'][m], p['player'], m) for p in g['players'] for m in p['p']]
+        if c:
+            pr, pl, m = max(c)
+            m_legs.append(dict(game=g['game'].replace(' ', ''), label=f"{pl} - {MNAME.get(m, m)}", p=pr))
+except FileNotFoundError:
+    pass
+m_legs.sort(key=lambda L: -L['p'])
+
+
+def combos(legs, size, n, top):
+    pool = legs[:top]
+    cs = [c for c in itertools.combinations(pool, size)]
+    cs.sort(key=lambda c: -sum(L['p'] for L in c))   # keep variety but strongest first
+    return cs[:n]
+
+
+# ---------- drawing ----------
+CARD_W, LINE = 8.0, 0.55
+
+
+def card_h(size): return (2.2 + size) * LINE + 0.4
+
+
+def draw_card(ax, x0, ytop, combo, title):
+    h = card_h(len(combo))
+    ax.add_patch(FancyBboxPatch((x0 + 0.2, ytop - h), CARD_W - 0.4, h - 0.1,
+                                boxstyle="round,pad=0.02,rounding_size=0.15", fc='#f6f8fb', ec=NAVY, lw=1.5))
+    y = ytop - 0.45
+    ax.text(x0 + 0.45, y, title, ha='left', va='center', fontsize=16, fontweight='bold', color=NAVY)
+    for L in combo:
+        y -= LINE
+        ax.text(x0 + 0.55, y, L['label'], ha='left', va='center', fontsize=15)
+        ax.text(x0 + CARD_W - 0.45, y, f"{L['game']}  {L['p']*100:.0f}%", ha='right', va='center', fontsize=13.5, color=GRAY)
+    p = 1.0
+    for L in combo: p *= L['p']
+    y -= LINE * 1.2
+    ax.text(x0 + 0.45, y, f"Hit {p*100:.2f}%  |  fair {am(p)}  |  TAKE {take(p)}  |  $0.10",
+            ha='left', va='center', fontsize=15, fontweight='bold', color=GREEN)
+
+
+def render(sections, heading, name):
+    rows = []   # (section title, [combos]) laid out 2 per row
+    H = 1.6
+    layout = []
+    for st, cs in sections:
+        if not cs: continue
+        H += 0.7
+        layout.append(('head', st, H))
+        for i in range(0, len(cs), 2):
+            pair = cs[i:i + 2]
+            rh = max(card_h(len(c)) for c in pair) + 0.2
+            layout.append(('row', pair, H, len(cs[0])))
+            H += rh
+    H += 0.4
+    W = 2 * CARD_W
+    fig = plt.figure(figsize=(W, H)); ax = fig.add_axes([0, 0, 1, 1]); ax.axis('off')
+    ax.set_xlim(0, W); ax.set_ylim(0, H)
+    ax.text(W / 2, H - 0.55, heading, ha='center', va='center', fontsize=24, fontweight='bold', color=NAVY)
+    ax.text(W / 2, H - 1.05, "Our model. Legs from different games. Bet only at TAKE or longer.",
+            ha='center', va='center', fontsize=14, color=GRAY)
+    k = 0
+    for item in layout:
+        if item[0] == 'head':
+            _, st, off = item
+            ax.text(0.45, H - off - 0.15, st, ha='left', va='center', fontsize=18, fontweight='bold',
+                    color=PURPLE if 'ethod' in heading else GREEN)
+        else:
+            _, pair, off, size = item
+            for j, c in enumerate(pair):
+                k += 1
+                draw_card(ax, j * CARD_W, H - off - 0.4, c, f"Combo {k}  ({len(c)} legs)")
+    path = f'analysis/nba/out/charts/{name}.png'
+    plt.savefig(path, dpi=150, bbox_inches='tight'); plt.close(fig)
+    print(path)
+
+
+render([("2-leg", combos(fb_legs, 2, 4, 5)), ("3-leg", combos(fb_legs, 3, 4, 6)), ("4-leg", combos(fb_legs, 4, 2, 6))],
+       f"First Basket Combos  {date}", f"combos_fb_{out}")
+if m_legs:
+    secs = [("2-leg", combos(m_legs, 2, 4, 5))]
+    if METHOD3:
+        secs.append(("3-leg (strong edge only)", combos(m_legs, 3, 2, 5)))
+    render(secs, f"First Basket Method Combos  {date}", f"combos_method_{out}")
