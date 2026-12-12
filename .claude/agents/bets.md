@@ -68,6 +68,9 @@ chats, so read the files below that the task touches before acting.
     combos (sections 2-leg / 3-leg / 4-leg) and one for method combos. Send both with the other charts.
     Script: analysis/nba/make_combo_chart.py (FB legs = top 2 scorers of each game's tip-favored team, e.g. DEN Jokic AND
     Murray; every one of those players appears in at least one combo per size). Run method_longshots.py first.
+    Method combos: the 2 best method bets per game (2 different players, same as the fb cards), 6 two-leg combos from
+    the top 3 games with every player covered; add --method3 only when every leg's edge is really strong.
+    Daily: run make_fb_chart.py AND make_combo_chart.py in STEP 1, re-run both in STEP 2 if legs change, send all.
   - Same-game parlays (Tim 12/12): when Tim asks for an SGP, lead with the CORE (4-5 legs, ~50%, take near even money) as the main play and offer the long version (10+ legs) as a small side bet. 12/11: core went 5/5, 12-leg missed by one leg.
   - Top-guard tracking (Tim 12/11, TRACKING ONLY, no money): every NBA night log each game's model top guard (G) with
     his model %, fair, take-at and FanDuel's first basket price, and grade it the next day, in out/guard_track.csv.
