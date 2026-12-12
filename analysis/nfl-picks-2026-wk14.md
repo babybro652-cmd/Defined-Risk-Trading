@@ -59,3 +59,4 @@ IND@PHI Taylor or Barkley 29.6% (+238, +305); NO@CAR Hubbard or McMillan 28.9% (
 - 5-leg $1 at +1046, pays $11.46: St. Brown 5+ rec, Olave 6+ rec, Bowers 6+ rec, JSN 5+ rec, Golden 6+ rec.
 - FanDuel balance after: $11.46. Gibbs and Jacobs questionable: confirm at Sunday inactives rerun.
 - KYM: Hampton rush yds line is 70.5, past our 69.5 cutoff -> SKIP (underdog lesson). Use backup McCaffrey Lower only at 61.5 or higher.
+- KYM girlfriend pick 2: Cook rush yds Higher 93.5 (cutoff 95.5, proj 110) -> GOOD. McCaffrey line 56.5 (cutoff 61.5) -> skip; Tim needs a new pick from the board.
