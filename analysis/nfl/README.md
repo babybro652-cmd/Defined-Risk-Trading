@@ -336,3 +336,23 @@ The 15-20% first TD bucket now runs hotter than predicted (16.8% vs 20.4%), so t
   before the fix, 55% by hand; 69% without the 99th-percentile cap).
 - PHI @ DAL 11/26: Ferguson out now splits his TE shares: Spann-Ford is the TE next up (4.4% first TD), Lamb 11.5% to 12.0% and
   Pickens 10.8% to 11.3%; before, all of it went to the TEs.
+
+## Phone cards, combos and 2+ TDs (12/12/26, Tim: same format as NBA first basket)
+
+```
+python3 analysis/nfl/make_ftd_cards.py --week 14    # out/charts/ftd_cards_wk14[_pN].png, out/td2_wk14.csv
+python3 analysis/nfl/make_ftd_combos.py --week 14   # out/charts/ftd_combos_wk14.png, td2_combos_wk14.png, out/ftd_combos_wk14.csv
+```
+Run after `first_td_week.py` and the `build_tracker.py --injuries-only` shortlist (Thu, Sat, Sunday inactives runs). Games already
+kicked off drop out (`--all` keeps them).
+- Cards (2 x 2 grid, 4 games a page): team first TD %, top 2 first TD scorers per team (favored team's top pick bold), 2 best 2+ TD
+  candidates in the game. Chance | fair | take-at (fair decimal x1.2).
+- First TD combos: legs = top 2 first TD scorers per game (either team); games ranked by best leg; pool = top 6 games (`--games`).
+  2-, 3-, 4-leg, legs from different games, greedy cover so every pool player is in at least one combo per size, then strongest.
+  Combined = product, $0.10 each.
+- 2+ TD combos: 2 best 2+ TD legs per game, top 3 games, 2-leg only (`--td2-3leg` only when every leg's edge is really strong
+  against the FanDuel price).
+- 2+ TD chance: anytime TD chance p (TD model v2) -> expected TDs lam = -ln(1 - p), Poisson P(2+) = 1 - e^-lam (1 + lam), x0.90.
+  Check (2024-26 player-games, 30%+ snaps, lagged shrunk hit rate as p): RB/QB at 45%+ Poisson said 18.5%, actual 16.3% (0.88x);
+  RB/QB 30-45% said 8.4%, actual 11.3%; WR/TE 30-45% said 7.4%, actual 5.0%. Top candidates are 45%+ RBs, so x0.90. 2+ TD given a TD
+  ran 28-31% for RB/QB at 30%+, 16-33% for WR/TE.

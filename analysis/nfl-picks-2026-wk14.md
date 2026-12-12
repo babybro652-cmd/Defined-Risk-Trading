@@ -60,3 +60,22 @@ IND@PHI Taylor or Barkley 29.6% (+238, +305); NO@CAR Hubbard or McMillan 28.9% (
 - FanDuel balance after: $11.46. Gibbs and Jacobs questionable: confirm at Sunday inactives rerun.
 - KYM: Hampton rush yds line is 70.5, past our 69.5 cutoff -> SKIP (underdog lesson). Use backup McCaffrey Lower only at 61.5 or higher.
 - KYM girlfriend pick 2: Cook rush yds Higher 93.5 (cutoff 95.5, proj 110) -> GOOD. McCaffrey line 56.5 (cutoff 61.5) -> skip; Tim needs a new pick from the board.
+
+## Saturday 4 PM rerun (12/12): first TD cards, combos, 2+ TDs (new format)
+Runs: `first_td_data.py --download` (fresh lines/rosters), `first_td_week.py --week 14 --out "Puka Nacua"` (ESPN still lists
+Nacua Active), `build_tracker.py --week 14 --slate 14 --injuries-only`, then `make_ftd_cards.py --week 14` and
+`make_ftd_combos.py --week 14`. Game-day inactives: not posted. Bet only off the Sunday 11:43 run.
+Charts: `out/charts/ftd_cards_wk14_p1..p4.png`, `ftd_combos_wk14.png`, `td2_combos_wk14.png`, `first_td_wk14.png`,
+`first_td_either_wk14.png`. Tables: `out/td2_wk14.csv`, `out/ftd_combos_wk14.csv`, `out/first_td_either_wk14.csv`.
+
+Top first TD (chance, fair, take-at): Swift (Q) 21.6% +362 / +454; Gibbs (Q) 21.6% +363 / +455; Hubbard 19.1% +424 / +529;
+Taylor 17.3% +477 / +592; Henry 17.2% +482 / +599; McCaffrey 16.8% +494 / +613; Charbonnet 16.8% +495 / +614; Irving 15.0% +565 / +698.
+Either pair (top): Gibbs (Q) or St. Brown 34.0% take +253; Swift (Q) or Monangai 33.4% take +259; Henry or Irving 32.2% take +273 (best with no Q).
+First TD combos ($0.10, tracking-size): 2-leg Swift + Gibbs 4.7% take +2465; Hubbard + Taylor 3.3% take +3526; Henry + McCaffrey 2.9% take +4055.
+2+ TDs (Poisson x0.90 from anytime chance): McCaffrey 30.1% fair +233 take +299; Gibbs (Q) 28.5% +251 / +321; Jacobs (Q) 23.7% +322 / +407;
+Charbonnet 20.5% +387 / +485; Cook 19.3% +417 / +521; Henry 19.0% +426 / +531. 2-leg: McCaffrey + Gibbs 8.6% take +1301; McCaffrey + Cook 5.8% take +1965.
+
+### Risk to Tim's placed parlays
+- Gibbs ATD (12-leg, 7-leg): Questionable (ankle). Jacobs ATD (12-leg, 7-leg): Questionable. Bowers 6+ rec (12-leg, 5-leg): Questionable (ankle), Mendoza at QB.
+  If one is inactive FanDuel normally voids that leg and reprices the parlay; check the slip Sunday. If he plays limited, the leg is live and weaker.
+- No other leg touched by today's injury news (Nacua, Judkins, Goedert, Bateman, Gordon, Loveland, Vidal are not legs). Vidal out helps Hampton; Reed out helps Golden.
