@@ -232,3 +232,14 @@ Run picks about 1 hour before the first game of each sport (after injuries/lineu
 - Keep Your Million wording (Tim 12/12, split entered backwards twice): always give the split in the app's order and in dollars,
   exactly as he will type it: "OVER $66,000 / UNDER $44,000" (Over line first, like the app), never "60/40" alone, and add
   "double-check Over shows the bigger number before you lock it."
+- Same chart + combo format for NFL and MLB (Tim 12/12): whenever we run first scorer picks, use the NBA format.
+  - NFL (first TD runs Thu/Sat 3:23 PM and Sunday inactives): phone cards in a 2 x 2 grid per game (top 2 first TD
+    scorers per team, chance | fair | take-at, the favored side bold), plus a combo chart with 2-, 3- and 4-leg first TD
+    combos, legs from different games, using the top 2 first TD scorers per game (every one in at least one combo),
+    combined %, fair, take-at (fair x1.2), $0.10 each. NFL has no FanDuel method market, so the "method" chart is
+    2-leg ANYTIME TD combos from our top anytime scorers (different games). These combos override the old
+    "singles or 2-leg max" NFL rule only for these $0.10 combos (Tim asked); straights and other bets keep that rule.
+  - MLB (when the season starts): cards for first HR / anytime HR per game (top 2 per team), 2/3/4-leg anytime HR
+    combos (different games), same pricing and $0.10 each.
+  - Reuse the card/combo drawing in analysis/nba/make_fb_chart.py and make_combo_chart.py (copy into analysis/nfl/ and
+    analysis/mlb/ with the sport's input files) so the look is identical.
