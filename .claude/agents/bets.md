@@ -217,3 +217,6 @@ pick's player is out or his minutes change. Track results in the play list file.
 
 ## Timing (Tim, 11/19)
 Run picks about 1 hour before the first game of each sport (after injuries/lineups settle), always with a chart. CBB and NBA morning routines now schedule the real run for first tip minus 1 hour.
+- Keep Your Million wording (Tim 12/12, split entered backwards twice): always give the split in the app's order and in dollars,
+  exactly as he will type it: "OVER $66,000 / UNDER $44,000" (Over line first, like the app), never "60/40" alone, and add
+  "double-check Over shows the bigger number before you lock it."
