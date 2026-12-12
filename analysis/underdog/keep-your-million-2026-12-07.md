@@ -105,3 +105,17 @@ Method: 2026 rush logs, last 4, opponent RB rush yds allowed vs league (93/g), t
 | Backup (either) | Christian McCaffrey rush yds (LAR @ SF) | Lower | 52 | 61.5 or higher | ~60% | 60/40 | Over 75 in 1 of 12; LAR allows 0.73x to RBs |
 | Backup (either) | Kyren Williams rush yds (LAR @ SF) | Lower | 40 | 48.5 or higher | ~60% | 60/40 | 23, 46, 14 last 3 (4 carries W13); SF tough run D. Risk: full workload back |
 Gibbs (Q) and Jacobs (Q) avoided. Henry milestone (106 rush yds) is a reason not to take his Higher (proj ~60).
+
+## Sunday 12/13 final lines (Tim board screenshots, Sat/Sun)
+- Girlfriend pick 2: Cook Higher 93.5 rush yds (proj 110, ~63%), logged by Jarvis.
+- Tim pick 3: Hampton 70.5 (past 69.5 cutoff) and McCaffrey 56.5 (past 61.5 cutoff), both skipped.
+
+### Tim pick 3 from the 1 PM board
+Projections: 2026 game logs, current QB, opponent yards allowed vs league, today's injuries.
+| Rank | Line | Side | Proj | Our % | Take if line is | Split | Why |
+|---|---|---|---|---|---|---|---|
+| Pick | Drake London 56.5 rec yds (ATL @ CLE) | Higher | 66 | ~60% | 60.5 or lower | 60/40 | Over 56.5 in 9 of 12; 88 yds on 11 targets in Dalton's 1 start (W13); 10-12 targets a game last 4; CLE allows about league avg to WRs. Risk: ATL 16 implied pts, Dalton 168.5 pass line |
+| Backup | Amon-Ra St. Brown 83.5 rec yds (TEN @ DET) | Higher | 95 | ~56% | 86.5 or lower | 55/45 | TEN allows the most WR yds (1.37x league); DET 31.8 implied pts. Risk: median 72, blowout script |
+Checked, no edge: Henry 60.5 (proj 60), Irving 85.5 (81), Taylor 77.5 (84), Coleman 68.5 (68), Barkley 56.5 (53), Bijan 89.5 (80, under lean 57%),
+Pollard 67.5 (57 but 20-37 carries lately), G. Wilson 53.5 (68 but 5 targets last 2), DeVonta Smith 70.5 (~70 with Milton), Tate 77.5 (volatile).
+Nothing on the 1 PM board reaches 65%. London is a fair 60% spot; using it unlocks the next pick sooner than waiting for 4 PM.
