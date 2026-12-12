@@ -90,7 +90,7 @@ chats, so read the files below that the task touches before acting.
   Point Field Goal +2000"). Never log game-level method picks ("DET@NO Free throw"); Tim can't bet them. Methods:
   Dunk, Free Throw, Layup, Other (jumpers, floaters, hooks, tip shots), Three Point Field Goal. Use
   `analysis/nba/method_longshots.py` (README "Method of First Basket longshots"); fair and take-at (fair x1.2).
-  Tim 12/11: the fb cards (make_fb_chart.py, 2 x 2 grid) now show each game's best method bet too; run method_longshots.py BEFORE make_fb_chart.py.
+  Tim 12/11: the fb cards (make_fb_chart.py, 2 x 2 grid) now show each game's 2 best method bets too; run method_longshots.py BEFORE make_fb_chart.py.
 - No StarTool or cheat sheet blend, ever (Tim 10/30 and 11/20: our model only). Keep them side by side for comparison; save star/bomb to
   `analysis/<sport>/out/startool/star_bomb.txt` and rerun the build for the "agree" flag.
 

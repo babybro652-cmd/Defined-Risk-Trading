@@ -26,14 +26,14 @@ try:
     for g in json.load(open(f'analysis/nba/out/method_longshots_{date}.json'))['games']:
         cands = [(p['p'][m], p['player'], m) for p in g['players'] for m in p['p']]
         if cands:
-            pr, pl, m = max(cands)
-            best_method[g['game'].replace(' ', '')] = (pl, MNAME.get(m, m), pr)
+            best_method[g['game'].replace(' ', '')] = [(pl, MNAME.get(m, m), pr)
+                                                     for pr, pl, m in sorted(cands, reverse=True)[:2]]
 except (FileNotFoundError, KeyError):
     pass
 
 GREEN, NAVY, GRAY, BROWN = '#1e7b34', '#1f3a5f', '#555555', '#8a4b00'
 LINE = 0.55                 # inches per text line
-CARD_W, CARD_H = 8.0, (14 if best_method else 12) * LINE
+CARD_W, CARD_H = 8.0, (15 if best_method else 12) * LINE
 GAP = 0.3
 HEAD = 1.6                  # title block height
 PER_PAGE = 4
@@ -74,16 +74,16 @@ def draw_card(ax, x0, ytop, game):
                 fontweight='bold', color=BROWN)
         y -= LINE
         player_line(lsr, y)
-    bm = best_method.get(f"{a}@{h}")
-    if bm:
-        pl, m, pr = bm
-        fair = round((1 / pr - 1) * 100)
+    bms = best_method.get(f"{a}@{h}", [])
+    if bms:
         y -= LINE * 1.15
-        ax.text(x0 + 0.45, y, "Best method bet", ha='left', va='center', fontsize=15, fontweight='bold', color='#6a1b9a')
-        y -= LINE
-        ax.text(x0 + 0.55, y, f"{pl} - {m}", ha='left', va='center', fontsize=15.5)
-        ax.text(x0 + W - 0.45, y, f"{pr*100:.1f}%  |  +{fair}  |  take +{round(((fair/100+1)*1.2-1)*100)}",
-                ha='right', va='center', fontsize=15.5)
+        ax.text(x0 + 0.45, y, "Best method bets", ha='left', va='center', fontsize=15, fontweight='bold', color='#6a1b9a')
+        for pl, m, pr in bms:
+            fair = round((1 / pr - 1) * 100)
+            y -= LINE
+            ax.text(x0 + 0.55, y, f"{pl} - {m}", ha='left', va='center', fontsize=15.5)
+            ax.text(x0 + W - 0.45, y, f"{pr*100:.1f}%  |  +{fair}  |  take +{round(((fair/100+1)*1.2-1)*100)}",
+                    ha='right', va='center', fontsize=15.5)
 
 
 pages = [games[i:i + PER_PAGE] for i in range(0, len(games), PER_PAGE)]
