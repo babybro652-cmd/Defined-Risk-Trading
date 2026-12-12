@@ -52,3 +52,10 @@ Watson 16 rec yds (low bar, already priced), Ty Johnson 8 rec yds (0.8 touches a
 ## First TD either pairs, top-2 combo per game (Saturday run)
 TB@BAL Henry or Irving 32.2% (fair +211, take +273); TEN@DET Gibbs (Q) or St. Brown 34.0% (+194, +253); CHI@MIA Swift (Q) or Monangai 33.4% (+199, +259);
 IND@PHI Taylor or Barkley 29.6% (+238, +305); NO@CAR Hubbard or McMillan 28.9% (+246, +316). Full list `analysis/nfl/out/first_td_either_wk14.csv`.
+
+## Tim slips 12/12 (Week 14 Sunday, FanDuel, Bet Protect+)
+- 12-leg SGP+ $1 (+$0.03) at +25041, pays $251.42: Cook ATD, Jacobs ATD, Golden 6+ rec, Hampton ATD, Bowers 6+ rec, Gibbs ATD, St. Brown 5+ rec, Henry ATD, K. Walker ATD, Olave 6+ rec, McCaffrey ATD, JSN 5+ rec.
+- 7-leg SGP+ $1 at +2679, pays $27.79: Cook ATD, Jacobs ATD, Henry ATD, K. Walker ATD, Gibbs ATD, Hampton ATD, McCaffrey ATD (bet id us-nc:01m9nnw6zye7ssf5k8crpg9syt).
+- 5-leg $1 at +1046, pays $11.46: St. Brown 5+ rec, Olave 6+ rec, Bowers 6+ rec, JSN 5+ rec, Golden 6+ rec.
+- FanDuel balance after: $11.46. Gibbs and Jacobs questionable: confirm at Sunday inactives rerun.
+- KYM: Hampton rush yds line is 70.5, past our 69.5 cutoff -> SKIP (underdog lesson). Use backup McCaffrey Lower only at 61.5 or higher.
