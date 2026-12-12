@@ -63,3 +63,9 @@ Researched: 2026-12-03 · Recheck by: 2027-01-03 · By: jarvis (from Tim)
 - PICK: DYLAN Higher 26.5 kills (VIL). Proj ~31 (12/4: 19, 18, 23 per map). Higher at 28.5 or lower. ~60%. LOCKED IN by Tim 12/11 (pick #3, streak 2-0). Grade after the 9 PM match.
 - Backup: Bwills Higher 28.5 kills (LAG). Proj ~31.5 (21, 22, 17). Higher at 29.5 or lower. ~58%.
 - Passed: Dylan HS (73% HS in 3 maps, will regress), Kermi Lower 24.5 K (proj 23, thin edge), Sunk (no data; may be why VIL's 12/4 data shows 4 players).
+- RESULT: DYLAN Higher 26.5 K graded W (Tim's streak shows 3 green checks, 12/11 11:51 PM). Kill count not verified (stat sites blocked). Streak 3-0, balance $0.49.
+
+## 12/12 pick 4 (Sat 4 AM CS2: ACE vs NTR, G2 vs NAVI, TSAG vs NAVIJ; analysis/cs2/picks-2026-12-12.md)
+- PICK: Aleksib Higher 22.5 kills (NAVI). Proj 25.4, 65%. Higher at 23.5 or lower.
+- Backup: r1nkle Higher 9.5 HS (G2). Proj 11.8, ~65% (HS capped). Higher at 10.5 or lower.
+- Data through 12/4 (bo3.gg 403); fixed 3 mislinked duplicate matches first. Only G2/NAVI run.

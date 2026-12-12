@@ -60,3 +60,6 @@ python3 analysis/cs2/grade.py                          # fill ledger actuals fro
 - 12/5 (1 AM board): NiP/Vitality, Legacy/Nemiga. bo3.gg 403 (no refresh, data through 12/4). Picks in `picks-2026-12-05.md`:
 - 12/11 (9 PM NA tier C): Villainous/LAG, Overtake Sector/NuTorious. 3 maps each, hand projections. Ledger: DYLAN O26.5 K, backup Bwills O28.5 K.
   sjuush O25.5 K (pick 4); backups ksloks U27.5 K, KaiR0N- U32.5 K. Names in data: SYPH0, KaiR0N-.
+- 12/12 (Sat 4 AM): DYLAN W (from Tim's streak checks). G2/NAVI picks in `picks-2026-12-12.md`: Aleksib O22.5 K, backup r1nkle O9.5 HS.
+  Data fix: removed matches 135519, 134443, 135520 (bo3.gg attached other teams' player stats; duplicates of 134451, 134431, 135449).
+  Check for duplicate stat lines after each fetch. NAVI "Wonderful" = w0nderful in data.
