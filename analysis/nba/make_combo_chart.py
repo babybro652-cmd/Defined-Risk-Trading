@@ -51,9 +51,10 @@ for a, h, tm, ap in games:
 fb_games.sort(key=lambda G: (G['edge'] < 70, -G['legs'][0]['p']))
 
 
-def fb_combos(size, n):
-    gs = fb_games[:size]
-    cs = list(itertools.product(*[G['legs'] for G in gs]))
+def fb_combos(size, n, games_list=None, pool_games=None):
+    gl = games_list if games_list is not None else fb_games
+    gs = gl[:pool_games or size]
+    cs = [c for sub in itertools.combinations(gs, size) for c in itertools.product(*[G['legs'] for G in sub])]
     P = lambda c: __import__('math').prod(L['p'] for L in c)
     cs.sort(key=lambda c: -P(c))
     # every player in the pool (both scorers per game) shows up in at least one combo, then fill by strength
@@ -71,16 +72,22 @@ def fb_combos(size, n):
     return picked
 
 
-m_legs = []
+# Method legs (Tim 12/12): the 2 best player+method bets per game from 2 different players (same as the fb cards),
+# games ranked by their best method bet. Combos mix both, like the FB combos.
+m_games = []
 try:
     for g in json.load(open(f'analysis/nba/out/method_longshots_{date}.json'))['games']:
-        c = [(p['p'][m], p['player'], m) for p in g['players'] for m in p['p']]
-        if c:
-            pr, pl, m = max(c)
-            m_legs.append(dict(game=g['game'].replace(' ', ''), label=f"{pl} - {MNAME.get(m, m)}", p=pr))
+        c = sorted(((p['p'][m], p['player'], m) for p in g['players'] for m in p['p']), reverse=True)
+        legs, seen = [], set()
+        for pr, pl, m in c:
+            if pl in seen: continue
+            seen.add(pl); legs.append(dict(game=g['game'].replace(' ', ''), label=f"{pl} - {MNAME.get(m, m)}", p=pr))
+            if len(legs) == 2: break
+        if legs: m_games.append(dict(game=legs[0]['game'], legs=legs))
 except FileNotFoundError:
     pass
-m_legs.sort(key=lambda L: -L['p'])
+m_games.sort(key=lambda G: -G['legs'][0]['p'])
+m_legs = m_games
 
 
 def combos(legs, size, n, top):
@@ -153,7 +160,7 @@ def render(sections, heading, name):
 render([("2-leg", fb_combos(2, 4)), ("3-leg", fb_combos(3, 4)), ("4-leg", fb_combos(4, 4))],
        f"First Basket Combos  {date}", f"combos_fb_{out}")
 if m_legs:
-    secs = [("2-leg", combos(m_legs, 2, 4, 5))]
+    secs = [("2-leg", fb_combos(2, 6, m_games, pool_games=3))]
     if METHOD3:
-        secs.append(("3-leg (strong edge only)", combos(m_legs, 3, 2, 5)))
+        secs.append(("3-leg (strong edge only)", fb_combos(3, 4, m_games)))
     render(secs, f"First Basket Method Combos  {date}", f"combos_method_{out}")
