@@ -66,6 +66,6 @@ Researched: 2026-12-03 · Recheck by: 2027-01-03 · By: jarvis (from Tim)
 - RESULT: DYLAN Higher 26.5 K graded W (Tim's streak shows 3 green checks, 12/11 11:51 PM). Kill count not verified (stat sites blocked). Streak 3-0, balance $0.49.
 
 ## 12/12 pick 4 (Sat 4 AM CS2: ACE vs NTR, G2 vs NAVI, TSAG vs NAVIJ; analysis/cs2/picks-2026-12-12.md)
-- PICK: Aleksib Higher 22.5 kills (NAVI). Proj 25.4, 65%. Higher at 23.5 or lower.
+- PICK: Aleksib Higher 22.5 kills (NAVI). Proj 25.4, 65%. Higher at 23.5 or lower. LOCKED IN by Tim 12/11 11:59 PM (pick #4, streak 3-0). Grade after G2 vs NAVI (Sat 4 AM).
 - Backup: r1nkle Higher 9.5 HS (G2). Proj 11.8, ~65% (HS capped). Higher at 10.5 or lower.
 - Data through 12/4 (bo3.gg 403); fixed 3 mislinked duplicate matches first. Only G2/NAVI run.
