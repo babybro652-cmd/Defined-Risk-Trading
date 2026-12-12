@@ -22,9 +22,15 @@ take = lambda f: f"+{round(((int(f.strip('+')) / 100 + 1) * 1.2 - 1) * 100)}"
 # Best player + method bet per game (Tim 12/11), from out/method_longshots_<date>.json if it exists.
 MNAME = {'dunk': 'Dunk', 'layup': 'Layup', 'other': 'Other', '3': 'Three Point Field Goal', 'ft': 'Free Throw'}
 best_method = {}
+player_method = {}   # Tim 12/12: each listed player's own best method, shown under his line
+SHORT = {'Three Point Field Goal': '3PT'}
 try:
     for g in json.load(open(f'analysis/nba/out/method_longshots_{date}.json'))['games']:
         cands = [(p['p'][m], p['player'], m) for p in g['players'] for m in p['p']]
+        for p in g['players']:
+            if p['p']:
+                m = max(p['p'], key=p['p'].get)
+                player_method[p['player']] = (MNAME.get(m, m), p['p'][m])
         if cands:
             picks, seen = [], set()          # 2 best, different players (Tim 12/11)
             for pr, pl, m in sorted(cands, reverse=True):
@@ -38,7 +44,8 @@ except (FileNotFoundError, KeyError):
 
 GREEN, NAVY, GRAY, BROWN = '#1e7b34', '#1f3a5f', '#555555', '#8a4b00'
 LINE = 0.55                 # inches per text line
-CARD_W, CARD_H = 8.0, (15 if best_method else 12) * LINE
+SUB = 0.42                  # inches for the small 'best method' line under each player
+CARD_W, CARD_H = 8.0, (15 if best_method else 12) * LINE + (5 * SUB if player_method else 0)
 GAP = 0.3
 HEAD = 1.6                  # title block height
 PER_PAGE = 4
@@ -57,6 +64,16 @@ def draw_card(ax, x0, ytop, game):
                 fontweight='bold' if bold else 'normal')
         ax.text(x0 + W - 0.45, y, f"{r['p_v2']*100:.0f}%  |  {r['fair_v2']}  |  take {take(r['fair_v2'])}",
                 ha='right', va='center', fontsize=15.5, fontweight='bold' if bold else 'normal')
+        pm = player_method.get(r['player'])
+        if pm:
+            m, pr = pm
+            fair = round((1 / pr - 1) * 100)
+            ax.text(x0 + 0.85, y - SUB, f"best method: {SHORT.get(m, m)}", ha='left', va='center', fontsize=13,
+                    color='#6a1b9a')
+            ax.text(x0 + W - 0.45, y - SUB, f"{pr*100:.1f}%  |  +{fair}  |  take +{round(((fair/100+1)*1.2-1)*100)}",
+                    ha='right', va='center', fontsize=13, color='#6a1b9a')
+            return SUB
+        return 0
 
     y = ytop - 0.45
     ax.text(x0 + W / 2, y, f"{a} @ {h}   {tm} PM", ha='center', va='center', fontsize=20, fontweight='bold', color=NAVY)
@@ -70,7 +87,7 @@ def draw_card(ax, x0, ytop, game):
                 va='center', fontsize=15, fontweight='bold', color=GREEN if team == fav else NAVY)
         for i, r in enumerate(t[team][:2]):
             y -= LINE
-            player_line(r, y, bold=(team == fav and i == 0))
+            y -= player_line(r, y, bold=(team == fav and i == 0))
     shown = {r['player'] for r in t[a][:2] + t[h][:2]}
     lsr = next((r for r in sorted(t[a] + t[h], key=lambda r: -r['p_v2']) if r['player'] not in shown), None)
     if lsr:
@@ -78,7 +95,7 @@ def draw_card(ax, x0, ytop, game):
         ax.text(x0 + 0.45, y, "Longshot (next best in game)", ha='left', va='center', fontsize=15,
                 fontweight='bold', color=BROWN)
         y -= LINE
-        player_line(lsr, y)
+        y -= player_line(lsr, y)
     bms = best_method.get(f"{a}@{h}", [])
     if bms:
         y -= LINE * 1.15
@@ -86,7 +103,7 @@ def draw_card(ax, x0, ytop, game):
         for pl, m, pr in bms:
             fair = round((1 / pr - 1) * 100)
             y -= LINE
-            ax.text(x0 + 0.55, y, f"{pl} - {m}", ha='left', va='center', fontsize=15.5)
+            ax.text(x0 + 0.55, y, f"{pl} - {SHORT.get(m, m)}", ha='left', va='center', fontsize=15.5)
             ax.text(x0 + W - 0.45, y, f"{pr*100:.1f}%  |  +{fair}  |  take +{round(((fair/100+1)*1.2-1)*100)}",
                     ha='right', va='center', fontsize=15.5)
 
