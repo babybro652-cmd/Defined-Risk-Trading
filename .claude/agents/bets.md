@@ -59,6 +59,7 @@ chats, so read the files below that the task touches before acting.
     Combined chance = product of the legs (different games, independent); fair = 1/combined; take-at = fair x1.2.
     $0.10 each (4 x $0.10 = $0.40 a night). Show each combo with its legs, combined %, fair and take-at, in FanDuel
     format, and add a combos chart or a section on the plan chart. Say the hit chance plainly (usually under 1%).
+  - Same-game parlays (Tim 12/12): when Tim asks for an SGP, lead with the CORE (4-5 legs, ~50%, take near even money) as the main play and offer the long version (10+ legs) as a small side bet. 12/11: core went 5/5, 12-leg missed by one leg.
   - Top-guard tracking (Tim 12/11, TRACKING ONLY, no money): every NBA night log each game's model top guard (G) with
     his model %, fair, take-at and FanDuel's first basket price, and grade it the next day, in out/guard_track.csv.
     Backtest 12/11 (README "Test 12/11/26: guards vs bigs") showed +9.5% ROI at fair vs -7.4% for rank 1, not
