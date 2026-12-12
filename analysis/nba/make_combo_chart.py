@@ -3,7 +3,8 @@ Legs come from different games. Card style like make_fb_chart.py (big text, 2 co
 Usage: python3 analysis/nba/make_combo_chart.py DATE 'AWAY,HOME,TIME,AWAYTIP;...' [outname] [--method3]
   reads analysis/nba/out/fb_candidates.json and analysis/nba/out/method_longshots_<DATE>.json
   writes analysis/nba/out/charts/combos_fb_<out>.png and combos_method_<out>.png
-Leg pool: best player per game, ranked by our chance, tip-edge games (70%+) first. Combined = product
+FB legs: top 2 scorers of the tip-favored team in each game (Tim 12/12); games ranked tip-edge 70%+ first, then
+best leg. Each size uses the top N games and mixes both players per game. Method legs: best player+method per game. Combined = product
 (different games, independent), fair = 1/combined, take-at = fair x 1.2. $0.10 each."""
 import json, collections, sys, itertools
 import matplotlib; matplotlib.use('Agg')
@@ -37,14 +38,38 @@ def take(p):
 fb = [r for r in json.load(open('analysis/nba/out/fb_candidates.json')) if r.get('inj') != 'Out']
 byteam = collections.defaultdict(list)
 for r in fb: byteam[r['tm']].append(r)
-fb_legs = []
+# Tim 12/12: we play the top 2 scorers from the tip-favored team (e.g. DEN: Jokic AND Murray), so each game
+# offers 2 legs, and the combos mix both.
+fb_games = []
 for a, h, tm, ap in games:
-    pool = byteam[a] + byteam[h]
+    fav = a if ap >= 50 else h
+    pool = sorted(byteam[fav], key=lambda r: -r['p_v2'])[:2]
     if not pool: continue
-    best = max(pool, key=lambda r: r['p_v2'])
     edge = max(ap, 100 - ap)
-    fb_legs.append(dict(game=f"{a}@{h}", time=tm, label=best['player'], p=best['p_v2'], edge=edge))
-fb_legs.sort(key=lambda L: (L['edge'] < 70, -L['p']))
+    fb_games.append(dict(game=f"{a}@{h}", edge=edge,
+                         legs=[dict(game=f"{a}@{h}", label=r['player'], p=r['p_v2']) for r in pool]))
+fb_games.sort(key=lambda G: (G['edge'] < 70, -G['legs'][0]['p']))
+
+
+def fb_combos(size, n):
+    gs = fb_games[:size]
+    cs = list(itertools.product(*[G['legs'] for G in gs]))
+    P = lambda c: __import__('math').prod(L['p'] for L in c)
+    cs.sort(key=lambda c: -P(c))
+    # every player in the pool (both scorers per game) shows up in at least one combo, then fill by strength
+    picked, covered = [], set()
+    players = [L['label'] for G in gs for L in G['legs']]
+    for pl in players:
+        if pl in covered: continue
+        best = next(c for c in cs if c not in picked and any(L['label'] == pl for L in c))
+        picked.append(best); covered |= {L['label'] for L in best}
+    target = max(n, len(picked))
+    for c in cs:
+        if len(picked) >= target: break
+        if c not in picked: picked.append(c)
+    picked.sort(key=lambda c: -P(c))
+    return picked
+
 
 m_legs = []
 try:
@@ -125,7 +150,7 @@ def render(sections, heading, name):
     print(path)
 
 
-render([("2-leg", combos(fb_legs, 2, 4, 5)), ("3-leg", combos(fb_legs, 3, 4, 6)), ("4-leg", combos(fb_legs, 4, 2, 6))],
+render([("2-leg", fb_combos(2, 4)), ("3-leg", fb_combos(3, 4)), ("4-leg", fb_combos(4, 4))],
        f"First Basket Combos  {date}", f"combos_fb_{out}")
 if m_legs:
     secs = [("2-leg", combos(m_legs, 2, 4, 5))]
