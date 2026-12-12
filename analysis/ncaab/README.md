@@ -49,3 +49,4 @@ None. Tim, 11/15/26: CBB is sides and totals only, no player props.
 - 12/9/26: 12/7 went 0-1 (IOWA -1.5 L, Indiana won 91-71). Season 34-24 (sides/totals 32-23). Three big games (WVU at #23 Pitt, #4 MSU at Maryland, #25 Utah St at #19 BYU); all gaps under 1.5 (max MSU 1.3). No plays. Picks file only.
 - 12/10/26: 12/9 no plays. One big game: Iowa St at Iowa (FS1); BPI Iowa 51.4% (fair IOWA -0.4) vs ISU -1.5, gap 1.9. No AP Top 25 teams on the slate. No plays. Season stays 34-24.
 - 12/11/26: 12/10 no plays. Two big games: #17 Tennessee at Purdue (FOX; TENN -3.5, fair -2.9, gap 0.6) and Wichita St vs Kansas St (TNT, neutral; WICH -6.5, fair -8.7, gap 2.2). No plays. Season stays 34-24.
+- 12/12/26: 12/11 no plays. Fourteen big games (Jarvis list plus Villanova vs Wisconsin on FOX). Picks UNC +2.5 (gap 4.7) $0.75, Wisconsin +4.5 (4.1) $0.75, Marquette -8.5 (3.5) $0.50. Passed PSU +29.5 (5.6) as BPI-compressed. Season 34-24 entering. Picks file only.
