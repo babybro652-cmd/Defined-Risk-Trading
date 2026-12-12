@@ -3,12 +3,28 @@
  "sport": "NBA",
  "legs": [
   {
+   "player": "De'Aaron Fox",
+   "team": "SA",
+   "game": "SA @ BOS",
+   "market": "3+ threes",
+   "p": 0.144,
+   "note": "95 starts"
+  },
+  {
    "player": "Stephon Castle",
    "team": "SA",
    "game": "SA @ BOS",
    "market": "3+ threes",
    "p": 0.307,
    "note": "92 starts"
+  },
+  {
+   "player": "Dylan Harper",
+   "team": "SA",
+   "game": "SA @ BOS",
+   "market": "3+ threes",
+   "p": 0.052,
+   "note": "22 starts"
   },
   {
    "player": "Devin Vassell",
@@ -27,28 +43,20 @@
    "note": "80 starts"
   },
   {
-   "player": "De'Aaron Fox",
-   "team": "SA",
-   "game": "SA @ BOS",
-   "market": "3+ threes",
-   "p": 0.144,
-   "note": "95 starts"
-  },
-  {
-   "player": "Julian Champagnie",
-   "team": "SA",
-   "game": "SA @ BOS",
-   "market": "3+ threes",
-   "p": 0.465,
-   "note": "79 starts"
-  },
-  {
    "player": "Derrick White",
    "team": "BOS",
    "game": "SA @ BOS",
    "market": "3+ threes",
    "p": 0.377,
    "note": "100 starts"
+  },
+  {
+   "player": "Jordan Walsh",
+   "team": "BOS",
+   "game": "SA @ BOS",
+   "market": "3+ threes",
+   "p": 0.119,
+   "note": "39 starts"
   },
   {
    "player": "Jayson Tatum",
@@ -65,14 +73,6 @@
    "market": "3+ threes",
    "p": 0.495,
    "note": "57 starts"
-  },
-  {
-   "player": "Jordan Walsh",
-   "team": "BOS",
-   "game": "SA @ BOS",
-   "market": "3+ threes",
-   "p": 0.119,
-   "note": "39 starts"
   }
  ]
 }

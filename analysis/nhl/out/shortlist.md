@@ -24,15 +24,9 @@
 - No StarTool cards saved for this slate yet. Add lines to out/startool/star_bomb.txt (date|AWAY @ HOME|star,star|bomb,bomb) and rerun.
 
 <!-- parlays:begin -->
-## Parlays 2026-12-10 (2-3 legs, $0.10 to $0.20)
+## Parlays 2026-12-11 (2-3 legs, $0.10 to $0.20)
 
 Only categories that beat their price season to date: NBA 3+ threes, NHL 3+ SOG, NFL receptions, soccer 1+ shot on target. No points overs, no first basket / first goal / anytime goal legs. Fair = product of the leg chances (no correlation boost). Take only at the minimum price or longer (fair with a 10% cushion). Legs from the same game are correlated and marked.
 
-### NBA
-- **2-leg #1:** Stephen Curry 3+ threes (78%, DEN @ GS) + Michael Porter Jr. 3+ threes (68%, NO @ BKN). Fair -113 (53%); take +107 or longer.
-- **2-leg #2:** Stephen Curry 3+ threes (78%, DEN @ GS) + James Harden 3+ threes (61%, CLE @ MIA). Fair +109 (48%); take +130 or longer.
-- **2-leg #3:** Michael Porter Jr. 3+ threes (68%, NO @ BKN) + James Harden 3+ threes (61%, CLE @ MIA). Fair +142 (41%); take +166 or longer.
-- **3-leg #4:** Duncan Robinson 3+ threes (61%, DET @ PHI) + Brandon Miller 3+ threes (59%, NY @ CHA) + Klay Thompson 3+ threes (58%, CLE @ MIA). Fair +384 (21%); take +432 or longer.
-- **3-leg #5:** Duncan Robinson 3+ threes (61%, DET @ PHI) + Brandon Miller 3+ threes (59%, NY @ CHA) + Immanuel Quickley 3+ threes (57%, TOR @ MIL). Fair +392 (20%); take +442 or longer.
-
+- No qualifying legs today.
 <!-- parlays:end -->
