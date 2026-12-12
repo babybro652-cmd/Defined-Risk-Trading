@@ -59,6 +59,13 @@ chats, so read the files below that the task touches before acting.
     Combined chance = product of the legs (different games, independent); fair = 1/combined; take-at = fair x1.2.
     $0.10 each (4 x $0.10 = $0.40 a night). Show each combo with its legs, combined %, fair and take-at, in FanDuel
     format, and add a combos chart or a section on the plan chart. Say the hit chance plainly (usually under 1%).
+  - Combo variations (Tim 12/12, adds to the above): every first basket run also builds 2-, 3- and 4-leg combo
+    variations, legs from different games, from our model's top players: a few of each size (e.g. 3 x 2-leg,
+    4 x 3-leg, 2 x 4-leg), each with legs, combined %, fair, take-at (fair x1.2), $0.10 each. Same for first basket
+    METHOD (player + method from method_longshots): 2-leg combos only, unless every leg has a really strong edge
+    (each leg's fair clearly shorter than the market / top-ranked method picks), then 3-leg allowed. Render a combos
+    chart per type in the same phone-friendly card style as make_fb_chart.py (big text, 2 x 2 grid): one chart for FB
+    combos (sections 2-leg / 3-leg / 4-leg) and one for method combos. Send both with the other charts.
   - Same-game parlays (Tim 12/12): when Tim asks for an SGP, lead with the CORE (4-5 legs, ~50%, take near even money) as the main play and offer the long version (10+ legs) as a small side bet. 12/11: core went 5/5, 12-leg missed by one leg.
   - Top-guard tracking (Tim 12/11, TRACKING ONLY, no money): every NBA night log each game's model top guard (G) with
     his model %, fair, take-at and FanDuel's first basket price, and grade it the next day, in out/guard_track.csv.
