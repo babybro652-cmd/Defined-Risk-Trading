@@ -37,7 +37,7 @@ Best player + method (fair price; bet only if the book pays more):
 
 ## StarTool check (side by side, no blend)
 
-- No StarTool cards saved for this slate yet. Add lines to out/startool/star_bomb.txt (date|AWAY @ HOME|star,star|bomb,bomb) and rerun.
+- SA @ BOS: our top Victor Wembanyama (24%): agree (StarTool star)
 
 ## Tip-off
 

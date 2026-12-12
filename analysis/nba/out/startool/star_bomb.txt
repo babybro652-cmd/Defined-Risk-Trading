@@ -201,3 +201,4 @@
 2026-11-22|BOS @ GS|Paul George,Yaxel Lendeborg|Payton Pritchard,Brandin Podziemski
 2026-12-05|BOS @ DET|Jayson Tatum,John Collins|Paul George,Duncan Robinson
 2026-12-05|MEM @ POR|Ty Jerome,Deni Avdija|Cedric Coward,Ja Morant
+2026-12-11|SA @ BOS|Victor Wembanyama,Jayson Tatum|De'Aaron Fox,Paul George
