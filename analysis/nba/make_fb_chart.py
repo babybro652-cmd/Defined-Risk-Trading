@@ -26,8 +26,13 @@ try:
     for g in json.load(open(f'analysis/nba/out/method_longshots_{date}.json'))['games']:
         cands = [(p['p'][m], p['player'], m) for p in g['players'] for m in p['p']]
         if cands:
-            best_method[g['game'].replace(' ', '')] = [(pl, MNAME.get(m, m), pr)
-                                                     for pr, pl, m in sorted(cands, reverse=True)[:2]]
+            picks, seen = [], set()          # 2 best, different players (Tim 12/11)
+            for pr, pl, m in sorted(cands, reverse=True):
+                if pl not in seen:
+                    seen.add(pl); picks.append((pl, MNAME.get(m, m), pr))
+                if len(picks) == 2:
+                    break
+            best_method[g['game'].replace(' ', '')] = picks
 except (FileNotFoundError, KeyError):
     pass
 
