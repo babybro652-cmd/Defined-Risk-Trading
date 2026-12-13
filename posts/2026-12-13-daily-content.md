@@ -15,3 +15,7 @@ Nothing was scheduled for today at the start. No new DRT Phone footage since the
 - Uniqueness: check_unique.py OK for new captions (FB reworded twice vs 12/9 IG and 12/11 IG/FB). Only remaining hit is old 12/10 IG vs 12/11 FB, both already published.
 - Media QA: contact_rules.png, first_rules.png, sheet_rules.png, contact_fridayline_recheck.png. Frame 0 = candles printing + hook, no dates, prices or P&L. AUDIO QA: PASS. Blotato copies sha256 match.
 - Comments: no new IG/FB comments. SKOOL automations 34586/34587 inactive. No failed posts 12/12.
+
+## Update 8:15 AM ET (Jarvis)
+Tim: "On Saturdays and sundays wait till 9am." Weekend TikTok text card slot is now 9:00 AM ET (weekdays stay 7:00 AM); added as an override in the Jarvis daily content routine, which also now creates the TikTok post first.
+The reused Friday-last-price card was scheduled for TikTok 58063 at 9:00 AM ET today (submission c9d2f5e2-be4c-4846-a4eb-0e6e2fe2c5e6), caption from posts/media/2026-12-12-daily/caps.json.
