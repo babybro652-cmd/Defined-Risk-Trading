@@ -3,9 +3,9 @@ import matplotlib.pyplot as plt
 plt.rcParams['text.parse_math']=False
 from matplotlib.patches import FancyBboxPatch
 BG='#0f1420'; CARD='#1a2233'; TXT='#e8ecf3'; MUTED='#9aa4b5'; GOLD='#f5c542'; BLUE='#5aa9ff'; GREEN='#4cd38a'; RED='#ff6b6b'
-DATE='SUN 12/13 (2 PM PRELIM)'; OUT='analysis/nba/out/charts/plan_2026-12-13.png'
+DATE='SUN 12/13 (2:35 PM FINAL)'; OUT='analysis/nba/out/charts/plan_2026-12-13.png'
 fb=[('LAC @ SA','7:00','SA 70%',[('Victor Wembanyama (Q)  $0.50','+339 / +427'),('Devin Vassell','+799 / +979'),('Stephon Castle','+875 / +1,070')],'Lopez vs Wemby. Wemby Q: if he sits, SA drops off the list. Fox out'),
-('Near misses (no money)','','<60%',[('TOR@OKC TOR 59: Scottie Barnes','+482 / +598'),('HOU@CHI HOU 59: Alperen Sengun','+517 / +640'),('NO@SAC SAC 53: Domantas Sabonis','+468 / +581')],'Tip under 60% calibrated: tracking only')]
+('Near misses (no money)','','<60%',[('TOR@OKC TOR 53: Scottie Barnes','+515 / +638'),('HOU@CHI HOU 59: Alperen Sengun','+517 / +640'),('NO@SAC SAC 53: Domantas Sabonis','+468 / +581')],'Tip under 60% calibrated: tracking only')]
 meth=[('Scottie Barnes - Other','track','+938','+1,146'),('Kevin Durant - Other','track','+1,066','+1,300'),('Victor Wembanyama - Dunk','track','+1,212','+1,474'),('Domantas Sabonis - Layup','track','+1,237','+1,505')]
 fig=plt.figure(figsize=(7.2,8.2),dpi=200); fig.patch.set_facecolor(BG)
 ax=fig.add_axes([0,0,1,1]); ax.set_xlim(0,100); ax.set_ylim(82,200); ax.axis('off')
@@ -35,6 +35,6 @@ for i,(n,st,f,t) in enumerate(meth):
     ax.text(93,yy,'fair '+f+' / take '+t,color=MUTED,fontsize=8.6,va='center',ha='right')
 y=y-h-3.5
 ax.text(5,y,'FanDuel Method of First Basket = player + method. Other = jumper, floater, hook, tip.',color=MUTED,fontsize=8.2,va='center')
-ax.text(5,y-4,'Prelim on NBA lineups feed expected fives. Rerun on official fives ~30 min before tip.',color=MUTED,fontsize=8.2,va='center')
+ax.text(5,y-4,'Final 2:35 PM: Hartenstein OUT, Mara jumps (TOR 53). Recheck Wemby status ~6:30 PM.',color=MUTED,fontsize=8.2,va='center')
 ax.text(5,y-8,'Bet only at take-at or longer. First basket is mostly noise; small stakes.',color=MUTED,fontsize=8.2,va='center')
 fig.savefig(OUT,facecolor=BG)
