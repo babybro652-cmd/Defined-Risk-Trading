@@ -713,3 +713,21 @@ date,game,rank,player,p,result,odds,pnl_1,tip_raw,tip_cal,team,p_raw,rule_pass,f
 2026-12-12,ORL @ PHI,1,Wendell Carter Jr.,0.1341,L,,,0.62,0.5609,ORL,0.1341,N,,Jalen Suggs,ORL
 2026-12-12,ORL @ PHI,2,Desmond Bane,0.123,L,,,0.62,0.5609,ORL,0.123,N,,Jalen Suggs,ORL
 2026-12-12,ORL @ PHI,3,Franz Wagner,0.112,L,,,0.62,0.5609,ORL,0.112,N,,Jalen Suggs,ORL
+2026-12-13,BOS @ BKN,1,Day'Ron Sharpe,0.1365,,,,0.6218,0.5619,BKN,0.1429,N,,,
+2026-12-13,BOS @ BKN,2,Julius Randle,0.1293,,,,0.6218,0.5619,BKN,0.1345,N,,,
+2026-12-13,BOS @ BKN,3,Jayson Tatum,0.1281,,,,0.3782,0.4381,BOS,0.1226,N,,,
+2026-12-13,DET @ IND,1,Ivica Zubac,0.1489,,,,0.6381,0.5704,IND,0.1568,N,,,
+2026-12-13,DET @ IND,2,John Collins,0.1324,,,,0.3619,0.4296,DET,0.1248,N,,,
+2026-12-13,DET @ IND,3,Andrew Nembhard,0.1113,,,,0.6381,0.5704,IND,0.1163,N,,,
+2026-12-13,HOU @ CHI,1,Alperen Sengun,0.1622,,,,0.6747,0.5902,HOU,0.1724,N,,,
+2026-12-13,HOU @ CHI,2,Jalen Smith,0.1399,,,,0.3253,0.4098,CHI,0.1281,N,,,
+2026-12-13,HOU @ CHI,3,Kevin Durant,0.1379,,,,0.6747,0.5902,HOU,0.1452,N,,,
+2026-12-13,LAC @ SA,1,Victor Wembanyama,0.2276,,,,0.8401,0.6963,SA,0.2502,Y,,,
+2026-12-13,LAC @ SA,2,Devin Vassell,0.1112,,,,0.8401,0.6963,SA,0.1204,Y,,,
+2026-12-13,LAC @ SA,3,Stephon Castle,0.1026,,,,0.8401,0.6963,SA,0.1111,Y,,,
+2026-12-13,NO @ SAC,1,Domantas Sabonis,0.1762,,,,0.5538,0.527,SAC,0.18,N,,,
+2026-12-13,NO @ SAC,2,Michael Porter Jr.,0.1216,,,,0.4462,0.473,NO,0.1192,N,,,
+2026-12-13,NO @ SAC,3,Jeremiah Fears,0.1002,,,,0.4462,0.473,NO,0.0983,N,,,
+2026-12-13,TOR @ OKC,1,Scottie Barnes,0.1719,,,,0.6673,0.5861,TOR,0.1812,N,,,
+2026-12-13,TOR @ OKC,2,RJ Barrett,0.117,,,,0.6673,0.5861,TOR,0.1234,N,,,
+2026-12-13,TOR @ OKC,3,Shai Gilgeous-Alexander,0.1161,,,,0.3327,0.4139,OKC,0.1087,N,,,
