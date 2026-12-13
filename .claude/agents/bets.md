@@ -163,6 +163,12 @@ analysis/first_events/log.csv now has tip_jumpers, tip_winner, tip_winner_scored
   pairs #2-#3, best same-team pair per team. Include it in every NFL first TD run (Thu, Sat recheck, Sun 11:30 AM after inactives).
 - Backtest: top-2 combo hits about 27% (fair about +270). FanDuel often prices pairs short (Tim's 11/26 legs were all below fair).
 - Straights only at take-at or longer, $0.20 to $0.50. Parlays of these legs are tracking only unless Tim says otherwise.
+- CARDS (Tim 12/13, TO BUILD on the next NFL run): the first TD table (`first_td_wk<N>.png`) and the either-player chart
+  (`first_td_either_wk<N>.png`) must be phone cards like everything else (same style as `make_ftd_cards.py` / the NBA fb
+  cards: one card per game, 2 x 2 grid, big readable names, % | fair | take-at). Either cards: per game the top pair and
+  best same-team pair per team with P, fair, take-at. Build the renderer (extend `make_ftd_cards.py` or add
+  `make_either_cards.py`), then always send these cards with every NFL first TD run (Thu, Sat, Sun inactives) instead of
+  the old wide tables.
 
 ## NFL player status + backup shift (Tim approved 11/27, built 11/28; README "Backup fix")
 - `first_td_week.py` and the Week Shortlist (`build_tracker.py`) now drop a RB/WR/TE on their own if: injury status Out /
