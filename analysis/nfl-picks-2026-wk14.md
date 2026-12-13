@@ -120,3 +120,13 @@ Anytime TD, 4-leg parlay, $1 at +889 (30% boost from +683, pays $9.89):
 | Jeanty | -110 | 42.7% | +134 | -18% |
 | Cook | -165 | 58.4% | -140 | -6% |
 Parlay: ours 10.2% (fair +878) vs +889 boosted: about +1% EV (break-even); unboosted +683 would be -20%. Jeanty is the weak leg (backup QB cut).
+
+## 4 PM inactives check (12/13, 2:35 PM ET)
+Run: `first_td_week.py --week 14 --out "Puka Nacua"`. LAC@LV game roster now inside the 100 min window and still flags
+Bowers, Tre Harris, Thornton, Benson, Davis didNotPlay. Not trusted: the same list also flags LV starters Adam Butler and
+Tonka Hemingway (both reported set to play) and repeats several Week 2 inactives (O'Connell, D. Johnson). Pelissero 12/13:
+Bowers expected to play. Reran with `--no-inactives`: late-game rows identical to the 11:45 run, so the 11:45 outputs,
+cards and combos stand (committed files kept). 4:25 rosters (NYG@SEA, LA@SF) not posted yet.
+Tim's legs: Bowers Q (expected active, official list not confirmed), Hampton, Jeanty, McCaffrey, Kittle, JSN, Charbonnet:
+no injury designation, active. Jacobs (Q) / Cook: SNF, check about 6:50 PM. Meyers / Tuten (Q): Monday.
+Lesson: ESPN core game roster didNotPlay is unreliable even inside 90 min; confirm a star's inactive with a news source.
