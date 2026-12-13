@@ -70,3 +70,5 @@ return no views (a sync gap, not zero).
 | 2026-12-09 | 9:00 PM | instagram | 8317562 (sub 7f37c5c4-d008-4de3-b604-e28abc7e04cb) | Trade 2 paper trade, screenshot video (ES long, TP hit) | music | cliff_road_chill | | |
 | 2026-12-09 | 9:30 PM | facebook | 8317571 (sub 98fd3124-8aac-4233-805b-f9f52e6175dc) | Trade 2 paper trade, screenshot video (ES long, TP hit) | music | cliff_road_chill | | |
 | 2026-12-10 | 8:10 PM | facebook | 8380735 (sub d0aac521-be3f-4ca0-8b1b-cc531868e442) | Thu lifestyle reel, rendered moving drawn chart, ember palette (building with my son in mind, define risk) | music | once_more_with_you | | |
+| 2026-12-13 | 12:30 PM | instagram | 8500476 (sub 6d2d9d99-a1b5-4064-a8bb-11604f1c214a) | Rendered education reel, plum palette (Friday's last price before the Sunday reopen; reused unposted 12/12 card) | music | soft_as_a_dry_pillow | | |
+| 2026-12-13 | 5:00 PM | facebook | 8500539 (sub 98d67923-b2e2-487c-ab1e-3b6932898711) | Rendered education reel, plum palette (new week, same 5 rules) | music | one_cool_minute | | |
