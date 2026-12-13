@@ -2,27 +2,27 @@ date,game,scope,team,player,pos,model_pct,fair,take_at,fd_price,first_scorer,res
 2026-12-11,SA@BOS,game,SA,De'Aaron Fox,G,11.7,+757,+928,,Devin Vassell,L
 2026-12-11,SA@BOS,team,SA,De'Aaron Fox,G,11.7,+757,+928,,Devin Vassell (SA first),L
 2026-12-11,SA@BOS,team,BOS,Derrick White,G,5.1,+1864,+2258,,Neemias Queta (BOS first),L
-2026-12-12,MIL@MEM,game,MIL,Tyler Herro,G,9.8,+921,+1126,,,
-2026-12-12,MIL@MEM,team,MIL,Tyler Herro,G,9.8,+921,+1126,,,
-2026-12-12,MIL@MEM,team,MEM,Cam Spencer,G,8.9,+1026,+1251,,,
-2026-12-12,CHA@WSH,game,CHA,Grayson Allen,G,9.6,+942,+1150,,,
-2026-12-12,CHA@WSH,team,CHA,Grayson Allen,G,9.6,+942,+1150,,,
-2026-12-12,CHA@WSH,team,WSH,Trae Young,G,7.4,+1259,+1530,,,
-2026-12-12,ORL@PHI,game,ORL,Desmond Bane,G,12.3,+713,+876,,,
-2026-12-12,ORL@PHI,team,ORL,Desmond Bane,G,12.3,+713,+876,,,
-2026-12-12,ORL@PHI,team,PHI,Tyrese Maxey,G,10.8,+822,+1006,,,
-2026-12-12,GS@CLE,game,GS,Stephen Curry,G,11.7,+757,+928,,,
-2026-12-12,GS@CLE,team,GS,Stephen Curry,G,11.7,+757,+928,,,
-2026-12-12,GS@CLE,team,CLE,Donovan Mitchell,G,10.4,+860,+1052,,,
-2026-12-12,NY@MIA,game,NY,Jalen Brunson,G,11.9,+738,+905,,,
-2026-12-12,NY@MIA,team,NY,Jalen Brunson,G,11.9,+738,+905,,,
-2026-12-12,NY@MIA,team,MIA,Klay Thompson,G,9.9,+907,+1108,,,
-2026-12-12,MIN@PHX,game,PHX,Devin Booker,G,13.0,+669,+823,,,
-2026-12-12,MIN@PHX,team,MIN,Bones Hyland,G,10.0,+903,+1103,,,
-2026-12-12,MIN@PHX,team,PHX,Devin Booker,G,13.0,+669,+823,,,
-2026-12-12,DEN@UTAH,game,UTAH,Ace Bailey,G,12.5,+698,+858,,,
-2026-12-12,DEN@UTAH,team,DEN,Jamal Murray,G,10.9,+814,+997,,,
-2026-12-12,DEN@UTAH,team,UTAH,Ace Bailey,G,12.5,+698,+858,,,
-2026-12-12,ATL@POR,game,POR,Ja Morant,G,11.1,+798,+977,,,
-2026-12-12,ATL@POR,team,ATL,Nickeil Alexander-Walker,G,9.7,+931,+1137,,,
-2026-12-12,ATL@POR,team,POR,Ja Morant,G,11.1,+798,+977,,,
+2026-12-12,MIL@MEM,game,MIL,Tyler Herro,G,9.8,+921,+1126,,Ryan Rollins,L
+2026-12-12,MIL@MEM,team,MIL,Tyler Herro,G,9.8,+921,+1126,,Ryan Rollins (MIL first),L
+2026-12-12,MIL@MEM,team,MEM,Cam Spencer,G,8.9,+1026,+1251,,Zach Edey (MEM first),L
+2026-12-12,CHA@WSH,game,CHA,Grayson Allen,G,9.6,+942,+1150,,Grayson Allen,W
+2026-12-12,CHA@WSH,team,CHA,Grayson Allen,G,9.6,+942,+1150,,Grayson Allen (CHA first),W
+2026-12-12,CHA@WSH,team,WSH,Trae Young,G,7.4,+1259,+1530,,Anthony Davis (WSH first),L
+2026-12-12,ORL@PHI,game,ORL,Desmond Bane,G,12.3,+713,+876,,Jalen Suggs,L
+2026-12-12,ORL@PHI,team,ORL,Desmond Bane,G,12.3,+713,+876,,Jalen Suggs (ORL first),L
+2026-12-12,ORL@PHI,team,PHI,Tyrese Maxey,G,10.8,+822,+1006,,Joel Embiid (PHI first),L
+2026-12-12,GS@CLE,game,GS,Stephen Curry,G,11.7,+757,+928,,Gui Santos,L
+2026-12-12,GS@CLE,team,GS,Stephen Curry,G,11.7,+757,+928,,Gui Santos (GS first),L
+2026-12-12,GS@CLE,team,CLE,Donovan Mitchell,G,10.4,+860,+1052,,Evan Mobley (CLE first),L
+2026-12-12,NY@MIA,game,NY,Jalen Brunson,G,11.9,+738,+905,,Mikal Bridges,L
+2026-12-12,NY@MIA,team,NY,Jalen Brunson,G,11.9,+738,+905,,Mikal Bridges (NY first),L
+2026-12-12,NY@MIA,team,MIA,Klay Thompson,G,9.9,+907,+1108,,Giannis Antetokounmpo (MIA first),L
+2026-12-12,MIN@PHX,game,PHX,Devin Booker,G,13.0,+669,+823,,Jonathan Kuminga,L
+2026-12-12,MIN@PHX,team,MIN,Bones Hyland,G,10.0,+903,+1103,,Jonathan Kuminga (MIN first),L
+2026-12-12,MIN@PHX,team,PHX,Devin Booker,G,13.0,+669,+823,,Miles Bridges (PHX first),L
+2026-12-12,DEN@UTAH,game,UTAH,Ace Bailey,G,12.5,+698,+858,,Christian Braun,L
+2026-12-12,DEN@UTAH,team,DEN,Jamal Murray,G,10.9,+814,+997,,Christian Braun (DEN first),L
+2026-12-12,DEN@UTAH,team,UTAH,Ace Bailey,G,12.5,+698,+858,,Jusuf Nurkic (UTAH first),L
+2026-12-12,ATL@POR,game,POR,Ja Morant,G,11.1,+798,+977,,Jayson Kent,L
+2026-12-12,ATL@POR,team,ATL,Nickeil Alexander-Walker,G,9.7,+931,+1137,,Dyson Daniels (ATL first),L
+2026-12-12,ATL@POR,team,POR,Ja Morant,G,11.1,+798,+977,,Jayson Kent (POR first),L
