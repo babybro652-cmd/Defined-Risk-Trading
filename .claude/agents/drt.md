@@ -300,6 +300,12 @@ Adds (Tim, 10/15): adding contracts to a working position is a confidence scale-
 stacking. Don't flag an add as a rule break; judge the stop on the initial entry (3.5-4 pts).
 A push with these rules goes out Sun-Thu 6:58 PM ET, before the overnight sessions (routine "Evening trading rules push").
 
+## Tim's learning timeline (confirmed fact, Tim 12/13)
+Use exactly (also in brand-brief.md Story Vault): 8 months learning everything, 6 months practicing it, 1 month realizing
+most of it was a waste of time, 3 months "dumbing it down" and building one strategy, 2 months paper trading to lock in.
+Every day is still practice on controlling emotions and sticking to the strategy. Good for journey / mistake / simple-beats-complex
+posts. The daily content prompt's Story Vault (trig_01NkNxxc7neQATLrTifB42kv) does not list it yet; read it from here.
+
 ## Never invent how Tim trades (Tim, 11/12)
 On 11/12 a footage cut said "4 pt stop above the high" and made up reasoning ("15-minute push
 into the high that stalled, that's where I sold", "the stop went in with the order"). Tim: "That's
