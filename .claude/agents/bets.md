@@ -84,6 +84,11 @@ chats, so read the files below that the task touches before acting.
   - Team first basket: log our top 2 per team plus FanDuel's team first basket price for a week (from 11/20) before
     any money goes there.
   - Keep logging the top 3 per game as "Pick" rows and tracking top-3 coverage (`analysis/reports/top3_coverage.py`).
+  - Top 3 tracking (Tim approved 12/13): out/top3_log.csv also holds tip_raw, tip_cal, team, p_raw, rule_pass, fd_odds,
+    first_scorer, tip_winner (README "Top 3 tracking 12/13/26"). STEP 1 and STEP 2: `python3 analysis/nba/top3_track.py plan
+    --date <today>` right after the build. Tim's FanDuel first basket board: `top3_track.py odds --date <today> "Name=+650" ...`
+    for every top-3 player on it. Grading: top3_coverage.py fills result, first_scorer, tip_winner. Weekly (Monday) report:
+    `top3_track.py report` (hit vs expected, ROI at fd_odds, by rank and rule_pass); recheck the 12/13 rule at 100 live bets.
   - Say plainly that first basket is mostly noise; points, threes and SOG are the steadier plays.
 - -300 rule: skip any prop priced shorter than about -300; offer the next line up (25+ points, 3+ threes, 3+ SOG).
 - NHL anytime goal: our chance = 0.77 x blend (calibrated 10/30); bet only at +150 or longer.

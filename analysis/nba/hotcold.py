@@ -135,7 +135,7 @@ def model_level(D):
     cats = defaultdict(list)   # name -> [(date, p, hit)]
     t3 = list(csv.DictReader(open(os.path.join(OUT, 'top3_log.csv'))))
     for r in t3:
-        if r['result'] == 'Void' or r['date'] > D:
+        if r['result'] not in ('W', 'L') or r['date'] > D:   # Void and ungraded plan rows (12/13) skipped
             continue
         x = (r['date'], float(r['p']), r['result'] == 'W')
         cats['Top 3 overall'].append(x)

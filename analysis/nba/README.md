@@ -82,6 +82,10 @@ Include the first shot and first score for each game in the grading message to T
    - Write with update_values to explicit A:H rows; never values.append on the Bets tab. Rows dropped after logging
      stay with Placed "Dropped", stake 0, and a note.
 
+Top 3 tracking (12/13/26, Tim approved; "Top 3 tracking 12/13/26" below): STEP 1 and the STEP 2 rerun run
+`python3 analysis/nba/top3_track.py plan --date <today>` right after build_nba_tab.py; when Tim sends the FanDuel first
+basket board run `top3_track.py odds --date <today> "Name=+650" ...`.
+
 Grading (nightly): add the date to `COMMITS` in `analysis/reports/source_scorecard.py` (commit of the final
 fb_candidates for that slate), run `python3 analysis/reports/top3_coverage.py <date>` and report top-3 coverage:
 whether the game's first scorer was our #1, #2 or #3, the running hit rate by rank and the $1-straight P&L by rank
@@ -592,6 +596,33 @@ New play-list rule (12/13, Tim approved): calibrated tip favorite 60%+ AND the g
 only at take-at or longer. About 1.3 straights a night (50 in 38 slates). The only rule that held in all three samples;
 neighbors (15%, 17%, tip 55%) give the same picture, so it is not a knife-edge fit. Samples are small (50 live bets: one
 SE on the hit rate is about 6 points). Recheck at 100 live bets.
+
+## Top 3 tracking 12/13/26 (Tim approved). Tracking only
+
+Goal: keep testing and tuning the first basket model on every #1/#2/#3 pick, with the real FanDuel price.
+`out/top3_log.csv` (one row per game and rank) now has, after the old date, game, rank, player, p, result, odds, pnl_1:
+tip_raw and tip_cal (the player's team's raw and calibrated tip-win %), team, p_raw (his chance on the uncalibrated
+tip; the build writes it as `p_v2_tipraw` in fb_candidates.json), rule_pass (Y/N: the game's calibrated tip favorite
+60%+ AND its #1 pick 16%+, unrounded), fd_odds (FanDuel first basket price at plan time from Tim's board; blank
+otherwise), first_scorer (first points incl FT) and tip_winner. Script: `analysis/nba/top3_track.py`.
+
+- STEP 1 and STEP 2: `python3 analysis/nba/top3_track.py plan --date <today>` after the build. Replaces that date's
+  ungraded rows (fd_odds kept for the same player, graded games never touched) and prints each game's rule result:
+  the "Rule pass" games are the play-list games.
+- Tim's FanDuel board: `python3 analysis/nba/top3_track.py odds --date <today> "Victor Wembanyama=+350" ...` (or
+  `--csv file` with player,odds). Fills fd_odds; pnl_1 ($1 straight) uses fd_odds once graded.
+- Next morning: `analysis/reports/top3_coverage.py` (after the COMMITS entry) grades result and fills first_scorer and
+  tip_winner, keeping the plan-time columns (`top3_track.merge`).
+- Report (weekly, or any time): `python3 analysis/nba/top3_track.py report [--since 2026-12-13]`: hit vs expected and
+  ROI at fd_odds, by rank and by rule_pass. RECHECK THE 12/13 RULE AT 100 LIVE RULE BETS (rule_pass Y, #1, since 12/13).
+- Backfill 12/13 (`top3_track.py backfill`): tip_raw / tip_cal / rule_pass for 11/4 to 12/12 from the shortlist git
+  history (tip_calib.live_rows, b 0.5, calibrated chances as in tip_calib_bt.py); p_raw = p there (the published chance
+  used the raw tip); first_scorer / tip_winner from first_events/log.csv (games json fallback), 0 disagreements with
+  result; fd_odds blank (the 17 old prices stay in `odds`). 3 rows have no tip data.
+- Backfill read (11/4 to 12/12, expected = published p, which ran hot before 12/13): rank #1 30 of 235 (12.8%) vs 16.8%
+  expected; #2 31 of 234 (13.2%) vs 13.1%; #3 30 of 234 (12.8%) vs 11.7%. rule_pass Y: #1 10 of 50 (20.0%, the
+  tip_calib_bt.py back-test), all ranks 24 of 151 (15.9%); rule_pass N #1 20 of 185 (10.8%).
+- Readers checked: hotcold.py now skips ungraded rows; tip_calib_bt.py reads only graded pre-12/13 rows.
 
 ## Diagnostic 11/19/26 (Tim: "What's missing?")
 

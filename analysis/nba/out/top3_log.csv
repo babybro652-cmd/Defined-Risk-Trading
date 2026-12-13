@@ -1,715 +1,715 @@
-date,game,rank,player,p,result,odds,pnl_1
-2026-11-04,ATL @ WSH,1,Anthony Davis,0.1392,L,,
-2026-11-04,ATL @ WSH,2,Alex Sarr,0.1237,L,,
-2026-11-04,ATL @ WSH,3,AJ Dybantsa,0.1176,L,,
-2026-11-04,CHA @ BKN,1,Michael Porter Jr.,0.1427,L,,
-2026-11-04,CHA @ BKN,2,Day'Ron Sharpe,0.1306,L,,
-2026-11-04,CHA @ BKN,3,Brandon Miller,0.1146,L,,
-2026-11-04,CHI @ NY,1,Karl-Anthony Towns,0.1254,L,,
-2026-11-04,CHI @ NY,2,Jalen Brunson,0.1211,L,,
-2026-11-04,CHI @ NY,3,Jalen Smith,0.1169,L,,
-2026-11-04,CLE @ OKC,1,Ajay Mitchell,0.1338,L,,
-2026-11-04,CLE @ OKC,2,Jarrett Allen,0.1217,L,,
-2026-11-04,CLE @ OKC,3,Donovan Mitchell,0.1133,L,,
-2026-11-04,DAL @ SA,1,Victor Wembanyama,0.2038,W,,
-2026-11-04,DAL @ SA,2,Devin Vassell,0.1201,L,,
-2026-11-04,DAL @ SA,3,De'Aaron Fox,0.1152,L,,
-2026-11-04,IND @ MEM,1,Zach Edey,0.1257,L,,
-2026-11-04,IND @ MEM,2,Ty Jerome,0.1138,L,,
-2026-11-04,IND @ MEM,3,Andrew Nembhard,0.1119,L,,
-2026-11-04,LAL @ SAC,1,Luka Doncic,0.1598,L,,
-2026-11-04,LAL @ SAC,2,Zach LaVine,0.1065,L,,
-2026-11-04,LAL @ SAC,3,De'Andre Hunter,0.1059,L,,
-2026-11-04,MIA @ LAC,1,Bam Adebayo,0.1654,L,,
-2026-11-04,MIA @ LAC,2,Brook Lopez,0.1116,L,,
-2026-11-04,MIA @ LAC,3,Giannis Antetokounmpo,0.1105,W,,
-2026-11-04,MIL @ BOS,1,Paul George,0.132,L,,
-2026-11-04,MIL @ BOS,2,Myles Turner,0.1156,L,,
-2026-11-04,MIL @ BOS,3,Jaime Jaquez Jr.,0.1107,L,,
-2026-11-04,MIN @ HOU,1,LaMelo Ball,0.1395,W,,
-2026-11-04,MIN @ HOU,2,Alperen Sengun,0.1232,L,,
-2026-11-04,MIN @ HOU,3,Kevin Durant,0.1091,L,,
-2026-11-04,PHI @ DET,1,John Collins,0.1252,L,,
-2026-11-04,PHI @ DET,2,Joel Embiid,0.1154,L,,
-2026-11-04,PHI @ DET,3,Paul Reed,0.1124,L,,
-2026-11-04,POR @ PHX,1,Jalen Green,0.1383,L,,
-2026-11-04,POR @ PHX,2,Devin Booker,0.1211,L,,
-2026-11-04,POR @ PHX,3,Scoot Henderson,0.1164,L,,
-2026-11-04,TOR @ DEN,1,Jamal Murray,0.14,L,,
-2026-11-04,TOR @ DEN,2,RJ Barrett,0.1275,L,,
-2026-11-04,TOR @ DEN,3,Nikola Jokic,0.1257,W,,
-2026-11-04,UTAH @ NO,1,Ace Bailey,0.1191,L,,
-2026-11-04,UTAH @ NO,2,Jeremiah Fears,0.1115,L,,
-2026-11-04,UTAH @ NO,3,Karlo Matkovic,0.1089,L,,
-2026-11-05,MIA @ GS,1,Bam Adebayo,0.2262,L,,
-2026-11-05,MIA @ GS,2,Giannis Antetokounmpo,0.1642,L,,
-2026-11-05,MIA @ GS,3,Andrew Wiggins,0.1074,W,,
-2026-11-05,ORL @ PHX,1,Wendell Carter Jr.,0.16,L,,
-2026-11-05,ORL @ PHX,2,Franz Wagner,0.1298,W,,
-2026-11-05,ORL @ PHX,3,Devin Booker,0.111,L,,
-2026-11-06,BOS @ CHA,1,Naz Reid,0.1414,L,,
-2026-11-06,BOS @ CHA,2,Jayson Tatum,0.1272,W,,
-2026-11-06,BOS @ CHA,3,Brandon Miller,0.1259,L,,
-2026-11-06,MIN @ NO,1,Jonathan Kuminga,0.1385,L,,
-2026-11-06,MIN @ NO,2,LaMelo Ball,0.1309,L,,
-2026-11-06,MIN @ NO,3,Jaden McDaniels,0.1166,L,,
-2026-11-06,OKC @ MEM,1,Ty Jerome,0.1416,L,,
-2026-11-06,OKC @ MEM,2,Zach Edey,0.1196,L,,
-2026-11-06,OKC @ MEM,3,Isaiah Hartenstein,0.1179,L,,
-2026-11-06,PHI @ CLE,1,Evan Mobley,0.1441,L,,
-2026-11-06,PHI @ CLE,2,Peyton Watson,0.1207,L,,
-2026-11-06,PHI @ CLE,3,Donovan Mitchell,0.1084,L,,
-2026-11-06,POR @ LAL,1,Luka Doncic,0.1972,W,,
-2026-11-06,POR @ LAL,2,Walker Kessler,0.1327,L,,
-2026-11-06,POR @ LAL,3,Scoot Henderson,0.0984,L,,
-2026-11-06,SA @ SAC,1,Victor Wembanyama,0.252,L,,
-2026-11-06,SA @ SAC,2,De'Aaron Fox,0.1183,W,,
-2026-11-06,SA @ SAC,3,Devin Vassell,0.098,L,,
-2026-11-06,TOR @ MIL,1,RJ Barrett,0.1591,L,,
-2026-11-06,TOR @ MIL,2,Collin Murray-Boyles,0.159,L,,
-2026-11-06,TOR @ MIL,3,Jakob Poeltl,0.1263,L,,
-2026-11-06,UTAH @ DAL,1,Lauri Markkanen,0.1231,W,,
-2026-11-06,UTAH @ DAL,2,Cooper Flagg,0.1186,L,,
-2026-11-06,UTAH @ DAL,3,Daniel Gafford,0.1172,L,,
-2026-11-06,WSH @ ATL,1,Alex Sarr,0.1391,L,,
-2026-11-06,WSH @ ATL,2,AJ Dybantsa,0.1386,L,,
-2026-11-06,WSH @ ATL,3,Deandre Ayton,0.1293,L,,
-2026-11-07,BKN @ ATL,1,Michael Porter Jr.,0.1313,L,,
-2026-11-07,BKN @ ATL,2,Julius Randle,0.1197,L,,
-2026-11-07,BKN @ ATL,3,Onyeka Okongwu,0.1161,L,,
-2026-11-07,DEN @ IND,1,Nikola Jokic,0.1796,L,,
-2026-11-07,DEN @ IND,2,Jamal Murray,0.1425,L,,
-2026-11-07,DEN @ IND,3,Ivica Zubac,0.1224,L,,
-2026-11-07,HOU @ PHX,1,Alperen Sengun,0.1496,W,,
-2026-11-07,HOU @ PHX,2,Dillon Brooks,0.1226,L,,
-2026-11-07,HOU @ PHX,3,Devin Booker,0.1199,L,,
-2026-11-07,NY @ CLE,1,Evan Mobley,0.1689,W,,
-2026-11-07,NY @ CLE,2,Karl-Anthony Towns,0.1264,L,,
-2026-11-07,NY @ CLE,3,Peyton Watson,0.1195,L,,
-2026-11-07,ORL @ GS,1,Wendell Carter Jr.,0.2055,L,,
-2026-11-07,ORL @ GS,2,Franz Wagner,0.1588,L,,
-2026-11-07,ORL @ GS,3,Anthony Black,0.0972,L,,
-2026-11-07,SA @ POR,1,Victor Wembanyama,0.2399,W,,
-2026-11-07,SA @ POR,2,De'Aaron Fox,0.1215,L,,
-2026-11-07,SA @ POR,3,Devin Vassell,0.0956,L,,
-2026-11-07,WSH @ OKC,1,Ajay Mitchell,0.1308,L,,
-2026-11-07,WSH @ OKC,2,Isaiah Hartenstein,0.1302,L,,
-2026-11-07,WSH @ OKC,3,Alex Sarr,0.1251,L,,
-2026-11-08,BKN @ DAL,1,Michael Porter Jr.,0.1302,L,,
-2026-11-08,BKN @ DAL,2,Cooper Flagg,0.1234,L,,
-2026-11-08,BKN @ DAL,3,Julius Randle,0.1191,L,,
-2026-11-08,BOS @ MIL,1,Jayson Tatum,0.1553,L,,
-2026-11-08,BOS @ MIL,2,Neemias Queta,0.1287,L,,
-2026-11-08,BOS @ MIL,3,Paul George,0.1258,L,,
-2026-11-08,LAL @ DET,1,Luka Doncic,0.2241,Void,,
-2026-11-08,LAL @ DET,2,Walker Kessler,0.1457,L,,
-2026-11-08,LAL @ DET,3,Austin Reaves,0.1038,W,,
-2026-11-08,MIA @ SAC,1,Bam Adebayo,0.2165,L,,
-2026-11-08,MIA @ SAC,2,Giannis Antetokounmpo,0.1547,L,,
-2026-11-08,MIA @ SAC,3,Andrew Wiggins,0.1101,L,,
-2026-11-08,NO @ LAC,1,Brook Lopez,0.1366,L,,
-2026-11-08,NO @ LAC,2,Darius Garland,0.1271,L,,
-2026-11-08,NO @ LAC,3,Rui Hachimura,0.1029,L,,
-2026-11-08,PHI @ CHI,1,Joel Embiid,0.1535,L,,
-2026-11-08,PHI @ CHI,2,Jaylen Brown,0.1355,L,,
-2026-11-08,PHI @ CHI,3,Tyrese Maxey,0.1203,L,,
-2026-11-08,UTAH @ MIN,1,Jonathan Kuminga,0.135,L,,
-2026-11-08,UTAH @ MIN,2,LaMelo Ball,0.1287,W,,
-2026-11-08,UTAH @ MIN,3,Jaden McDaniels,0.1239,L,,
-2026-11-09,CLE @ CHA,1,Jarrett Allen,0.1648,W,,
-2026-11-09,CLE @ CHA,2,Evan Mobley,0.1442,L,,
-2026-11-09,CLE @ CHA,3,Peyton Watson,0.1222,L,,
-2026-11-09,DEN @ HOU,1,Nikola Jokic,0.1816,L,,
-2026-11-09,DEN @ HOU,2,Alperen Sengun,0.1528,L,,
-2026-11-09,DEN @ HOU,3,Jamal Murray,0.1351,W,,
-2026-11-09,IND @ DAL,1,Ivica Zubac,0.1395,W,,
-2026-11-09,IND @ DAL,2,Cooper Flagg,0.1209,L,,
-2026-11-09,IND @ DAL,3,Andrew Nembhard,0.1177,L,,
-2026-11-09,LAL @ ATL,1,Luka Doncic,0.232,L,,
-2026-11-09,LAL @ ATL,2,Walker Kessler,0.1443,L,,
-2026-11-09,LAL @ ATL,3,Onyeka Okongwu,0.0906,W,,
-2026-11-09,MEM @ TOR,1,RJ Barrett,0.1411,L,,
-2026-11-09,MEM @ TOR,2,Zach Edey,0.1329,L,,
-2026-11-09,MEM @ TOR,3,Ty Jerome,0.1301,L,,
-2026-11-09,NO @ GS,1,Saddiq Bey,0.1301,L,,
-2026-11-09,NO @ GS,2,Yaxel Lendeborg,0.1157,L,,
-2026-11-09,NO @ GS,3,Stephen Curry,0.1143,L,,
-2026-11-09,SA @ PHX,1,Victor Wembanyama,0.2722,L,,
-2026-11-09,SA @ PHX,2,De'Aaron Fox,0.1283,W,,
-2026-11-09,SA @ PHX,3,Stephon Castle,0.0981,L,,
-2026-11-09,WSH @ DET,1,Paul Reed,0.1319,L,,
-2026-11-09,WSH @ DET,2,Anthony Davis,0.1284,L,,
-2026-11-09,WSH @ DET,3,John Collins,0.1263,W,,
-2026-11-11,BKN @ NO,1,Michael Porter Jr.,0.1465,L,,
-2026-11-11,BKN @ NO,2,Julius Randle,0.128,L,,
-2026-11-11,BKN @ NO,3,Day'Ron Sharpe,0.1165,L,,
-2026-11-11,BOS @ TOR,1,RJ Barrett,0.1486,L,,
-2026-11-11,BOS @ TOR,2,Collin Murray-Boyles,0.1437,L,,
-2026-11-11,BOS @ TOR,3,Jayson Tatum,0.1242,L,,
-2026-11-11,CLE @ NY,1,Jarrett Allen,0.1791,L,,
-2026-11-11,CLE @ NY,2,Evan Mobley,0.1406,L,,
-2026-11-11,CLE @ NY,3,Peyton Watson,0.1193,L,,
-2026-11-11,DEN @ MEM,1,Nikola Jokic,0.1696,L,,
-2026-11-11,DEN @ MEM,2,Zach Edey,0.1354,L,,
-2026-11-11,DEN @ MEM,3,Ty Jerome,0.1337,L,,
-2026-11-11,GS @ HOU,1,Alperen Sengun,0.1835,L,,
-2026-11-11,GS @ HOU,2,Kevin Durant,0.1325,L,,
-2026-11-11,GS @ HOU,3,Yaxel Lendeborg,0.1057,L,,
-2026-11-11,LAL @ MIL,1,Luka Doncic,0.2216,L,,
-2026-11-11,LAL @ MIL,2,Walker Kessler,0.1365,L,,
-2026-11-11,LAL @ MIL,3,Austin Reaves,0.115,L,,
-2026-11-11,OKC @ POR,1,Donovan Clingan,0.137,L,,
-2026-11-11,OKC @ POR,2,Deni Avdija,0.1211,L,,
-2026-11-11,OKC @ POR,3,Damian Lillard,0.1201,L,,
-2026-11-11,ORL @ UTAH,1,Wendell Carter Jr.,0.1792,L,,
-2026-11-11,ORL @ UTAH,2,Franz Wagner,0.151,L,,
-2026-11-11,ORL @ UTAH,3,Desmond Bane,0.1136,L,,
-2026-11-11,SA @ CHI,1,Victor Wembanyama,0.2863,L,,
-2026-11-11,SA @ CHI,2,De'Aaron Fox,0.1342,W,,
-2026-11-11,SA @ CHI,3,Stephon Castle,0.1088,L,,
-2026-11-11,WSH @ IND,1,Ivica Zubac,0.1586,L,,
-2026-11-11,WSH @ IND,2,Anthony Davis,0.1314,L,,
-2026-11-11,WSH @ IND,3,Andrew Nembhard,0.1194,L,,
-2026-11-12,CHA @ PHX,1,Naz Reid,0.1205,L,,
-2026-11-12,CHA @ PHX,2,Devin Booker,0.1194,L,,
-2026-11-12,CHA @ PHX,3,Dillon Brooks,0.115,L,,
-2026-11-12,DAL @ MIN,1,LaMelo Ball,0.1331,L,,
-2026-11-12,DAL @ MIN,2,Jonathan Kuminga,0.1264,W,,
-2026-11-12,DAL @ MIN,3,Cooper Flagg,0.1212,L,,
-2026-11-12,DET @ WSH,1,Anthony Davis,0.1842,L,,
-2026-11-12,DET @ WSH,2,Alex Sarr,0.1239,L,,
-2026-11-12,DET @ WSH,3,John Collins,0.118,L,,
-2026-11-12,TOR @ PHI,1,RJ Barrett,0.1427,L,,
-2026-11-12,TOR @ PHI,2,Collin Murray-Boyles,0.1375,L,,
-2026-11-12,TOR @ PHI,3,Joel Embiid,0.1118,L,,
-2026-11-13,ATL @ CHI,1,Onyeka Okongwu,0.141,L,,
-2026-11-13,ATL @ CHI,2,Kingston Flemings,0.1169,L,,
-2026-11-13,ATL @ CHI,3,Nickeil Alexander-Walker,0.1166,L,,
-2026-11-13,CLE @ MIA,1,Bam Adebayo,0.1899,L,,
-2026-11-13,CLE @ MIA,2,Jarrett Allen,0.1521,L,,
-2026-11-13,CLE @ MIA,3,Giannis Antetokounmpo,0.1335,W,,
-2026-11-13,GS @ SA,1,Victor Wembanyama,0.2656,L,,
-2026-11-13,GS @ SA,2,De'Aaron Fox,0.1316,L,,
-2026-11-13,GS @ SA,3,Stephon Castle,0.1014,W,,
-2026-11-13,MEM @ NO,1,Zion Williamson,0.1259,W,,
-2026-11-13,MEM @ NO,2,Ty Jerome,0.1206,L,,
-2026-11-13,MEM @ NO,3,Isaiah Stewart,0.12,L,,
-2026-11-13,MIL @ ORL,1,Wendell Carter Jr.,0.184,L,,
-2026-11-13,MIL @ ORL,2,Franz Wagner,0.1554,W,,
-2026-11-13,MIL @ ORL,3,Desmond Bane,0.1161,L,,
-2026-11-13,NY @ IND,1,Karl-Anthony Towns,0.142,L,,
-2026-11-13,NY @ IND,2,Jalen Brunson,0.1393,L,,
-2026-11-13,NY @ IND,3,Ivica Zubac,0.138,L,,
-2026-11-13,OKC @ LAC,1,Brook Lopez,0.1363,L,,
-2026-11-13,OKC @ LAC,2,Darius Garland,0.1207,W,,
-2026-11-13,OKC @ LAC,3,Rui Hachimura,0.1066,L,,
-2026-11-13,POR @ SAC,1,Donovan Clingan,0.1324,L,,
-2026-11-13,POR @ SAC,2,Deni Avdija,0.1265,L,,
-2026-11-13,POR @ SAC,3,Damian Lillard,0.1145,L,,
-2026-11-13,UTAH @ HOU,1,Alperen Sengun,0.1811,L,,
-2026-11-13,UTAH @ HOU,2,Kevin Durant,0.1312,L,,
-2026-11-13,UTAH @ HOU,3,Ace Bailey,0.1231,L,,
-2026-11-14,BKN @ MEM,1,Zach Edey,0.1513,Void,,
-2026-11-14,BKN @ MEM,2,Cedric Coward,0.1233,L,,
-2026-11-14,BKN @ MEM,3,Michael Porter Jr.,0.1147,Void,,
-2026-11-14,CHI @ MIN,1,Jonathan Kuminga,0.1521,L,,
-2026-11-14,CHI @ MIN,2,LaMelo Ball,0.1448,W,500.0,5.0
-2026-11-14,CHI @ MIN,3,Jaden McDaniels,0.1302,L,,
-2026-11-14,DAL @ CLE,1,Thomas Bryant,0.1582,L,,
-2026-11-14,DAL @ CLE,2,Meleek Thomas,0.1291,W,600.0,6.0
-2026-11-14,DAL @ CLE,3,Cooper Flagg,0.116,L,,
-2026-11-14,DEN @ NO,1,Nikola Jokic,0.2197,L,,
-2026-11-14,DEN @ NO,2,Jamal Murray,0.1518,L,,
-2026-11-14,DEN @ NO,3,Saddiq Bey,0.0942,L,,
-2026-11-14,DET @ MIA,1,Bam Adebayo,0.2059,L,,
-2026-11-14,DET @ MIA,2,Giannis Antetokounmpo,0.1515,L,,
-2026-11-14,DET @ MIA,3,John Collins,0.1139,L,,
-2026-11-15,ATL @ MIL,1,Onyeka Okongwu,0.1368,L,,
-2026-11-15,ATL @ MIL,2,Jalen Johnson,0.1121,L,,
-2026-11-15,ATL @ MIL,3,Nickeil Alexander-Walker,0.1118,L,,
-2026-11-15,CHA @ LAC,1,Brook Lopez,0.1514,L,650.0,-1.0
-2026-11-15,CHA @ LAC,2,Darius Garland,0.1432,W,490.0,4.9
-2026-11-15,CHA @ LAC,3,Rui Hachimura,0.1138,L,600.0,-1.0
-2026-11-15,DAL @ BOS,1,Jayson Tatum,0.1467,L,,
-2026-11-15,DAL @ BOS,2,Cooper Flagg,0.1372,L,,
-2026-11-15,DAL @ BOS,3,Paul George,0.1239,W,,
-2026-11-15,HOU @ WSH,1,Anthony Davis,0.1776,L,,
-2026-11-15,HOU @ WSH,2,Alperen Sengun,0.1568,L,,
-2026-11-15,HOU @ WSH,3,Alex Sarr,0.1136,L,,
-2026-11-15,IND @ PHI,1,Jaylen Brown,0.141,L,500.0,-1.0
-2026-11-15,IND @ PHI,2,Ivica Zubac,0.1239,L,500.0,-1.0
-2026-11-15,IND @ PHI,3,Tyrese Maxey,0.121,W,700.0,7.0
-2026-11-15,LAL @ PHX,1,Luka Doncic,0.2476,W,350.0,3.5
-2026-11-15,LAL @ PHX,2,Walker Kessler,0.1537,L,650.0,-1.0
-2026-11-15,LAL @ PHX,3,Devin Booker,0.0844,L,650.0,-1.0
-2026-11-15,NY @ TOR,1,RJ Barrett,0.1355,L,,
-2026-11-15,NY @ TOR,2,Collin Murray-Boyles,0.1284,L,,
-2026-11-15,NY @ TOR,3,Karl-Anthony Towns,0.1218,L,,
-2026-11-15,OKC @ SAC,1,Domantas Sabonis,0.1506,L,650.0,-1.0
-2026-11-15,OKC @ SAC,2,Isaiah Hartenstein,0.116,L,800.0,-1.0
-2026-11-15,OKC @ SAC,3,Ajay Mitchell,0.1142,W,700.0,7.0
-2026-11-15,SA @ UTAH,1,Victor Wembanyama,0.2755,W,320.0,3.2
-2026-11-15,SA @ UTAH,2,Stephon Castle,0.1162,L,600.0,-1.0
-2026-11-15,SA @ UTAH,3,Devin Vassell,0.1053,L,650.0,-1.0
-2026-11-16,CHI @ CLE,1,Jarrett Allen,0.213,L,,
-2026-11-16,CHI @ CLE,2,Peyton Watson,0.1338,L,,
-2026-11-16,CHI @ CLE,3,Donovan Mitchell,0.1284,W,,
-2026-11-16,GS @ NO,1,Yaxel Lendeborg,0.1248,L,,
-2026-11-16,GS @ NO,2,Saddiq Bey,0.1179,L,,
-2026-11-16,GS @ NO,3,Jeremiah Fears,0.1172,W,,
-2026-11-16,HOU @ MIA,1,Bam Adebayo,0.2096,W,,
-2026-11-16,HOU @ MIA,2,Giannis Antetokounmpo,0.1534,L,,
-2026-11-16,HOU @ MIA,3,Alperen Sengun,0.1255,L,,
-2026-11-16,MEM @ WSH,1,Anthony Davis,0.164,L,,
-2026-11-16,MEM @ WSH,2,Zach Edey,0.1367,W,,
-2026-11-16,MEM @ WSH,3,Cedric Coward,0.1128,L,,
-2026-11-16,ORL @ BOS,1,Jayson Tatum,0.1669,L,,
-2026-11-16,ORL @ BOS,2,Paul George,0.1496,W,,
-2026-11-16,ORL @ BOS,3,Wendell Carter Jr.,0.1172,L,,
-2026-11-16,PHI @ BKN,1,Joel Embiid,0.1403,L,,
-2026-11-16,PHI @ BKN,2,Jaylen Brown,0.1318,L,,
-2026-11-16,PHI @ BKN,3,Michael Porter Jr.,0.1266,L,,
-2026-11-16,PHX @ DEN,1,Nikola Jokic,0.2103,L,,
-2026-11-16,PHX @ DEN,2,Jamal Murray,0.1453,L,,
-2026-11-16,PHX @ DEN,3,Cameron Johnson,0.0955,L,,
-2026-11-16,POR @ MIN,1,Donovan Clingan,0.1231,L,,
-2026-11-16,POR @ MIN,2,LaMelo Ball,0.1212,L,,
-2026-11-16,POR @ MIN,3,Jonathan Kuminga,0.1178,L,,
-2026-11-17,CHA @ LAL,1,Luka Doncic,0.205,L,,
-2026-11-17,CHA @ LAL,2,Naz Reid,0.1289,L,,
-2026-11-17,CHA @ LAL,3,Sandro Mamukelashvili,0.1254,L,,
-2026-11-17,DET @ SA,1,Victor Wembanyama,0.2365,L,,
-2026-11-17,DET @ SA,2,De'Aaron Fox,0.1229,L,,
-2026-11-17,DET @ SA,3,Stephon Castle,0.1012,L,,
-2026-11-17,NY @ TOR,1,Jalen Brunson,0.1425,L,,
-2026-11-17,NY @ TOR,2,Karl-Anthony Towns,0.1407,L,,
-2026-11-17,NY @ TOR,3,Scottie Barnes,0.1263,L,,
-2026-11-17,POR @ MIN,1,Donovan Clingan,0.1237,L,,
-2026-11-17,POR @ MIN,2,LaMelo Ball,0.1224,L,,
-2026-11-17,POR @ MIN,3,Deni Avdija,0.1185,Void,,
-2026-11-17,UTAH @ LAC,1,Darius Garland,0.1529,L,,
-2026-11-17,UTAH @ LAC,2,Brook Lopez,0.1508,L,,
-2026-11-17,UTAH @ LAC,3,Mo Bamba,0.1148,L,,
-2026-11-18,ATL @ OKC,1,Onyeka Okongwu,0.1162,L,,
-2026-11-18,ATL @ OKC,2,Isaiah Hartenstein,0.1157,L,,
-2026-11-18,ATL @ OKC,3,Ajay Mitchell,0.1137,L,,
-2026-11-18,BOS @ DEN,1,Nikola Jokic,0.2005,L,,
-2026-11-18,BOS @ DEN,2,Jamal Murray,0.1335,L,,
-2026-11-18,BOS @ DEN,3,Jayson Tatum,0.1192,W,,
-2026-11-18,CHI @ BKN,1,Michael Porter Jr.,0.1485,L,,
-2026-11-18,CHI @ BKN,2,Day'Ron Sharpe,0.1396,L,,
-2026-11-18,CHI @ BKN,3,Julius Randle,0.1385,L,,
-2026-11-18,DET @ NO,1,John Collins,0.1649,L,,
-2026-11-18,DET @ NO,2,Cade Cunningham,0.1317,Void,,
-2026-11-18,DET @ NO,3,Daniss Jenkins,0.1256,L,,
-2026-11-18,GS @ DAL,1,Cooper Flagg,0.1356,L,,
-2026-11-18,GS @ DAL,2,Yaxel Lendeborg,0.1255,L,,
-2026-11-18,GS @ DAL,3,Brandin Podziemski,0.1082,W,,
-2026-11-18,HOU @ IND,1,Alperen Sengun,0.148,L,,
-2026-11-18,HOU @ IND,2,Ivica Zubac,0.1395,L,,
-2026-11-18,HOU @ IND,3,Kevin Durant,0.1181,L,,
-2026-11-18,MEM @ CLE,1,Jarrett Allen,0.1858,L,,
-2026-11-18,MEM @ CLE,2,Donovan Mitchell,0.1252,L,,
-2026-11-18,MEM @ CLE,3,Zach Edey,0.1112,L,,
-2026-11-18,MIL @ MIA,1,Bam Adebayo,0.2113,L,,
-2026-11-18,MIL @ MIA,2,Giannis Antetokounmpo,0.1568,L,,
-2026-11-18,MIL @ MIA,3,Brayden Burries,0.1069,L,,
-2026-11-18,PHI @ ORL,1,Wendell Carter Jr.,0.1595,L,,
-2026-11-18,PHI @ ORL,2,Franz Wagner,0.1359,L,,
-2026-11-18,PHI @ ORL,3,Joel Embiid,0.1164,L,,
-2026-11-18,PHX @ SAC,1,Domantas Sabonis,0.1648,L,,
-2026-11-18,PHX @ SAC,2,Devin Booker,0.112,L,,
-2026-11-18,PHX @ SAC,3,Jalen Green,0.1087,L,,
-2026-11-18,UTAH @ LAL,1,Luka Doncic,0.2526,W,,
-2026-11-18,UTAH @ LAL,2,Walker Kessler,0.1461,L,,
-2026-11-18,UTAH @ LAL,3,Austin Reaves,0.1379,Void,,
-2026-11-18,WSH @ TOR,1,Anthony Davis,0.1497,W,,
-2026-11-18,WSH @ TOR,2,RJ Barrett,0.1297,Void,,
-2026-11-18,WSH @ TOR,3,Jakob Poeltl,0.1195,L,,
-2026-11-19,GS @ MEM,1,Yaxel Lendeborg,0.1335,L,,
-2026-11-19,GS @ MEM,2,Brandin Podziemski,0.1298,L,,
-2026-11-19,GS @ MEM,3,Isaiah Stewart,0.1198,L,,
-2026-11-19,LAC @ SA,1,Victor Wembanyama,0.2415,L,,
-2026-11-19,LAC @ SA,2,De'Aaron Fox,0.1235,L,,
-2026-11-19,LAC @ SA,3,Devin Vassell,0.1066,L,,
-2026-11-19,NY @ MIN,1,Jalen Brunson,0.1378,L,,
-2026-11-19,NY @ MIN,2,Karl-Anthony Towns,0.1359,L,,
-2026-11-19,NY @ MIN,3,Jaden McDaniels,0.1222,L,,
-2026-11-19,POR @ MIL,1,Donovan Clingan,0.1402,L,,
-2026-11-19,POR @ MIL,2,Deni Avdija,0.1259,Void,,
-2026-11-19,POR @ MIL,3,Damian Lillard,0.1164,W,,
-2026-11-20,CHA @ ATL,1,Onyeka Okongwu,0.1302,L,,
-2026-11-20,CHA @ ATL,2,Naz Reid,0.1165,L,,
-2026-11-20,CHA @ ATL,3,Nickeil Alexander-Walker,0.1086,L,,
-2026-11-20,HOU @ DEN,1,Nikola Jokic,0.1927,L,,
-2026-11-20,HOU @ DEN,2,Alperen Sengun,0.1382,L,,
-2026-11-20,HOU @ DEN,3,Jamal Murray,0.1282,L,,
-2026-11-20,IND @ CLE,1,Jarrett Allen,0.1848,L,,
-2026-11-20,IND @ CLE,2,Donovan Mitchell,0.1258,L,,
-2026-11-20,IND @ CLE,3,Peyton Watson,0.1201,L,,
-2026-11-20,NO @ OKC,1,Aday Mara,0.1668,L,,
-2026-11-20,NO @ OKC,2,Shai Gilgeous-Alexander,0.1175,W,,
-2026-11-20,NO @ OKC,3,Ajay Mitchell,0.115,L,,
-2026-11-20,ORL @ BKN,1,Wendell Carter Jr.,0.1615,L,,
-2026-11-20,ORL @ BKN,2,Franz Wagner,0.1367,L,,
-2026-11-20,ORL @ BKN,3,Desmond Bane,0.1105,W,,
-2026-11-20,PHX @ UTAH,1,Ace Bailey,0.1288,L,,
-2026-11-20,PHX @ UTAH,2,Keyonte George,0.1214,L,,
-2026-11-20,PHX @ UTAH,3,Devin Booker,0.1187,L,,
-2026-11-20,SAC @ LAL,1,Luka Doncic,0.259,L,,
-2026-11-20,SAC @ LAL,2,Walker Kessler,0.1438,L,,
-2026-11-20,SAC @ LAL,3,Domantas Sabonis,0.1106,L,,
-2026-11-20,TOR @ DET,1,Scottie Barnes,0.1485,W,,
-2026-11-20,TOR @ DET,2,John Collins,0.1241,L,,
-2026-11-20,TOR @ DET,3,Jakob Poeltl,0.1122,L,,
-2026-11-20,WSH @ CHI,1,Anthony Davis,0.1696,L,,
-2026-11-20,WSH @ CHI,2,Norman Powell,0.1487,W,,
-2026-11-20,WSH @ CHI,3,Nic Claxton,0.1208,L,,
-2026-11-21,BOS @ SAC,1,Domantas Sabonis,0.1599,L,,
-2026-11-21,BOS @ SAC,2,Paul George,0.1549,L,,
-2026-11-21,BOS @ SAC,3,Neemias Queta,0.1242,L,,
-2026-11-21,LAC @ DAL,1,Brook Lopez,0.1469,L,,
-2026-11-21,LAC @ DAL,2,Darius Garland,0.1423,L,,
-2026-11-21,LAC @ DAL,3,Cooper Flagg,0.1258,W,,
-2026-11-21,MEM @ MIN,1,Zach Edey,0.1279,L,,
-2026-11-21,MEM @ MIN,2,Ty Jerome,0.1254,L,,
-2026-11-21,MEM @ MIN,3,Jaden McDaniels,0.1136,L,,
-2026-11-21,MIL @ PHI,1,Joel Embiid,0.169,L,,
-2026-11-21,MIL @ PHI,2,Tyrese Maxey,0.1463,L,,
-2026-11-21,MIL @ PHI,3,LeBron James,0.1147,W,,
-2026-11-21,NO @ SA,1,Victor Wembanyama,0.2573,L,,
-2026-11-21,NO @ SA,2,De'Aaron Fox,0.1298,L,,
-2026-11-21,NO @ SA,3,Devin Vassell,0.1201,L,,
-2026-11-21,POR @ NY,1,Donovan Clingan,0.146,L,,
-2026-11-21,POR @ NY,2,Jalen Brunson,0.1359,W,,
-2026-11-21,POR @ NY,3,Deni Avdija,0.1336,L,,
-2026-11-22,BOS @ GS,1,Charles Bassey,0.1745,L,,
-2026-11-22,BOS @ GS,2,Brandin Podziemski,0.1322,L,,
-2026-11-22,BOS @ GS,3,Yaxel Lendeborg,0.1271,L,,
-2026-11-22,DAL @ UTAH,1,Cooper Flagg,0.1492,L,,
-2026-11-22,DAL @ UTAH,2,Ace Bailey,0.1437,L,,
-2026-11-22,DAL @ UTAH,3,Keyonte George,0.1278,W,,
-2026-11-22,DEN @ CHI,1,Nikola Jokic,0.2236,L,,
-2026-11-22,DEN @ CHI,2,Jamal Murray,0.1453,L,,
-2026-11-22,DEN @ CHI,3,Jalen Smith,0.1179,L,,
-2026-11-22,DET @ ATL,1,John Collins,0.1335,L,,
-2026-11-22,DET @ ATL,2,Cade Cunningham,0.1201,L,,
-2026-11-22,DET @ ATL,3,Onyeka Okongwu,0.1092,L,,
-2026-11-22,IND @ NY,1,Karl-Anthony Towns,0.1493,L,,
-2026-11-22,IND @ NY,2,Jalen Brunson,0.1454,L,,
-2026-11-22,IND @ NY,3,Ivica Zubac,0.1322,W,,
-2026-11-22,OKC @ MIA,1,Bam Adebayo,0.2289,W,,
-2026-11-22,OKC @ MIA,2,Bobby Portis,0.1222,L,,
-2026-11-22,OKC @ MIA,3,Klay Thompson,0.0978,L,,
-2026-11-22,ORL @ WSH,1,Anthony Davis,0.1634,W,,
-2026-11-22,ORL @ WSH,2,Wendell Carter Jr.,0.1394,L,,
-2026-11-22,ORL @ WSH,3,Franz Wagner,0.12,L,,
-2026-11-23,BKN @ MIN,1,Day'Ron Sharpe,0.1244,L,,
-2026-11-23,BKN @ MIN,2,Michael Porter Jr.,0.1219,L,,
-2026-11-23,BKN @ MIN,3,Julius Randle,0.1171,L,,
-2026-11-23,CLE @ CHI,1,Jarrett Allen,0.1955,L,,
-2026-11-23,CLE @ CHI,2,Donovan Mitchell,0.1366,L,,
-2026-11-23,CLE @ CHI,3,Peyton Watson,0.1283,W,,
-2026-11-23,LAC @ HOU,1,Alperen Sengun,0.1405,L,,
-2026-11-23,LAC @ HOU,2,Brandon Ingram,0.1322,L,,
-2026-11-23,LAC @ HOU,3,Brook Lopez,0.1211,L,,
-2026-11-23,MEM @ CHA,1,Zach Edey,0.1476,L,,
-2026-11-23,MEM @ CHA,2,Ty Jerome,0.1408,L,,
-2026-11-23,MEM @ CHA,3,Cedric Coward,0.1255,L,,
-2026-11-23,MIL @ TOR,1,Scottie Barnes,0.1678,L,,
-2026-11-23,MIL @ TOR,2,Collin Murray-Boyles,0.1541,L,,
-2026-11-23,MIL @ TOR,3,Allen Graves,0.1132,L,,
-2026-11-23,OKC @ IND,1,Ivica Zubac,0.1345,L,,
-2026-11-23,OKC @ IND,2,Shai Gilgeous-Alexander,0.1093,W,,
-2026-11-23,OKC @ IND,3,Andrew Nembhard,0.1051,L,,
-2026-11-23,PHX @ NO,1,Devin Booker,0.1317,L,,
-2026-11-23,PHX @ NO,2,Jalen Green,0.1297,L,,
-2026-11-23,PHX @ NO,3,Dillon Brooks,0.1284,L,,
-2026-11-23,POR @ PHI,1,Jaylen Brown,0.1401,L,,
-2026-11-23,POR @ PHI,2,Tyrese Maxey,0.1304,W,,
-2026-11-23,POR @ PHI,3,LeBron James,0.1239,L,,
-2026-11-23,SA @ SAC,1,Victor Wembanyama,0.2521,Void,,
-2026-11-23,SA @ SAC,2,De'Aaron Fox,0.1253,Void,,
-2026-11-23,SA @ SAC,3,Devin Vassell,0.1236,L,,
-2026-11-23,UTAH @ LAL,1,Luka Doncic,0.2727,L,,
-2026-11-23,UTAH @ LAL,2,Walker Kessler,0.1503,L,,
-2026-11-23,UTAH @ LAL,3,Ziaire Williams,0.0896,L,,
-2026-11-25,BKN @ MIL,1,Day'Ron Sharpe,0.1393,L,,
-2026-11-25,BKN @ MIL,2,Michael Porter Jr.,0.1351,L,,
-2026-11-25,BKN @ MIL,3,Julius Randle,0.1328,L,,
-2026-11-25,CHI @ CHA,1,Nic Claxton,0.154,L,,
-2026-11-25,CHI @ CHA,2,Buddy Hield,0.1302,L,,
-2026-11-25,CHI @ CHA,3,Naz Reid,0.1153,L,,
-2026-11-25,CLE @ NY,1,Jarrett Allen,0.1716,L,,
-2026-11-25,CLE @ NY,2,Donovan Mitchell,0.1201,L,,
-2026-11-25,CLE @ NY,3,Karl-Anthony Towns,0.1197,L,,
-2026-11-25,LAC @ MEM,1,Brandon Ingram,0.1354,L,,
-2026-11-25,LAC @ MEM,2,Ty Jerome,0.1246,L,,
-2026-11-25,LAC @ MEM,3,Brook Lopez,0.1177,L,,
-2026-11-25,MIA @ PHI,1,Bam Adebayo,0.1853,L,,
-2026-11-25,MIA @ PHI,2,Giannis Antetokounmpo,0.1271,W,,
-2026-11-25,MIA @ PHI,3,Jaylen Brown,0.1246,L,,
-2026-11-25,MIN @ OKC,1,Shai Gilgeous-Alexander,0.132,L,,
-2026-11-25,MIN @ OKC,2,Jaden McDaniels,0.1146,L,,
-2026-11-25,MIN @ OKC,3,Isaiah Hartenstein,0.1118,L,,
-2026-11-25,PHX @ HOU,1,Alperen Sengun,0.1599,L,,
-2026-11-25,PHX @ HOU,2,Kevin Durant,0.1254,W,,
-2026-11-25,PHX @ HOU,3,Devin Booker,0.1079,L,,
-2026-11-25,SA @ POR,1,Victor Wembanyama,0.2565,L,,
-2026-11-25,SA @ POR,2,Devin Vassell,0.1332,L,,
-2026-11-25,SA @ POR,3,Stephon Castle,0.1086,L,,
-2026-11-25,SAC @ GS,1,Charles Bassey,0.1816,W,,
-2026-11-25,SAC @ GS,2,Brandin Podziemski,0.1378,L,,
-2026-11-25,SAC @ GS,3,Yaxel Lendeborg,0.1303,L,,
-2026-11-27,ATL @ BOS,1,Paul George,0.1324,L,,
-2026-11-27,ATL @ BOS,2,Jayson Tatum,0.1239,L,,
-2026-11-27,ATL @ BOS,3,Onyeka Okongwu,0.1185,L,,
-2026-11-27,BKN @ TOR,1,Scottie Barnes,0.1589,W,,
-2026-11-27,BKN @ TOR,2,Collin Murray-Boyles,0.1381,L,,
-2026-11-27,BKN @ TOR,3,Day'Ron Sharpe,0.1205,L,,
-2026-11-27,DAL @ PHX,1,Cooper Flagg,0.1525,L,,
-2026-11-27,DAL @ PHX,2,Devin Booker,0.1124,L,,
-2026-11-27,DAL @ PHX,3,Daniel Gafford,0.1121,L,,
-2026-11-27,DEN @ UTAH,1,Nikola Jokic,0.1881,W,,
-2026-11-27,DEN @ UTAH,2,Jamal Murray,0.1241,L,,
-2026-11-27,DEN @ UTAH,3,Ace Bailey,0.1216,L,,
-2026-11-27,GS @ POR,1,Charles Bassey,0.1915,L,,
-2026-11-27,GS @ POR,2,Brandin Podziemski,0.1256,L,,
-2026-11-27,GS @ POR,3,Yaxel Lendeborg,0.1174,L,,
-2026-11-27,LAL @ SA,1,Victor Wembanyama,0.2117,L,,
-2026-11-27,LAL @ SA,2,Luka Doncic,0.1579,W,,
-2026-11-27,LAL @ SA,3,Devin Vassell,0.1049,L,,
-2026-11-27,MEM @ MIN,1,Ty Jerome,0.1217,L,,
-2026-11-27,MEM @ MIN,2,Jaden McDaniels,0.1202,L,,
-2026-11-27,MEM @ MIN,3,Zach Edey,0.1182,L,,
-2026-11-27,MIA @ NY,1,Bam Adebayo,0.2422,L,,
-2026-11-27,MIA @ NY,2,Giannis Antetokounmpo,0.1525,L,,
-2026-11-27,MIA @ NY,3,Karl-Anthony Towns,0.1145,L,,
-2026-11-27,MIL @ DET,1,John Collins,0.1532,L,,
-2026-11-27,MIL @ DET,2,Myles Turner,0.1151,L,,
-2026-11-27,MIL @ DET,3,Daniss Jenkins,0.1095,L,,
-2026-11-27,NO @ LAC,1,Brandon Ingram,0.1529,L,,
-2026-11-27,NO @ LAC,2,Brook Lopez,0.133,L,,
-2026-11-27,NO @ LAC,3,Darius Garland,0.1277,L,,
-2026-11-27,PHI @ IND,1,Joel Embiid,0.1413,L,,
-2026-11-27,PHI @ IND,2,Ivica Zubac,0.1335,L,,
-2026-11-27,PHI @ IND,3,Tyrese Maxey,0.1288,L,,
-2026-11-28,BKN @ CHA,1,Day'Ron Sharpe,0.1352,L,,
-2026-11-28,BKN @ CHA,2,Julius Randle,0.1273,L,,
-2026-11-28,BKN @ CHA,3,Michael Porter Jr.,0.1219,L,,
-2026-11-28,IND @ CHI,1,Ivica Zubac,0.1561,W,,
-2026-11-28,IND @ CHI,2,Jalen Smith,0.1225,L,,
-2026-11-28,IND @ CHI,3,Andrew Nembhard,0.1222,L,,
-2026-11-28,OKC @ MIL,1,Shai Gilgeous-Alexander,0.1598,L,,
-2026-11-28,OKC @ MIL,2,Isaiah Hartenstein,0.129,L,,
-2026-11-28,OKC @ MIL,3,Ajay Mitchell,0.1195,L,,
-2026-11-28,ORL @ WSH,1,Wendell Carter Jr.,0.1615,L,,
-2026-11-28,ORL @ WSH,2,Franz Wagner,0.134,L,,
-2026-11-28,ORL @ WSH,3,Desmond Bane,0.125,L,,
-2026-11-28,PHI @ HOU,1,Tyrese Maxey,0.1653,L,,
-2026-11-28,PHI @ HOU,2,Alperen Sengun,0.1302,L,,
-2026-11-28,PHI @ HOU,3,Jabari Walker,0.1278,L,,
-2026-11-29,ATL @ NY,1,Karl-Anthony Towns,0.1491,L,,
-2026-11-29,ATL @ NY,2,Jalen Brunson,0.1322,L,,
-2026-11-29,ATL @ NY,3,Onyeka Okongwu,0.1077,L,,
-2026-11-29,BOS @ SA,1,Victor Wembanyama,0.2493,W,,
-2026-11-29,BOS @ SA,2,Devin Vassell,0.1189,L,,
-2026-11-29,BOS @ SA,3,De'Aaron Fox,0.1183,L,,
-2026-11-29,DEN @ TOR,1,Scottie Barnes,0.1746,L,,
-2026-11-29,DEN @ TOR,2,Nikola Jokic,0.1502,L,,
-2026-11-29,DEN @ TOR,3,Jakob Poeltl,0.111,L,,
-2026-11-29,LAC @ GS,1,Charles Bassey,0.1693,L,,
-2026-11-29,LAC @ GS,2,Yaxel Lendeborg,0.1187,L,,
-2026-11-29,LAC @ GS,3,Brandin Podziemski,0.1155,L,,
-2026-11-29,LAL @ MEM,1,Luka Doncic,0.2476,L,,
-2026-11-29,LAL @ MEM,2,Austin Reaves,0.1469,L,,
-2026-11-29,LAL @ MEM,3,Walker Kessler,0.1288,W,,
-2026-11-29,MIA @ CLE,1,Bam Adebayo,0.2028,L,,
-2026-11-29,MIA @ CLE,2,Jarrett Allen,0.1358,W,,
-2026-11-29,MIA @ CLE,3,Giannis Antetokounmpo,0.1299,L,,
-2026-11-29,MIN @ SAC,1,Domantas Sabonis,0.1459,L,,
-2026-11-29,MIN @ SAC,2,Jaden McDaniels,0.1394,L,,
-2026-11-29,MIN @ SAC,3,Bones Hyland,0.123,L,,
-2026-11-29,NO @ POR,1,Donovan Clingan,0.152,L,,
-2026-11-29,NO @ POR,2,Ja Morant,0.1486,L,,
-2026-11-29,NO @ POR,3,Deni Avdija,0.1421,W,,
-2026-11-29,ORL @ DET,1,Wendell Carter Jr.,0.1576,L,,
-2026-11-29,ORL @ DET,2,Franz Wagner,0.1289,L,,
-2026-11-29,ORL @ DET,3,Desmond Bane,0.121,W,,
-2026-11-29,PHX @ UTAH,1,Ace Bailey,0.1492,L,,
-2026-11-29,PHX @ UTAH,2,Jusuf Nurkic,0.1455,L,,
-2026-11-29,PHX @ UTAH,3,Keyonte George,0.135,L,,
-2026-11-30,BOS @ DAL,1,Jayson Tatum,0.1579,L,,
-2026-11-30,BOS @ DAL,2,Cooper Flagg,0.1321,L,,
-2026-11-30,BOS @ DAL,3,Neemias Queta,0.1257,L,,
-2026-11-30,DEN @ DET,1,Nikola Jokic,0.2077,L,,
-2026-11-30,DEN @ DET,2,Cameron Johnson,0.1151,L,,
-2026-11-30,DEN @ DET,3,John Collins,0.1142,W,,
-2026-11-30,LAL @ HOU,1,Luka Doncic,0.2242,L,,
-2026-11-30,LAL @ HOU,2,Austin Reaves,0.1335,W,,
-2026-11-30,LAL @ HOU,3,Walker Kessler,0.1167,L,,
-2026-11-30,NO @ SAC,1,Domantas Sabonis,0.1776,L,,
-2026-11-30,NO @ SAC,2,Zion Williamson,0.1151,L,,
-2026-11-30,NO @ SAC,3,Jeremiah Fears,0.1087,L,,
-2026-11-30,OKC @ BKN,1,Shai Gilgeous-Alexander,0.1488,L,,
-2026-11-30,OKC @ BKN,2,Day'Ron Sharpe,0.1305,L,,
-2026-11-30,OKC @ BKN,3,Isaiah Hartenstein,0.1155,L,,
-2026-11-30,SA @ MIL,1,Luke Kornet,0.1208,L,,
-2026-11-30,SA @ MIL,2,Kel'el Ware,0.1191,L,,
-2026-11-30,SA @ MIL,3,Devin Vassell,0.1101,L,,
-2026-11-30,WSH @ CHA,1,Anthony Davis,0.2124,L,,
-2026-11-30,WSH @ CHA,2,Alex Sarr,0.1137,L,,
-2026-11-30,WSH @ CHA,3,Naz Reid,0.1061,L,,
-2026-12-02,BKN @ OKC,1,Shai Gilgeous-Alexander,0.1409,L,,
-2026-12-02,BKN @ OKC,2,Day'Ron Sharpe,0.136,L,,
-2026-12-02,BKN @ OKC,3,Julius Randle,0.1225,L,,
-2026-12-02,CHA @ BOS,1,Paul George,0.1331,L,,
-2026-12-02,CHA @ BOS,2,Jayson Tatum,0.1302,L,,
-2026-12-02,CHA @ BOS,3,Neemias Queta,0.1057,L,,
-2026-12-02,DEN @ PHI,1,Nikola Jokic,0.1791,L,,
-2026-12-02,DEN @ PHI,2,Tyrese Maxey,0.1445,L,,
-2026-12-02,DEN @ PHI,3,Jamal Murray,0.1275,L,,
-2026-12-02,IND @ ATL,1,Ivica Zubac,0.1488,W,,
-2026-12-02,IND @ ATL,2,Jalen Johnson,0.1105,L,,
-2026-12-02,IND @ ATL,3,Andrew Nembhard,0.1074,L,,
-2026-12-02,LAL @ NO,1,Luka Doncic,0.2489,L,,
-2026-12-02,LAL @ NO,2,Austin Reaves,0.1449,L,,
-2026-12-02,LAL @ NO,3,Walker Kessler,0.1268,L,,
-2026-12-02,MEM @ DET,1,John Collins,0.1356,L,,
-2026-12-02,MEM @ DET,2,Zach Edey,0.1323,W,,
-2026-12-02,MEM @ DET,3,Ty Jerome,0.1244,L,,
-2026-12-02,MIN @ LAC,1,Brook Lopez,0.1453,L,,
-2026-12-02,MIN @ LAC,2,Darius Garland,0.1189,L,,
-2026-12-02,MIN @ LAC,3,Jaden McDaniels,0.1179,L,,
-2026-12-02,NY @ MIL,1,Jalen Brunson,0.1439,W,,
-2026-12-02,NY @ MIL,2,Kel'el Ware,0.1181,L,,
-2026-12-02,NY @ MIL,3,Tyler Herro,0.1012,L,,
-2026-12-02,ORL @ DAL,1,Wendell Carter Jr.,0.158,L,,
-2026-12-02,ORL @ DAL,2,Franz Wagner,0.1324,L,,
-2026-12-02,ORL @ DAL,3,Desmond Bane,0.1319,W,,
-2026-12-02,SAC @ PHX,1,Domantas Sabonis,0.1516,L,,
-2026-12-02,SAC @ PHX,2,Devin Booker,0.119,L,,
-2026-12-02,SAC @ PHX,3,Jalen Green,0.1166,Void,,
-2026-12-02,TOR @ SA,1,Victor Wembanyama,0.253,L,,
-2026-12-02,TOR @ SA,2,De'Aaron Fox,0.1175,L,,
-2026-12-02,TOR @ SA,3,Devin Vassell,0.1124,L,,
-2026-12-03,CLE @ CHI,1,Jarrett Allen,0.2179,L,,
-2026-12-03,CLE @ CHI,2,Donovan Mitchell,0.1392,L,,
-2026-12-03,CLE @ CHI,3,Peyton Watson,0.123,L,,
-2026-12-03,UTAH @ POR,1,Ace Bailey,0.1284,L,,
-2026-12-03,UTAH @ POR,2,Donovan Clingan,0.1145,L,,
-2026-12-03,UTAH @ POR,3,Deni Avdija,0.1127,L,,
-2026-12-03,WSH @ MIA,1,Bam Adebayo,0.2142,L,,
-2026-12-03,WSH @ MIA,2,Anthony Davis,0.1523,L,,
-2026-12-03,WSH @ MIA,3,Giannis Antetokounmpo,0.1406,L,,
-2026-12-04,PHI @ ATL,1,Joel Embiid,0.1469,L,,
-2026-12-04,PHI @ ATL,2,Tyrese Maxey,0.1392,W,,
-2026-12-04,PHI @ ATL,3,LeBron James,0.1273,L,,
-2026-12-04,SA @ DAL,1,Victor Wembanyama,0.2621,L,,
-2026-12-04,SA @ DAL,2,De'Aaron Fox,0.1226,L,,
-2026-12-04,SA @ DAL,3,Devin Vassell,0.1175,L,,
-2026-12-05,BOS @ DET,1,John Collins,0.1383,L,,
-2026-12-05,BOS @ DET,2,Paul George,0.1348,W,,
-2026-12-05,BOS @ DET,3,Jayson Tatum,0.1245,L,,
-2026-12-05,MEM @ POR,1,Donovan Clingan,0.1295,L,,
-2026-12-05,MEM @ POR,2,Zach Edey,0.1285,L,,
-2026-12-05,MEM @ POR,3,Deni Avdija,0.1226,L,,
-2026-12-06,LAC @ MIN,1,Brook Lopez,0.1275,L,,
-2026-12-06,LAC @ MIN,2,Brandon Ingram,0.1174,L,,
-2026-12-06,LAC @ MIN,3,Jonathan Kuminga,0.1096,L,,
-2026-12-06,LAL @ OKC,1,Luka Doncic,0.233,L,,
-2026-12-06,LAL @ OKC,2,Austin Reaves,0.1291,L,,
-2026-12-06,LAL @ OKC,3,Walker Kessler,0.113,L,,
-2026-12-06,MIL @ UTAH,1,Ace Bailey,0.1354,L,,
-2026-12-06,MIL @ UTAH,2,Jusuf Nurkic,0.1234,L,,
-2026-12-06,MIL @ UTAH,3,Keyonte George,0.1149,L,,
-2026-12-06,ORL @ CLE,1,Jarrett Allen,0.1611,L,,
-2026-12-06,ORL @ CLE,2,Wendell Carter Jr.,0.1251,L,,
-2026-12-06,ORL @ CLE,3,Desmond Bane,0.1127,L,,
-2026-12-06,PHX @ HOU,1,Alperen Sengun,0.1572,L,,
-2026-12-06,PHX @ HOU,2,Kevin Durant,0.1229,W,,
-2026-12-06,PHX @ HOU,3,Devin Booker,0.1155,L,,
-2026-12-06,SAC @ DEN,1,Nikola Jokic,0.1938,W,,
-2026-12-06,SAC @ DEN,2,Domantas Sabonis,0.1533,L,,
-2026-12-06,SAC @ DEN,3,Jamal Murray,0.1369,L,,
-2026-12-06,WSH @ NY,1,Anthony Davis,0.1738,L,,
-2026-12-06,WSH @ NY,2,Karl-Anthony Towns,0.1444,L,,
-2026-12-06,WSH @ NY,3,Jalen Brunson,0.1355,L,,
-2026-12-07,BKN @ CHI,1,Day'Ron Sharpe,0.1613,L,,
-2026-12-07,BKN @ CHI,2,Julius Randle,0.1415,L,,
-2026-12-07,BKN @ CHI,3,Michael Porter Jr.,0.1289,W,,
-2026-12-07,CHA @ TOR,1,Scottie Barnes,0.1912,W,,
-2026-12-07,CHA @ TOR,2,Jakob Poeltl,0.1267,L,,
-2026-12-07,CHA @ TOR,3,Allen Graves,0.0939,L,,
-2026-12-07,GS @ NO,1,Charles Bassey,0.1674,L,,
-2026-12-07,GS @ NO,2,Stephen Curry,0.1429,W,,
-2026-12-07,GS @ NO,3,Yaxel Lendeborg,0.1243,L,,
-2026-12-07,MIA @ IND,1,Bam Adebayo,0.2192,L,,
-2026-12-07,MIA @ IND,2,Ivica Zubac,0.126,L,,
-2026-12-07,MIA @ IND,3,Bobby Portis,0.1201,L,,
-2026-12-10,CHI @ ORL,1,Wendell Carter Jr.,0.1606,L,,
-2026-12-10,CHI @ ORL,2,Desmond Bane,0.1396,W,,
-2026-12-10,CHI @ ORL,3,Franz Wagner,0.1337,L,,
-2026-12-10,CLE @ MIA,1,Bam Adebayo,0.1938,W,,
-2026-12-10,CLE @ MIA,2,Jarrett Allen,0.1398,L,,
-2026-12-10,CLE @ MIA,3,Giannis Antetokounmpo,0.123,L,,
-2026-12-10,DEN @ GS,1,Nikola Jokic,0.2003,W,,
-2026-12-10,DEN @ GS,2,Jamal Murray,0.1471,L,,
-2026-12-10,DEN @ GS,3,Cameron Johnson,0.1163,L,,
-2026-12-10,DET @ PHI,1,Joel Embiid,0.1351,L,,
-2026-12-10,DET @ PHI,2,Tyrese Maxey,0.1322,L,,
-2026-12-10,DET @ PHI,3,John Collins,0.1218,L,,
-2026-12-10,HOU @ LAC,1,Alperen Sengun,0.1377,L,,
-2026-12-10,HOU @ LAC,2,Brook Lopez,0.1269,L,,
-2026-12-10,HOU @ LAC,3,Brandon Ingram,0.1183,L,,
-2026-12-10,IND @ WSH,1,Anthony Davis,0.1753,L,,
-2026-12-10,IND @ WSH,2,Ivica Zubac,0.1363,L,,
-2026-12-10,IND @ WSH,3,Andrew Nembhard,0.1053,L,,
-2026-12-10,MIN @ SAC,1,Jaden McDaniels,0.1408,L,,
-2026-12-10,MIN @ SAC,2,Domantas Sabonis,0.1272,L,,
-2026-12-10,MIN @ SAC,3,Terrence Shannon Jr.,0.1247,L,,
-2026-12-10,NO @ BKN,1,Day'Ron Sharpe,0.1602,L,,
-2026-12-10,NO @ BKN,2,Julius Randle,0.1432,L,,
-2026-12-10,NO @ BKN,3,Michael Porter Jr.,0.1377,L,,
-2026-12-10,NY @ CHA,1,Karl-Anthony Towns,0.1692,L,,
-2026-12-10,NY @ CHA,2,Jalen Brunson,0.1526,L,,
-2026-12-10,NY @ CHA,3,Grayson Allen,0.1044,L,,
-2026-12-10,OKC @ PHX,1,Devin Booker,0.1447,L,,
-2026-12-10,OKC @ PHX,2,Dillon Brooks,0.126,W,,
-2026-12-10,OKC @ PHX,3,Shai Gilgeous-Alexander,0.1117,L,,
-2026-12-10,POR @ DAL,1,Donovan Clingan,0.1392,W,,
-2026-12-10,POR @ DAL,2,Deni Avdija,0.1377,L,,
-2026-12-10,POR @ DAL,3,Cooper Flagg,0.1237,L,,
-2026-12-10,TOR @ MIL,1,Scottie Barnes,0.1798,L,,
-2026-12-10,TOR @ MIL,2,RJ Barrett,0.1229,L,,
-2026-12-10,TOR @ MIL,3,Jakob Poeltl,0.1141,L,,
-2026-12-10,UTAH @ LAL,1,Austin Reaves,0.1534,L,,
-2026-12-10,UTAH @ LAL,2,Walker Kessler,0.1252,L,,
-2026-12-10,UTAH @ LAL,3,Lauri Markkanen,0.116,L,,
-2026-12-11,SA @ BOS,1,Victor Wembanyama,0.2442,L,,
-2026-12-11,SA @ BOS,2,De'Aaron Fox,0.1166,L,,
-2026-12-11,SA @ BOS,3,Devin Vassell,0.1107,W,,
-2026-12-12,ATL @ POR,1,Deni Avdija,0.137,L,,
-2026-12-12,ATL @ POR,2,Donovan Clingan,0.1306,L,,
-2026-12-12,ATL @ POR,3,Ja Morant,0.1114,L,,
-2026-12-12,CHA @ WSH,1,Anthony Davis,0.1887,L,,
-2026-12-12,CHA @ WSH,2,AJ Dybantsa,0.1113,L,,
-2026-12-12,CHA @ WSH,3,Alex Sarr,0.1081,L,,
-2026-12-12,DEN @ UTAH,1,Nikola Jokic,0.1474,L,,
-2026-12-12,DEN @ UTAH,2,Lauri Markkanen,0.1325,L,,
-2026-12-12,DEN @ UTAH,3,Ace Bailey,0.1253,L,,
-2026-12-12,GS @ CLE,1,Jarrett Allen,0.1421,L,,
-2026-12-12,GS @ CLE,2,Evan Mobley,0.1239,L,,
-2026-12-12,GS @ CLE,3,Charles Bassey,0.1178,L,,
-2026-12-12,MIL @ MEM,1,Zach Edey,0.1424,L,,
-2026-12-12,MIL @ MEM,2,Cedric Coward,0.1294,L,,
-2026-12-12,MIL @ MEM,3,Kel'el Ware,0.126,L,,
-2026-12-12,MIN @ PHX,1,Devin Booker,0.138,L,,
-2026-12-12,MIN @ PHX,2,Dillon Brooks,0.1287,L,,
-2026-12-12,MIN @ PHX,3,Jaden McDaniels,0.1104,L,,
-2026-12-12,NY @ MIA,1,Bam Adebayo,0.2276,L,,
-2026-12-12,NY @ MIA,2,Giannis Antetokounmpo,0.1344,L,,
-2026-12-12,NY @ MIA,3,Karl-Anthony Towns,0.1264,L,,
-2026-12-12,ORL @ PHI,1,Wendell Carter Jr.,0.1341,L,,
-2026-12-12,ORL @ PHI,2,Desmond Bane,0.123,L,,
-2026-12-12,ORL @ PHI,3,Franz Wagner,0.112,L,,
+date,game,rank,player,p,result,odds,pnl_1,tip_raw,tip_cal,team,p_raw,rule_pass,fd_odds,first_scorer,tip_winner
+2026-11-04,ATL @ WSH,1,Anthony Davis,0.1392,L,,,0.71,0.6101,WSH,0.1392,N,,Kingston Flemings,ATL
+2026-11-04,ATL @ WSH,2,Alex Sarr,0.1237,L,,,0.71,0.6101,WSH,0.1237,N,,Kingston Flemings,ATL
+2026-11-04,ATL @ WSH,3,AJ Dybantsa,0.1176,L,,,0.71,0.6101,WSH,0.1176,N,,Kingston Flemings,ATL
+2026-11-04,CHA @ BKN,1,Michael Porter Jr.,0.1427,L,,,0.66,0.5822,BKN,0.1427,N,,Nolan Traore,CHA
+2026-11-04,CHA @ BKN,2,Day'Ron Sharpe,0.1306,L,,,0.66,0.5822,BKN,0.1306,N,,Nolan Traore,CHA
+2026-11-04,CHA @ BKN,3,Brandon Miller,0.1146,L,,,0.34,0.4178,CHA,0.1146,N,,Nolan Traore,CHA
+2026-11-04,CHI @ NY,1,Karl-Anthony Towns,0.1254,L,,,0.65,0.5768,NY,0.1254,N,,Landry Shamet,NY
+2026-11-04,CHI @ NY,2,Jalen Brunson,0.1211,L,,,0.65,0.5768,NY,0.1211,N,,Landry Shamet,NY
+2026-11-04,CHI @ NY,3,Jalen Smith,0.1169,L,,,0.35,0.4232,CHI,0.1169,N,,Landry Shamet,NY
+2026-11-04,CLE @ OKC,1,Ajay Mitchell,0.1338,L,,,0.36,0.4286,OKC,0.1338,N,,Kenrich Williams,CLE
+2026-11-04,CLE @ OKC,2,Jarrett Allen,0.1217,L,,,0.64,0.5714,CLE,0.1217,N,,Kenrich Williams,CLE
+2026-11-04,CLE @ OKC,3,Donovan Mitchell,0.1133,L,,,0.64,0.5714,CLE,0.1133,N,,Kenrich Williams,CLE
+2026-11-04,DAL @ SA,1,Victor Wembanyama,0.2038,W,,,0.95,0.8134,SA,0.2038,Y,,Victor Wembanyama,DAL
+2026-11-04,DAL @ SA,2,Devin Vassell,0.1201,L,,,0.95,0.8134,SA,0.1201,Y,,Victor Wembanyama,DAL
+2026-11-04,DAL @ SA,3,De'Aaron Fox,0.1152,L,,,0.95,0.8134,SA,0.1152,Y,,Victor Wembanyama,DAL
+2026-11-04,IND @ MEM,1,Zach Edey,0.1257,L,,,0.6,0.5505,MEM,0.1257,N,,Braden Smith,MEM
+2026-11-04,IND @ MEM,2,Ty Jerome,0.1138,L,,,0.6,0.5505,MEM,0.1138,N,,Braden Smith,MEM
+2026-11-04,IND @ MEM,3,Andrew Nembhard,0.1119,L,,,0.4,0.4495,IND,0.1119,N,,Braden Smith,MEM
+2026-11-04,LAL @ SAC,1,Luka Doncic,0.1598,L,,,0.68,0.5931,LAL,0.1598,N,,Jake LaRavia,LAL
+2026-11-04,LAL @ SAC,2,Zach LaVine,0.1065,L,,,0.32,0.4069,SAC,0.1065,N,,Jake LaRavia,LAL
+2026-11-04,LAL @ SAC,3,De'Andre Hunter,0.1059,L,,,0.32,0.4069,SAC,0.1059,N,,Jake LaRavia,LAL
+2026-11-04,MIA @ LAC,1,Bam Adebayo,0.1654,L,,,0.7,0.6044,MIA,0.1654,N,,Giannis Antetokounmpo,MIA
+2026-11-04,MIA @ LAC,2,Brook Lopez,0.1116,L,,,0.3,0.3956,LAC,0.1116,N,,Giannis Antetokounmpo,MIA
+2026-11-04,MIA @ LAC,3,Giannis Antetokounmpo,0.1105,W,,,0.7,0.6044,MIA,0.1105,N,,Giannis Antetokounmpo,MIA
+2026-11-04,MIL @ BOS,1,Paul George,0.132,L,,,0.63,0.5661,BOS,0.132,N,,Sam Hauser,MIL
+2026-11-04,MIL @ BOS,2,Myles Turner,0.1156,L,,,0.37,0.4339,MIL,0.1156,N,,Sam Hauser,MIL
+2026-11-04,MIL @ BOS,3,Jaime Jaquez Jr.,0.1107,L,,,0.37,0.4339,MIL,0.1107,N,,Sam Hauser,MIL
+2026-11-04,MIN @ HOU,1,LaMelo Ball,0.1395,W,,,0.56,0.5301,MIN,0.1395,N,,LaMelo Ball,MIN
+2026-11-04,MIN @ HOU,2,Alperen Sengun,0.1232,L,,,0.44,0.4699,HOU,0.1232,N,,LaMelo Ball,MIN
+2026-11-04,MIN @ HOU,3,Kevin Durant,0.1091,L,,,0.44,0.4699,HOU,0.1091,N,,LaMelo Ball,MIN
+2026-11-04,PHI @ DET,1,John Collins,0.1252,L,,,0.45,0.4749,DET,0.1252,N,,Duncan Robinson,PHI
+2026-11-04,PHI @ DET,2,Joel Embiid,0.1154,L,,,0.55,0.5251,PHI,0.1154,N,,Duncan Robinson,PHI
+2026-11-04,PHI @ DET,3,Paul Reed,0.1124,L,,,0.45,0.4749,DET,0.1124,N,,Duncan Robinson,PHI
+2026-11-04,POR @ PHX,1,Jalen Green,0.1383,L,,,0.65,0.5768,PHX,0.1383,N,,Damian Lillard,POR
+2026-11-04,POR @ PHX,2,Devin Booker,0.1211,L,,,0.65,0.5768,PHX,0.1211,N,,Damian Lillard,POR
+2026-11-04,POR @ PHX,3,Scoot Henderson,0.1164,L,,,0.35,0.4232,POR,0.1164,N,,Damian Lillard,POR
+2026-11-04,TOR @ DEN,1,Jamal Murray,0.14,L,,,0.43,0.4648,DEN,0.14,N,,Nikola Jokic,TOR
+2026-11-04,TOR @ DEN,2,RJ Barrett,0.1275,L,,,0.57,0.5352,TOR,0.1275,N,,Nikola Jokic,TOR
+2026-11-04,TOR @ DEN,3,Nikola Jokic,0.1257,W,,,0.43,0.4648,DEN,0.1257,N,,Nikola Jokic,TOR
+2026-11-04,UTAH @ NO,1,Ace Bailey,0.1191,L,,,0.44,0.4699,UTAH,0.1191,N,,Lauri Markkanen,UTAH
+2026-11-04,UTAH @ NO,2,Jeremiah Fears,0.1115,L,,,0.56,0.5301,NO,0.1115,N,,Lauri Markkanen,UTAH
+2026-11-04,UTAH @ NO,3,Karlo Matkovic,0.1089,L,,,0.56,0.5301,NO,0.1089,N,,Lauri Markkanen,UTAH
+2026-11-05,MIA @ GS,1,Bam Adebayo,0.2262,L,,,0.89,0.7399,MIA,0.2262,Y,,Andrew Wiggins,MIA
+2026-11-05,MIA @ GS,2,Giannis Antetokounmpo,0.1642,L,,,0.89,0.7399,MIA,0.1642,Y,,Andrew Wiggins,MIA
+2026-11-05,MIA @ GS,3,Andrew Wiggins,0.1074,W,,,0.89,0.7399,MIA,0.1074,Y,,Andrew Wiggins,MIA
+2026-11-05,ORL @ PHX,1,Wendell Carter Jr.,0.16,L,,,0.58,0.5403,ORL,0.16,N,,Franz Wagner,ORL
+2026-11-05,ORL @ PHX,2,Franz Wagner,0.1298,W,,,0.58,0.5403,ORL,0.1298,N,,Franz Wagner,ORL
+2026-11-05,ORL @ PHX,3,Devin Booker,0.111,L,,,0.42,0.4597,PHX,0.111,N,,Franz Wagner,ORL
+2026-11-06,BOS @ CHA,1,Naz Reid,0.1414,L,,,0.57,0.5352,CHA,0.1414,N,,Jayson Tatum,CHA
+2026-11-06,BOS @ CHA,2,Jayson Tatum,0.1272,W,,,0.43,0.4648,BOS,0.1272,N,,Jayson Tatum,CHA
+2026-11-06,BOS @ CHA,3,Brandon Miller,0.1259,L,,,0.57,0.5352,CHA,0.1259,N,,Jayson Tatum,CHA
+2026-11-06,MIN @ NO,1,Jonathan Kuminga,0.1385,L,,,0.72,0.6159,MIN,0.1385,N,,Karlo Matkovic,NO
+2026-11-06,MIN @ NO,2,LaMelo Ball,0.1309,L,,,0.72,0.6159,MIN,0.1309,N,,Karlo Matkovic,NO
+2026-11-06,MIN @ NO,3,Jaden McDaniels,0.1166,L,,,0.72,0.6159,MIN,0.1166,N,,Karlo Matkovic,NO
+2026-11-06,OKC @ MEM,1,Ty Jerome,0.1416,L,,,0.59,0.5454,MEM,0.1416,N,,Jared McCain,MEM
+2026-11-06,OKC @ MEM,2,Zach Edey,0.1196,L,,,0.59,0.5454,MEM,0.1196,N,,Jared McCain,MEM
+2026-11-06,OKC @ MEM,3,Isaiah Hartenstein,0.1179,L,,,0.41,0.4546,OKC,0.1179,N,,Jared McCain,MEM
+2026-11-06,PHI @ CLE,1,Evan Mobley,0.1441,L,,,0.69,0.5987,CLE,0.1441,N,,VJ Edgecombe,CLE
+2026-11-06,PHI @ CLE,2,Peyton Watson,0.1207,L,,,0.69,0.5987,CLE,0.1207,N,,VJ Edgecombe,CLE
+2026-11-06,PHI @ CLE,3,Donovan Mitchell,0.1084,L,,,0.69,0.5987,CLE,0.1084,N,,VJ Edgecombe,CLE
+2026-11-06,POR @ LAL,1,Luka Doncic,0.1972,W,,,0.59,0.5454,LAL,0.1972,N,,Luka Doncic,LAL
+2026-11-06,POR @ LAL,2,Walker Kessler,0.1327,L,,,0.59,0.5454,LAL,0.1327,N,,Luka Doncic,LAL
+2026-11-06,POR @ LAL,3,Scoot Henderson,0.0984,L,,,0.41,0.4546,POR,0.0984,N,,Luka Doncic,LAL
+2026-11-06,SA @ SAC,1,Victor Wembanyama,0.252,L,,,0.89,0.7399,SA,0.252,Y,,De'Aaron Fox,SA
+2026-11-06,SA @ SAC,2,De'Aaron Fox,0.1183,W,,,0.89,0.7399,SA,0.1183,Y,,De'Aaron Fox,SA
+2026-11-06,SA @ SAC,3,Devin Vassell,0.098,L,,,0.89,0.7399,SA,0.098,Y,,De'Aaron Fox,SA
+2026-11-06,TOR @ MIL,1,RJ Barrett,0.1591,L,,,0.78,0.6531,TOR,0.1591,N,,Jaime Jaquez Jr.,TOR
+2026-11-06,TOR @ MIL,2,Collin Murray-Boyles,0.159,L,,,0.78,0.6531,TOR,0.159,N,,Jaime Jaquez Jr.,TOR
+2026-11-06,TOR @ MIL,3,Jakob Poeltl,0.1263,L,,,0.78,0.6531,TOR,0.1263,N,,Jaime Jaquez Jr.,TOR
+2026-11-06,UTAH @ DAL,1,Lauri Markkanen,0.1231,W,,,0.5,0.5,UTAH,0.1231,N,,Lauri Markkanen,DAL
+2026-11-06,UTAH @ DAL,2,Cooper Flagg,0.1186,L,,,0.5,0.5,DAL,0.1186,N,,Lauri Markkanen,DAL
+2026-11-06,UTAH @ DAL,3,Daniel Gafford,0.1172,L,,,0.5,0.5,DAL,0.1172,N,,Lauri Markkanen,DAL
+2026-11-06,WSH @ ATL,1,Alex Sarr,0.1391,L,,,0.7,0.6044,WSH,0.1391,N,,Nickeil Alexander-Walker,WSH
+2026-11-06,WSH @ ATL,2,AJ Dybantsa,0.1386,L,,,0.7,0.6044,WSH,0.1386,N,,Nickeil Alexander-Walker,WSH
+2026-11-06,WSH @ ATL,3,Deandre Ayton,0.1293,L,,,0.7,0.6044,WSH,0.1293,N,,Nickeil Alexander-Walker,WSH
+2026-11-07,BKN @ ATL,1,Michael Porter Jr.,0.1313,L,,,0.5,0.5,BKN,0.1313,N,,Nolan Traore,ATL
+2026-11-07,BKN @ ATL,2,Julius Randle,0.1197,L,,,0.5,0.5,BKN,0.1197,N,,Nolan Traore,ATL
+2026-11-07,BKN @ ATL,3,Onyeka Okongwu,0.1161,L,,,0.5,0.5,ATL,0.1161,N,,Nolan Traore,ATL
+2026-11-07,DEN @ IND,1,Nikola Jokic,0.1796,L,,,0.55,0.5251,DEN,0.1796,N,,Pascal Siakam,IND
+2026-11-07,DEN @ IND,2,Jamal Murray,0.1425,L,,,0.55,0.5251,DEN,0.1425,N,,Pascal Siakam,IND
+2026-11-07,DEN @ IND,3,Ivica Zubac,0.1224,L,,,0.45,0.4749,IND,0.1224,N,,Pascal Siakam,IND
+2026-11-07,HOU @ PHX,1,Alperen Sengun,0.1496,W,,,0.43,0.4648,HOU,0.1496,N,,Alperen Sengun,HOU
+2026-11-07,HOU @ PHX,2,Dillon Brooks,0.1226,L,,,0.57,0.5352,PHX,0.1226,N,,Alperen Sengun,HOU
+2026-11-07,HOU @ PHX,3,Devin Booker,0.1199,L,,,0.57,0.5352,PHX,0.1199,N,,Alperen Sengun,HOU
+2026-11-07,NY @ CLE,1,Evan Mobley,0.1689,W,,,0.62,0.5609,CLE,0.1689,N,,Evan Mobley,CLE
+2026-11-07,NY @ CLE,2,Karl-Anthony Towns,0.1264,L,,,0.38,0.4391,NY,0.1264,N,,Evan Mobley,CLE
+2026-11-07,NY @ CLE,3,Peyton Watson,0.1195,L,,,0.62,0.5609,CLE,0.1195,N,,Evan Mobley,CLE
+2026-11-07,ORL @ GS,1,Wendell Carter Jr.,0.2055,L,,,0.88,0.7303,ORL,0.2055,Y,,Stephen Curry,ORL
+2026-11-07,ORL @ GS,2,Franz Wagner,0.1588,L,,,0.88,0.7303,ORL,0.1588,Y,,Stephen Curry,ORL
+2026-11-07,ORL @ GS,3,Anthony Black,0.0972,L,,,0.88,0.7303,ORL,0.0972,Y,,Stephen Curry,ORL
+2026-11-07,SA @ POR,1,Victor Wembanyama,0.2399,W,,,0.83,0.6884,SA,0.2399,Y,,Victor Wembanyama,SA
+2026-11-07,SA @ POR,2,De'Aaron Fox,0.1215,L,,,0.83,0.6884,SA,0.1215,Y,,Victor Wembanyama,SA
+2026-11-07,SA @ POR,3,Devin Vassell,0.0956,L,,,0.83,0.6884,SA,0.0956,Y,,Victor Wembanyama,SA
+2026-11-07,WSH @ OKC,1,Ajay Mitchell,0.1308,L,,,0.54,0.52,OKC,0.1308,N,,Aday Mara,OKC
+2026-11-07,WSH @ OKC,2,Isaiah Hartenstein,0.1302,L,,,0.54,0.52,OKC,0.1302,N,,Aday Mara,OKC
+2026-11-07,WSH @ OKC,3,Alex Sarr,0.1251,L,,,0.46,0.48,WSH,0.1251,N,,Aday Mara,OKC
+2026-11-08,BKN @ DAL,1,Michael Porter Jr.,0.1302,L,,,0.51,0.505,BKN,0.1302,N,,Caleb Martin,BKN
+2026-11-08,BKN @ DAL,2,Cooper Flagg,0.1234,L,,,0.49,0.495,DAL,0.1234,N,,Caleb Martin,BKN
+2026-11-08,BKN @ DAL,3,Julius Randle,0.1191,L,,,0.51,0.505,BKN,0.1191,N,,Caleb Martin,BKN
+2026-11-08,BOS @ MIL,1,Jayson Tatum,0.1553,L,,,0.59,0.5454,BOS,0.1553,N,,Brayden Burries,BOS
+2026-11-08,BOS @ MIL,2,Neemias Queta,0.1287,L,,,0.59,0.5454,BOS,0.1287,N,,Brayden Burries,BOS
+2026-11-08,BOS @ MIL,3,Paul George,0.1258,L,,,0.59,0.5454,BOS,0.1258,N,,Brayden Burries,BOS
+2026-11-08,LAL @ DET,1,Luka Doncic,0.2241,Void,,,0.8,0.6667,LAL,0.2241,Y,,Austin Reaves,DET
+2026-11-08,LAL @ DET,2,Walker Kessler,0.1457,L,,,0.8,0.6667,LAL,0.1457,Y,,Austin Reaves,DET
+2026-11-08,LAL @ DET,3,Austin Reaves,0.1038,W,,,0.8,0.6667,LAL,0.1038,Y,,Austin Reaves,DET
+2026-11-08,MIA @ SAC,1,Bam Adebayo,0.2165,L,,,0.83,0.6884,MIA,0.2165,Y,,Darius Acuff Jr.,SAC
+2026-11-08,MIA @ SAC,2,Giannis Antetokounmpo,0.1547,L,,,0.83,0.6884,MIA,0.1547,Y,,Darius Acuff Jr.,SAC
+2026-11-08,MIA @ SAC,3,Andrew Wiggins,0.1101,L,,,0.83,0.6884,MIA,0.1101,Y,,Darius Acuff Jr.,SAC
+2026-11-08,NO @ LAC,1,Brook Lopez,0.1366,L,,,0.64,0.5714,LAC,0.1366,N,,Trey Murphy III,LAC
+2026-11-08,NO @ LAC,2,Darius Garland,0.1271,L,,,0.64,0.5714,LAC,0.1271,N,,Trey Murphy III,LAC
+2026-11-08,NO @ LAC,3,Rui Hachimura,0.1029,L,,,0.64,0.5714,LAC,0.1029,N,,Trey Murphy III,LAC
+2026-11-08,PHI @ CHI,1,Joel Embiid,0.1535,L,,,0.68,0.5931,PHI,0.1535,N,,Isaac Okoro,PHI
+2026-11-08,PHI @ CHI,2,Jaylen Brown,0.1355,L,,,0.68,0.5931,PHI,0.1355,N,,Isaac Okoro,PHI
+2026-11-08,PHI @ CHI,3,Tyrese Maxey,0.1203,L,,,0.68,0.5931,PHI,0.1203,N,,Isaac Okoro,PHI
+2026-11-08,UTAH @ MIN,1,Jonathan Kuminga,0.135,L,,,0.67,0.5876,MIN,0.135,N,,LaMelo Ball,MIN
+2026-11-08,UTAH @ MIN,2,LaMelo Ball,0.1287,W,,,0.67,0.5876,MIN,0.1287,N,,LaMelo Ball,MIN
+2026-11-08,UTAH @ MIN,3,Jaden McDaniels,0.1239,L,,,0.67,0.5876,MIN,0.1239,N,,LaMelo Ball,MIN
+2026-11-09,CLE @ CHA,1,Jarrett Allen,0.1648,W,,,0.69,0.5987,CLE,0.1648,N,,Jarrett Allen,CLE
+2026-11-09,CLE @ CHA,2,Evan Mobley,0.1442,L,,,0.69,0.5987,CLE,0.1442,N,,Jarrett Allen,CLE
+2026-11-09,CLE @ CHA,3,Peyton Watson,0.1222,L,,,0.69,0.5987,CLE,0.1222,N,,Jarrett Allen,CLE
+2026-11-09,DEN @ HOU,1,Nikola Jokic,0.1816,L,,,0.56,0.5301,DEN,0.1816,N,,Jamal Murray,DEN
+2026-11-09,DEN @ HOU,2,Alperen Sengun,0.1528,L,,,0.44,0.4699,HOU,0.1528,N,,Jamal Murray,DEN
+2026-11-09,DEN @ HOU,3,Jamal Murray,0.1351,W,,,0.56,0.5301,DEN,0.1351,N,,Jamal Murray,DEN
+2026-11-09,IND @ DAL,1,Ivica Zubac,0.1395,W,,,0.62,0.5609,IND,0.1395,N,,Ivica Zubac,IND
+2026-11-09,IND @ DAL,2,Cooper Flagg,0.1209,L,,,0.38,0.4391,DAL,0.1209,N,,Ivica Zubac,IND
+2026-11-09,IND @ DAL,3,Andrew Nembhard,0.1177,L,,,0.62,0.5609,IND,0.1177,N,,Ivica Zubac,IND
+2026-11-09,LAL @ ATL,1,Luka Doncic,0.232,L,,,0.71,0.6101,LAL,0.232,Y,,Onyeka Okongwu,LAL
+2026-11-09,LAL @ ATL,2,Walker Kessler,0.1443,L,,,0.71,0.6101,LAL,0.1443,Y,,Onyeka Okongwu,LAL
+2026-11-09,LAL @ ATL,3,Onyeka Okongwu,0.0906,W,,,0.29,0.3899,ATL,0.0906,Y,,Onyeka Okongwu,LAL
+2026-11-09,MEM @ TOR,1,RJ Barrett,0.1411,L,,,0.47,0.485,TOR,0.1411,N,,Ja'Kobe Walter,TOR
+2026-11-09,MEM @ TOR,2,Zach Edey,0.1329,L,,,0.53,0.515,MEM,0.1329,N,,Ja'Kobe Walter,TOR
+2026-11-09,MEM @ TOR,3,Ty Jerome,0.1301,L,,,0.53,0.515,MEM,0.1301,N,,Ja'Kobe Walter,TOR
+2026-11-09,NO @ GS,1,Saddiq Bey,0.1301,L,,,0.61,0.5557,NO,0.1301,N,,Brandin Podziemski,GS
+2026-11-09,NO @ GS,2,Yaxel Lendeborg,0.1157,L,,,0.39,0.4443,GS,0.1157,N,,Brandin Podziemski,GS
+2026-11-09,NO @ GS,3,Stephen Curry,0.1143,L,,,0.39,0.4443,GS,0.1143,N,,Brandin Podziemski,GS
+2026-11-09,SA @ PHX,1,Victor Wembanyama,0.2722,L,,,0.9,0.75,SA,0.2722,Y,,De'Aaron Fox,SA
+2026-11-09,SA @ PHX,2,De'Aaron Fox,0.1283,W,,,0.9,0.75,SA,0.1283,Y,,De'Aaron Fox,SA
+2026-11-09,SA @ PHX,3,Stephon Castle,0.0981,L,,,0.9,0.75,SA,0.0981,Y,,De'Aaron Fox,SA
+2026-11-09,WSH @ DET,1,Paul Reed,0.1319,L,,,0.51,0.505,DET,0.1319,N,,John Collins,WSH
+2026-11-09,WSH @ DET,2,Anthony Davis,0.1284,L,,,0.49,0.495,WSH,0.1284,N,,John Collins,WSH
+2026-11-09,WSH @ DET,3,John Collins,0.1263,W,,,0.51,0.505,DET,0.1263,N,,John Collins,WSH
+2026-11-11,BKN @ NO,1,Michael Porter Jr.,0.1465,L,,,0.64,0.5714,BKN,0.1465,N,,Zion Williamson,NO
+2026-11-11,BKN @ NO,2,Julius Randle,0.128,L,,,0.64,0.5714,BKN,0.128,N,,Zion Williamson,NO
+2026-11-11,BKN @ NO,3,Day'Ron Sharpe,0.1165,L,,,0.64,0.5714,BKN,0.1165,N,,Zion Williamson,NO
+2026-11-11,BOS @ TOR,1,RJ Barrett,0.1486,L,,,0.72,0.6159,TOR,0.1486,N,,Derrick White,TOR
+2026-11-11,BOS @ TOR,2,Collin Murray-Boyles,0.1437,L,,,0.72,0.6159,TOR,0.1437,N,,Derrick White,TOR
+2026-11-11,BOS @ TOR,3,Jayson Tatum,0.1242,L,,,0.28,0.3841,BOS,0.1242,N,,Derrick White,TOR
+2026-11-11,CLE @ NY,1,Jarrett Allen,0.1791,L,,,0.73,0.6218,CLE,0.1791,Y,,Jalen Brunson,NY
+2026-11-11,CLE @ NY,2,Evan Mobley,0.1406,L,,,0.73,0.6218,CLE,0.1406,Y,,Jalen Brunson,NY
+2026-11-11,CLE @ NY,3,Peyton Watson,0.1193,L,,,0.73,0.6218,CLE,0.1193,Y,,Jalen Brunson,NY
+2026-11-11,DEN @ MEM,1,Nikola Jokic,0.1696,L,,,0.41,0.4546,DEN,0.1696,N,,Christian Braun,DEN
+2026-11-11,DEN @ MEM,2,Zach Edey,0.1354,L,,,0.59,0.5454,MEM,0.1354,N,,Christian Braun,DEN
+2026-11-11,DEN @ MEM,3,Ty Jerome,0.1337,L,,,0.59,0.5454,MEM,0.1337,N,,Christian Braun,DEN
+2026-11-11,GS @ HOU,1,Alperen Sengun,0.1835,L,,,0.66,0.5822,HOU,0.1835,N,,Jabari Smith Jr.,HOU
+2026-11-11,GS @ HOU,2,Kevin Durant,0.1325,L,,,0.66,0.5822,HOU,0.1325,N,,Jabari Smith Jr.,HOU
+2026-11-11,GS @ HOU,3,Yaxel Lendeborg,0.1057,L,,,0.34,0.4178,GS,0.1057,N,,Jabari Smith Jr.,HOU
+2026-11-11,LAL @ MIL,1,Luka Doncic,0.2216,L,,,0.66,0.5822,LAL,0.2216,N,,Tyler Herro,LAL
+2026-11-11,LAL @ MIL,2,Walker Kessler,0.1365,L,,,0.66,0.5822,LAL,0.1365,N,,Tyler Herro,LAL
+2026-11-11,LAL @ MIL,3,Austin Reaves,0.115,L,,,0.66,0.5822,LAL,0.115,N,,Tyler Herro,LAL
+2026-11-11,OKC @ POR,1,Donovan Clingan,0.137,L,,,0.65,0.5768,POR,0.137,N,,Aday Mara,OKC
+2026-11-11,OKC @ POR,2,Deni Avdija,0.1211,L,,,0.65,0.5768,POR,0.1211,N,,Aday Mara,OKC
+2026-11-11,OKC @ POR,3,Damian Lillard,0.1201,L,,,0.65,0.5768,POR,0.1201,N,,Aday Mara,OKC
+2026-11-11,ORL @ UTAH,1,Wendell Carter Jr.,0.1792,L,,,0.81,0.6737,ORL,0.1792,Y,,Keyonte George,ORL
+2026-11-11,ORL @ UTAH,2,Franz Wagner,0.151,L,,,0.81,0.6737,ORL,0.151,Y,,Keyonte George,ORL
+2026-11-11,ORL @ UTAH,3,Desmond Bane,0.1136,L,,,0.81,0.6737,ORL,0.1136,Y,,Keyonte George,ORL
+2026-11-11,SA @ CHI,1,Victor Wembanyama,0.2863,L,,,0.95,0.8134,SA,0.2863,Y,,De'Aaron Fox,SA
+2026-11-11,SA @ CHI,2,De'Aaron Fox,0.1342,W,,,0.95,0.8134,SA,0.1342,Y,,De'Aaron Fox,SA
+2026-11-11,SA @ CHI,3,Stephon Castle,0.1088,L,,,0.95,0.8134,SA,0.1088,Y,,De'Aaron Fox,SA
+2026-11-11,WSH @ IND,1,Ivica Zubac,0.1586,L,,,0.6,0.5505,IND,0.1586,N,,Kelly Oubre Jr.,IND
+2026-11-11,WSH @ IND,2,Anthony Davis,0.1314,L,,,0.4,0.4495,WSH,0.1314,N,,Kelly Oubre Jr.,IND
+2026-11-11,WSH @ IND,3,Andrew Nembhard,0.1194,L,,,0.6,0.5505,IND,0.1194,N,,Kelly Oubre Jr.,IND
+2026-11-12,CHA @ PHX,1,Naz Reid,0.1205,L,,,0.44,0.4699,CHA,0.1205,N,,Jalen Green,CHA
+2026-11-12,CHA @ PHX,2,Devin Booker,0.1194,L,,,0.56,0.5301,PHX,0.1194,N,,Jalen Green,CHA
+2026-11-12,CHA @ PHX,3,Dillon Brooks,0.115,L,,,0.56,0.5301,PHX,0.115,N,,Jalen Green,CHA
+2026-11-12,DAL @ MIN,1,LaMelo Ball,0.1331,L,,,0.65,0.5768,MIN,0.1331,N,,Jonathan Kuminga,MIN
+2026-11-12,DAL @ MIN,2,Jonathan Kuminga,0.1264,W,,,0.65,0.5768,MIN,0.1264,N,,Jonathan Kuminga,MIN
+2026-11-12,DAL @ MIN,3,Cooper Flagg,0.1212,L,,,0.35,0.4232,DAL,0.1212,N,,Jonathan Kuminga,MIN
+2026-11-12,DET @ WSH,1,Anthony Davis,0.1842,L,,,0.74,0.6278,WSH,0.1842,Y,,Daniss Jenkins,DET
+2026-11-12,DET @ WSH,2,Alex Sarr,0.1239,L,,,0.74,0.6278,WSH,0.1239,Y,,Daniss Jenkins,DET
+2026-11-12,DET @ WSH,3,John Collins,0.118,L,,,0.26,0.3722,DET,0.118,Y,,Daniss Jenkins,DET
+2026-11-12,TOR @ PHI,1,RJ Barrett,0.1427,L,,,0.68,0.5931,TOR,0.1427,N,,Jakob Poeltl,PHI
+2026-11-12,TOR @ PHI,2,Collin Murray-Boyles,0.1375,L,,,0.68,0.5931,TOR,0.1375,N,,Jakob Poeltl,PHI
+2026-11-12,TOR @ PHI,3,Joel Embiid,0.1118,L,,,0.32,0.4069,PHI,0.1118,N,,Jakob Poeltl,PHI
+2026-11-13,ATL @ CHI,1,Onyeka Okongwu,0.141,L,,,0.68,0.5931,ATL,0.141,N,,Jalen Johnson,ATL
+2026-11-13,ATL @ CHI,2,Kingston Flemings,0.1169,L,,,0.68,0.5931,ATL,0.1169,N,,Jalen Johnson,ATL
+2026-11-13,ATL @ CHI,3,Nickeil Alexander-Walker,0.1166,L,,,0.68,0.5931,ATL,0.1166,N,,Jalen Johnson,ATL
+2026-11-13,CLE @ MIA,1,Bam Adebayo,0.1899,L,,,0.56,0.5301,MIA,0.1899,N,,Giannis Antetokounmpo,CLE
+2026-11-13,CLE @ MIA,2,Jarrett Allen,0.1521,L,,,0.44,0.4699,CLE,0.1521,N,,Giannis Antetokounmpo,CLE
+2026-11-13,CLE @ MIA,3,Giannis Antetokounmpo,0.1335,W,,,0.56,0.5301,MIA,0.1335,N,,Giannis Antetokounmpo,CLE
+2026-11-13,GS @ SA,1,Victor Wembanyama,0.2656,L,,,0.95,0.8134,SA,0.2656,Y,,Stephon Castle,SA
+2026-11-13,GS @ SA,2,De'Aaron Fox,0.1316,L,,,0.95,0.8134,SA,0.1316,Y,,Stephon Castle,SA
+2026-11-13,GS @ SA,3,Stephon Castle,0.1014,W,,,0.95,0.8134,SA,0.1014,Y,,Stephon Castle,SA
+2026-11-13,MEM @ NO,1,Zion Williamson,0.1259,W,,,0.51,0.505,NO,0.1259,N,,Zion Williamson,NO
+2026-11-13,MEM @ NO,2,Ty Jerome,0.1206,L,,,0.49,0.495,MEM,0.1206,N,,Zion Williamson,NO
+2026-11-13,MEM @ NO,3,Isaiah Stewart,0.12,L,,,0.49,0.495,MEM,0.12,N,,Zion Williamson,NO
+2026-11-13,MIL @ ORL,1,Wendell Carter Jr.,0.184,L,,,0.85,0.7042,ORL,0.184,Y,,Franz Wagner,MIL
+2026-11-13,MIL @ ORL,2,Franz Wagner,0.1554,W,,,0.85,0.7042,ORL,0.1554,Y,,Franz Wagner,MIL
+2026-11-13,MIL @ ORL,3,Desmond Bane,0.1161,L,,,0.85,0.7042,ORL,0.1161,Y,,Franz Wagner,MIL
+2026-11-13,NY @ IND,1,Karl-Anthony Towns,0.142,L,,,0.43,0.4648,NY,0.142,N,,Andrew Nembhard,IND
+2026-11-13,NY @ IND,2,Jalen Brunson,0.1393,L,,,0.43,0.4648,NY,0.1393,N,,Andrew Nembhard,IND
+2026-11-13,NY @ IND,3,Ivica Zubac,0.138,L,,,0.57,0.5352,IND,0.138,N,,Andrew Nembhard,IND
+2026-11-13,OKC @ LAC,1,Brook Lopez,0.1363,L,,,0.65,0.5768,LAC,0.1363,N,,Darius Garland,LAC
+2026-11-13,OKC @ LAC,2,Darius Garland,0.1207,W,,,0.65,0.5768,LAC,0.1207,N,,Darius Garland,LAC
+2026-11-13,OKC @ LAC,3,Rui Hachimura,0.1066,L,,,0.65,0.5768,LAC,0.1066,N,,Darius Garland,LAC
+2026-11-13,POR @ SAC,1,Donovan Clingan,0.1324,L,,,0.62,0.5609,POR,0.1324,N,,Sidy Cissoko,POR
+2026-11-13,POR @ SAC,2,Deni Avdija,0.1265,L,,,0.62,0.5609,POR,0.1265,N,,Sidy Cissoko,POR
+2026-11-13,POR @ SAC,3,Damian Lillard,0.1145,L,,,0.62,0.5609,POR,0.1145,N,,Sidy Cissoko,POR
+2026-11-13,UTAH @ HOU,1,Alperen Sengun,0.1811,L,,,0.63,0.5661,HOU,0.1811,N,,Josh Okogie,UTAH
+2026-11-13,UTAH @ HOU,2,Kevin Durant,0.1312,L,,,0.63,0.5661,HOU,0.1312,N,,Josh Okogie,UTAH
+2026-11-13,UTAH @ HOU,3,Ace Bailey,0.1231,L,,,0.37,0.4339,UTAH,0.1231,N,,Josh Okogie,UTAH
+2026-11-14,BKN @ MEM,1,Zach Edey,0.1513,Void,,,0.66,0.5822,MEM,0.1513,N,,Julius Randle,BKN
+2026-11-14,BKN @ MEM,2,Cedric Coward,0.1233,L,,,0.66,0.5822,MEM,0.1233,N,,Julius Randle,BKN
+2026-11-14,BKN @ MEM,3,Michael Porter Jr.,0.1147,Void,,,0.34,0.4178,BKN,0.1147,N,,Julius Randle,BKN
+2026-11-14,CHI @ MIN,1,Jonathan Kuminga,0.1521,L,,,0.78,0.6531,MIN,0.1521,N,,LaMelo Ball,MIN
+2026-11-14,CHI @ MIN,2,LaMelo Ball,0.1448,W,500.0,5.0,0.78,0.6531,MIN,0.1448,N,,LaMelo Ball,MIN
+2026-11-14,CHI @ MIN,3,Jaden McDaniels,0.1302,L,,,0.78,0.6531,MIN,0.1302,N,,LaMelo Ball,MIN
+2026-11-14,DAL @ CLE,1,Thomas Bryant,0.1582,L,,,0.71,0.6101,CLE,0.1582,N,,Meleek Thomas,CLE
+2026-11-14,DAL @ CLE,2,Meleek Thomas,0.1291,W,600.0,6.0,0.71,0.6101,CLE,0.1291,N,,Meleek Thomas,CLE
+2026-11-14,DAL @ CLE,3,Cooper Flagg,0.116,L,,,0.29,0.3899,DAL,0.116,N,,Meleek Thomas,CLE
+2026-11-14,DEN @ NO,1,Nikola Jokic,0.2197,L,,,0.75,0.634,DEN,0.2197,Y,,Jeremiah Fears,DEN
+2026-11-14,DEN @ NO,2,Jamal Murray,0.1518,L,,,0.75,0.634,DEN,0.1518,Y,,Jeremiah Fears,DEN
+2026-11-14,DEN @ NO,3,Saddiq Bey,0.0942,L,,,0.25,0.366,NO,0.0942,Y,,Jeremiah Fears,DEN
+2026-11-14,DET @ MIA,1,Bam Adebayo,0.2059,L,,,0.7,0.6044,MIA,0.2059,Y,,Ausar Thompson,DET
+2026-11-14,DET @ MIA,2,Giannis Antetokounmpo,0.1515,L,,,0.7,0.6044,MIA,0.1515,Y,,Ausar Thompson,DET
+2026-11-14,DET @ MIA,3,John Collins,0.1139,L,,,0.3,0.3956,DET,0.1139,Y,,Ausar Thompson,DET
+2026-11-15,ATL @ MIL,1,Onyeka Okongwu,0.1368,L,,,0.62,0.5609,ATL,0.1368,N,,Kyle Kuzma,MIL
+2026-11-15,ATL @ MIL,2,Jalen Johnson,0.1121,L,,,0.62,0.5609,ATL,0.1121,N,,Kyle Kuzma,MIL
+2026-11-15,ATL @ MIL,3,Nickeil Alexander-Walker,0.1118,L,,,0.62,0.5609,ATL,0.1118,N,,Kyle Kuzma,MIL
+2026-11-15,CHA @ LAC,1,Brook Lopez,0.1514,L,650.0,-1.0,0.73,0.6218,LAC,0.1514,N,,Darius Garland,LAC
+2026-11-15,CHA @ LAC,2,Darius Garland,0.1432,W,490.0,4.9,0.73,0.6218,LAC,0.1432,N,,Darius Garland,LAC
+2026-11-15,CHA @ LAC,3,Rui Hachimura,0.1138,L,600.0,-1.0,0.73,0.6218,LAC,0.1138,N,,Darius Garland,LAC
+2026-11-15,DAL @ BOS,1,Jayson Tatum,0.1467,L,,,0.57,0.5352,BOS,0.1467,N,,Paul George,BOS
+2026-11-15,DAL @ BOS,2,Cooper Flagg,0.1372,L,,,0.43,0.4648,DAL,0.1372,N,,Paul George,BOS
+2026-11-15,DAL @ BOS,3,Paul George,0.1239,W,,,0.57,0.5352,BOS,0.1239,N,,Paul George,BOS
+2026-11-15,HOU @ WSH,1,Anthony Davis,0.1776,L,,,0.6,0.5505,WSH,0.1776,N,,Amen Thompson,WSH
+2026-11-15,HOU @ WSH,2,Alperen Sengun,0.1568,L,,,0.4,0.4495,HOU,0.1568,N,,Amen Thompson,WSH
+2026-11-15,HOU @ WSH,3,Alex Sarr,0.1136,L,,,0.6,0.5505,WSH,0.1136,N,,Amen Thompson,WSH
+2026-11-15,IND @ PHI,1,Jaylen Brown,0.141,L,500.0,-1.0,0.63,0.5661,PHI,0.141,N,,Tyrese Maxey,PHI
+2026-11-15,IND @ PHI,2,Ivica Zubac,0.1239,L,500.0,-1.0,0.37,0.4339,IND,0.1239,N,,Tyrese Maxey,PHI
+2026-11-15,IND @ PHI,3,Tyrese Maxey,0.121,W,700.0,7.0,0.63,0.5661,PHI,0.121,N,,Tyrese Maxey,PHI
+2026-11-15,LAL @ PHX,1,Luka Doncic,0.2476,W,350.0,3.5,0.8,0.6667,LAL,0.2476,Y,,Luka Doncic,LAL
+2026-11-15,LAL @ PHX,2,Walker Kessler,0.1537,L,650.0,-1.0,0.8,0.6667,LAL,0.1537,Y,,Luka Doncic,LAL
+2026-11-15,LAL @ PHX,3,Devin Booker,0.0844,L,650.0,-1.0,0.2,0.3333,PHX,0.0844,Y,,Luka Doncic,LAL
+2026-11-15,NY @ TOR,1,RJ Barrett,0.1355,L,,,0.66,0.5822,TOR,0.1355,N,,Scottie Barnes,TOR
+2026-11-15,NY @ TOR,2,Collin Murray-Boyles,0.1284,L,,,0.66,0.5822,TOR,0.1284,N,,Scottie Barnes,TOR
+2026-11-15,NY @ TOR,3,Karl-Anthony Towns,0.1218,L,,,0.34,0.4178,NY,0.1218,N,,Scottie Barnes,TOR
+2026-11-15,OKC @ SAC,1,Domantas Sabonis,0.1506,L,650.0,-1.0,0.49,0.495,SAC,0.1506,N,,Ajay Mitchell,OKC
+2026-11-15,OKC @ SAC,2,Isaiah Hartenstein,0.116,L,800.0,-1.0,0.51,0.505,OKC,0.116,N,,Ajay Mitchell,OKC
+2026-11-15,OKC @ SAC,3,Ajay Mitchell,0.1142,W,700.0,7.0,0.51,0.505,OKC,0.1142,N,,Ajay Mitchell,OKC
+2026-11-15,SA @ UTAH,1,Victor Wembanyama,0.2755,W,320.0,3.2,0.89,0.7399,SA,0.2755,Y,,Victor Wembanyama,SA
+2026-11-15,SA @ UTAH,2,Stephon Castle,0.1162,L,600.0,-1.0,0.89,0.7399,SA,0.1162,Y,,Victor Wembanyama,SA
+2026-11-15,SA @ UTAH,3,Devin Vassell,0.1053,L,650.0,-1.0,0.89,0.7399,SA,0.1053,Y,,Victor Wembanyama,SA
+2026-11-16,CHI @ CLE,1,Jarrett Allen,0.213,L,,,0.87,0.7212,CLE,0.213,Y,,Donovan Mitchell,CLE
+2026-11-16,CHI @ CLE,2,Peyton Watson,0.1338,L,,,0.87,0.7212,CLE,0.1338,Y,,Donovan Mitchell,CLE
+2026-11-16,CHI @ CLE,3,Donovan Mitchell,0.1284,W,,,0.87,0.7212,CLE,0.1284,Y,,Donovan Mitchell,CLE
+2026-11-16,GS @ NO,1,Yaxel Lendeborg,0.1248,L,,,0.53,0.515,GS,0.1248,N,,Jeremiah Fears,GS
+2026-11-16,GS @ NO,2,Saddiq Bey,0.1179,L,,,0.47,0.485,NO,0.1179,N,,Jeremiah Fears,GS
+2026-11-16,GS @ NO,3,Jeremiah Fears,0.1172,W,,,0.47,0.485,NO,0.1172,N,,Jeremiah Fears,GS
+2026-11-16,HOU @ MIA,1,Bam Adebayo,0.2096,W,,,0.73,0.6218,MIA,0.2096,Y,,Bam Adebayo,MIA
+2026-11-16,HOU @ MIA,2,Giannis Antetokounmpo,0.1534,L,,,0.73,0.6218,MIA,0.1534,Y,,Bam Adebayo,MIA
+2026-11-16,HOU @ MIA,3,Alperen Sengun,0.1255,L,,,0.27,0.3782,HOU,0.1255,Y,,Bam Adebayo,MIA
+2026-11-16,MEM @ WSH,1,Anthony Davis,0.164,L,,,0.5,0.5,WSH,0.164,N,,Zach Edey,WSH
+2026-11-16,MEM @ WSH,2,Zach Edey,0.1367,W,,,0.5,0.5,MEM,0.1367,N,,Zach Edey,WSH
+2026-11-16,MEM @ WSH,3,Cedric Coward,0.1128,L,,,0.5,0.5,MEM,0.1128,N,,Zach Edey,WSH
+2026-11-16,ORL @ BOS,1,Jayson Tatum,0.1669,L,,,0.69,0.5987,BOS,0.1669,N,,Paul George,ORL
+2026-11-16,ORL @ BOS,2,Paul George,0.1496,W,,,0.69,0.5987,BOS,0.1496,N,,Paul George,ORL
+2026-11-16,ORL @ BOS,3,Wendell Carter Jr.,0.1172,L,,,0.31,0.4013,ORL,0.1172,N,,Paul George,ORL
+2026-11-16,PHI @ BKN,1,Joel Embiid,0.1403,L,,,0.55,0.5251,PHI,0.1403,N,,Tyrese Maxey,BKN
+2026-11-16,PHI @ BKN,2,Jaylen Brown,0.1318,L,,,0.55,0.5251,PHI,0.1318,N,,Tyrese Maxey,BKN
+2026-11-16,PHI @ BKN,3,Michael Porter Jr.,0.1266,L,,,0.45,0.4749,BKN,0.1266,N,,Tyrese Maxey,BKN
+2026-11-16,PHX @ DEN,1,Nikola Jokic,0.2103,L,,,0.71,0.6101,DEN,0.2103,Y,,Miles Bridges,PHX
+2026-11-16,PHX @ DEN,2,Jamal Murray,0.1453,L,,,0.71,0.6101,DEN,0.1453,Y,,Miles Bridges,PHX
+2026-11-16,PHX @ DEN,3,Cameron Johnson,0.0955,L,,,0.71,0.6101,DEN,0.0955,Y,,Miles Bridges,PHX
+2026-11-16,POR @ MIN,1,Donovan Clingan,0.1231,L,,,0.54,0.52,POR,0.1231,N,,Jaden McDaniels,POR
+2026-11-16,POR @ MIN,2,LaMelo Ball,0.1212,L,,,0.46,0.48,MIN,0.1212,N,,Jaden McDaniels,POR
+2026-11-16,POR @ MIN,3,Jonathan Kuminga,0.1178,L,,,0.46,0.48,MIN,0.1178,N,,Jaden McDaniels,POR
+2026-11-17,CHA @ LAL,1,Luka Doncic,0.205,L,,,0.48,0.49,LAL,0.205,N,,Kevon Looney,LAL
+2026-11-17,CHA @ LAL,2,Naz Reid,0.1289,L,,,0.52,0.51,CHA,0.1289,N,,Kevon Looney,LAL
+2026-11-17,CHA @ LAL,3,Sandro Mamukelashvili,0.1254,L,,,0.48,0.49,LAL,0.1254,N,,Kevon Looney,LAL
+2026-11-17,DET @ SA,1,Victor Wembanyama,0.2365,L,,,0.85,0.7042,SA,0.2365,Y,,Devin Vassell,SA
+2026-11-17,DET @ SA,2,De'Aaron Fox,0.1229,L,,,0.85,0.7042,SA,0.1229,Y,,Devin Vassell,SA
+2026-11-17,DET @ SA,3,Stephon Castle,0.1012,L,,,0.85,0.7042,SA,0.1012,Y,,Devin Vassell,SA
+2026-11-17,NY @ TOR,1,Jalen Brunson,0.1425,L,,,0.49,0.495,NY,0.1425,N,,Mikal Bridges,TOR
+2026-11-17,NY @ TOR,2,Karl-Anthony Towns,0.1407,L,,,0.49,0.495,NY,0.1407,N,,Mikal Bridges,TOR
+2026-11-17,NY @ TOR,3,Scottie Barnes,0.1263,L,,,0.51,0.505,TOR,0.1263,N,,Mikal Bridges,TOR
+2026-11-17,POR @ MIN,1,Donovan Clingan,0.1237,L,,,0.56,0.5301,POR,0.1237,N,,Jaden McDaniels,POR
+2026-11-17,POR @ MIN,2,LaMelo Ball,0.1224,L,,,0.44,0.4699,MIN,0.1224,N,,Jaden McDaniels,POR
+2026-11-17,POR @ MIN,3,Deni Avdija,0.1185,Void,,,0.56,0.5301,POR,0.1185,N,,Jaden McDaniels,POR
+2026-11-17,UTAH @ LAC,1,Darius Garland,0.1529,L,,,0.77,0.6466,LAC,0.1529,N,,Josh Green,LAC
+2026-11-17,UTAH @ LAC,2,Brook Lopez,0.1508,L,,,0.77,0.6466,LAC,0.1508,N,,Josh Green,LAC
+2026-11-17,UTAH @ LAC,3,Mo Bamba,0.1148,L,,,0.23,0.3534,UTAH,0.1148,N,,Josh Green,LAC
+2026-11-18,ATL @ OKC,1,Onyeka Okongwu,0.1162,L,,,0.45,0.4749,ATL,0.1162,N,,Aday Mara,ATL
+2026-11-18,ATL @ OKC,2,Isaiah Hartenstein,0.1157,L,,,0.55,0.5251,OKC,0.1157,N,,Aday Mara,ATL
+2026-11-18,ATL @ OKC,3,Ajay Mitchell,0.1137,L,,,0.55,0.5251,OKC,0.1137,N,,Aday Mara,ATL
+2026-11-18,BOS @ DEN,1,Nikola Jokic,0.2005,L,,,0.61,0.5557,DEN,0.2005,N,,Jayson Tatum,DEN
+2026-11-18,BOS @ DEN,2,Jamal Murray,0.1335,L,,,0.61,0.5557,DEN,0.1335,N,,Jayson Tatum,DEN
+2026-11-18,BOS @ DEN,3,Jayson Tatum,0.1192,W,,,0.39,0.4443,BOS,0.1192,N,,Jayson Tatum,DEN
+2026-11-18,CHI @ BKN,1,Michael Porter Jr.,0.1485,L,,,0.76,0.6402,BKN,0.1485,N,,Nolan Traore,CHI
+2026-11-18,CHI @ BKN,2,Day'Ron Sharpe,0.1396,L,,,0.76,0.6402,BKN,0.1396,N,,Nolan Traore,CHI
+2026-11-18,CHI @ BKN,3,Julius Randle,0.1385,L,,,0.76,0.6402,BKN,0.1385,N,,Nolan Traore,CHI
+2026-11-18,DET @ NO,1,John Collins,0.1649,L,,,0.77,0.6466,DET,0.1649,N,,Kevin Huerter,DET
+2026-11-18,DET @ NO,2,Cade Cunningham,0.1317,Void,,,0.77,0.6466,DET,0.1317,N,,Kevin Huerter,DET
+2026-11-18,DET @ NO,3,Daniss Jenkins,0.1256,L,,,0.77,0.6466,DET,0.1256,N,,Kevin Huerter,DET
+2026-11-18,GS @ DAL,1,Cooper Flagg,0.1356,L,,,0.35,0.4232,DAL,0.1356,N,,Brandin Podziemski,GS
+2026-11-18,GS @ DAL,2,Yaxel Lendeborg,0.1255,L,,,0.65,0.5768,GS,0.1255,N,,Brandin Podziemski,GS
+2026-11-18,GS @ DAL,3,Brandin Podziemski,0.1082,W,,,0.65,0.5768,GS,0.1082,N,,Brandin Podziemski,GS
+2026-11-18,HOU @ IND,1,Alperen Sengun,0.148,L,,,0.4,0.4495,HOU,0.148,N,,Quenton Jackson,HOU
+2026-11-18,HOU @ IND,2,Ivica Zubac,0.1395,L,,,0.6,0.5505,IND,0.1395,N,,Quenton Jackson,HOU
+2026-11-18,HOU @ IND,3,Kevin Durant,0.1181,L,,,0.4,0.4495,HOU,0.1181,N,,Quenton Jackson,HOU
+2026-11-18,MEM @ CLE,1,Jarrett Allen,0.1858,L,,,0.66,0.5822,CLE,0.1858,N,,Cameron Boozer,CLE
+2026-11-18,MEM @ CLE,2,Donovan Mitchell,0.1252,L,,,0.66,0.5822,CLE,0.1252,N,,Cameron Boozer,CLE
+2026-11-18,MEM @ CLE,3,Zach Edey,0.1112,L,,,0.34,0.4178,MEM,0.1112,N,,Cameron Boozer,CLE
+2026-11-18,MIL @ MIA,1,Bam Adebayo,0.2113,L,,,0.63,0.5661,MIA,0.2113,N,,Klay Thompson,MIA
+2026-11-18,MIL @ MIA,2,Giannis Antetokounmpo,0.1568,L,,,0.63,0.5661,MIA,0.1568,N,,Klay Thompson,MIA
+2026-11-18,MIL @ MIA,3,Brayden Burries,0.1069,L,,,0.37,0.4339,MIL,0.1069,N,,Klay Thompson,MIA
+2026-11-18,PHI @ ORL,1,Wendell Carter Jr.,0.1595,L,,,0.72,0.6159,ORL,0.1595,N,,LeBron James,PHI
+2026-11-18,PHI @ ORL,2,Franz Wagner,0.1359,L,,,0.72,0.6159,ORL,0.1359,N,,LeBron James,PHI
+2026-11-18,PHI @ ORL,3,Joel Embiid,0.1164,L,,,0.28,0.3841,PHI,0.1164,N,,LeBron James,PHI
+2026-11-18,PHX @ SAC,1,Domantas Sabonis,0.1648,L,,,0.55,0.5251,SAC,0.1648,N,,Dillon Brooks,PHX
+2026-11-18,PHX @ SAC,2,Devin Booker,0.112,L,,,0.45,0.4749,PHX,0.112,N,,Dillon Brooks,PHX
+2026-11-18,PHX @ SAC,3,Jalen Green,0.1087,L,,,0.45,0.4749,PHX,0.1087,N,,Dillon Brooks,PHX
+2026-11-18,UTAH @ LAL,1,Luka Doncic,0.2526,W,,,0.88,0.7303,LAL,0.2526,Y,,Luka Doncic,LAL
+2026-11-18,UTAH @ LAL,2,Walker Kessler,0.1461,L,,,0.88,0.7303,LAL,0.1461,Y,,Luka Doncic,LAL
+2026-11-18,UTAH @ LAL,3,Austin Reaves,0.1379,Void,,,0.88,0.7303,LAL,0.1379,Y,,Luka Doncic,LAL
+2026-11-18,WSH @ TOR,1,Anthony Davis,0.1497,W,,,0.46,0.48,WSH,0.1497,N,,Anthony Davis,WSH
+2026-11-18,WSH @ TOR,2,RJ Barrett,0.1297,Void,,,0.54,0.52,TOR,0.1297,N,,Anthony Davis,WSH
+2026-11-18,WSH @ TOR,3,Jakob Poeltl,0.1195,L,,,0.54,0.52,TOR,0.1195,N,,Anthony Davis,WSH
+2026-11-19,GS @ MEM,1,Yaxel Lendeborg,0.1335,L,,,0.75,0.634,GS,0.1335,N,,Jaylen Wells,GS
+2026-11-19,GS @ MEM,2,Brandin Podziemski,0.1298,L,,,0.75,0.634,GS,0.1298,N,,Jaylen Wells,GS
+2026-11-19,GS @ MEM,3,Isaiah Stewart,0.1198,L,,,0.25,0.366,MEM,0.1198,N,,Jaylen Wells,GS
+2026-11-19,LAC @ SA,1,Victor Wembanyama,0.2415,L,,,0.83,0.6884,SA,0.2415,Y,,Darius Garland,SA
+2026-11-19,LAC @ SA,2,De'Aaron Fox,0.1235,L,,,0.83,0.6884,SA,0.1235,Y,,Darius Garland,SA
+2026-11-19,LAC @ SA,3,Devin Vassell,0.1066,L,,,0.83,0.6884,SA,0.1066,Y,,Darius Garland,SA
+2026-11-19,NY @ MIN,1,Jalen Brunson,0.1378,L,,,0.43,0.4648,NY,0.1378,N,,Ayo Dosunmu,NY
+2026-11-19,NY @ MIN,2,Karl-Anthony Towns,0.1359,L,,,0.43,0.4648,NY,0.1359,N,,Ayo Dosunmu,NY
+2026-11-19,NY @ MIN,3,Jaden McDaniels,0.1222,L,,,0.57,0.5352,MIN,0.1222,N,,Ayo Dosunmu,NY
+2026-11-19,POR @ MIL,1,Donovan Clingan,0.1402,L,,,0.62,0.5609,POR,0.1402,N,,Damian Lillard,MIL
+2026-11-19,POR @ MIL,2,Deni Avdija,0.1259,Void,,,0.62,0.5609,POR,0.1259,N,,Damian Lillard,MIL
+2026-11-19,POR @ MIL,3,Damian Lillard,0.1164,W,,,0.62,0.5609,POR,0.1164,N,,Damian Lillard,MIL
+2026-11-20,CHA @ ATL,1,Onyeka Okongwu,0.1302,L,,,0.62,0.5609,ATL,0.1302,N,,Jalen Johnson,CHA
+2026-11-20,CHA @ ATL,2,Naz Reid,0.1165,L,,,0.38,0.4391,CHA,0.1165,N,,Jalen Johnson,CHA
+2026-11-20,CHA @ ATL,3,Nickeil Alexander-Walker,0.1086,L,,,0.62,0.5609,ATL,0.1086,N,,Jalen Johnson,CHA
+2026-11-20,HOU @ DEN,1,Nikola Jokic,0.1927,L,,,0.62,0.5609,DEN,0.1927,N,,Cameron Johnson,DEN
+2026-11-20,HOU @ DEN,2,Alperen Sengun,0.1382,L,,,0.38,0.4391,HOU,0.1382,N,,Cameron Johnson,DEN
+2026-11-20,HOU @ DEN,3,Jamal Murray,0.1282,L,,,0.62,0.5609,DEN,0.1282,N,,Cameron Johnson,DEN
+2026-11-20,IND @ CLE,1,Jarrett Allen,0.1848,L,,,0.7,0.6044,CLE,0.1848,Y,,Kelly Oubre Jr.,IND
+2026-11-20,IND @ CLE,2,Donovan Mitchell,0.1258,L,,,0.7,0.6044,CLE,0.1258,Y,,Kelly Oubre Jr.,IND
+2026-11-20,IND @ CLE,3,Peyton Watson,0.1201,L,,,0.7,0.6044,CLE,0.1201,Y,,Kelly Oubre Jr.,IND
+2026-11-20,NO @ OKC,1,Aday Mara,0.1668,L,,,0.74,0.6278,OKC,0.1668,N,,Shai Gilgeous-Alexander,OKC
+2026-11-20,NO @ OKC,2,Shai Gilgeous-Alexander,0.1175,W,,,0.74,0.6278,OKC,0.1175,N,,Shai Gilgeous-Alexander,OKC
+2026-11-20,NO @ OKC,3,Ajay Mitchell,0.115,L,,,0.74,0.6278,OKC,0.115,N,,Shai Gilgeous-Alexander,OKC
+2026-11-20,ORL @ BKN,1,Wendell Carter Jr.,0.1615,L,,,0.73,0.6218,ORL,0.1615,N,,Desmond Bane,BKN
+2026-11-20,ORL @ BKN,2,Franz Wagner,0.1367,L,,,0.73,0.6218,ORL,0.1367,N,,Desmond Bane,BKN
+2026-11-20,ORL @ BKN,3,Desmond Bane,0.1105,W,,,0.73,0.6218,ORL,0.1105,N,,Desmond Bane,BKN
+2026-11-20,PHX @ UTAH,1,Ace Bailey,0.1288,L,,,0.46,0.48,UTAH,0.1288,N,,Jalen Green,UTAH
+2026-11-20,PHX @ UTAH,2,Keyonte George,0.1214,L,,,0.46,0.48,UTAH,0.1214,N,,Jalen Green,UTAH
+2026-11-20,PHX @ UTAH,3,Devin Booker,0.1187,L,,,0.54,0.52,PHX,0.1187,N,,Jalen Green,UTAH
+2026-11-20,SAC @ LAL,1,Luka Doncic,0.259,L,,,0.8,0.6667,LAL,0.259,Y,,Matisse Thybulle,LAL
+2026-11-20,SAC @ LAL,2,Walker Kessler,0.1438,L,,,0.8,0.6667,LAL,0.1438,Y,,Matisse Thybulle,LAL
+2026-11-20,SAC @ LAL,3,Domantas Sabonis,0.1106,L,,,0.2,0.3333,SAC,0.1106,Y,,Matisse Thybulle,LAL
+2026-11-20,TOR @ DET,1,Scottie Barnes,0.1485,W,,,0.54,0.52,TOR,0.1485,N,,Scottie Barnes,TOR
+2026-11-20,TOR @ DET,2,John Collins,0.1241,L,,,0.46,0.48,DET,0.1241,N,,Scottie Barnes,TOR
+2026-11-20,TOR @ DET,3,Jakob Poeltl,0.1122,L,,,0.54,0.52,TOR,0.1122,N,,Scottie Barnes,TOR
+2026-11-20,WSH @ CHI,1,Anthony Davis,0.1696,L,,,0.49,0.495,WSH,0.1696,N,,Norman Powell,WSH
+2026-11-20,WSH @ CHI,2,Norman Powell,0.1487,W,,,0.51,0.505,CHI,0.1487,N,,Norman Powell,WSH
+2026-11-20,WSH @ CHI,3,Nic Claxton,0.1208,L,,,0.51,0.505,CHI,0.1208,N,,Norman Powell,WSH
+2026-11-21,BOS @ SAC,1,Domantas Sabonis,0.1599,L,,,0.47,0.485,SAC,0.1599,N,,Payton Pritchard,BOS
+2026-11-21,BOS @ SAC,2,Paul George,0.1549,L,,,0.53,0.515,BOS,0.1549,N,,Payton Pritchard,BOS
+2026-11-21,BOS @ SAC,3,Neemias Queta,0.1242,L,,,0.53,0.515,BOS,0.1242,N,,Payton Pritchard,BOS
+2026-11-21,LAC @ DAL,1,Brook Lopez,0.1469,L,,,0.78,0.6531,LAC,0.1469,N,,Cooper Flagg,DAL
+2026-11-21,LAC @ DAL,2,Darius Garland,0.1423,L,,,0.78,0.6531,LAC,0.1423,N,,Cooper Flagg,DAL
+2026-11-21,LAC @ DAL,3,Cooper Flagg,0.1258,W,,,0.22,0.3469,DAL,0.1258,N,,Cooper Flagg,DAL
+2026-11-21,MEM @ MIN,1,Zach Edey,0.1279,L,,,0.51,0.505,MEM,0.1279,N,,Ayo Dosunmu,MIN
+2026-11-21,MEM @ MIN,2,Ty Jerome,0.1254,L,,,0.51,0.505,MEM,0.1254,N,,Ayo Dosunmu,MIN
+2026-11-21,MEM @ MIN,3,Jaden McDaniels,0.1136,L,,,0.49,0.495,MIN,0.1136,N,,Ayo Dosunmu,MIN
+2026-11-21,MIL @ PHI,1,Joel Embiid,0.169,L,,,0.67,0.5876,PHI,0.169,N,,LeBron James,PHI
+2026-11-21,MIL @ PHI,2,Tyrese Maxey,0.1463,L,,,0.67,0.5876,PHI,0.1463,N,,LeBron James,PHI
+2026-11-21,MIL @ PHI,3,LeBron James,0.1147,W,,,0.67,0.5876,PHI,0.1147,N,,LeBron James,PHI
+2026-11-21,NO @ SA,1,Victor Wembanyama,0.2573,L,,,0.97,0.8504,SA,0.2573,Y,,Julian Champagnie,SA
+2026-11-21,NO @ SA,2,De'Aaron Fox,0.1298,L,,,0.97,0.8504,SA,0.1298,Y,,Julian Champagnie,SA
+2026-11-21,NO @ SA,3,Devin Vassell,0.1201,L,,,0.97,0.8504,SA,0.1201,Y,,Julian Champagnie,SA
+2026-11-21,POR @ NY,1,Donovan Clingan,0.146,L,,,0.74,0.6278,POR,0.146,N,,Jalen Brunson,NY
+2026-11-21,POR @ NY,2,Jalen Brunson,0.1359,W,,,0.26,0.3722,NY,0.1359,N,,Jalen Brunson,NY
+2026-11-21,POR @ NY,3,Deni Avdija,0.1336,L,,,0.74,0.6278,POR,0.1336,N,,Jalen Brunson,NY
+2026-11-22,BOS @ GS,1,Charles Bassey,0.1745,L,,,0.84,0.6962,GS,0.1745,Y,,Draymond Green,GS
+2026-11-22,BOS @ GS,2,Brandin Podziemski,0.1322,L,,,0.84,0.6962,GS,0.1322,Y,,Draymond Green,GS
+2026-11-22,BOS @ GS,3,Yaxel Lendeborg,0.1271,L,,,0.84,0.6962,GS,0.1271,Y,,Draymond Green,GS
+2026-11-22,DAL @ UTAH,1,Cooper Flagg,0.1492,L,,,0.42,0.4597,DAL,0.1492,N,,Keyonte George,UTAH
+2026-11-22,DAL @ UTAH,2,Ace Bailey,0.1437,L,,,0.58,0.5403,UTAH,0.1437,N,,Keyonte George,UTAH
+2026-11-22,DAL @ UTAH,3,Keyonte George,0.1278,W,,,0.58,0.5403,UTAH,0.1278,N,,Keyonte George,UTAH
+2026-11-22,DEN @ CHI,1,Nikola Jokic,0.2236,L,,,0.77,0.6466,DEN,0.2236,Y,,Buddy Hield,CHI
+2026-11-22,DEN @ CHI,2,Jamal Murray,0.1453,L,,,0.77,0.6466,DEN,0.1453,Y,,Buddy Hield,CHI
+2026-11-22,DEN @ CHI,3,Jalen Smith,0.1179,L,,,0.23,0.3534,CHI,0.1179,Y,,Buddy Hield,CHI
+2026-11-22,DET @ ATL,1,John Collins,0.1335,L,,,0.56,0.5301,DET,0.1335,N,,Jalen Johnson,ATL
+2026-11-22,DET @ ATL,2,Cade Cunningham,0.1201,L,,,0.56,0.5301,DET,0.1201,N,,Jalen Johnson,ATL
+2026-11-22,DET @ ATL,3,Onyeka Okongwu,0.1092,L,,,0.44,0.4699,ATL,0.1092,N,,Jalen Johnson,ATL
+2026-11-22,IND @ NY,1,Karl-Anthony Towns,0.1493,L,,,0.45,0.4749,NY,0.1493,N,,Ivica Zubac,IND
+2026-11-22,IND @ NY,2,Jalen Brunson,0.1454,L,,,0.45,0.4749,NY,0.1454,N,,Ivica Zubac,IND
+2026-11-22,IND @ NY,3,Ivica Zubac,0.1322,W,,,0.55,0.5251,IND,0.1322,N,,Ivica Zubac,IND
+2026-11-22,OKC @ MIA,1,Bam Adebayo,0.2289,W,,,0.71,0.6101,MIA,0.2289,Y,,Bam Adebayo,MIA
+2026-11-22,OKC @ MIA,2,Bobby Portis,0.1222,L,,,0.71,0.6101,MIA,0.1222,Y,,Bam Adebayo,MIA
+2026-11-22,OKC @ MIA,3,Klay Thompson,0.0978,L,,,0.71,0.6101,MIA,0.0978,Y,,Bam Adebayo,MIA
+2026-11-22,ORL @ WSH,1,Anthony Davis,0.1634,W,,,0.46,0.48,WSH,0.1634,N,,Anthony Davis,ORL
+2026-11-22,ORL @ WSH,2,Wendell Carter Jr.,0.1394,L,,,0.54,0.52,ORL,0.1394,N,,Anthony Davis,ORL
+2026-11-22,ORL @ WSH,3,Franz Wagner,0.12,L,,,0.54,0.52,ORL,0.12,N,,Anthony Davis,ORL
+2026-11-23,BKN @ MIN,1,Day'Ron Sharpe,0.1244,L,,,0.47,0.485,BKN,0.1244,N,,Jonathan Kuminga,MIN
+2026-11-23,BKN @ MIN,2,Michael Porter Jr.,0.1219,L,,,0.47,0.485,BKN,0.1219,N,,Jonathan Kuminga,MIN
+2026-11-23,BKN @ MIN,3,Julius Randle,0.1171,L,,,0.47,0.485,BKN,0.1171,N,,Jonathan Kuminga,MIN
+2026-11-23,CLE @ CHI,1,Jarrett Allen,0.1955,L,,,0.83,0.6884,CLE,0.1955,Y,,Peyton Watson,CLE
+2026-11-23,CLE @ CHI,2,Donovan Mitchell,0.1366,L,,,0.83,0.6884,CLE,0.1366,Y,,Peyton Watson,CLE
+2026-11-23,CLE @ CHI,3,Peyton Watson,0.1283,W,,,0.83,0.6884,CLE,0.1283,Y,,Peyton Watson,CLE
+2026-11-23,LAC @ HOU,1,Alperen Sengun,0.1405,L,,,0.34,0.4178,HOU,0.1405,N,,Amen Thompson,LAC
+2026-11-23,LAC @ HOU,2,Brandon Ingram,0.1322,L,,,0.66,0.5822,LAC,0.1322,N,,Amen Thompson,LAC
+2026-11-23,LAC @ HOU,3,Brook Lopez,0.1211,L,,,0.66,0.5822,LAC,0.1211,N,,Amen Thompson,LAC
+2026-11-23,MEM @ CHA,1,Zach Edey,0.1476,L,,,0.62,0.5609,MEM,0.1476,N,,Coby White,CHA
+2026-11-23,MEM @ CHA,2,Ty Jerome,0.1408,L,,,0.62,0.5609,MEM,0.1408,N,,Coby White,CHA
+2026-11-23,MEM @ CHA,3,Cedric Coward,0.1255,L,,,0.62,0.5609,MEM,0.1255,N,,Coby White,CHA
+2026-11-23,MIL @ TOR,1,Scottie Barnes,0.1678,L,,,0.72,0.6159,TOR,0.1678,N,,Jakob Poeltl,MIL
+2026-11-23,MIL @ TOR,2,Collin Murray-Boyles,0.1541,L,,,0.72,0.6159,TOR,0.1541,N,,Jakob Poeltl,MIL
+2026-11-23,MIL @ TOR,3,Allen Graves,0.1132,L,,,0.72,0.6159,TOR,0.1132,N,,Jakob Poeltl,MIL
+2026-11-23,OKC @ IND,1,Ivica Zubac,0.1345,L,,,0.59,0.5454,IND,0.1345,N,,Shai Gilgeous-Alexander,OKC
+2026-11-23,OKC @ IND,2,Shai Gilgeous-Alexander,0.1093,W,,,0.41,0.4546,OKC,0.1093,N,,Shai Gilgeous-Alexander,OKC
+2026-11-23,OKC @ IND,3,Andrew Nembhard,0.1051,L,,,0.59,0.5454,IND,0.1051,N,,Shai Gilgeous-Alexander,OKC
+2026-11-23,PHX @ NO,1,Devin Booker,0.1317,L,,,0.75,0.634,PHX,0.1317,N,,Herbert Jones,NO
+2026-11-23,PHX @ NO,2,Jalen Green,0.1297,L,,,0.75,0.634,PHX,0.1297,N,,Herbert Jones,NO
+2026-11-23,PHX @ NO,3,Dillon Brooks,0.1284,L,,,0.75,0.634,PHX,0.1284,N,,Herbert Jones,NO
+2026-11-23,POR @ PHI,1,Jaylen Brown,0.1401,L,,,0.6,0.5505,PHI,0.1401,N,,Tyrese Maxey,PHI
+2026-11-23,POR @ PHI,2,Tyrese Maxey,0.1304,W,,,0.6,0.5505,PHI,0.1304,N,,Tyrese Maxey,PHI
+2026-11-23,POR @ PHI,3,LeBron James,0.1239,L,,,0.6,0.5505,PHI,0.1239,N,,Tyrese Maxey,PHI
+2026-11-23,SA @ SAC,1,Victor Wembanyama,0.2521,Void,,,,,SA,,,,De'Andre Hunter,SA
+2026-11-23,SA @ SAC,2,De'Aaron Fox,0.1253,Void,,,,,SA,,,,De'Andre Hunter,SA
+2026-11-23,SA @ SAC,3,Devin Vassell,0.1236,L,,,,,SA,,,,De'Andre Hunter,SA
+2026-11-23,UTAH @ LAL,1,Luka Doncic,0.2727,L,,,0.92,0.7723,LAL,0.2727,Y,,Darryn Peterson,LAL
+2026-11-23,UTAH @ LAL,2,Walker Kessler,0.1503,L,,,0.92,0.7723,LAL,0.1503,Y,,Darryn Peterson,LAL
+2026-11-23,UTAH @ LAL,3,Ziaire Williams,0.0896,L,,,0.92,0.7723,LAL,0.0896,Y,,Darryn Peterson,LAL
+2026-11-25,BKN @ MIL,1,Day'Ron Sharpe,0.1393,L,,,0.62,0.5609,BKN,0.1393,N,,Jaime Jaquez Jr.,MIL
+2026-11-25,BKN @ MIL,2,Michael Porter Jr.,0.1351,L,,,0.62,0.5609,BKN,0.1351,N,,Jaime Jaquez Jr.,MIL
+2026-11-25,BKN @ MIL,3,Julius Randle,0.1328,L,,,0.62,0.5609,BKN,0.1328,N,,Jaime Jaquez Jr.,MIL
+2026-11-25,CHI @ CHA,1,Nic Claxton,0.154,L,,,0.72,0.6159,CHI,0.154,N,,Matas Buzelis,CHI
+2026-11-25,CHI @ CHA,2,Buddy Hield,0.1302,L,,,0.72,0.6159,CHI,0.1302,N,,Matas Buzelis,CHI
+2026-11-25,CHI @ CHA,3,Naz Reid,0.1153,L,,,0.28,0.3841,CHA,0.1153,N,,Matas Buzelis,CHI
+2026-11-25,CLE @ NY,1,Jarrett Allen,0.1716,L,,,0.73,0.6218,CLE,0.1716,Y,,Landry Shamet,NY
+2026-11-25,CLE @ NY,2,Donovan Mitchell,0.1201,L,,,0.73,0.6218,CLE,0.1201,Y,,Landry Shamet,NY
+2026-11-25,CLE @ NY,3,Karl-Anthony Towns,0.1197,L,,,0.27,0.3782,NY,0.1197,Y,,Landry Shamet,NY
+2026-11-25,LAC @ MEM,1,Brandon Ingram,0.1354,L,,,0.65,0.5768,LAC,0.1354,N,,Jaylen Wells,MEM
+2026-11-25,LAC @ MEM,2,Ty Jerome,0.1246,L,,,0.35,0.4232,MEM,0.1246,N,,Jaylen Wells,MEM
+2026-11-25,LAC @ MEM,3,Brook Lopez,0.1177,L,,,0.65,0.5768,LAC,0.1177,N,,Jaylen Wells,MEM
+2026-11-25,MIA @ PHI,1,Bam Adebayo,0.1853,L,,,0.44,0.4699,MIA,0.1853,N,,Giannis Antetokounmpo,MIA
+2026-11-25,MIA @ PHI,2,Giannis Antetokounmpo,0.1271,W,,,0.44,0.4699,MIA,0.1271,N,,Giannis Antetokounmpo,MIA
+2026-11-25,MIA @ PHI,3,Jaylen Brown,0.1246,L,,,0.56,0.5301,PHI,0.1246,N,,Giannis Antetokounmpo,MIA
+2026-11-25,MIN @ OKC,1,Shai Gilgeous-Alexander,0.132,L,,,0.46,0.48,OKC,0.132,N,,Rudy Gobert,MIN
+2026-11-25,MIN @ OKC,2,Jaden McDaniels,0.1146,L,,,0.54,0.52,MIN,0.1146,N,,Rudy Gobert,MIN
+2026-11-25,MIN @ OKC,3,Isaiah Hartenstein,0.1118,L,,,0.46,0.48,OKC,0.1118,N,,Rudy Gobert,MIN
+2026-11-25,PHX @ HOU,1,Alperen Sengun,0.1599,L,,,0.54,0.52,HOU,0.1599,N,,Kevin Durant,HOU
+2026-11-25,PHX @ HOU,2,Kevin Durant,0.1254,W,,,0.54,0.52,HOU,0.1254,N,,Kevin Durant,HOU
+2026-11-25,PHX @ HOU,3,Devin Booker,0.1079,L,,,0.46,0.48,PHX,0.1079,N,,Kevin Durant,HOU
+2026-11-25,SA @ POR,1,Victor Wembanyama,0.2565,L,,,0.88,0.7303,SA,0.2565,Y,,Julian Champagnie,POR
+2026-11-25,SA @ POR,2,Devin Vassell,0.1332,L,,,0.88,0.7303,SA,0.1332,Y,,Julian Champagnie,POR
+2026-11-25,SA @ POR,3,Stephon Castle,0.1086,L,,,0.88,0.7303,SA,0.1086,Y,,Julian Champagnie,POR
+2026-11-25,SAC @ GS,1,Charles Bassey,0.1816,W,,,0.9,0.75,GS,0.1816,Y,,Charles Bassey,GS
+2026-11-25,SAC @ GS,2,Brandin Podziemski,0.1378,L,,,0.9,0.75,GS,0.1378,Y,,Charles Bassey,GS
+2026-11-25,SAC @ GS,3,Yaxel Lendeborg,0.1303,L,,,0.9,0.75,GS,0.1303,Y,,Charles Bassey,GS
+2026-11-27,ATL @ BOS,1,Paul George,0.1324,L,,,0.45,0.4749,BOS,0.1324,N,,Hugo Gonzalez,BOS
+2026-11-27,ATL @ BOS,2,Jayson Tatum,0.1239,L,,,0.45,0.4749,BOS,0.1239,N,,Hugo Gonzalez,BOS
+2026-11-27,ATL @ BOS,3,Onyeka Okongwu,0.1185,L,,,0.55,0.5251,ATL,0.1185,N,,Hugo Gonzalez,BOS
+2026-11-27,BKN @ TOR,1,Scottie Barnes,0.1589,W,,,0.61,0.5557,TOR,0.1589,N,,Scottie Barnes,TOR
+2026-11-27,BKN @ TOR,2,Collin Murray-Boyles,0.1381,L,,,0.61,0.5557,TOR,0.1381,N,,Scottie Barnes,TOR
+2026-11-27,BKN @ TOR,3,Day'Ron Sharpe,0.1205,L,,,0.39,0.4443,BKN,0.1205,N,,Scottie Barnes,TOR
+2026-11-27,DAL @ PHX,1,Cooper Flagg,0.1525,L,,,0.49,0.495,DAL,0.1525,N,,Oso Ighodaro,PHX
+2026-11-27,DAL @ PHX,2,Devin Booker,0.1124,L,,,0.51,0.505,PHX,0.1124,N,,Oso Ighodaro,PHX
+2026-11-27,DAL @ PHX,3,Daniel Gafford,0.1121,L,,,0.49,0.495,DAL,0.1121,N,,Oso Ighodaro,PHX
+2026-11-27,DEN @ UTAH,1,Nikola Jokic,0.1881,W,,,0.58,0.5403,DEN,0.1881,N,,Nikola Jokic,UTAH
+2026-11-27,DEN @ UTAH,2,Jamal Murray,0.1241,L,,,0.58,0.5403,DEN,0.1241,N,,Nikola Jokic,UTAH
+2026-11-27,DEN @ UTAH,3,Ace Bailey,0.1216,L,,,0.42,0.4597,UTAH,0.1216,N,,Nikola Jokic,UTAH
+2026-11-27,GS @ POR,1,Charles Bassey,0.1915,L,,,0.82,0.681,GS,0.1915,Y,,Jrue Holiday,POR
+2026-11-27,GS @ POR,2,Brandin Podziemski,0.1256,L,,,0.82,0.681,GS,0.1256,Y,,Jrue Holiday,POR
+2026-11-27,GS @ POR,3,Yaxel Lendeborg,0.1174,L,,,0.82,0.681,GS,0.1174,Y,,Jrue Holiday,POR
+2026-11-27,LAL @ SA,1,Victor Wembanyama,0.2117,L,,,0.7,0.6044,SA,0.2117,Y,,Luka Doncic,SA
+2026-11-27,LAL @ SA,2,Luka Doncic,0.1579,W,,,0.3,0.3956,LAL,0.1579,Y,,Luka Doncic,SA
+2026-11-27,LAL @ SA,3,Devin Vassell,0.1049,L,,,0.7,0.6044,SA,0.1049,Y,,Luka Doncic,SA
+2026-11-27,MEM @ MIN,1,Ty Jerome,0.1217,L,,,0.45,0.4749,MEM,0.1217,N,,Jaylen Wells,MIN
+2026-11-27,MEM @ MIN,2,Jaden McDaniels,0.1202,L,,,0.55,0.5251,MIN,0.1202,N,,Jaylen Wells,MIN
+2026-11-27,MEM @ MIN,3,Zach Edey,0.1182,L,,,0.45,0.4749,MEM,0.1182,N,,Jaylen Wells,MIN
+2026-11-27,MIA @ NY,1,Bam Adebayo,0.2422,L,,,0.74,0.6278,MIA,0.2422,Y,,Klay Thompson,NY
+2026-11-27,MIA @ NY,2,Giannis Antetokounmpo,0.1525,L,,,0.74,0.6278,MIA,0.1525,Y,,Klay Thompson,NY
+2026-11-27,MIA @ NY,3,Karl-Anthony Towns,0.1145,L,,,0.26,0.3722,NY,0.1145,Y,,Klay Thompson,NY
+2026-11-27,MIL @ DET,1,John Collins,0.1532,L,,,0.55,0.5251,DET,0.1532,N,,Ryan Rollins,MIL
+2026-11-27,MIL @ DET,2,Myles Turner,0.1151,L,,,0.45,0.4749,MIL,0.1151,N,,Ryan Rollins,MIL
+2026-11-27,MIL @ DET,3,Daniss Jenkins,0.1095,L,,,0.55,0.5251,DET,0.1095,N,,Ryan Rollins,MIL
+2026-11-27,NO @ LAC,1,Brandon Ingram,0.1529,L,,,0.82,0.681,LAC,0.1529,N,,Zion Williamson,LAC
+2026-11-27,NO @ LAC,2,Brook Lopez,0.133,L,,,0.82,0.681,LAC,0.133,N,,Zion Williamson,LAC
+2026-11-27,NO @ LAC,3,Darius Garland,0.1277,L,,,0.82,0.681,LAC,0.1277,N,,Zion Williamson,LAC
+2026-11-27,PHI @ IND,1,Joel Embiid,0.1413,L,,,0.5,0.5,PHI,0.1413,N,,Dominick Barlow,PHI
+2026-11-27,PHI @ IND,2,Ivica Zubac,0.1335,L,,,0.5,0.5,IND,0.1335,N,,Dominick Barlow,PHI
+2026-11-27,PHI @ IND,3,Tyrese Maxey,0.1288,L,,,0.5,0.5,PHI,0.1288,N,,Dominick Barlow,PHI
+2026-11-28,BKN @ CHA,1,Day'Ron Sharpe,0.1352,L,,,0.55,0.5251,BKN,0.1352,N,,Coby White,BKN
+2026-11-28,BKN @ CHA,2,Julius Randle,0.1273,L,,,0.55,0.5251,BKN,0.1273,N,,Coby White,BKN
+2026-11-28,BKN @ CHA,3,Michael Porter Jr.,0.1219,L,,,0.55,0.5251,BKN,0.1219,N,,Coby White,BKN
+2026-11-28,IND @ CHI,1,Ivica Zubac,0.1561,W,,,0.7,0.6044,IND,0.1561,N,,Ivica Zubac,IND
+2026-11-28,IND @ CHI,2,Jalen Smith,0.1225,L,,,0.3,0.3956,CHI,0.1225,N,,Ivica Zubac,IND
+2026-11-28,IND @ CHI,3,Andrew Nembhard,0.1222,L,,,0.7,0.6044,IND,0.1222,N,,Ivica Zubac,IND
+2026-11-28,OKC @ MIL,1,Shai Gilgeous-Alexander,0.1598,L,,,0.58,0.5403,OKC,0.1598,N,,Brayden Burries,OKC
+2026-11-28,OKC @ MIL,2,Isaiah Hartenstein,0.129,L,,,0.58,0.5403,OKC,0.129,N,,Brayden Burries,OKC
+2026-11-28,OKC @ MIL,3,Ajay Mitchell,0.1195,L,,,0.58,0.5403,OKC,0.1195,N,,Brayden Burries,OKC
+2026-11-28,ORL @ WSH,1,Wendell Carter Jr.,0.1615,L,,,0.75,0.634,ORL,0.1615,N,,Goga Bitadze,WSH
+2026-11-28,ORL @ WSH,2,Franz Wagner,0.134,L,,,0.75,0.634,ORL,0.134,N,,Goga Bitadze,WSH
+2026-11-28,ORL @ WSH,3,Desmond Bane,0.125,L,,,0.75,0.634,ORL,0.125,N,,Goga Bitadze,WSH
+2026-11-28,PHI @ HOU,1,Tyrese Maxey,0.1653,L,,,0.67,0.5876,PHI,0.1653,N,,Kentavious Caldwell-Pope,HOU
+2026-11-28,PHI @ HOU,2,Alperen Sengun,0.1302,L,,,0.33,0.4124,HOU,0.1302,N,,Kentavious Caldwell-Pope,HOU
+2026-11-28,PHI @ HOU,3,Jabari Walker,0.1278,L,,,0.67,0.5876,PHI,0.1278,N,,Kentavious Caldwell-Pope,HOU
+2026-11-29,ATL @ NY,1,Karl-Anthony Towns,0.1491,L,,,0.54,0.52,NY,0.1491,N,,Jalen Johnson,NY
+2026-11-29,ATL @ NY,2,Jalen Brunson,0.1322,L,,,0.54,0.52,NY,0.1322,N,,Jalen Johnson,NY
+2026-11-29,ATL @ NY,3,Onyeka Okongwu,0.1077,L,,,0.46,0.48,ATL,0.1077,N,,Jalen Johnson,NY
+2026-11-29,BOS @ SA,1,Victor Wembanyama,0.2493,W,,,0.91,0.7608,SA,0.2493,Y,,Victor Wembanyama,SA
+2026-11-29,BOS @ SA,2,Devin Vassell,0.1189,L,,,0.91,0.7608,SA,0.1189,Y,,Victor Wembanyama,SA
+2026-11-29,BOS @ SA,3,De'Aaron Fox,0.1183,L,,,0.91,0.7608,SA,0.1183,Y,,Victor Wembanyama,SA
+2026-11-29,DEN @ TOR,1,Scottie Barnes,0.1746,L,,,0.6,0.5505,TOR,0.1746,N,,Aaron Gordon,DEN
+2026-11-29,DEN @ TOR,2,Nikola Jokic,0.1502,L,,,0.4,0.4495,DEN,0.1502,N,,Aaron Gordon,DEN
+2026-11-29,DEN @ TOR,3,Jakob Poeltl,0.111,L,,,0.6,0.5505,TOR,0.111,N,,Aaron Gordon,DEN
+2026-11-29,LAC @ GS,1,Charles Bassey,0.1693,L,,,0.67,0.5876,GS,0.1693,N,,Brook Lopez,LAC
+2026-11-29,LAC @ GS,2,Yaxel Lendeborg,0.1187,L,,,0.67,0.5876,GS,0.1187,N,,Brook Lopez,LAC
+2026-11-29,LAC @ GS,3,Brandin Podziemski,0.1155,L,,,0.67,0.5876,GS,0.1155,N,,Brook Lopez,LAC
+2026-11-29,LAL @ MEM,1,Luka Doncic,0.2476,L,,,0.89,0.7399,LAL,0.2476,Y,,Walker Kessler,LAL
+2026-11-29,LAL @ MEM,2,Austin Reaves,0.1469,L,,,0.89,0.7399,LAL,0.1469,Y,,Walker Kessler,LAL
+2026-11-29,LAL @ MEM,3,Walker Kessler,0.1288,W,,,0.89,0.7399,LAL,0.1288,Y,,Walker Kessler,LAL
+2026-11-29,MIA @ CLE,1,Bam Adebayo,0.2028,L,,,0.52,0.51,MIA,0.2028,N,,Jarrett Allen,CLE
+2026-11-29,MIA @ CLE,2,Jarrett Allen,0.1358,W,,,0.48,0.49,CLE,0.1358,N,,Jarrett Allen,CLE
+2026-11-29,MIA @ CLE,3,Giannis Antetokounmpo,0.1299,L,,,0.52,0.51,MIA,0.1299,N,,Jarrett Allen,CLE
+2026-11-29,MIN @ SAC,1,Domantas Sabonis,0.1459,L,,,0.31,0.4013,SAC,0.1459,N,,Darius Acuff Jr.,SAC
+2026-11-29,MIN @ SAC,2,Jaden McDaniels,0.1394,L,,,0.69,0.5987,MIN,0.1394,N,,Darius Acuff Jr.,SAC
+2026-11-29,MIN @ SAC,3,Bones Hyland,0.123,L,,,0.69,0.5987,MIN,0.123,N,,Darius Acuff Jr.,SAC
+2026-11-29,NO @ POR,1,Donovan Clingan,0.152,L,,,0.83,0.6884,POR,0.152,N,,Deni Avdija,POR
+2026-11-29,NO @ POR,2,Ja Morant,0.1486,L,,,0.83,0.6884,POR,0.1486,N,,Deni Avdija,POR
+2026-11-29,NO @ POR,3,Deni Avdija,0.1421,W,,,0.83,0.6884,POR,0.1421,N,,Deni Avdija,POR
+2026-11-29,ORL @ DET,1,Wendell Carter Jr.,0.1576,L,,,0.78,0.6531,ORL,0.1576,N,,Desmond Bane,ORL
+2026-11-29,ORL @ DET,2,Franz Wagner,0.1289,L,,,0.78,0.6531,ORL,0.1289,N,,Desmond Bane,ORL
+2026-11-29,ORL @ DET,3,Desmond Bane,0.121,W,,,0.78,0.6531,ORL,0.121,N,,Desmond Bane,ORL
+2026-11-29,PHX @ UTAH,1,Ace Bailey,0.1492,L,,,0.8,0.6667,UTAH,0.1492,N,,Devin Booker,UTAH
+2026-11-29,PHX @ UTAH,2,Jusuf Nurkic,0.1455,L,,,0.8,0.6667,UTAH,0.1455,N,,Devin Booker,UTAH
+2026-11-29,PHX @ UTAH,3,Keyonte George,0.135,L,,,0.8,0.6667,UTAH,0.135,N,,Devin Booker,UTAH
+2026-11-30,BOS @ DAL,1,Jayson Tatum,0.1579,L,,,0.58,0.5403,BOS,0.1579,N,,Kyrie Irving,DAL
+2026-11-30,BOS @ DAL,2,Cooper Flagg,0.1321,L,,,0.42,0.4597,DAL,0.1321,N,,Kyrie Irving,DAL
+2026-11-30,BOS @ DAL,3,Neemias Queta,0.1257,L,,,0.58,0.5403,BOS,0.1257,N,,Kyrie Irving,DAL
+2026-11-30,DEN @ DET,1,Nikola Jokic,0.2077,L,,,0.69,0.5987,DEN,0.2077,N,,John Collins,DET
+2026-11-30,DEN @ DET,2,Cameron Johnson,0.1151,L,,,0.69,0.5987,DEN,0.1151,N,,John Collins,DET
+2026-11-30,DEN @ DET,3,John Collins,0.1142,W,,,0.31,0.4013,DET,0.1142,N,,John Collins,DET
+2026-11-30,LAL @ HOU,1,Luka Doncic,0.2242,L,,,0.78,0.6531,LAL,0.2242,Y,,Austin Reaves,HOU
+2026-11-30,LAL @ HOU,2,Austin Reaves,0.1335,W,,,0.78,0.6531,LAL,0.1335,Y,,Austin Reaves,HOU
+2026-11-30,LAL @ HOU,3,Walker Kessler,0.1167,L,,,0.78,0.6531,LAL,0.1167,Y,,Austin Reaves,HOU
+2026-11-30,NO @ SAC,1,Domantas Sabonis,0.1776,L,,,0.5,0.5,SAC,0.1776,N,,Precious Achiuwa,NO
+2026-11-30,NO @ SAC,2,Zion Williamson,0.1151,L,,,0.5,0.5,NO,0.1151,N,,Precious Achiuwa,NO
+2026-11-30,NO @ SAC,3,Jeremiah Fears,0.1087,L,,,0.5,0.5,NO,0.1087,N,,Precious Achiuwa,NO
+2026-11-30,OKC @ BKN,1,Shai Gilgeous-Alexander,0.1488,L,,,0.55,0.5251,OKC,0.1488,N,,Bennett Stirtz,BKN
+2026-11-30,OKC @ BKN,2,Day'Ron Sharpe,0.1305,L,,,0.45,0.4749,BKN,0.1305,N,,Bennett Stirtz,BKN
+2026-11-30,OKC @ BKN,3,Isaiah Hartenstein,0.1155,L,,,0.55,0.5251,OKC,0.1155,N,,Bennett Stirtz,BKN
+2026-11-30,SA @ MIL,1,Luke Kornet,0.1208,L,,,0.45,0.4749,SA,0.1208,N,,Tyler Herro,MIL
+2026-11-30,SA @ MIL,2,Kel'el Ware,0.1191,L,,,0.55,0.5251,MIL,0.1191,N,,Tyler Herro,MIL
+2026-11-30,SA @ MIL,3,Devin Vassell,0.1101,L,,,0.45,0.4749,SA,0.1101,N,,Tyler Herro,MIL
+2026-11-30,WSH @ CHA,1,Anthony Davis,0.2124,L,,,0.74,0.6278,WSH,0.2124,Y,,Moussa Diabate,CHA
+2026-11-30,WSH @ CHA,2,Alex Sarr,0.1137,L,,,0.74,0.6278,WSH,0.1137,Y,,Moussa Diabate,CHA
+2026-11-30,WSH @ CHA,3,Naz Reid,0.1061,L,,,0.26,0.3722,CHA,0.1061,Y,,Moussa Diabate,CHA
+2026-12-02,BKN @ OKC,1,Shai Gilgeous-Alexander,0.1409,L,,,0.49,0.495,OKC,0.1409,N,,Mikel Brown Jr.,BKN
+2026-12-02,BKN @ OKC,2,Day'Ron Sharpe,0.136,L,,,0.51,0.505,BKN,0.136,N,,Mikel Brown Jr.,BKN
+2026-12-02,BKN @ OKC,3,Julius Randle,0.1225,L,,,0.51,0.505,BKN,0.1225,N,,Mikel Brown Jr.,BKN
+2026-12-02,CHA @ BOS,1,Paul George,0.1331,L,,,0.51,0.505,BOS,0.1331,N,,Grayson Allen,CHA
+2026-12-02,CHA @ BOS,2,Jayson Tatum,0.1302,L,,,0.51,0.505,BOS,0.1302,N,,Grayson Allen,CHA
+2026-12-02,CHA @ BOS,3,Neemias Queta,0.1057,L,,,0.51,0.505,BOS,0.1057,N,,Grayson Allen,CHA
+2026-12-02,DEN @ PHI,1,Nikola Jokic,0.1791,L,,,0.6,0.5505,DEN,0.1791,N,,Jabari Walker,DEN
+2026-12-02,DEN @ PHI,2,Tyrese Maxey,0.1445,L,,,0.4,0.4495,PHI,0.1445,N,,Jabari Walker,DEN
+2026-12-02,DEN @ PHI,3,Jamal Murray,0.1275,L,,,0.6,0.5505,DEN,0.1275,N,,Jabari Walker,DEN
+2026-12-02,IND @ ATL,1,Ivica Zubac,0.1488,W,,,0.61,0.5557,IND,0.1488,N,,Ivica Zubac,IND
+2026-12-02,IND @ ATL,2,Jalen Johnson,0.1105,L,,,0.39,0.4443,ATL,0.1105,N,,Ivica Zubac,IND
+2026-12-02,IND @ ATL,3,Andrew Nembhard,0.1074,L,,,0.61,0.5557,IND,0.1074,N,,Ivica Zubac,IND
+2026-12-02,LAL @ NO,1,Luka Doncic,0.2489,L,,,0.9,0.75,LAL,0.2489,Y,,Matisse Thybulle,LAL
+2026-12-02,LAL @ NO,2,Austin Reaves,0.1449,L,,,0.9,0.75,LAL,0.1449,Y,,Matisse Thybulle,LAL
+2026-12-02,LAL @ NO,3,Walker Kessler,0.1268,L,,,0.9,0.75,LAL,0.1268,Y,,Matisse Thybulle,LAL
+2026-12-02,MEM @ DET,1,John Collins,0.1356,L,,,0.42,0.4597,DET,0.1356,N,,Zach Edey,MEM
+2026-12-02,MEM @ DET,2,Zach Edey,0.1323,W,,,0.58,0.5403,MEM,0.1323,N,,Zach Edey,MEM
+2026-12-02,MEM @ DET,3,Ty Jerome,0.1244,L,,,0.58,0.5403,MEM,0.1244,N,,Zach Edey,MEM
+2026-12-02,MIN @ LAC,1,Brook Lopez,0.1453,L,,,0.55,0.5251,LAC,0.1453,N,,Kobe Sanders,LAC
+2026-12-02,MIN @ LAC,2,Darius Garland,0.1189,L,,,0.55,0.5251,LAC,0.1189,N,,Kobe Sanders,LAC
+2026-12-02,MIN @ LAC,3,Jaden McDaniels,0.1179,L,,,0.45,0.4749,MIN,0.1179,N,,Kobe Sanders,LAC
+2026-12-02,NY @ MIL,1,Jalen Brunson,0.1439,W,,,0.45,0.4749,NY,0.1439,N,,Jalen Brunson,NY
+2026-12-02,NY @ MIL,2,Kel'el Ware,0.1181,L,,,0.55,0.5251,MIL,0.1181,N,,Jalen Brunson,NY
+2026-12-02,NY @ MIL,3,Tyler Herro,0.1012,L,,,0.55,0.5251,MIL,0.1012,N,,Jalen Brunson,NY
+2026-12-02,ORL @ DAL,1,Wendell Carter Jr.,0.158,L,,,0.79,0.6598,ORL,0.158,N,,Desmond Bane,ORL
+2026-12-02,ORL @ DAL,2,Franz Wagner,0.1324,L,,,0.79,0.6598,ORL,0.1324,N,,Desmond Bane,ORL
+2026-12-02,ORL @ DAL,3,Desmond Bane,0.1319,W,,,0.79,0.6598,ORL,0.1319,N,,Desmond Bane,ORL
+2026-12-02,SAC @ PHX,1,Domantas Sabonis,0.1516,L,,,0.46,0.48,SAC,0.1516,N,,Miles Bridges,PHX
+2026-12-02,SAC @ PHX,2,Devin Booker,0.119,L,,,0.54,0.52,PHX,0.119,N,,Miles Bridges,PHX
+2026-12-02,SAC @ PHX,3,Jalen Green,0.1166,Void,,,0.54,0.52,PHX,0.1166,N,,Miles Bridges,PHX
+2026-12-02,TOR @ SA,1,Victor Wembanyama,0.253,L,,,0.85,0.7042,SA,0.253,Y,,Dylan Harper,SA
+2026-12-02,TOR @ SA,2,De'Aaron Fox,0.1175,L,,,0.85,0.7042,SA,0.1175,Y,,Dylan Harper,SA
+2026-12-02,TOR @ SA,3,Devin Vassell,0.1124,L,,,0.85,0.7042,SA,0.1124,Y,,Dylan Harper,SA
+2026-12-03,CLE @ CHI,1,Jarrett Allen,0.2179,L,,,0.84,0.6962,CLE,0.2179,Y,,Buddy Hield,CLE
+2026-12-03,CLE @ CHI,2,Donovan Mitchell,0.1392,L,,,0.84,0.6962,CLE,0.1392,Y,,Buddy Hield,CLE
+2026-12-03,CLE @ CHI,3,Peyton Watson,0.123,L,,,0.84,0.6962,CLE,0.123,Y,,Buddy Hield,CLE
+2026-12-03,UTAH @ POR,1,Ace Bailey,0.1284,L,,,0.62,0.5609,UTAH,0.1284,N,,Toumani Camara,UTAH
+2026-12-03,UTAH @ POR,2,Donovan Clingan,0.1145,L,,,0.38,0.4391,POR,0.1145,N,,Toumani Camara,UTAH
+2026-12-03,UTAH @ POR,3,Deni Avdija,0.1127,L,,,0.38,0.4391,POR,0.1127,N,,Toumani Camara,UTAH
+2026-12-03,WSH @ MIA,1,Bam Adebayo,0.2142,L,,,0.59,0.5454,MIA,0.2142,N,,AJ Dybantsa,MIA
+2026-12-03,WSH @ MIA,2,Anthony Davis,0.1523,L,,,0.41,0.4546,WSH,0.1523,N,,AJ Dybantsa,MIA
+2026-12-03,WSH @ MIA,3,Giannis Antetokounmpo,0.1406,L,,,0.59,0.5454,MIA,0.1406,N,,AJ Dybantsa,MIA
+2026-12-04,PHI @ ATL,1,Joel Embiid,0.1469,L,,,0.63,0.5661,PHI,0.1469,N,,Tyrese Maxey,ATL
+2026-12-04,PHI @ ATL,2,Tyrese Maxey,0.1392,W,,,0.63,0.5661,PHI,0.1392,N,,Tyrese Maxey,ATL
+2026-12-04,PHI @ ATL,3,LeBron James,0.1273,L,,,0.63,0.5661,PHI,0.1273,N,,Tyrese Maxey,ATL
+2026-12-04,SA @ DAL,1,Victor Wembanyama,0.2621,L,,,0.94,0.7983,SA,0.2621,Y,,Stephon Castle,DAL
+2026-12-04,SA @ DAL,2,De'Aaron Fox,0.1226,L,,,0.94,0.7983,SA,0.1226,Y,,Stephon Castle,DAL
+2026-12-04,SA @ DAL,3,Devin Vassell,0.1175,L,,,0.94,0.7983,SA,0.1175,Y,,Stephon Castle,DAL
+2026-12-05,BOS @ DET,1,John Collins,0.1383,L,,,0.46,0.48,DET,0.1383,N,,Paul George,DET
+2026-12-05,BOS @ DET,2,Paul George,0.1348,W,,,0.54,0.52,BOS,0.1348,N,,Paul George,DET
+2026-12-05,BOS @ DET,3,Jayson Tatum,0.1245,L,,,0.54,0.52,BOS,0.1245,N,,Paul George,DET
+2026-12-05,MEM @ POR,1,Donovan Clingan,0.1295,L,,,0.58,0.5403,POR,0.1295,N,,Cedric Coward,MEM
+2026-12-05,MEM @ POR,2,Zach Edey,0.1285,L,,,0.42,0.4597,MEM,0.1285,N,,Cedric Coward,MEM
+2026-12-05,MEM @ POR,3,Deni Avdija,0.1226,L,,,0.58,0.5403,POR,0.1226,N,,Cedric Coward,MEM
+2026-12-06,LAC @ MIN,1,Brook Lopez,0.1275,L,,,0.56,0.5301,LAC,0.1275,N,,Darius Garland,MIN
+2026-12-06,LAC @ MIN,2,Brandon Ingram,0.1174,L,,,0.56,0.5301,LAC,0.1174,N,,Darius Garland,MIN
+2026-12-06,LAC @ MIN,3,Jonathan Kuminga,0.1096,L,,,0.44,0.4699,MIN,0.1096,N,,Darius Garland,MIN
+2026-12-06,LAL @ OKC,1,Luka Doncic,0.233,L,,,0.77,0.6466,LAL,0.233,Y,,Jake LaRavia,LAL
+2026-12-06,LAL @ OKC,2,Austin Reaves,0.1291,L,,,0.77,0.6466,LAL,0.1291,Y,,Jake LaRavia,LAL
+2026-12-06,LAL @ OKC,3,Walker Kessler,0.113,L,,,0.77,0.6466,LAL,0.113,Y,,Jake LaRavia,LAL
+2026-12-06,MIL @ UTAH,1,Ace Bailey,0.1354,L,,,0.69,0.5987,UTAH,0.1354,N,,Tyler Herro,UTAH
+2026-12-06,MIL @ UTAH,2,Jusuf Nurkic,0.1234,L,,,0.69,0.5987,UTAH,0.1234,N,,Tyler Herro,UTAH
+2026-12-06,MIL @ UTAH,3,Keyonte George,0.1149,L,,,0.69,0.5987,UTAH,0.1149,N,,Tyler Herro,UTAH
+2026-12-06,ORL @ CLE,1,Jarrett Allen,0.1611,L,,,0.49,0.495,CLE,0.1611,N,,Donovan Mitchell,CLE
+2026-12-06,ORL @ CLE,2,Wendell Carter Jr.,0.1251,L,,,0.51,0.505,ORL,0.1251,N,,Donovan Mitchell,CLE
+2026-12-06,ORL @ CLE,3,Desmond Bane,0.1127,L,,,0.51,0.505,ORL,0.1127,N,,Donovan Mitchell,CLE
+2026-12-06,PHX @ HOU,1,Alperen Sengun,0.1572,L,,,0.57,0.5352,HOU,0.1572,N,,Kevin Durant,HOU
+2026-12-06,PHX @ HOU,2,Kevin Durant,0.1229,W,,,0.57,0.5352,HOU,0.1229,N,,Kevin Durant,HOU
+2026-12-06,PHX @ HOU,3,Devin Booker,0.1155,L,,,0.43,0.4648,PHX,0.1155,N,,Kevin Durant,HOU
+2026-12-06,SAC @ DEN,1,Nikola Jokic,0.1938,W,,,0.69,0.5987,DEN,0.1938,N,,Nikola Jokic,DEN
+2026-12-06,SAC @ DEN,2,Domantas Sabonis,0.1533,L,,,0.31,0.4013,SAC,0.1533,N,,Nikola Jokic,DEN
+2026-12-06,SAC @ DEN,3,Jamal Murray,0.1369,L,,,0.69,0.5987,DEN,0.1369,N,,Nikola Jokic,DEN
+2026-12-06,WSH @ NY,1,Anthony Davis,0.1738,L,,,0.57,0.5352,WSH,0.1738,N,,Josh Hart,WSH
+2026-12-06,WSH @ NY,2,Karl-Anthony Towns,0.1444,L,,,0.43,0.4648,NY,0.1444,N,,Josh Hart,WSH
+2026-12-06,WSH @ NY,3,Jalen Brunson,0.1355,L,,,0.43,0.4648,NY,0.1355,N,,Josh Hart,WSH
+2026-12-07,BKN @ CHI,1,Day'Ron Sharpe,0.1613,L,,,0.73,0.6218,BKN,0.1613,N,,Michael Porter Jr.,CHI
+2026-12-07,BKN @ CHI,2,Julius Randle,0.1415,L,,,0.73,0.6218,BKN,0.1415,N,,Michael Porter Jr.,CHI
+2026-12-07,BKN @ CHI,3,Michael Porter Jr.,0.1289,W,,,0.73,0.6218,BKN,0.1289,N,,Michael Porter Jr.,CHI
+2026-12-07,CHA @ TOR,1,Scottie Barnes,0.1912,W,,,0.65,0.5768,TOR,0.1912,N,,Scottie Barnes,TOR
+2026-12-07,CHA @ TOR,2,Jakob Poeltl,0.1267,L,,,0.65,0.5768,TOR,0.1267,N,,Scottie Barnes,TOR
+2026-12-07,CHA @ TOR,3,Allen Graves,0.0939,L,,,0.65,0.5768,TOR,0.0939,N,,Scottie Barnes,TOR
+2026-12-07,GS @ NO,1,Charles Bassey,0.1674,L,,,0.91,0.7608,GS,0.1674,N,,Stephen Curry,NO
+2026-12-07,GS @ NO,2,Stephen Curry,0.1429,W,,,0.91,0.7608,GS,0.1429,N,,Stephen Curry,NO
+2026-12-07,GS @ NO,3,Yaxel Lendeborg,0.1243,L,,,0.91,0.7608,GS,0.1243,N,,Stephen Curry,NO
+2026-12-07,MIA @ IND,1,Bam Adebayo,0.2192,L,,,0.65,0.5768,MIA,0.2192,N,,Andrew Nembhard,MIA
+2026-12-07,MIA @ IND,2,Ivica Zubac,0.126,L,,,0.35,0.4232,IND,0.126,N,,Andrew Nembhard,MIA
+2026-12-07,MIA @ IND,3,Bobby Portis,0.1201,L,,,0.65,0.5768,MIA,0.1201,N,,Andrew Nembhard,MIA
+2026-12-10,CHI @ ORL,1,Wendell Carter Jr.,0.1606,L,,,0.83,0.6884,ORL,0.1606,N,,Desmond Bane,CHI
+2026-12-10,CHI @ ORL,2,Desmond Bane,0.1396,W,,,0.83,0.6884,ORL,0.1396,N,,Desmond Bane,CHI
+2026-12-10,CHI @ ORL,3,Franz Wagner,0.1337,L,,,0.83,0.6884,ORL,0.1337,N,,Desmond Bane,CHI
+2026-12-10,CLE @ MIA,1,Bam Adebayo,0.1938,W,,,0.52,0.51,MIA,0.1938,N,,Bam Adebayo,MIA
+2026-12-10,CLE @ MIA,2,Jarrett Allen,0.1398,L,,,0.48,0.49,CLE,0.1398,N,,Bam Adebayo,MIA
+2026-12-10,CLE @ MIA,3,Giannis Antetokounmpo,0.123,L,,,0.52,0.51,MIA,0.123,N,,Bam Adebayo,MIA
+2026-12-10,DEN @ GS,1,Nikola Jokic,0.2003,W,,,0.77,0.6466,DEN,0.2003,Y,,Nikola Jokic,DEN
+2026-12-10,DEN @ GS,2,Jamal Murray,0.1471,L,,,0.77,0.6466,DEN,0.1471,Y,,Nikola Jokic,DEN
+2026-12-10,DEN @ GS,3,Cameron Johnson,0.1163,L,,,0.77,0.6466,DEN,0.1163,Y,,Nikola Jokic,DEN
+2026-12-10,DET @ PHI,1,Joel Embiid,0.1351,L,,,0.62,0.5609,PHI,0.1351,N,,Dominick Barlow,PHI
+2026-12-10,DET @ PHI,2,Tyrese Maxey,0.1322,L,,,0.62,0.5609,PHI,0.1322,N,,Dominick Barlow,PHI
+2026-12-10,DET @ PHI,3,John Collins,0.1218,L,,,0.38,0.4391,DET,0.1218,N,,Dominick Barlow,PHI
+2026-12-10,HOU @ LAC,1,Alperen Sengun,0.1377,L,,,0.39,0.4443,HOU,0.1377,N,,Kevin Durant,HOU
+2026-12-10,HOU @ LAC,2,Brook Lopez,0.1269,L,,,0.61,0.5557,LAC,0.1269,N,,Kevin Durant,HOU
+2026-12-10,HOU @ LAC,3,Brandon Ingram,0.1183,L,,,0.61,0.5557,LAC,0.1183,N,,Kevin Durant,HOU
+2026-12-10,IND @ WSH,1,Anthony Davis,0.1753,L,,,0.56,0.5301,WSH,0.1753,N,,Trae Young,WSH
+2026-12-10,IND @ WSH,2,Ivica Zubac,0.1363,L,,,0.44,0.4699,IND,0.1363,N,,Trae Young,WSH
+2026-12-10,IND @ WSH,3,Andrew Nembhard,0.1053,L,,,0.44,0.4699,IND,0.1053,N,,Trae Young,WSH
+2026-12-10,MIN @ SAC,1,Jaden McDaniels,0.1408,L,,,0.71,0.6101,MIN,0.1408,N,,De'Andre Hunter,MIN
+2026-12-10,MIN @ SAC,2,Domantas Sabonis,0.1272,L,,,0.29,0.3899,SAC,0.1272,N,,De'Andre Hunter,MIN
+2026-12-10,MIN @ SAC,3,Terrence Shannon Jr.,0.1247,L,,,0.71,0.6101,MIN,0.1247,N,,De'Andre Hunter,MIN
+2026-12-10,NO @ BKN,1,Day'Ron Sharpe,0.1602,L,,,0.74,0.6278,BKN,0.1602,N,,Yves Missi,NO
+2026-12-10,NO @ BKN,2,Julius Randle,0.1432,L,,,0.74,0.6278,BKN,0.1432,N,,Yves Missi,NO
+2026-12-10,NO @ BKN,3,Michael Porter Jr.,0.1377,L,,,0.74,0.6278,BKN,0.1377,N,,Yves Missi,NO
+2026-12-10,NY @ CHA,1,Karl-Anthony Towns,0.1692,L,,,0.6,0.5505,NY,0.1692,N,,Landry Shamet,CHA
+2026-12-10,NY @ CHA,2,Jalen Brunson,0.1526,L,,,0.6,0.5505,NY,0.1526,N,,Landry Shamet,CHA
+2026-12-10,NY @ CHA,3,Grayson Allen,0.1044,L,,,0.4,0.4495,CHA,0.1044,N,,Landry Shamet,CHA
+2026-12-10,OKC @ PHX,1,Devin Booker,0.1447,L,,,0.7,0.6044,PHX,0.1447,N,,Dillon Brooks,PHX
+2026-12-10,OKC @ PHX,2,Dillon Brooks,0.126,W,,,0.7,0.6044,PHX,0.126,N,,Dillon Brooks,PHX
+2026-12-10,OKC @ PHX,3,Shai Gilgeous-Alexander,0.1117,L,,,0.3,0.3956,OKC,0.1117,N,,Dillon Brooks,PHX
+2026-12-10,POR @ DAL,1,Donovan Clingan,0.1392,W,,,0.69,0.5987,POR,0.1392,N,,Donovan Clingan,POR
+2026-12-10,POR @ DAL,2,Deni Avdija,0.1377,L,,,0.69,0.5987,POR,0.1377,N,,Donovan Clingan,POR
+2026-12-10,POR @ DAL,3,Cooper Flagg,0.1237,L,,,0.31,0.4013,DAL,0.1237,N,,Donovan Clingan,POR
+2026-12-10,TOR @ MIL,1,Scottie Barnes,0.1798,L,,,0.58,0.5403,TOR,0.1798,N,,Allen Graves,MIL
+2026-12-10,TOR @ MIL,2,RJ Barrett,0.1229,L,,,0.58,0.5403,TOR,0.1229,N,,Allen Graves,MIL
+2026-12-10,TOR @ MIL,3,Jakob Poeltl,0.1141,L,,,0.58,0.5403,TOR,0.1141,N,,Allen Graves,MIL
+2026-12-10,UTAH @ LAL,1,Austin Reaves,0.1534,L,,,0.51,0.505,LAL,0.1534,N,,Ace Bailey,UTAH
+2026-12-10,UTAH @ LAL,2,Walker Kessler,0.1252,L,,,0.51,0.505,LAL,0.1252,N,,Ace Bailey,UTAH
+2026-12-10,UTAH @ LAL,3,Lauri Markkanen,0.116,L,,,0.49,0.495,UTAH,0.116,N,,Ace Bailey,UTAH
+2026-12-11,SA @ BOS,1,Victor Wembanyama,0.2442,L,,,0.92,0.7723,SA,0.2442,Y,,Devin Vassell,SA
+2026-12-11,SA @ BOS,2,De'Aaron Fox,0.1166,L,,,0.92,0.7723,SA,0.1166,Y,,Devin Vassell,SA
+2026-12-11,SA @ BOS,3,Devin Vassell,0.1107,W,,,0.92,0.7723,SA,0.1107,Y,,Devin Vassell,SA
+2026-12-12,ATL @ POR,1,Deni Avdija,0.137,L,,,0.62,0.5609,POR,0.137,N,,Jayson Kent,POR
+2026-12-12,ATL @ POR,2,Donovan Clingan,0.1306,L,,,0.62,0.5609,POR,0.1306,N,,Jayson Kent,POR
+2026-12-12,ATL @ POR,3,Ja Morant,0.1114,L,,,0.62,0.5609,POR,0.1114,N,,Jayson Kent,POR
+2026-12-12,CHA @ WSH,1,Anthony Davis,0.1887,L,,,0.69,0.5987,WSH,0.1887,N,,Grayson Allen,CHA
+2026-12-12,CHA @ WSH,2,AJ Dybantsa,0.1113,L,,,0.69,0.5987,WSH,0.1113,N,,Grayson Allen,CHA
+2026-12-12,CHA @ WSH,3,Alex Sarr,0.1081,L,,,0.69,0.5987,WSH,0.1081,N,,Grayson Allen,CHA
+2026-12-12,DEN @ UTAH,1,Nikola Jokic,0.1474,L,,,0.32,0.4069,DEN,0.1474,N,,Christian Braun,DEN
+2026-12-12,DEN @ UTAH,2,Lauri Markkanen,0.1325,L,,,0.68,0.5931,UTAH,0.1325,N,,Christian Braun,DEN
+2026-12-12,DEN @ UTAH,3,Ace Bailey,0.1253,L,,,0.68,0.5931,UTAH,0.1253,N,,Christian Braun,DEN
+2026-12-12,GS @ CLE,1,Jarrett Allen,0.1421,L,,,0.53,0.515,CLE,0.1421,N,,Gui Santos,GS
+2026-12-12,GS @ CLE,2,Evan Mobley,0.1239,L,,,0.53,0.515,CLE,0.1239,N,,Gui Santos,GS
+2026-12-12,GS @ CLE,3,Charles Bassey,0.1178,L,,,0.47,0.485,GS,0.1178,N,,Gui Santos,GS
+2026-12-12,MIL @ MEM,1,Zach Edey,0.1424,L,,,0.47,0.485,MEM,0.1424,N,,Ryan Rollins,MIL
+2026-12-12,MIL @ MEM,2,Cedric Coward,0.1294,L,,,0.47,0.485,MEM,0.1294,N,,Ryan Rollins,MIL
+2026-12-12,MIL @ MEM,3,Kel'el Ware,0.126,L,,,0.53,0.515,MIL,0.126,N,,Ryan Rollins,MIL
+2026-12-12,MIN @ PHX,1,Devin Booker,0.138,L,,,0.59,0.5454,PHX,0.138,N,,Jonathan Kuminga,MIN
+2026-12-12,MIN @ PHX,2,Dillon Brooks,0.1287,L,,,0.59,0.5454,PHX,0.1287,N,,Jonathan Kuminga,MIN
+2026-12-12,MIN @ PHX,3,Jaden McDaniels,0.1104,L,,,0.41,0.4546,MIN,0.1104,N,,Jonathan Kuminga,MIN
+2026-12-12,NY @ MIA,1,Bam Adebayo,0.2276,L,,,0.72,0.6159,MIA,0.2276,Y,,Mikal Bridges,NY
+2026-12-12,NY @ MIA,2,Giannis Antetokounmpo,0.1344,L,,,0.72,0.6159,MIA,0.1344,Y,,Mikal Bridges,NY
+2026-12-12,NY @ MIA,3,Karl-Anthony Towns,0.1264,L,,,0.28,0.3841,NY,0.1264,Y,,Mikal Bridges,NY
+2026-12-12,ORL @ PHI,1,Wendell Carter Jr.,0.1341,L,,,0.62,0.5609,ORL,0.1341,N,,Jalen Suggs,ORL
+2026-12-12,ORL @ PHI,2,Desmond Bane,0.123,L,,,0.62,0.5609,ORL,0.123,N,,Jalen Suggs,ORL
+2026-12-12,ORL @ PHI,3,Franz Wagner,0.112,L,,,0.62,0.5609,ORL,0.112,N,,Jalen Suggs,ORL

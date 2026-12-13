@@ -8,11 +8,16 @@ filled from the Bets rows when Tim logs prices; a rank with no odds is left out 
 
 Run: python3 analysis/reports/top3_coverage.py            (all dates)
      python3 analysis/reports/top3_coverage.py 2026-11-13 (one night, per game)
-Writes analysis/nba/out/top3_log.csv (one row per game and rank).
+Writes analysis/nba/out/top3_log.csv (one row per game and rank). Since 12/13/26 the log has more columns (tip_raw,
+tip_cal, team, p_raw, rule_pass, fd_odds, first_scorer, tip_winner; analysis/nba/top3_track.py): the plan-time columns
+and ungraded plan rows are kept through top3_track.merge(), first_scorer / tip_winner are filled here, and pnl_1 uses
+fd_odds (Tim's FanDuel board) when present.
 """
 import csv, json, os, sys
 sys.path.insert(0, os.path.dirname(__file__))
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'nba'))
 import source_scorecard as sc
+import top3_track as tt
 
 R = sc.R
 ODDS = {}
@@ -23,7 +28,7 @@ if os.path.exists(p):
 
 
 def ranked(d, a, h):
-    both = sc.OURS.get((d, a), []) + sc.OURS.get((d, h), [])
+    both = [x + (a,) for x in sc.OURS.get((d, a), [])] + [x + (h,) for x in sc.OURS.get((d, h), [])]
     return sorted(both, key=lambda x: -x[1])[:3]
 
 
@@ -33,22 +38,25 @@ def rows():
         top = ranked(d, a, h)
         if len(top) < 3:
             continue
-        for i, (name, pr, _) in enumerate(top, 1):
+        for i, (name, pr, _, tm) in enumerate(top, 1):
             n = sc.norm(name)
             played = n in g['played']
             hit = played and n == g['fp']
             o = ODDS.get((d, n))
             pnl = '' if o is None or not played else (round(o / 100 if o > 0 else 100 / abs(o), 2) if hit else -1.0)
             out.append(dict(date=d, game=f'{a} @ {h}', rank=i, player=name, p=round(pr, 4),
-                            result='Void' if not played else ('W' if hit else 'L'), odds='' if o is None else o, pnl_1=pnl))
+                            result='Void' if not played else ('W' if hit else 'L'), odds='' if o is None else o, pnl_1=pnl,
+                            team=tm))
     return out
 
 
 if __name__ == '__main__':
     rs = rows()
-    with open(R + '/analysis/nba/out/top3_log.csv', 'w', newline='') as f:
-        w = csv.DictWriter(f, fieldnames=list(rs[0]))
-        w.writeheader(); w.writerows(rs)
+    tt.save(tt.merge(rs))   # keeps plan-time columns and ungraded plan rows; fills first_scorer / tip_winner
+    rs = [r for r in tt.load() if r['result'] in ('W', 'L', 'Void')]
+    for r in rs:
+        r['rank'] = int(r['rank'])
+        r['pnl_1'] = float(r['pnl_1']) if r['pnl_1'] != '' else ''
     dates = sys.argv[1:] or sorted({r['date'] for r in rs})
     for d in dates:
         dr = [r for r in rs if r['date'] == d]

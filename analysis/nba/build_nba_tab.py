@@ -694,6 +694,8 @@ def build(start, log, lineups=None):
         TT = [chain_team(g['away'], g['home']), chain_team(g['home'], g['away'])]
         gp = CM.game_probs(TT, g['ptip'])
         g['chain'] = {x['pid']: v for t in (0, 1) for x, v in zip(TT[t].P, gp[t])}
+        gpr = CM.game_probs(TT, g['ptip_raw'])   # 12/13 tracking: the same chain on the uncalibrated tip (top3_log p_raw)
+        g['chain_raw'] = {x['pid']: v for t in (0, 1) for x, v in zip(TT[t].P, gpr[t])}
         g['pfirst'] = sum(gp[0])
         side[g['away']] = (g, '@', g['home'], g['pfirst'])
         side[g['home']] = (g, 'vs', g['away'], 1 - g['pfirst'])
@@ -718,16 +720,22 @@ def build(start, log, lineups=None):
                           'p': pj[pid], 'p_raw': pteam * sh, 'jumper': pid == j,
                           'p1': pteam * share(pid), 'mult': mu, 'gid': g['id'], 'inj': st, 'rip': ripple_note(tm),
                           'time': g['time'], 'ptip': ptip,
-                          'ptip_raw': g['ptip_raw'] if tm == g['away'] else 1 - g['ptip_raw']})
+                          'ptip_raw': g['ptip_raw'] if tm == g['away'] else 1 - g['ptip_raw'],
+                          'p_tipraw': g['chain_raw'][pid] if CHAIN else None})
     for gid in ({c['gid'] for c in cands} if not CHAIN else ()):   # 10/30 top-end shrink (not with the chain)
         cg = [c for c in cands if c['gid'] == gid]
         adj = shrink_top({c['pid']: c['p'] for c in cg})
         for c in cg:
             c['p'] = adj[c['pid']]
+    for c in cands:   # non-chain models: move the player's chance with his team's first-points chance (tip_calib_bt.py map)
+        if c['p_tipraw'] is None:
+            pf_raw = c['pteam'] + (c['ptip_raw'] - c['ptip']) * (2 * a_first - 1)
+            c['p_tipraw'] = c['p'] * pf_raw / c['pteam'] if c['pteam'] else c['p']
     json.dump([{'player': nm(c['pid']), 'tm': c['tm'], 'opp': c['opp'], 'time': c['time'], 'p_v2': round(c['p'], 4), 'p_before_10_30_fix': round(c['p_raw'], 4), 'tip_jumper': c['jumper'],
                 'p_v1': round(c['p1'], 4), 'fair_v2': american(c['p']), 'fair_v1': american(c['p1']),
                 'def_mult': round(c['mult'], 3), 'ripple': c['rip'], 'inj': c['inj'], 'team_share': round(c['share'], 4), 'p_team_first': round(c['pteam'], 4),
-                'p_tip_team': round(c['ptip'], 4), 'p_tip_team_raw': round(c['ptip_raw'], 4)}
+                'p_tip_team': round(c['ptip'], 4), 'p_tip_team_raw': round(c['ptip_raw'], 4),
+                'p_v2_tipraw': round(c['p_tipraw'], 4), 'at': c['at']}
                for c in sorted(cands, key=lambda c: (c['time'], c['gid'], -c['p']))],
               open(os.path.join(OUT, 'fb_candidates.json'), 'w'), indent=0)
     picks = []
