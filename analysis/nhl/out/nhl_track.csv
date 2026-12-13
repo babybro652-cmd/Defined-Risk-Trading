@@ -1,0 +1,280 @@
+date,sport,model,game,market,pick,line,rank,inputs,model_p,fair,take_at,book_price,stake,placed,result,actual,pnl_1,source
+2026-10-08,NHL,nhl_anytime_goal,Avalanche @ Flames,Anytime goal,Nathan MacKinnon anytime goal,,,,,,,,,Pick,W,,,backfill:tracker
+2026-10-08,NHL,nhl_anytime_goal,Canucks @ Hurricanes,Anytime goal,Sebastian Aho anytime goal,,,,,,,,,Pick,L,,,backfill:tracker
+2026-10-08,NHL,nhl_anytime_goal,Maple Leafs @ Golden Knights,Anytime goal,Mark Stone anytime goal,,,,,,,,,Pick,W,,,backfill:tracker
+2026-10-08,NHL,nhl_anytime_goal,Predators @ Canadiens,Anytime goal,Cole Caufield anytime goal,,,,,,,,,Pick,L,,,backfill:tracker
+2026-10-08,NHL,nhl_first_goal,Avalanche @ Flames,First goal,Martin Necas first goal,,,,,,,,,Pick,L,,,backfill:tracker
+2026-10-08,NHL,nhl_first_goal,Canucks @ Hurricanes,First goal,Andrei Svechnikov first goal,,,,,,,,,Pick,L,,,backfill:tracker
+2026-10-08,NHL,nhl_first_goal,Wild @ Lightning,First goal,Kirill Kaprizov first goal,,,,,,,,,Pick,L,,,backfill:tracker
+2026-10-08,NHL,nhl_parlay,3 games,Parlay,"3-leg first goal: Guenther, Caufield, Stutzle",,,,,,,155900,1.00,Yes,L,,-1.00,backfill:tracker
+2026-10-08,NHL,nhl_parlay,3 games,Parlay,"3-leg first goal: Kaprizov, Svechnikov, Necas",,,,,,,133000,1.00,Yes,L,,-1.00,backfill:tracker
+2026-10-08,NHL,nhl_parlay,6 games,Parlay,"6-leg anytime goal: Guenther, Kaprizov, Caufield, Stutzle, Svechnikov, Necas",,,,,,,20984,1.07,Yes,L,,-1.00,backfill:tracker
+2026-10-08,NHL,nhl_parlay,8 games,Parlay,"8-leg SGP+: Caufield + Stamkos (SGP), Kaprizov, T. Thompson, Stutzle, Aho, MacKinnon, Stone anytime goal",,,,,,,120422,1.00,Yes,L,,-1.00,backfill:tracker
+2026-10-08,NHL,nhl_sog,Avalanche @ Flames,SOG,Nathan MacKinnon over 2.5 SOG,,,,,,,,,Pick,L,,,backfill:tracker
+2026-10-08,NHL,nhl_sog,Blackhawks @ Islanders,SOG,Bo Horvat over 1.5 SOG,,,,,,,,,Pick,W,,,backfill:tracker
+2026-10-08,NHL,nhl_sog,Blackhawks @ Islanders,SOG,Kyle Palmieri over 1.5 SOG,,,,,,,,,Pick,L,,,backfill:tracker
+2026-10-08,NHL,nhl_sog,Maple Leafs @ Golden Knights,SOG,Jack Eichel over 1.5 SOG,,,,,,,,,Pick,W,,,backfill:tracker
+2026-10-08,NHL,nhl_sog,Stars @ Sabres,SOG,Jason Robertson over 1.5 SOG,,,,,,,,,Pick,W,,,backfill:tracker
+2026-10-09,NHL,nhl_anytime_goal,Ducks @ Jets,Anytime goal,Cutter Gauthier anytime goal,,,,,,,,,Pick,L,,,backfill:tracker
+2026-10-09,NHL,nhl_anytime_goal,Ducks @ Jets,Anytime goal,Kyle Connor anytime goal,,,,,,,,,Pick,W,,,backfill:tracker
+2026-10-09,NHL,nhl_anytime_goal,Kraken @ Red Wings,Anytime goal,Alex DeBrincat anytime goal,,,,,,,,,Pick,L,,,backfill:tracker
+2026-10-09,NHL,nhl_anytime_goal,Kraken @ Red Wings,Anytime goal,Dylan Larkin anytime goal,,,,,,,,,Pick,L,,,backfill:tracker
+2026-10-09,NHL,nhl_first_goal,Ducks @ Jets,First goal,Mark Scheifele first goal,,,,,,,,,Pick,L,,,backfill:tracker
+2026-10-09,NHL,nhl_first_goal,Penguins @ Blue Jackets,First goal,Bryan Rust first goal,,,,,,,,,Pick,L,,,backfill:tracker
+2026-10-09,NHL,nhl_first_goal,Rangers @ Capitals,First goal,Alex Tuch first goal,,,,,,,,,Pick,L,,,backfill:tracker
+2026-10-09,NHL,nhl_sog,Ducks @ Jets,SOG,Cutter Gauthier over 2.5 SOG,,,,,,,,,Pick,L,,,backfill:tracker
+2026-10-09,NHL,nhl_sog,Ducks @ Jets,SOG,Kyle Connor over 1.5 SOG,,,,,,,,,Pick,W,,,backfill:tracker
+2026-10-09,NHL,nhl_sog,Kraken @ Red Wings,SOG,Alex DeBrincat over 1.5 SOG,,,,,,,,,Pick,W,,,backfill:tracker
+2026-10-09,NHL,nhl_sog,Penguins @ Blue Jackets,SOG,Zach Werenski over 1.5 SOG,,,,,,,,,Pick,W,,,backfill:tracker
+2026-10-09,NHL,nhl_sog,Rangers @ Capitals,SOG,Alex Ovechkin over 1.5 SOG,,,,,,,,,Pick,W,,,backfill:tracker
+2026-10-12,NHL,nhl_anytime_goal,Golden Knights @ Wild,Anytime goal,Kirill Kaprizov anytime goal,,,,,,,135,0.20,Yes,L,,-1.00,backfill:tracker
+2026-10-12,NHL,nhl_anytime_goal,Golden Knights @ Wild,Anytime goal,Mark Stone anytime goal,,,,,,,210,0.20,Yes,L,,-1.00,backfill:tracker
+2026-10-12,NHL,nhl_anytime_goal,Panthers @ Sabres,Anytime goal,Matthew Tkachuk anytime goal,,,,,,,180,0.20,Yes,L,,-1.00,backfill:tracker
+2026-10-12,NHL,nhl_anytime_goal,Panthers @ Sabres,Anytime goal,Tage Thompson anytime goal,,,,,,,140,0.20,Yes,W,,1.40,backfill:tracker
+2026-10-12,NHL,nhl_anytime_goal,Senators @ Devils,Anytime goal,Tim Stutzle anytime goal,,,,,,,200,0.20,Yes,W,,2.00,backfill:tracker
+2026-10-12,NHL,nhl_first_goal,Golden Knights @ Wild,First goal,Matt Boldy first goal,,,,,,,1000,0.20,Yes,W,,10.00,backfill:tracker
+2026-10-12,NHL,nhl_first_goal,Senators @ Devils,First goal,Drake Batherson first goal,,,,,,,1300,0.20,Yes,L,,-1.00,backfill:tracker
+2026-10-12,NHL,nhl_parlay,2 games,Parlay,2-leg parlay: Batherson + Boldy first goal,,,,,,,15300,0.10,Yes,L,,-1.00,backfill:tracker
+2026-10-12,NHL,nhl_parlay,3 games,Parlay,"5-leg SGP+: Thompson, B. Tkachuk, Eichel, Boldy, Hughes 2+ SOG",,,,,,,116,1.00,Yes,L,,-1.00,backfill:tracker
+2026-10-12,NHL,nhl_parlay,3 games,Parlay,"5-leg SGP+: Thompson, M. Tkachuk, Kaprizov, Stone, Stutzle anytime goal",,,,,,,10273,1.00,Yes,L,,-1.00,backfill:tracker
+2026-10-12,NHL,nhl_sog,Golden Knights @ Wild,SOG,"Jack Eichel over 1.5 SOG (in SOG parlay, row 107)",,,,,,,,,Pick,W,,,backfill:tracker
+2026-10-12,NHL,nhl_sog,Golden Knights @ Wild,SOG,"Matt Boldy over 1.5 SOG (in SOG parlay, row 107)",,,,,,,,,Pick,W,,,backfill:tracker
+2026-10-12,NHL,nhl_sog,Panthers @ Sabres,SOG,"Brady Tkachuk over 1.5 SOG (in SOG parlay, row 107)",,,,,,,,,Pick,W,,,backfill:tracker
+2026-10-12,NHL,nhl_sog,Panthers @ Sabres,SOG,"Tage Thompson over 1.5 SOG (in SOG parlay, row 107)",,,,,,,,,Pick,L,,,backfill:tracker
+2026-10-12,NHL,nhl_sog,Senators @ Devils,SOG,"Jack Hughes over 1.5 SOG (in SOG parlay, row 107)",,,,,,,,,Pick,W,,,backfill:tracker
+2026-10-13,NHL,nhl_anytime_goal,Canucks @ Islanders,Anytime goal,Bo Horvat anytime goal,,,,,,,140,0.20,Yes,L,,-1.00,backfill:tracker
+2026-10-13,NHL,nhl_anytime_goal,Maple Leafs @ Utah,Anytime goal,Nick Schmaltz anytime goal,,,,,,,165,0.20,Yes,L,,-1.00,backfill:tracker
+2026-10-13,NHL,nhl_anytime_goal,Wild @ Jets,Anytime goal,Kirill Kaprizov anytime goal,,,,,,,135,0.20,Yes,W,,1.35,backfill:tracker
+2026-10-13,NHL,nhl_first_goal,Avalanche @ Stars,First goal,Nathan MacKinnon first goal,,,,,,,800,0.20,Yes,L,,-1.00,backfill:tracker
+2026-10-13,NHL,nhl_first_goal,Sabres @ Canadiens,First goal,Cole Caufield first goal,,,,,,,900,0.20,Yes,L,,-1.00,backfill:tracker
+2026-10-13,NHL,nhl_parlay,2 games,Parlay,2-leg parlay: Caufield + MacKinnon first goal,,,,,,,8900,0.20,Yes,L,,-1.00,backfill:tracker
+2026-10-13,NHL,nhl_parlay,2 games,Parlay,2-leg parlay: Eichel + Guenther 2+ SOG,,,,,,,-287,0.20,Yes,W,,0.35,backfill:tracker
+2026-10-13,NHL,nhl_parlay,3 games,Parlay,"3-leg parlay: Horvat, Kaprizov, Schmaltz anytime goal",,,,,,,1394,0.20,Yes,L,,-1.00,backfill:tracker
+2026-10-13,NHL,nhl_parlay,6 games,Parlay,"6-leg parlay: Svechnikov, Schmaltz, Sennecke, Draisaitl, Pastrnak anytime goal + McMann over 0.5 goals",,,,,,,28630,0.11,Yes,L,,-1.00,backfill:tracker
+2026-10-13,NHL,nhl_parlay,6 games,Round robin,"Round robin 3s x20 ($0.10 each), same 6 legs. CASHED OUT $10.12 (12:05 AM 10/14)",,,,,,,406,2.00,Yes,W,,4.06,backfill:tracker
+2026-10-13,NHL,nhl_parlay,6 games,Round robin,"Round robin 4s x15 ($0.10 each), same 6 legs. Max return $21.14. Returned $4.63",,,,,,,208.67,1.50,Yes,W,,2.09,backfill:tracker
+2026-10-13,NHL,nhl_sog,Devils @ Red Wings,SOG,Alex DeBrincat over 2.5 SOG,,,,,,,-260,0.20,Yes,W,,0.38,backfill:tracker
+2026-10-13,NHL,nhl_sog,Golden Knights @ Predators,SOG,"Jack Eichel over 1.5 SOG (in SOG parlay, row 119)",,,,,,,,,Pick,W,,,backfill:tracker
+2026-10-13,NHL,nhl_sog,Maple Leafs @ Utah,SOG,"Dylan Guenther over 1.5 SOG (in SOG parlay, row 119)",,,,,,,,,Pick,W,,,backfill:tracker
+2026-10-14,NHL,nhl_anytime_goal,Canadiens @ Capitals,Anytime goal,Alex Tuch anytime goal,,,,,,,,,Pick,W,,,backfill:tracker
+2026-10-14,NHL,nhl_anytime_goal,Canadiens @ Capitals,Anytime goal,Cole Caufield anytime goal,,,,,,,,,Pick,L,,,backfill:tracker
+2026-10-14,NHL,nhl_anytime_goal,Canadiens @ Capitals,Anytime goal,Nick Suzuki anytime goal,,,,,,,,,Pick,W,,,backfill:tracker
+2026-10-14,NHL,nhl_anytime_goal,Stars @ Avalanche,Anytime goal,"Martin Necas anytime goal (round robin leg, row 134)",,,,,,,,,Pick,L,,,backfill:tracker
+2026-10-14,NHL,nhl_anytime_goal,Stars @ Avalanche,Anytime goal,Nathan MacKinnon anytime goal,,,,,,,,,Pick,L,,,backfill:tracker
+2026-10-14,NHL,nhl_parlay,2 games,Parlay,2-leg parlay: Robertson + Kadri 2+ SOG,,,,,,,,,Pick,W,,,backfill:tracker
+2026-10-14,NHL,nhl_parlay,2 games,Round robin,"Round robin 3s x10 ($0.10 each): MacKinnon, Necas, Caufield, Tuch, Suzuki anytime goal",,,,,,,,,Pick,L,,,backfill:tracker
+2026-10-14,NHL,nhl_sog,Canadiens @ Capitals,SOG,Cole Caufield over 1.5 SOG,,,,,,,,,Pick,L,,,backfill:tracker
+2026-10-14,NHL,nhl_sog,Stars @ Avalanche,SOG,"Jason Robertson over 1.5 SOG (in SOG parlay, row 133)",,,,,,,,,Pick,W,,,backfill:tracker
+2026-10-14,NHL,nhl_sog,Stars @ Avalanche,SOG,"Nazem Kadri over 1.5 SOG (in SOG parlay, row 133)",,,,,,,,,Pick,W,,,backfill:tracker
+2026-10-15,NHL,nhl_anytime_goal,Jets @ Blackhawks,Anytime goal,Kyle Connor anytime goal,,,,,,,,,Pick,W,,,backfill:tracker
+2026-10-15,NHL,nhl_anytime_goal,Sabres @ Maple Leafs,Anytime goal,Tage Thompson anytime goal,,,,,,,,,Pick,L,,,backfill:tracker
+2026-10-15,NHL,nhl_parlay,2 games,Parlay,2-leg parlay: Eichel + Matthews 2+ SOG,,,,,,,,,Pick,L,,,backfill:tracker
+2026-10-15,NHL,nhl_sog,Flames @ Golden Knights,SOG,Jack Eichel over 1.5 SOG,,,,,,,,,Pick,W,,,backfill:tracker
+2026-10-15,NHL,nhl_sog,Islanders @ Senators,SOG,Bo Horvat over 1.5 SOG,,,,,,,,,Pick,W,,,backfill:tracker
+2026-10-15,NHL,nhl_sog,Jets @ Blackhawks,SOG,Kyle Connor over 1.5 SOG,,,,,,,,,Pick,W,,,backfill:tracker
+2026-10-15,NHL,nhl_sog,Sabres @ Maple Leafs,SOG,Auston Matthews over 1.5 SOG,,,,,,,,,Pick,L,,,backfill:tracker
+2026-10-22,NHL,nhl_anytime_goal,Red Wings @ Canucks,Anytime goal,"Alex DeBrincat anytime goal, 10:00 PM ET (VAN allows 4.1 GA/G, Lankinen .867)",,,,,,,135,0.50,Yes,L,,-1.00,backfill:tracker
+2026-10-22,NHL,nhl_anytime_goal,Red Wings @ Canucks,Anytime goal,"Viktor Arvidsson anytime goal, 10:00 PM ET (value)",,,,,,,230,0.50,Yes,L,,-1.00,backfill:tracker
+2026-10-22,NHL,nhl_anytime_goal,Sharks @ Senators,Anytime goal,"Tim Stutzle anytime goal, 7:00 PM ET (Askarov .882)",,,,,,,190,0.50,Yes,W,,1.90,backfill:tracker
+2026-10-22,NHL,nhl_anytime_goal,Wild @ Flames,Anytime goal,"Kirill Kaprizov anytime goal, 9:00 PM ET (11 G in 10 GP)",,,,,,,-120,0.50,Yes,L,,-1.00,backfill:tracker
+2026-10-22,NHL,nhl_first_goal,Hurricanes @ Oilers,First goal,"Connor McDavid first goal, 9:00 PM ET (same game as Draisaitl, pick one)",,,,,,,1000,0.50,Yes,L,,-1.00,backfill:tracker
+2026-10-22,NHL,nhl_first_goal,Hurricanes @ Oilers,First goal,"Leon Draisaitl first goal, 9:00 PM ET (RNH out)",,,,,,,950,0.50,Yes,W,,9.50,backfill:tracker
+2026-10-22,NHL,nhl_first_goal,Wild @ Flames,First goal,"Matt Boldy first goal, 9:00 PM ET (MIN scores first 56%)",,,,,,,900,0.50,Yes,L,,-1.00,backfill:tracker
+2026-10-22,NHL,nhl_sog,Ducks @ Devils,SOG,"Jack Hughes over 2.5 SOG, 7:00 PM ET (70%)",,,,,,,-250,0.50,Yes,L,,-1.00,backfill:tracker
+2026-10-22,NHL,nhl_sog,Panthers @ Penguins,SOG,"Brady Tkachuk (FLA) over 2.5 SOG, 7:00 PM ET (73%; traded to FLA, 10 GP)",,,,,,,-188,0.50,Yes,W,,0.53,backfill:tracker
+2026-10-22,NHL,nhl_sog,Red Wings @ Canucks,SOG,"Alex DeBrincat over 2.5 SOG, 10:00 PM ET (76% blend; VAN allows 33.7 SA/G)",,,,,,,-260,0.50,Yes,W,,0.38,backfill:tracker
+2026-10-22,NHL,nhl_sog,Wild @ Flames,SOG,"Kirill Kaprizov over 2.5 SOG, 9:00 PM ET (71%)",,,,,,,-240,0.50,Yes,W,,0.42,backfill:tracker
+2026-10-22,NHL,nhl_sog,Wild @ Flames,SOG,"Matt Boldy over 2.5 SOG, 9:00 PM ET (71%)",,,,,,,-345,0.50,Yes,W,,0.29,backfill:tracker
+2026-10-23,NHL,nhl_anytime_goal,Canadiens @ Blackhawks,Anytime goal,"Cole Caufield anytime goal (45% blend, fair +120; 6 G in 9 GP; CHI allows 4.0 GA/G; Suzuki and Demidov out) 8:00 PM ET",,,,0.4545,+120,+144,110,0.50,Yes,L,,-1.00,backfill:tracker
+2026-10-23,NHL,nhl_anytime_goal,Canadiens @ Blackhawks,Anytime goal,"Connor Bedard anytime goal (36% blend, fair +179; MTL allows 3.8 GA/G, Fowler SV .907) 8:00 PM ET",,,,0.3584,+179,+215,170,0.50,Yes,W,,1.70,backfill:tracker
+2026-10-23,NHL,nhl_anytime_goal,Lightning @ Avalanche,Anytime goal,"Brandon Hagel anytime goal (43% blend, fair +133; 7 G in 9 GP; PP1) 9:00 PM ET",,,,0.4292,+133,+160,180,0.50,Yes,L,,-1.00,backfill:tracker
+2026-10-23,NHL,nhl_anytime_goal,Lightning @ Avalanche,Anytime goal,"Nathan MacKinnon anytime goal (46% blend, fair +116; 6 G in 10 GP; vs Vasilevskiy unconfirmed) 9:00 PM ET",,,,0.4630,+116,+139,120,0.50,Yes,W,,1.20,backfill:tracker
+2026-10-23,NHL,nhl_first_goal,Canadiens @ Blackhawks,First goal,"Cole Caufield first goal (Tim's add, long shot) 8:00 PM ET",,,,,,,850,0.20,Yes,L,,-1.00,backfill:tracker
+2026-10-23,NHL,nhl_first_goal,Canadiens @ Blackhawks,First goal,"Connor Bedard first goal (Tim's add, long shot) 8:00 PM ET",,,,,,,1100,0.20,Yes,W,,11.00,backfill:tracker
+2026-10-23,NHL,nhl_first_goal,Lightning @ Avalanche,First goal,"Brandon Hagel first goal (Tim's add, long shot) 9:00 PM ET",,,,,,,1200,0.20,Yes,L,,-1.00,backfill:tracker
+2026-10-23,NHL,nhl_first_goal,Lightning @ Avalanche,First goal,"Martin Necas first goal, long shot (8% blend, fair +1100; COL scores first 61%; PP1) 9:00 PM ET",,,,0.0833,+1100,+1320,1400,0.20,Yes,L,,-1.00,backfill:tracker
+2026-10-23,NHL,nhl_parlay,Canadiens @ Blackhawks + Lightning @ Avalanche,Parlay,7-leg SGP+: MTL@CHI Caufield ATG + Bedard ATG + Caufield 3+ SOG; TBL@COL MacKinnon ATG + Hagel ATG + MacKinnon 3+ SOG + Hagel 3+ SOG (same-game legs correlated),,,,,,,4149,0.50,Yes,L,,-1.00,backfill:tracker
+2026-10-23,NHL,nhl_sog,Canadiens @ Blackhawks,Shots on goal,"Cole Caufield over 2.5 SOG (69% blend, fair -217; CHI allows 30.6 SA/G; L5 3 5 0 5 6) 8:00 PM ET",,,,0.6845,-217,-181,-265,0.50,Yes,W,,0.38,backfill:tracker
+2026-10-23,NHL,nhl_sog,Lightning @ Avalanche,Shots on goal,"Brandon Hagel over 2.5 SOG (67% blend, fair -206; 4.6 SOG/G this year; L5 3 5 6 1 6) 9:00 PM ET",,,,0.6732,-206,-172,-192,0.50,Yes,L,,-1.00,backfill:tracker
+2026-10-23,NHL,nhl_sog,Lightning @ Avalanche,Shots on goal,"Nathan MacKinnon over 2.5 SOG (71% blend, fair -244; 4.4 SOG/G; L5 5 1 9 4 2) 9:00 PM ET",,,,0.7093,-244,-203,-335,0.50,Yes,W,,0.30,backfill:tracker
+2026-10-24,NHL,nhl_anytime_goal,Golden Knights @ Blue Jackets,Anytime goal,"Mark Stone anytime goal, 7:00 PM ET (43% blend, fair +133; 8 G in 12 GP; CBJ allows 3.6 GA/G, Greaves unconfirmed)",,,,0.4292,+133,+160,,,Pick,L,,,backfill:tracker
+2026-10-24,NHL,nhl_anytime_goal,Maple Leafs @ Oilers,Anytime goal,"Auston Matthews anytime goal, 7:00 PM ET (46% blend, fair +117; 8 G in 12 GP; Jarry confirmed .881; Tavares out)",,,,0.4608,+117,+140,,,Pick,W,,,backfill:tracker
+2026-10-24,NHL,nhl_anytime_goal,Maple Leafs @ Oilers,Anytime goal,"Leon Draisaitl anytime goal, 7:00 PM ET (52% blend, fair -108; 10 G in 10 GP; Stolarz unconfirmed .893)",,,,0.5192,-108,+111,,,Pick,W,,,backfill:tracker
+2026-10-24,NHL,nhl_anytime_goal,Red Wings @ Flames,Anytime goal,"Alex DeBrincat anytime goal, 10:00 PM ET (41% blend, about 45% vs CGY, fair +122; CGY allows 4.2 GA/G; Cooley unconfirmed)",,,,0.4505,+122,+146,,,Pick,L,,,backfill:tracker
+2026-10-24,NHL,nhl_anytime_goal,Sabres @ Capitals,Anytime goal,"Tage Thompson anytime goal, 7:00 PM ET (45% blend, fair +122; backup Lindgren likely in WSH net, unconfirmed)",,,,0.4505,+122,+146,,,Pick,L,,,backfill:tracker
+2026-10-24,NHL,nhl_anytime_goal,Wild @ Kraken,Anytime goal,"Kirill Kaprizov anytime goal, 10:00 PM ET (52% blend, fair -108; 11 G in 11 GP; Grubauer unconfirmed .908)",,,,0.5192,-108,+111,,,Pick,W,,,backfill:tracker
+2026-10-24,NHL,nhl_first_goal,Maple Leafs @ Oilers,First goal,"Leon Draisaitl first goal, long shot, 7:00 PM ET (about 9.7%, fair +931; 0.68 goals/G blend; hit 10/22 at +950)",,,,0.0970,+931,+1117,,,Pick,L,,,backfill:tracker
+2026-10-24,NHL,nhl_first_goal,Rangers @ Senators,First goal,"Tim Stutzle first goal, long shot, 7:00 PM ET (about 8.2%, fair +1120; 3 first goals in 11 GP; Garand unconfirmed .915)",,,,0.0820,+1120,+1344,,,Pick,L,,,backfill:tracker
+2026-10-24,NHL,nhl_first_goal,Wild @ Kraken,First goal,"Matt Boldy first goal, long shot, 10:00 PM ET (about 8.5%, fair +1076; MIN scores first 55%; 2 first goals in 11 GP)",,,,0.0850,+1076,+1291,,,Pick,L,,,backfill:tracker
+2026-10-24,NHL,nhl_sog,Maple Leafs @ Oilers,Shots on goal,"Connor McDavid over 1.5 SOG, 7:00 PM ET (82% blend, fair -456; TOR allows 29.8 SA/G)",,,,0.8201,-456,-380,,,Pick,W,,,backfill:tracker
+2026-10-24,NHL,nhl_sog,Red Wings @ Flames,Shots on goal,"Alex DeBrincat over 2.5 SOG, 10:00 PM ET (77% blend, fair -335; L5 4 5 2 4 6; CGY allows 30.7 SA/G)",,,,0.7701,-335,-279,,,Pick,W,,,backfill:tracker
+2026-10-24,NHL,nhl_sog,Sharks @ Bruins,Shots on goal,"Macklin Celebrini over 2.5 SOG, 7:00 PM ET (67% blend, fair -203; 4.3 SOG/G this year; L5 2 6 5 7 3)",,,,0.6700,-203,-169,,,Pick,L,,,backfill:tracker
+2026-10-25,NHL,nhl_anytime_goal,Avalanche @ Predators,Anytime goal,"Nathan MacKinnon anytime goal, 8:00 PM ET (48% blend, fair +108; Annunen .904 unconfirmed)",,,,0.4808,+108,+130,,,Pick,L,,,backfill:tracker
+2026-10-25,NHL,nhl_anytime_goal,Canadiens @ Jets,Anytime goal,"Kyle Connor anytime goal, 7:00 PM ET (48% blend, fair +108; 9 G in 10 GP)",,,,0.4808,+108,+130,,,Pick,L,,,backfill:tracker
+2026-10-25,NHL,nhl_anytime_goal,Wild @ Canucks,Anytime goal,"Kirill Kaprizov anytime goal, 10:00 PM ET (54% blend, fair -117; 12 G in 12 GP; VAN allows 4.1 GA/G; Merilainen .875 unconfirmed)",,,,0.5392,-117,+103,,,Pick,W,,,backfill:tracker
+2026-10-25,NHL,nhl_first_goal,Avalanche @ Predators,First goal,"Martin Necas first goal, long shot, 8:00 PM ET (COL scores first 62%; 9 first goals in 78 GP 25-26)",,,,,,,,,Pick,L,,,backfill:tracker
+2026-10-25,NHL,nhl_first_goal,Canadiens @ Jets,First goal,"Cole Caufield first goal, long shot, 7:00 PM ET (9 first goals in 81 GP 25-26)",,,,,,,,,Pick,L,,,backfill:tracker
+2026-10-25,NHL,nhl_sog,Avalanche @ Predators,Shots on goal,"Nathan MacKinnon over 2.5 SOG, 8:00 PM ET (72%, fair -257; 4.4 SOG/G)",,,,0.7199,-257,-214,,,Pick,L,,,backfill:tracker
+2026-10-25,NHL,nhl_sog,Panthers @ Blackhawks,Shots on goal,"Brady Tkachuk over 2.5 SOG, 3:00 PM ET (74%, fair -285; CHI allows 30.1 SA/G)",,,,0.7403,-285,-238,,,Pick,L,,,backfill:tracker
+2026-10-25,NHL,nhl_sog,Wild @ Canucks,Shots on goal,"Matt Boldy over 2.5 SOG, 10:00 PM ET (72%, fair -257; L5 5 7 3 6 8)",,,,0.7199,-257,-214,,,Pick,W,,,backfill:tracker
+2026-10-26,NHL,nhl_anytime_goal,Maple Leafs @ Flames,Anytime goal,"Auston Matthews anytime goal, 8:30 PM ET (47% blend; 9 G in 13 GP; Cooley .909 confirmed)",,,,,,,,,Pick,L,,,backfill:tracker
+2026-10-26,NHL,nhl_anytime_goal,Red Wings @ Oilers,Anytime goal,"Alex DeBrincat anytime goal, 9:30 PM ET (40% blend; Jarry .880 unconfirmed)",,,,,,,,,Pick,L,,,backfill:tracker
+2026-10-26,NHL,nhl_anytime_goal,Red Wings @ Oilers,Anytime goal,"Connor McDavid anytime goal, 9:30 PM ET (45% blend; 8 G in 11 GP)",,,,,,,,,Pick,L,,,backfill:tracker
+2026-10-26,NHL,nhl_anytime_goal,Red Wings @ Oilers,Anytime goal,"Leon Draisaitl anytime goal, 9:30 PM ET (53% blend; 12 G in 11 GP; Gibson .897 unconfirmed)",,,,,,,,,Pick,L,,,backfill:tracker
+2026-10-26,NHL,nhl_first_goal,Kings @ Rangers,First goal,"Artemi Panarin first goal, long shot, 7:00 PM ET (6 first goals in 78 GP 25-26)",,,,,,,,,Pick,L,,,backfill:tracker
+2026-10-26,NHL,nhl_first_goal,Maple Leafs @ Flames,First goal,"William Nylander first goal, long shot, 8:30 PM ET (TOR scores first 49%; PP1)",,,,,,,,,Pick,L,,,backfill:tracker
+2026-10-26,NHL,nhl_first_goal,Red Wings @ Oilers,First goal,"Zach Hyman first goal, long shot, 9:30 PM ET (EDM scores first 50%; PP1)",,,,,,,,,Pick,L,,,backfill:tracker
+2026-10-26,NHL,nhl_sog,Kings @ Rangers,Shots on goal,"Pavel Dorofeyev over 1.5 SOG, 7:00 PM ET (82%; L5 4 2 5 2 5)",,,,,,,,,Pick,L,,,backfill:tracker
+2026-10-26,NHL,nhl_sog,Maple Leafs @ Flames,Shots on goal,"Auston Matthews over 1.5 SOG, 8:30 PM ET (84%; 3.5 SOG/G)",,,,,,,,,Pick,L,,,backfill:tracker
+2026-10-26,NHL,nhl_sog,Maple Leafs @ Flames,Shots on goal,"Kirill Marchenko over 1.5 SOG, 8:30 PM ET (77%; L5 1 4 2 2 5)",,,,,,,,,Pick,L,,,backfill:tracker
+2026-10-26,NHL,nhl_sog,Red Wings @ Oilers,Shots on goal,"Alex DeBrincat over 2.5 SOG, 9:30 PM ET (77%; L5 3 4 5 2 4)",,,,,,,,,Pick,L,,,backfill:tracker
+2026-10-26,NHL,nhl_sog,Red Wings @ Oilers,Shots on goal,"Connor McDavid over 1.5 SOG, 9:30 PM ET (83%; 3.4 SOG/G)",,,,,,,,,Pick,W,,,backfill:tracker
+2026-10-28,NHL,nhl_anytime_goal,Devils @ Avalanche,Anytime goal,"Artturi Lehkonen anytime goal, 9:00 PM ET (Tim, FD +235)",,,,,,,,0.20,Yes,L,,,backfill:tracker
+2026-10-28,NHL,nhl_anytime_goal,Devils @ Avalanche,Anytime goal,"Martin Necas anytime goal, 9:00 PM ET (Tim, FD +195)",,,,,,,,0.20,Yes,L,,,backfill:tracker
+2026-10-28,NHL,nhl_anytime_goal,Devils @ Avalanche,Anytime goal,"Nathan MacKinnon anytime goal, 9:00 PM ET (47% blend; Allen .901 confirmed)",,,,,,,,0.20,Yes,W,,,backfill:tracker
+2026-10-28,NHL,nhl_anytime_goal,Flames @ Oilers,Anytime goal,"Connor McDavid anytime goal, 8:30 PM ET (44% blend)",,,,,,,,0.20,Yes,L,,,backfill:tracker
+2026-10-28,NHL,nhl_anytime_goal,Flames @ Oilers,Anytime goal,"Leon Draisaitl anytime goal, 8:30 PM ET (51% blend; 12 G in 12 GP; Cooley .910 unconfirmed)",,,,,,,,0.20,Yes,L,,,backfill:tracker
+2026-10-28,NHL,nhl_anytime_goal,Flyers @ Capitals,Anytime goal,"Alex Tuch anytime goal, 7:30 PM ET (Tim, FD +190)",,,,,,,,0.20,Yes,W,,,backfill:tracker
+2026-10-28,NHL,nhl_anytime_goal,Maple Leafs @ Kraken,Anytime goal,"Auston Matthews anytime goal, 10:00 PM ET (46% blend; Grubauer .908 unconfirmed)",,,,,,,,0.20,Yes,W,,,backfill:tracker
+2026-10-28,NHL,nhl_first_goal,Devils @ Avalanche,First goal,"Artturi Lehkonen first goal, long shot, 9:00 PM ET",,,,,,,,0.20,Yes,L,,,backfill:tracker
+2026-10-28,NHL,nhl_first_goal,Devils @ Avalanche,First goal,"Martin Necas first goal, long shot, 9:00 PM ET (COL scores first 60%; 9 first goals 25-26)",,,,,,,,0.20,Yes,L,,,backfill:tracker
+2026-10-28,NHL,nhl_first_goal,Flyers @ Capitals,First goal,"Alex Tuch first goal, long shot, 7:30 PM ET (WSH scores first 55%)",,,,,,,,0.20,Yes,W,,,backfill:tracker
+2026-10-28,NHL,nhl_parlay,Multi,Parlay,"5-leg SGP+ 3+ SOG: Matthews, Montour, McDavid, Draisaitl, J. Hughes (Tim, FD +742 with 25% boost, pays $1.68)",,,,,,,,0.20,Yes,L,,,backfill:tracker
+2026-10-28,NHL,nhl_sog,Devils @ Avalanche,Shots on goal,"Jack Hughes 3+ SOG, 9:00 PM ET (Tim, FD -215)",,,,,,,,0.20,Yes,L,,,backfill:tracker
+2026-10-28,NHL,nhl_sog,Devils @ Avalanche,Shots on goal,"Jack Hughes over 1.5 SOG, 9:00 PM ET (92%; 3.7 SOG/G)",,,,,,,,,Pick,W,,,backfill:tracker
+2026-10-28,NHL,nhl_sog,Flames @ Oilers,Shots on goal,"Connor McDavid 3+ SOG, 8:30 PM ET (Tim, FD -305)",,,,,,,,0.20,Yes,W,,,backfill:tracker
+2026-10-28,NHL,nhl_sog,Flames @ Oilers,Shots on goal,"Connor McDavid over 1.5 SOG, 8:30 PM ET (83%; hit 10/26)",,,,,,,,,Pick,W,,,backfill:tracker
+2026-10-28,NHL,nhl_sog,Flames @ Oilers,Shots on goal,"Leon Draisaitl 3+ SOG, 8:30 PM ET (Tim, FD -225)",,,,,,,,0.20,Yes,L,,,backfill:tracker
+2026-10-28,NHL,nhl_sog,Flames @ Oilers,Shots on goal,"Leon Draisaitl over 1.5 SOG, 8:30 PM ET (81%)",,,,,,,,,Pick,W,,,backfill:tracker
+2026-10-28,NHL,nhl_sog,Maple Leafs @ Kraken,Shots on goal,"Auston Matthews 3+ SOG, 10:10 PM ET (Tim, FD -250)",,,,,,,,0.20,Yes,W,,,backfill:tracker
+2026-10-28,NHL,nhl_sog,Maple Leafs @ Kraken,Shots on goal,"Auston Matthews over 1.5 SOG, 10:00 PM ET (81%)",,,,,,,,,Pick,W,,,backfill:tracker
+2026-10-28,NHL,nhl_sog,Maple Leafs @ Kraken,Shots on goal,"Brandon Montour 3+ SOG, 10:10 PM ET (Tim, FD -118)",,,,,,,,0.20,Yes,L,,,backfill:tracker
+2026-10-28,NHL,nhl_sog,Maple Leafs @ Kraken,Shots on goal,"Brandon Montour over 1.5 SOG, 10:00 PM ET (73%; TOR allows 31.7 SA/G)",,,,,,,,,Pick,L,,,backfill:tracker
+2026-10-29,NHL,nhl_anytime_goal,Canucks @ Sharks,Anytime goal,"Macklin Celebrini anytime goal, 10:00 PM ET (41% blend, fair +144; VAN allows 4.1 GA/G; Merilainen .872)",,,,0.4098,+144,+173,,,Pick,L,,,backfill:tracker
+2026-10-29,NHL,nhl_anytime_goal,Islanders @ Wild,Anytime goal,"Kirill Kaprizov anytime goal, 8:00 PM ET (56% blend, fair -127; 14 G in 14 GP; Sorokin .907 unconfirmed)",,,,0.5595,-127,-106,,,Pick,L,,,backfill:tracker
+2026-10-29,NHL,nhl_anytime_goal,Sabres @ Ducks,Anytime goal,"Tage Thompson anytime goal, 10:00 PM ET (43% blend, fair +133; Dostal .886 unconfirmed)",,,,0.4292,+133,+160,,,Pick,W,,,backfill:tracker
+2026-10-29,NHL,nhl_anytime_goal,Senators @ Kings,Anytime goal,"Tim Stutzle anytime goal, 10:00 PM ET (43% blend, fair +133; 8 G in 13 GP)",,,,0.4292,+133,+160,,,Pick,L,,,backfill:tracker
+2026-10-29,NHL,nhl_first_goal,Capitals @ Predators,First goal,"Alex Tuch first goal, long shot, 8:00 PM ET (fair about +920; WSH scores first 57%; hit 10/28)",,,,0.0980,+920,+1104,,,Pick,L,,,backfill:tracker
+2026-10-29,NHL,nhl_first_goal,Jets @ Lightning,First goal,"Brandon Hagel first goal, long shot, 7:00 PM ET (fair about +940; PP1)",,,,0.0962,+940,+1128,,,Pick,L,,,backfill:tracker
+2026-10-29,NHL,nhl_first_goal,Jets @ Lightning,First goal,"Jake Guentzel first goal, long shot, 7:00 PM ET (fair about +850; PP1)",,,,0.1053,+850,+1020,,,Pick,L,,,backfill:tracker
+2026-10-29,NHL,nhl_sog,Blackhawks @ Red Wings,Shots on goal,"Alex DeBrincat 3+ SOG, 7:30 PM ET (75%, fair -300; CHI allows 30.1 SA/G)",,,,0.7500,-300,-250,,,Pick,W,,,backfill:tracker
+2026-10-29,NHL,nhl_sog,Canadiens @ Stars,Shots on goal,"Jason Robertson 3+ SOG, 8:00 PM ET (68%, fair -210; 2+ is 91%, too short)",,,,0.6774,-210,-175,,,Pick,W,,,backfill:tracker
+2026-10-29,NHL,nhl_sog,Canucks @ Sharks,Shots on goal,"Macklin Celebrini 3+ SOG, 10:00 PM ET (66%, fair -195; 2+ is 83%, too short)",,,,0.6610,-195,-163,,,Pick,W,,,backfill:tracker
+2026-10-29,NHL,nhl_sog,Islanders @ Wild,Shots on goal,"Kirill Kaprizov 3+ SOG, 8:00 PM ET (72%, fair -253; L5 4 2 4 4 3)",,,,0.7167,-253,-211,,,Pick,W,,,backfill:tracker
+2026-10-29,NHL,nhl_sog,Islanders @ Wild,Shots on goal,"Matt Boldy 3+ SOG, 8:00 PM ET (71%, fair -247; L5 2 3 5 7 3)",,,,0.7118,-247,-206,,,Pick,W,,,backfill:tracker
+2026-10-30,NHL,nhl_anytime_goal,Devils @ Golden Knights,Anytime goal,"Jack Eichel anytime goal, 6:00 PM ET (0.77 x 38% blend = 29%, fair +242; take +277 or longer, never under +150; 7 G in 14 GP)",,,,0.2924,+242,+277,,,Pick,L,,,backfill:tracker
+2026-10-30,NHL,nhl_anytime_goal,Devils @ Golden Knights,Anytime goal,"Mark Stone anytime goal, 6:00 PM ET (0.77 x 40% blend = 31%, fair +223; take +255 or longer, never under +150; 8 G in 14 GP)",,,,0.3096,+223,+255,,,Pick,W,,,backfill:tracker
+2026-10-30,NHL,nhl_anytime_goal,Jets @ Panthers,Anytime goal,"Kyle Connor anytime goal, 7:00 PM ET (0.77 x 47% blend = 36%, fair +176; take +203 or longer, never under +150; 10 G in 13 GP; FLA 3.2 GA/G)",,,,0.3623,+176,+203,,,Pick,W,,,backfill:tracker
+2026-10-30,NHL,nhl_anytime_goal,Jets @ Panthers,Anytime goal,"Sam Reinhart anytime goal, 7:00 PM ET (0.77 x 37% blend = 28%, fair +252; take +287 or longer, never under +150; 6 G in 13 GP)",,,,0.2841,+252,+287,,,Pick,W,,,backfill:tracker
+2026-10-30,NHL,nhl_first_goal,Jets @ Panthers,First goal,"Brady Tkachuk first goal, long shot, 7:00 PM ET (fair about +1250; 0.46 G/G, PP1)",,,,0.0741,+1250,+1500,,,Pick,L,,,backfill:tracker
+2026-10-30,NHL,nhl_first_goal,Jets @ Panthers,First goal,"Carter Verhaeghe first goal, long shot, 7:00 PM ET (fair about +1370; 0.42 G/G, PP1)",,,,0.0680,+1370,+1644,,,Pick,L,,,backfill:tracker
+2026-10-30,NHL,nhl_first_goal,Kraken @ Flames,First goal,"Bobby McMann first goal, long shot, 8:00 PM ET (fair about +1790; 0.32 G/G; SEA scores first 54%)",,,,0.0529,+1790,+2148,,,Pick,L,,,backfill:tracker
+2026-10-30,NHL,nhl_parlay,Multi,Parlay,"2-leg: Kyle Connor 3+ SOG (70%) + Jack Hughes 3+ SOG (65%), different games (fair +119, take +141 or longer; stake $0.10 to $0.20)",,,,0.4566,+119,+141,,,Pick,L,,,backfill:tracker
+2026-10-30,NHL,nhl_sog,Devils @ Golden Knights,Shots on goal,"Jack Eichel 3+ SOG, 6:00 PM ET (61%, fair -158; 2+ is 86%, too short)",,,,0.6124,-158,-132,,,Pick,L,,,backfill:tracker
+2026-10-30,NHL,nhl_sog,Devils @ Golden Knights,Shots on goal,"Jack Hughes 3+ SOG, 6:00 PM ET (65%, fair -186; 2+ is 92%, too short)",,,,0.6503,-186,-155,,,Pick,W,,,backfill:tracker
+2026-10-30,NHL,nhl_sog,Jets @ Panthers,Shots on goal,"Brady Tkachuk 3+ SOG, 7:00 PM ET (70%, fair -230; 2+ is 81%, too short)",,,,0.6970,-230,-192,,,Pick,W,,,backfill:tracker
+2026-10-30,NHL,nhl_sog,Jets @ Panthers,Shots on goal,"Kyle Connor 3+ SOG, 7:00 PM ET (70%, fair -233; 3.6 SOG/G, L5 3 3 5 3 4)",,,,0.6997,-233,-194,,,Pick,L,,,backfill:tracker
+2026-11-02,NHL,nhl_anytime_goal,Avalanche @ Blackhawks,Anytime goal,"Artturi Lehkonen anytime goal, 8:00 PM ET (0.77 x 38% blend = 29%, fair +246; take +281 or longer; 12 G in 14 GP)",,,,0.2890,+246,+281,,,Pick,L,,,backfill:tracker
+2026-11-02,NHL,nhl_anytime_goal,Avalanche @ Blackhawks,Anytime goal,"Martin Necas anytime goal, 8:00 PM ET (0.77 x 40% blend = 31%, fair +225; take +257 or longer; 7 G in 14 GP)",,,,0.3077,+225,+257,,,Pick,L,,,backfill:tracker
+2026-11-02,NHL,nhl_anytime_goal,Avalanche @ Blackhawks,Anytime goal,"Nathan MacKinnon anytime goal, 8:00 PM ET (0.77 x 49% blend = 38%, fair +164; take +190 or longer, never under +150; 9 G in 14 GP; CHI 3.5 GA/G)",,,,0.3788,+164,+190,,,Pick,L,,,backfill:tracker
+2026-11-02,NHL,nhl_anytime_goal,Flames @ Sharks,Anytime goal,"Macklin Celebrini anytime goal, 9:00 PM ET (0.77 x 39% blend = 30%, fair +234; take +268 or longer; CGY 3.3 GA/G)",,,,0.2994,+234,+268,,,Pick,L,,,backfill:tracker
+2026-11-02,NHL,nhl_first_goal,Avalanche @ Blackhawks,First goal,"Brock Nelson first goal, long shot, 8:00 PM ET (fair about +1590; 0.37 G/G; COL scores first 60%)",,,,0.0592,+1590,+1908,,,Pick,L,,,backfill:tracker
+2026-11-02,NHL,nhl_first_goal,Golden Knights @ Bruins,First goal,"David Pastrnak first goal, long shot, 7:00 PM ET (fair about +1350; 0.43 G/G, PP1; BOS scores first 56%)",,,,0.0690,+1350,+1620,,,Pick,L,,,backfill:tracker
+2026-11-02,NHL,nhl_first_goal,Red Wings @ Panthers,First goal,"Sam Reinhart first goal, long shot, 7:00 PM ET (fair about +1230; 0.47 G/G, PP1; scored first 10/30)",,,,0.0752,+1230,+1476,,,Pick,L,,,backfill:tracker
+2026-11-02,NHL,nhl_sog,Avalanche @ Blackhawks,Shots on goal,"Nathan MacKinnon 3+ SOG, 8:00 PM ET (69%, fair -223; 2+ is 89%, too short; 4.3 SOG/G)",,,,0.6904,-223,-186,,,Pick,L,,,backfill:tracker
+2026-11-02,NHL,nhl_sog,Flames @ Sharks,Shots on goal,"Macklin Celebrini 3+ SOG, 9:00 PM ET (65%, fair -186; 2+ is 83%, too short)",,,,0.6503,-186,-155,,,Pick,L,,,backfill:tracker
+2026-11-02,NHL,nhl_sog,Red Wings @ Panthers,Shots on goal,"Alex DeBrincat 4+ SOG, 7:00 PM ET (46%, fair +118; 3+ is 77%, too short; L5 3 4 2 3 4)",,,,0.4587,+118,+142,,,Pick,W,,,backfill:tracker
+2026-11-02,NHL,nhl_sog,Red Wings @ Panthers,Shots on goal,"Brady Tkachuk 3+ SOG, 7:00 PM ET (71%, fair -245; 6 SOG 10/30)",,,,0.7101,-245,-204,,,Pick,L,,,backfill:tracker
+2026-11-03,NHL,nhl_anytime_goal,Golden Knights @ Penguins,Anytime goal,"Mark Stone anytime goal, 7:00 PM ET (0.77 x 44% blend = 34%, fair +198; take +228 or longer; 10 G in 16 GP; StarTool star 43%)",,,,0.3356,+198,+228,,,Pick,L,,,backfill:tracker
+2026-11-03,NHL,nhl_anytime_goal,Mammoth @ Maple Leafs,Anytime goal,"Auston Matthews anytime goal, 7:00 PM ET (0.77 x 49% blend = 38%, fair +165; take +191 or longer; 11 G in 16 GP; StarTool star 44%)",,,,0.3774,+165,+191,,,Pick,L,,,backfill:tracker
+2026-11-03,NHL,nhl_anytime_goal,Wild @ Flyers,Anytime goal,"Kirill Kaprizov anytime goal, 7:00 PM ET (0.77 x 56% blend = 43%, fair +134; take +157 or longer, never under +150; 15 G in 16 GP; StarTool star 57%)",,,,0.4274,+134,+157,,,Pick,L,,,backfill:tracker
+2026-11-03,NHL,nhl_parlay,Multi,Parlay,"2-leg: Alex DeBrincat 3+ SOG (77%) + Matt Boldy 3+ SOG (73%), different games (fair -128, take -104 or longer; stake $0.10 to $0.20)",,,,0.5614,-128,-104,,,Pick,W,,,backfill:tracker
+2026-11-03,NHL,nhl_parlay,Multi,Parlay,"3-leg: Kirill Kaprizov 3+ SOG (71%) + Brandon Hagel 3+ SOG (68%) + Cutter Gauthier 3+ SOG (68%), different games (fair +206, take +237 or longer; stake $0.10 to",,,,0.3268,+206,+237,,,Pick,L,,,backfill:tracker
+2026-11-03,NHL,nhl_sog,Ducks @ Canucks,Shots on goal,"Cutter Gauthier 3+ SOG, 9:00 PM ET (68%, fair -211; 3.9 SOG/G, L5 5 10 4 4 2; VAN 30.6 SA/G; StarTool est 5.7)",,,,0.6785,-211,-176,,,Pick,W,,,backfill:tracker
+2026-11-03,NHL,nhl_sog,Red Wings @ Lightning,Shots on goal,"Brandon Hagel 3+ SOG, 7:00 PM ET (68%, fair -214; 3.5 SOG/G; StarTool est 3.5, 3+ 8/10)",,,,0.6815,-214,-178,,,Pick,L,,,backfill:tracker
+2026-11-03,NHL,nhl_sog,Stars @ Capitals,Shots on goal,"Jason Robertson 3+ SOG, 7:00 PM ET (67%, fair -202; 3.4 SOG/G; StarTool est 3.4, 3+ 8/10)",,,,0.6689,-202,-168,,,Pick,W,,,backfill:tracker
+2026-11-03,NHL,nhl_sog,Wild @ Flyers,Shots on goal,"Kirill Kaprizov 3+ SOG, 7:00 PM ET (71%, fair -240; 3.4 SOG/G; StarTool est 3.5, 3+ 8/10)",,,,0.7059,-240,-200,,,Pick,L,,,backfill:tracker
+2026-11-03,NHL,nhl_sog,Wild @ Flyers,Shots on goal,"Matt Boldy 3+ SOG, 7:00 PM ET (73%, fair -265; 3.7 SOG/G, L5 3 4 2 3 5; StarTool est 4.1)",,,,0.7260,-265,-221,,,Pick,W,,,backfill:tracker
+2026-11-04,NHL,nhl_anytime_goal,Blackhawks @ Panthers,Anytime goal,"Sam Reinhart anytime goal, 7:30 PM ET (0.77 x 40% blend = 31%, fair +222; take +254 or longer; 8 G in 15 GP; CHI 3.9 GA/G)",,,,0.3106,+222,+254,,0.20,Yes,W,,,backfill:tracker
+2026-11-04,NHL,nhl_anytime_goal,Senators @ Sabres,Anytime goal,"Tage Thompson anytime goal, 7:30 PM ET (0.77 x 46% blend = 35%, fair +185; take +214 or longer, never under +150; 10 G in 14 GP; OTT 3.2 GA/G)",,,,0.3509,+185,+214,,0.20,Yes,L,,,backfill:tracker
+2026-11-04,NHL,nhl_anytime_goal,Sharks @ Kings,Anytime goal,"Artemi Panarin anytime goal, 10:00 PM ET (0.77 x 38% blend = 30%, fair +238; take +271 or longer; 8 G in 13 GP; SJS 3.3 GA/G)",,,,0.2959,+238,+271,,0.20,Yes,L,,,backfill:tracker
+2026-11-04,NHL,nhl_first_goal,Senators @ Sabres,First goal,"Drake Batherson first goal, long shot, 7:30 PM ET (fair about +1135; 0.47 G/G, PP1; 10 first goals over 2 seasons)",,,,0.0810,+1135,+1362,,0.20,Yes,L,,,backfill:tracker
+2026-11-04,NHL,nhl_first_goal,Senators @ Sabres,First goal,"Tim Stutzle first goal, long shot, 7:30 PM ET (fair about +1110; 0.48 G/G, PP1; OTT scores first 56%)",,,,0.0826,+1110,+1332,,0.20,Yes,L,,,backfill:tracker
+2026-11-04,NHL,nhl_parlay,Multi,Parlay,"2-leg: Tage Thompson 3+ SOG (69%) + Brady Tkachuk 3+ SOG (69%), different games (fair +111, take +132 or longer; stake $0.10 to $0.20)",,,,0.4739,+111,+132,,0.20,Yes,L,,,backfill:tracker
+2026-11-04,NHL,nhl_parlay,Multi,Parlay,"3-leg: Connor Bedard 3+ SOG (67%) + Macklin Celebrini 3+ SOG (64%) + Rasmus Dahlin 3+ SOG (56%), different games (fair +324, take +366 or longer; stake $0.10 to",,,,0.2358,+324,+366,,0.20,Yes,L,,,backfill:tracker
+2026-11-04,NHL,nhl_sog,Blackhawks @ Panthers,Shots on goal,"Brady Tkachuk 3+ SOG, 7:30 PM ET (69%, fair -218; 2+ is 82%, too short; CHI allow 30.3 SA/G)",,,,0.6855,-218,-182,,0.20,Yes,W,,,backfill:tracker
+2026-11-04,NHL,nhl_sog,Blackhawks @ Panthers,Shots on goal,"Connor Bedard 3+ SOG, 7:30 PM ET (67%, fair -200; L5 4 6 4 3 2; FLA allow only 24.5 SA/G)",,,,0.6667,-200,-167,,0.20,Yes,W,,,backfill:tracker
+2026-11-04,NHL,nhl_sog,Senators @ Sabres,Shots on goal,"Tage Thompson 3+ SOG, 7:30 PM ET (69%, fair -224; 4.5 SOG/G this season, L5 8 4 6 0 3; 4+ is 55%, fair -120)",,,,0.6914,-224,-187,,0.20,Yes,L,,,backfill:tracker
+2026-11-04,NHL,nhl_sog,Sharks @ Kings,Shots on goal,"Macklin Celebrini 3+ SOG, 10:00 PM ET (64%, fair -176; 2+ is 84%, too short; 3.9 SOG/G)",,,,0.6377,-176,-147,,0.20,Yes,W,,,backfill:tracker
+2026-11-05,NHL,nhl_anytime_goal,Blackhawks @ Lightning,Anytime goal,"Brandon Hagel anytime goal, 7:00 PM ET (0.77 x 40% blend = 31%, fair +226; our floor +150)",,,,0.3067,+226,+271,125,0.20,Yes,L,,-1.00,backfill:tracker
+2026-11-05,NHL,nhl_anytime_goal,Blackhawks @ Lightning,Anytime goal,"Jake Guentzel anytime goal, 7:00 PM ET (0.77 x 41% blend = 31%, fair +219; take +251 or longer; 8 G in 14 GP; CHI 3.5 GA/G)",,,,0.3135,+219,+251,100,0.20,Yes,L,,-1.00,backfill:tracker
+2026-11-05,NHL,nhl_anytime_goal,Canucks @ Jets,Anytime goal,"Kyle Connor anytime goal, 8:00 PM ET (0.77 x 48% blend = 37%, fair +168; take +195 or longer, never under +150; 13 G in 16 GP; VAN 4.1 GA/G)",,,,0.3731,+168,+195,125,0.20,Yes,L,,-1.00,backfill:tracker
+2026-11-05,NHL,nhl_anytime_goal,Ducks @ Oilers,Anytime goal,"Connor McDavid anytime goal, 8:00 PM ET (0.77 x 42% blend = 33%, fair +207; take +238 or longer; same game as Draisaitl, correlated)",,,,0.3257,+207,+238,-115,0.20,Yes,W,,0.87,backfill:tracker
+2026-11-05,NHL,nhl_anytime_goal,Ducks @ Oilers,Anytime goal,"Leon Draisaitl anytime goal, 8:00 PM ET (0.77 x 49% blend = 37%, fair +167; take +194 or longer; 13 G in 16 GP; ANA goalie Brossoit SV .826)",,,,0.3745,+167,+194,-125,0.20,Yes,W,,0.80,backfill:tracker
+2026-11-05,NHL,nhl_anytime_goal,Mammoth @ Canadiens,Anytime goal,"Cole Caufield anytime goal, 7:00 PM ET (0.77 x 44% blend = 34%, fair +197; our floor +150)",,,,0.3367,+197,+236,140,0.20,Yes,W,,1.40,backfill:tracker
+2026-11-05,NHL,nhl_anytime_goal,Predators @ Avalanche,Anytime goal,"Nathan MacKinnon anytime goal, 9:30 PM ET (0.77 x 47% blend = 36%, fair +177; our floor +150)",,,,0.3610,+177,+212,110,0.20,Yes,L,,-1.00,backfill:tracker
+2026-11-05,NHL,nhl_first_goal,Blackhawks @ Lightning,First goal,"Brandon Hagel first goal, long shot, 7:00 PM ET (fair about +1300, take +1580 or longer; 0.53 G/G, PP1; TBL scores first 50%)",,,,0.0714,+1300,+1580,900,0.20,Yes,L,,-1.00,backfill:tracker
+2026-11-05,NHL,nhl_first_goal,Mammoth @ Canadiens,First goal,"Cole Caufield first goal, long shot, 7:00 PM ET (fair about +921, take +1125 or longer; 0.64 G/G, PP1; MTL scores first 53%)",,,,0.0979,+921,+1125,1000,0.20,Yes,L,,-1.00,backfill:tracker
+2026-11-05,NHL,nhl_first_goal,Predators @ Avalanche,First goal,"Nathan MacKinnon first goal, long shot, 9:30 PM ET (fair about +1065, take +1298 or longer; 0.62 G/G, PP1; COL scores first 57%)",,,,0.0858,+1065,+1298,850,0.20,Yes,L,,-1.00,backfill:tracker
+2026-11-05,NHL,nhl_parlay,Multi,Parlay,"2-leg: Alex DeBrincat 3+ SOG (78%) + David Pastrnak 3+ SOG (70%), different games (fair -118, take +103 or longer; placed at +150 with 30% profit boost, was +11",,,,0.5413,-118,+103,150,0.20,Yes,W,,1.50,backfill:tracker
+2026-11-05,NHL,nhl_parlay,Multi,Parlay,"2-leg: Cole Caufield 3+ SOG (68%, -160) + Jason Robertson 3+ SOG (68%, -156), different games (fair +116)",,,,0.4630,+116,+139,166,0.20,Yes,W,,1.66,backfill:tracker
+2026-11-05,NHL,nhl_parlay,Multi,Parlay,"3-leg: Cole Caufield 3+ SOG (68%) + Jason Robertson 3+ SOG (68%) + Connor Bedard 3+ SOG (68%), different games (fair +219, take +251 or longer)",,,,0.3135,+219,+251,,,No,W,,,backfill:tracker
+2026-11-05,NHL,nhl_sog,Blues @ Devils,Shots on goal,"Jack Hughes 3+ SOG, 7:00 PM ET (67%, fair -203; 2+ is 92%, too short; 3.8 SOG/G, L5 5 7 2 6 2)",,,,0.6700,-203,-169,-270,0.20,Yes,W,,0.37,backfill:tracker
+2026-11-05,NHL,nhl_sog,Canucks @ Jets,Shots on goal,"Kyle Connor 3+ SOG, 8:00 PM ET (68%, fair -210; 2+ is 91%, too short; 3.7 SOG/G, L5 8 2 2 3 3; VAN allow 30.4 SA/G)",,,,0.6774,-210,-175,-310,0.20,Yes,L,,-1.00,backfill:tracker
+2026-11-05,NHL,nhl_sog,Golden Knights @ Red Wings,Shots on goal,"Alex DeBrincat 4+ SOG, 7:00 PM ET (48%, fair +106; 3+ is 78%, fair -348, too short; L5 4 4 3 4 2)",,,,0.4854,+106,+127,132,0.20,Yes,W,,1.32,backfill:tracker
+2026-11-05,NHL,nhl_sog,Predators @ Avalanche,Shots on goal,"Nathan MacKinnon 3+ SOG, 9:30 PM ET (66%, fair -191; 2+ is 87%, too short; 4.1 SOG/G; NSH allow 29.4 SA/G)",,,,0.6564,-191,-159,-395,0.20,Yes,L,,-1.00,backfill:tracker
+2026-11-05,NHL,nhl_sog,Stars @ Blue Jackets,Shots on goal,"Jason Robertson 3+ SOG, 7:00 PM ET (68%, fair -210; 2+ is 89%, too short; 3.5 SOG/G, L5 5 1 4 3 3)",,,,0.6774,-210,-175,-156,0.20,Yes,W,,0.64,backfill:tracker
+2026-11-07,NHL,nhl_anytime_goal,Canadiens @ Maple Leafs,Anytime goal,"Cole Caufield anytime goal, 7:00 PM ET (0.77 x 45% blend = 35%, fair +189; take +218 or longer; 11 G in 16 GP; Bobrovsky SV .879)",,,,0.3460,+189,+218,,,Pick,L,,,backfill:tracker
+2026-11-07,NHL,nhl_anytime_goal,Canucks @ Oilers,Anytime goal,"Connor McDavid anytime goal, 10:00 PM ET (0.77 x 44% blend = 34%, fair +198; take +228 or longer; same game as Draisaitl, correlated)",,,,0.3356,+198,+228,,,Pick,L,,,backfill:tracker
+2026-11-07,NHL,nhl_anytime_goal,Canucks @ Oilers,Anytime goal,"Leon Draisaitl anytime goal, 10:00 PM ET (0.77 x 50% blend = 38%, fair +160; take +186 or longer; 14 G in 17 GP; VAN 4.1 GA/G, Lankinen SV .865)",,,,0.3846,+160,+186,,,Pick,W,,,backfill:tracker
+2026-11-07,NHL,nhl_anytime_goal,Lightning @ Wild,Anytime goal,"Kirill Kaprizov anytime goal, 8:00 PM ET (0.77 x 55% blend = 43%, fair +135; take +158 or longer, never under +150; 16 G in 18 GP; faces Vasilevskiy)",,,,0.4255,+135,+158,,,Pick,L,,,backfill:tracker
+2026-11-07,NHL,nhl_first_goal,Canadiens @ Maple Leafs,First goal,"Cole Caufield first goal, long shot, 7:00 PM ET (est 9%, fair +983, take +1199 or longer; MTL scores first 52%; PP1)",,,,0.0900,+1011,+1199,,,Pick,L,,,backfill:tracker
+2026-11-07,NHL,nhl_first_goal,Canucks @ Oilers,First goal,"Leon Draisaitl first goal, long shot, 10:00 PM ET (est 9%, fair +980, take +1196 or longer; EDM scores first 55%; PP1)",,,,0.0900,+1011,+1196,,,Pick,L,,,backfill:tracker
+2026-11-07,NHL,nhl_first_goal,Lightning @ Wild,First goal,"Kirill Kaprizov first goal, long shot, 8:00 PM ET (est 12%, fair +705, take +866 or longer; MIN scores first 62%; PP1)",,,,0.1200,+733,+866,,,Pick,L,,,backfill:tracker
+2026-11-07,NHL,nhl_sog,Canadiens @ Maple Leafs,Shots on goal,"Cole Caufield 3+ SOG, 7:00 PM ET (69%, fair -223; 3.3 SOG/G, L5 6 4 2 3 3; TOR allows 31.4 SA/G)",,,,0.6904,-223,-186,,,Pick,W,,,backfill:tracker
+2026-11-07,NHL,nhl_sog,Devils @ Islanders,Shots on goal,"Jack Hughes 4+ SOG, 7:00 PM ET (50%, fair +100, bet only if longer; 3+ is 68%, fair -213; 3.9 SOG/G, L5 6 5 7 2 6)",,,,0.5000,-100,+120,,,Pick,W,,,backfill:tracker
+2026-11-07,NHL,nhl_sog,Lightning @ Wild,Shots on goal,"Kirill Kaprizov 3+ SOG, 8:00 PM ET (70%, fair -233; 3.3 SOG/G, L5 3 1 2 3 4)",,,,0.6997,-233,-194,,,Pick,W,,,backfill:tracker
+2026-11-07,NHL,nhl_sog,Lightning @ Wild,Shots on goal,"Matt Boldy 3+ SOG, 8:00 PM ET (74%, fair -285, pass if shorter than -300; 3.8 SOG/G, L5 7 4 3 4 2)",,,,0.7403,-285,-238,,,Pick,L,,,backfill:tracker
+2026-11-07,NHL,nhl_sog,Panthers @ Capitals,Shots on goal,"Brady Tkachuk 3+ SOG, 12:30 PM ET (69%, fair -223; 3.5 SOG/G, L5 3 2 6 1 1; early game)",,,,0.6904,-223,-186,,,Pick,W,,,backfill:tracker
+2026-11-07,NHL,nhl_sog,Red Wings @ Avalanche,Shots on goal,"Alex DeBrincat 4+ SOG, 9:00 PM ET (50%, fair +100, bet only if longer; 3+ is 78%, fair -355, too short; 3.6 SOG/G, L5 5 4 4 3 4)",,,,0.5000,-100,+120,,,Pick,L,,,backfill:tracker
+2026-11-07,NHL,nhl_sog,Red Wings @ Avalanche,Shots on goal,"Nathan MacKinnon 4+ SOG, 9:00 PM ET (58%, fair -138, bet only if longer; 4.1 SOG/G but L5 cold 1 1 2 5 2)",,,,0.5798,-138,-115,,,Pick,W,,,backfill:tracker
+2026-11-07,NHL,nhl_sog,Sharks @ Stars,Shots on goal,"Jason Robertson 3+ SOG, 8:00 PM ET (68%, fair -213; 3.5 SOG/G, L5 3 5 1 4 3; SJS allows 29.8 SA/G)",,,,0.6805,-213,-177,,,Pick,W,,,backfill:tracker
+2026-11-09,NHL,nhl_anytime_goal,Islanders @ Sharks,Anytime goal,"Bo Horvat anytime goal, 10:00 PM ET (est 29% = 0.77 x 37% blend, fair +250; bet only at +285 or longer; Askarov unconfirmed, SV .884)",,,,0.2900,+245,+294,,,Pick,L,,,backfill:tracker
+2026-11-09,NHL,nhl_anytime_goal,Rangers @ Oilers,Anytime goal,"Leon Draisaitl anytime goal, 8:00 PM ET (est 39% = 0.77 x 51% blend, fair +153; bet only at +179 or longer; Garand confirmed, SV .914)",,,,0.3900,+156,+188,,,Pick,W,,,backfill:tracker
+2026-11-09,NHL,nhl_first_goal,Rangers @ Oilers,First goal,"Connor McDavid first goal, 8:00 PM ET (scored first 7/82 in 25-26, 2/18 in 26-27, about 9%, rough fair +1000; EDM scores first 56%; bet only at +1200 or longer;",,,,0.0909,+1000,+1200,,,Pick,W,,,backfill:tracker
+2026-11-09,NHL,nhl_parlay,Islanders @ Sharks / Rangers @ Oilers,Parlay (SOG),"2-leg SOG parlay: Macklin Celebrini 3+ SOG (66%) + Connor McDavid 3+ SOG (66%), different games. Fair +128 (44%); take +151 or longer; $0.10 to $0.20",,,,0.4386,+128,+151,,,Pick,W,,,backfill:tracker
+2026-11-09,NHL,nhl_sog,Islanders @ Sharks,SOG,"Bo Horvat 3+ SOG, 10:00 PM ET (64%, fair -176; 2+ is 91%, too short; L5 2 3 3 3 2)",,,,0.6377,-176,-147,,,Pick,W,,,backfill:tracker
+2026-11-09,NHL,nhl_sog,Islanders @ Sharks,SOG,"Macklin Celebrini 3+ SOG, 10:00 PM ET (66%, fair -196; 2+ is 85%, too short; L5 6 6 5 2 2)",,,,0.6622,-196,-163,,,Pick,W,,,backfill:tracker
+2026-11-09,NHL,nhl_sog,Rangers @ Oilers,SOG,"Leon Draisaitl 3+ SOG, 8:00 PM ET (66%, fair -190; 2+ is 84%, too short; L5 7 6 4 3 2)",,,,0.6552,-190,-158,,,Pick,W,,,backfill:tracker
+2026-11-11,NHL,nhl_anytime_goal,Flyers @ Oilers,Anytime goal,"Leon Draisaitl anytime goal, 9:00 PM ET (est 40% = 0.77 x 52% blend, fair +148; bet only at +172 or longer; 18 G in 19 GP)",,,,0.4000,+150,+180,,,Pick,L,,,backfill:tracker
+2026-11-11,NHL,nhl_anytime_goal,Predators @ Ducks,Anytime goal,"Steven Stamkos anytime goal, 10:00 PM ET (est 32% = 0.77 x 42% blend, fair +210; bet only at +241 or longer; ANA 3.6 GA/G)",,,,0.3200,+212,+255,,,Pick,W,,,backfill:tracker
+2026-11-11,NHL,nhl_first_goal,Flyers @ Oilers,First goal,"Connor McDavid first goal, 9:00 PM ET (scored first 10 of 101 games, about 9%, rough fair +900; EDM scores first 57%; bet only at +1100 or longer; mostly noise)",,,,0.1000,+900,+1080,,,Pick,L,,,backfill:tracker
+2026-11-11,NHL,nhl_parlay,Predators @ Ducks / Penguins @ Sharks,Parlay (SOG),"2-leg SOG parlay: Cutter Gauthier 3+ SOG (71%) + Macklin Celebrini 3+ SOG (67%), different games. Fair +111 (47%); take +132 or longer; $0.10 to $0.20",,,,0.4739,+111,+132,,,Pick,L,,,backfill:tracker
+2026-11-11,NHL,nhl_sog,Flyers @ Oilers,SOG,"Connor McDavid 3+ SOG, 9:00 PM ET (67%, fair -202; L5 4 3 3 1 6)",,,,0.6689,-202,-168,,,Pick,L,,,backfill:tracker
+2026-11-11,NHL,nhl_sog,Penguins @ Sharks,SOG,"Macklin Celebrini 3+ SOG, 10:00 PM ET (67%, fair -202; 2+ is 85%, too short; L5 6 6 6 5 2)",,,,0.6689,-202,-168,,,Pick,L,,,backfill:tracker
+2026-11-11,NHL,nhl_sog,Predators @ Ducks,SOG,"Cutter Gauthier 3+ SOG, 10:00 PM ET (71%, fair -244; 3.9 SOG/G, L5 6 4 3 6 5)",,,,0.7093,-244,-203,,,Pick,W,,,backfill:tracker
+2026-11-13,NHL,nhl_anytime_goal,Predators @ Golden Knights,Anytime goal,"Steven Stamkos anytime goal, 10:00 PM ET (est 33% = 0.77 x 43% blend, fair +201; take +261 or longer; 11 G in 19 GP; faces Adin Hill, unconfirmed, SV .879)",,,,0.3300,+203,+261,,,Pick,L,,,backfill:tracker
+2026-11-13,NHL,nhl_anytime_goal,Rangers @ Canucks,Anytime goal,"Alexis Lafreniere anytime goal, 9:00 PM ET (est 21% = 0.77 x 27% blend, fair +385; take +482 or longer; 9 G in 20 GP; VAN allows 4.1 GA/G)",,,,0.2100,+376,+482,,,Pick,W,,,backfill:tracker
+2026-11-13,NHL,nhl_anytime_goal,Rangers @ Canucks,Anytime goal,"Mika Zibanejad anytime goal, 9:00 PM ET (est 21% = 0.77 x 28% blend, fair +370; take +463 or longer; VAN allows 4.1 GA/G)",,,,0.2100,+376,+463,,,Pick,L,,,backfill:tracker
+2026-11-13,NHL,nhl_anytime_goal,Rangers @ Canucks,Anytime goal,"Pavel Dorofeyev anytime goal, 9:00 PM ET (est 25% = 0.77 x 33% blend, fair +292; take +371 or longer; VAN allows 4.1 GA/G; faces Leevi Merilainen, likely, SV .8",,,,0.2500,+300,+371,,,Pick,L,,,backfill:tracker
+2026-11-13,NHL,nhl_first_goal,Predators @ Golden Knights,First goal,"Filip Forsberg first goal, 10:00 PM ET (est 6.0%, fair +1553; take +1884 or longer; scored first 10 of 101 games; NSH scores first 44%; mostly noise)",,,,0.0600,+1567,+1884,,,Pick,L,,,backfill:tracker
+2026-11-13,NHL,nhl_first_goal,Predators @ Golden Knights,First goal,"Mark Stone first goal, 10:00 PM ET (est 5.9%, fair +1589; take +1926 or longer; VGK scores first 43%; mostly noise)",,,,0.0590,+1595,+1926,,,Pick,L,,,backfill:tracker
+2026-11-13,NHL,nhl_first_goal,Rangers @ Canucks,First goal,"Gabe Perreault first goal, 9:00 PM ET (est 4.5%, fair +2112; take +2554 or longer; 2 of 20 this season; NYR scores first 51%; mostly noise)",,,,0.0450,+2122,+2554,,,Pick,L,,,backfill:tracker
+2026-11-13,NHL,nhl_sog,Predators @ Golden Knights,SOG,"Filip Forsberg 3+ SOG, 10:00 PM ET (53%, fair -111; 2+ is 78%, too short; 2.8 SOG/G; L5 2 3 3 3 0)",,,,0.5261,-111,+108,,,Pick,L,,,backfill:tracker
+2026-11-13,NHL,nhl_sog,Predators @ Golden Knights,SOG,"Jack Eichel 3+ SOG, 10:00 PM ET (57%, fair -135; 2+ is 79%, too short; 3.1 SOG/G; L5 1 5 5 1 1)",,,,0.5745,-135,-113,,,Pick,W,,,backfill:tracker
+2026-11-13,NHL,nhl_sog,Predators @ Golden Knights,SOG,"Roman Josi 3+ SOG, 10:00 PM ET (46%, fair +119; 2+ is 80%, too short; VGK allows only 24.8 SA/G)",,,,0.4566,+119,+143,,,Pick,W,,,backfill:tracker
+2026-11-13,NHL,nhl_sog,Rangers @ Canucks,SOG,"Jake DeBrusk 2+ SOG, 9:00 PM ET (71%, fair -246; 2.5 SOG/G; L5 4 2 1 3 2)",,,,0.7110,-246,-205,,,Pick,W,,,backfill:tracker
+2026-11-13,NHL,nhl_sog,Rangers @ Canucks,SOG,"Pavel Dorofeyev 3+ SOG, 9:00 PM ET (55%, fair -122; 2+ is 78%, too short; 2.9 SOG/G; L5 3 6 3 4 1; VAN allows 30.1 SA/G)",,,,0.5495,-122,-102,,,Pick,W,,,backfill:tracker
+2026-11-19,NHL,nhl_anytime_goal,Ducks @ Avalanche,Anytime goal,"Artturi Lehkonen anytime goal, 9:00 PM ET (est 29% = 0.77 x 38% blend, fair +246; take +281 or longer; 15 G in 22 GP; faces Dostal, confirmed, SV .883; MacKinno",,,,0.2900,+245,+281,,,Pick,L,,,backfill:tracker
+2026-11-19,NHL,nhl_anytime_goal,Ducks @ Avalanche,Anytime goal,"Martin Necas anytime goal, 9:00 PM ET (est 29% = 0.77 x 38% blend, fair +246; take +281 or longer; 10 G in 22 GP; faces Dostal, confirmed, SV .883; MacKinnon an",,,,0.2900,+245,+281,,,Pick,L,,,backfill:tracker
+2026-11-19,NHL,nhl_anytime_goal,Oilers @ Lightning,Anytime goal,"Leon Draisaitl anytime goal, 7:30 PM ET (est 40% = 0.77 x 52% blend, fair +149; take +173 or longer; 21 G in 23 GP; faces Vasilevskiy, unconfirmed, SV .908)",,,,0.4000,+150,+173,,,Pick,L,,,backfill:tracker
+2026-11-19,NHL,nhl_anytime_goal,Wild @ Flames,Anytime goal,"Kirill Kaprizov anytime goal, 8:00 PM ET (est 40% = 0.77 x 52% blend, fair +151; take +176 or longer; 17 G in 23 GP; faces Dustin Wolf, confirmed, SV .896; CGY ",,,,0.4000,+150,+176,,,Pick,W,,,backfill:tracker
+2026-11-19,NHL,nhl_first_goal,Oilers @ Lightning,First goal,"Connor McDavid first goal, 7:30 PM ET (est 8.9%, fair +1026; take +1251 or longer; 3 of 23 this season; EDM scores first 60%; mostly noise)",,,,0.0890,+1024,+1251,,,Pick,L,,,backfill:tracker
+2026-11-19,NHL,nhl_first_goal,Sabres @ Capitals,First goal,"Tage Thompson first goal, 7:00 PM ET (est 9.0%, fair +1008; take +1229 or longer; BUF scores first 55%; mostly noise)",,,,0.0900,+1011,+1229,,,Pick,L,,,backfill:tracker
+2026-11-19,NHL,nhl_first_goal,Wild @ Flames,First goal,"Matt Boldy first goal, 8:00 PM ET (est 9.7%, fair +933; take +1139 or longer; scored first 4 of 23 this season; MIN scores first 66%; mostly noise)",,,,0.0970,+931,+1139,,,Pick,L,,,backfill:tracker
+2026-11-19,NHL,nhl_parlay,NHL SOG parlay (2 games),Parlay (2 legs),"SOG 2-leg: Cutter Gauthier 3+ SOG (ANA@COL) + Matt Boldy 3+ SOG (MIN@CGY) (fair -113, 53%; take +107 or longer)",,,,0.5305,-113,+107,,,Pick,W,,,backfill:tracker
+2026-11-19,NHL,nhl_parlay,NHL SOG parlay (2 games),Parlay (2 legs),"SOG 2-leg: Matt Boldy 3+ SOG (MIN@CGY) + Jason Robertson 3+ SOG (DAL@VGK) (fair -102, 50%; take +118 or longer)",,,,0.5050,-102,+118,,,Pick,W,,,backfill:tracker
+2026-11-19,NHL,nhl_sog,Ducks @ Avalanche,SOG,"Cutter Gauthier 3+ SOG, 9:00 PM ET (73%, fair -276; bet only longer; 4.1 SOG/G; L5 8 5 3 7 6; 4+ is 60%, fair -150)",,,,0.7340,-276,-230,,,Pick,W,,,backfill:tracker
+2026-11-19,NHL,nhl_sog,Islanders @ Jets,SOG,"Kyle Connor 3+ SOG, 7:00 PM ET (70%, fair -229; bet only longer; 2+ is 92%, shorter than -300; 3.8 SOG/G; L5 8 4 4 7 4)",,,,0.6960,-229,-191,,,Pick,L,,,backfill:tracker
+2026-11-19,NHL,nhl_sog,Wild @ Flames,SOG,"Kirill Kaprizov 3+ SOG, 8:00 PM ET (71%, fair -242; bet only longer; 3.3 SOG/G; L5 3 3 5 1 5)",,,,0.7076,-242,-202,,,Pick,L,,,backfill:tracker
+2026-11-19,NHL,nhl_sog,Wild @ Flames,SOG,"Matt Boldy 3+ SOG, 8:00 PM ET (72%, fair -262; bet only longer; 3.7 SOG/G; L5 3 3 5 2 2; CGY allows 29.8 SA/G)",,,,0.7238,-262,-218,,,Pick,W,,,backfill:tracker

@@ -1,0 +1,47 @@
+date,sport,model,game,market,pick,line,rank,inputs,model_p,fair,take_at,book_price,stake,placed,result,actual,pnl_1,source
+2026-10-23,NCAAF,cfb_other,Army @ Tulsa,Moneyline,"Army ML +100 small (FPI Army 51.3%; Army 358 rush ypg, Tulsa allowed 34 to Navy)",,,,,,,-104,0.20,Yes,W,,0.96,backfill:tracker
+2026-10-23,NCAAF,cfb_spread,Air Force @ Wyoming,Spread,"Air Force -5.5 (FPI AF 80.2%; AF 343 rush ypg, Wyo 18.3 ppg)",,,,,,,-115,0.20,Yes,L,,-1.00,backfill:tracker
+2026-10-23,NCAAF,cfb_spread,Duke @ Virginia,Spread,Duke +2.5 (ESPN FPI UVA only 50.6%; Duke FBS PA 17.8 vs UVA 26.4),,,,,,,-108,0.20,Yes,W,,0.93,backfill:tracker
+2026-10-23,NCAAF,cfb_spread,UMass @ UConn,Spread,UMass +14.5 small (FPI 79% = ~10 pts; both lost close to Miami OH; UMass QB churn),,,,,,,-110,0.20,Yes,L,,-1.00,backfill:tracker
+2026-10-23,NCAAF,cfb_td,Army @ Tulsa,First TD,"Cale Hellums 1st TD scorer (Tim's add, long shot)",,,,,,,290,0.20,Yes,W,,2.90,backfill:tracker
+2026-10-23,NCAAF,cfb_td,Army @ Tulsa,Anytime TD,"Cale Hellums anytime TD (13 rush TD in 6 games, 5 last week)",,,,,,,-450,0.20,Yes,W,,0.22,backfill:tracker
+2026-10-23,NCAAF,cfb_td,Duke @ Virginia,First TD,"Nate Sheppard 1st TD scorer (Tim's add, long shot)",,,,,,,280,0.20,Yes,W,,2.80,backfill:tracker
+2026-10-23,NCAAF,cfb_td,Duke @ Virginia,Anytime TD,"Nate Sheppard anytime TD (12 total TD in 6 games, 138 carries)",,,,,,,-310,0.20,Yes,W,,0.32,backfill:tracker
+2026-10-23,NCAAF,cfb_td,NC State @ Stanford,First TD,"Micah Ford 1st TD scorer (Tim's add, long shot)",,,,,,,440,0.20,Yes,L,,-1.00,backfill:tracker
+2026-10-23,NCAAF,cfb_td,NC State @ Stanford,Anytime TD,"Micah Ford anytime TD (8 rush TD in 7 games, 4 last week)",,,,,,,-230,0.20,Yes,L,,-1.00,backfill:tracker
+2026-10-23,NCAAF,cfb_td,UMass @ UConn,First TD,"Cyncir Bowers 1st TD scorer (Tim's add, long shot)",,,,,,,430,0.20,Yes,L,,-1.00,backfill:tracker
+2026-10-23,NCAAF,cfb_td,UMass @ UConn,Anytime TD,"Cyncir Bowers anytime TD (6 rush TD, team-high 433 yds; UConn -14.5)",,,,,,,-185,0.20,Yes,W,,0.54,backfill:tracker
+2026-10-23,NCAAF,other_parlay,Duke @ Virginia + UMass @ UConn + Army @ Tulsa + Air Force @ Wyoming + NC State @ Stanford,Parlay,8-leg SGP+: Duke +2.5 + Sheppard ATD; UMass +14.5 + Bowers ATD; Army ML + Hellums ATD; Air Force -5.5; Micah Ford ATD (same-game legs correlated),,,,,,,3783,0.10,Yes,L,,-1.00,backfill:tracker
+2026-10-23,NCAAF,other_parlay,NC State @ Stanford + Army @ Tulsa + Duke @ Virginia + UMass @ UConn,Parlay,"4-leg: Bowers, Sheppard, Hellums, Micah Ford all 1st TD scorer",,,,,,,42314,0.10,Yes,L,,-1.00,backfill:tracker
+2026-10-24,NCAAF,cfb_spread,Boise State @ Washington State,Spread,"Boise State -14.5 small, 6:00 PM ET (FPI Boise 92% = fair -22; WSU 1-6, new QB Eshelman)",,,,,,,,0.20,Yes,W,,,backfill:tracker
+2026-10-24,NCAAF,cfb_spread,Indiana @ Michigan,Spread,"Indiana -7.5, 12:00 PM ET (FPI IU 82% = fair -14.7; Mich 21 or fewer in all 5 FBS games, Carr started at QB last week)",,,,,,,,0.20,Yes,L,,,backfill:tracker
+2026-10-24,NCAAF,cfb_spread,Kansas State @ Arizona State,Spread,"Kansas State -1.5, 3:45 PM ET (FPI KSU 68% = fair -7.4; ASU lost by 36 and 28, Keene started at QB last week)",,,,,,,,0.20,Yes,L,,,backfill:tracker
+2026-10-24,NCAAF,cfb_spread,North Texas @ Navy,Spread,"North Texas -3 small, 3:30 PM ET (FPI UNT 68% = fair -7.3; Navy 2-4; option games stay close)",,,,,,,,0.20,Yes,W,,,backfill:tracker
+2026-10-24,NCAAF,cfb_spread,Ole Miss @ Texas,Spread,"Texas -3, 7:30 PM ET (FPI Tex 71% = fair -8.9; no QB news either side)",,,,,,,,0.20,Yes,W,,,backfill:tracker
+2026-10-24,NCAAF,cfb_spread,Rutgers @ Northwestern,Spread,"Northwestern -14.5 small, 12:00 PM ET (FPI NU 91% = fair -21.6; Rutgers lost to UMass and 15-47 to IU)",,,,,,,,0.20,Yes,W,,,backfill:tracker
+2026-10-24,NCAAF,cfb_spread,Tennessee @ South Carolina,Spread,"Tennessee +2.5, 3:30 PM ET (FPI Tenn 59.5% = fair Tenn -3.8; Tenn 3-0 under QB MacIntyre; ML +114 also fine)",,,,,,,,0.20,Yes,L,,,backfill:tracker
+2026-10-24,NCAAF,cfb_spread,Vanderbilt @ Kentucky,Spread,"Kentucky -10.5 small, 7:30 PM ET (FPI UK 85% = fair -16.4; Vandy 0-4 SEC, 2 QBs; UK wins often close)",,,,,,,,0.20,Yes,W,,,backfill:tracker
+2026-10-24,NCAAF,cfb_td,Boise State @ Washington State,Anytime TD,"Dylan Riley anytime TD, 6:00 PM ET (835 yds, TD in each of last 4; Boise -14.5)",,,,,,,,0.20,Yes,W,,,backfill:tracker
+2026-10-24,NCAAF,cfb_td,North Texas @ Navy,Anytime TD,"Jackson Gutierrez anytime TD, 3:30 PM ET (Navy QB, 9 rush TD, scored in 5 of 6)",,,,,,,,0.20,Yes,W,,,backfill:tracker
+2026-10-24,NCAAF,cfb_td,North Texas @ Navy,Anytime TD,"Jahiem White anytime TD, 3:30 PM ET (TD in all 6 games, 11 total TD)",,,,,,,,0.20,Yes,W,,,backfill:tracker
+2026-10-24,NCAAF,cfb_td,Rutgers @ Northwestern,Anytime TD,"Aidan Chiles anytime TD, 12:00 PM ET (NU QB, rush TD in all 6 games; NU -14.5)",,,,,,,,0.20,Yes,W,,,backfill:tracker
+2026-10-24,NCAAF,cfb_td,Tennessee @ South Carolina,Anytime TD,"DeSean Bishop anytime TD, 3:30 PM ET (10 rush TD, scored in 6 of 7, 32 carries last week)",,,,,,,,0.20,Yes,W,,,backfill:tracker
+2026-11-14,NCAAF,cfb_spread,Cal @ Virginia,Spread,"Virginia -11.5 small, 3:30 PM ET (FPI UVA 87% = fair -18.2; Cal lost last 3 by 21+, QB swaps; UVA lost 7-51 last week)",,,,,,,,0.10,Yes,W,,,backfill:tracker
+2026-11-14,NCAAF,cfb_spread,Michigan @ Oregon,Spread,"Oregon -10, 3:30 PM ET (FPI ORE 86% = fair -17.1; Mich switched to QB Carr, scored 6, 28, 6 last 3)",,,,,,,,0.10,Yes,W,,,backfill:tracker
+2026-11-14,NCAAF,cfb_spread,South Carolina @ Arkansas,Spread,"South Carolina -7.5, 7:45 PM ET (FPI SC 77% = fair -11.9; Sellers, SC won 4 of 5)",,,,,,,,0.10,Yes,L,,,backfill:tracker
+2026-11-14,NCAAF,cfb_spread,Texas @ LSU,Spread,"Texas +4.5, 7:30 PM ET (FPI LSU 52.6% = fair LSU -1; Manning, 3 straight wins; Texas landed late Fri)",,,,,,,,0.10,Yes,W,,,backfill:tracker
+2026-11-14,NCAAF,cfb_spread,Tulane @ Rice,Spread,"Tulane +3 small, 4:30 PM ET (FPI TULN 58.5% = fair TULN -3.4; Rice new QB Ochoa; Tulane bused in Fri night)",,,,,,,,0.10,Yes,W,,,backfill:tracker
+2026-11-14,NCAAF,cfb_td,Kansas @ West Virginia,Anytime TD,"Michael Hawkins Jr. anytime TD, 3:30 PM ET (WVU QB, TD in all of last 6, 13 TD on 138 carries)",,,,,,,,0.10,Yes,W,,,backfill:tracker
+2026-11-14,NCAAF,cfb_td,Nevada @ Northern Illinois,Anytime TD,"Telly Johnson Jr. anytime TD, 3:30 PM ET (NIU RB, TD in 5 of last 6; Nevada scored 3 pts the last 2 games)",,,,,,,,0.10,Yes,L,,,backfill:tracker
+2026-11-14,NCAAF,cfb_td,North Texas @ UTSA,Anytime TD,"Jahiem White anytime TD, 9:00 PM ET (TD in all of last 6, 13 TD; total 76.5; skip if shorter than -300)",,,,,,,,0.10,Yes,L,,,backfill:tracker
+2026-11-14,NCAAF,cfb_td,Oregon State @ Boise State,Anytime TD,"Dylan Riley anytime TD, 6:00 PM ET (TD in all of last 6, 11 TD; Boise -16.5; skip if shorter than -300)",,,,,,,,0.10,Yes,L,,,backfill:tracker
+2026-11-14,NCAAF,cfb_td,South Carolina @ Arkansas,Anytime TD,"LaNorris Sellers anytime TD, 7:45 PM ET (SC QB, rush TD in 4 of last 5)",,,,,,,,0.10,Yes,Void,,,backfill:tracker
+2026-11-21,NCAAF,cfb_spread,Georgia State @ Marshall,Spread,"Georgia St +2.5 small, 4:00 PM ET (FPI GAST 65% = fair GAST -6.2; Marshall rotating QBs Del Rio-Wilson/Turner; Pereira steady)",,,,,,,,,Pick,W,,,backfill:tracker
+2026-11-21,NCAAF,cfb_spread,Oklahoma State @ Arizona State,Spread,"Oklahoma St -2.5, 10:15 PM ET (FPI OKST 67.6% = fair -7.3; Mestemaker started every game; ASU Fette steady but no QB edge)",,,,,,,,,Pick,W,,,backfill:tracker
+2026-11-21,NCAAF,cfb_spread,San Diego State @ Boise State,Spread,"Boise St -17.5 small, 9:30 PM ET (FPI BOIS 93.9% = fair -24.7; Madsen back at QB; Boise D allowed 41 and 45 lately, so small)",,,,,,,,,Pick,L,,,backfill:tracker
+2026-11-21,NCAAF,cfb_spread,Virginia Tech @ Miami,Spread,"Miami -20.5 small, 7:00 PM ET (FPI MIA 96.3% = fair -28.6; Mensah every start; VT lost 22-40 to Stanford last week)",,,,,,,,,Pick,L,,,backfill:tracker
+2026-11-21,NCAAF,cfb_spread,Western Kentucky @ Liberty,Spread,"Liberty -17.5 small, 1:00 PM ET (FPI LIB 92% = fair -22.5; Purdie steady; WKU splits QB Glenn/Tisdale)",,,,,,,,,Pick,W,,,backfill:tracker
+2026-11-21,NCAAF,cfb_td,Houston @ West Virginia,Anytime TD,"Michael Hawkins Jr. anytime TD, 1:00 PM ET (WVU QB, TD in all of last 6, 11 TD; hit 11/14; total 70.5; skip if shorter than -300)",,,,,,,,,Pick,W,,,backfill:tracker
+2026-11-21,NCAAF,cfb_td,Memphis @ Navy,Anytime TD,"Jackson Gutierrez anytime TD, 12:00 PM ET (Navy QB, 14 TD in last 6, scored in 5; 30 carries last week; total 67.5; skip if shorter than -300)",,,,,,,,,Pick,W,,,backfill:tracker
+2026-11-21,NCAAF,cfb_td,UTSA @ UAB,Anytime TD,"A'Marion Peterson anytime TD, 8:00 PM ET (UTSA goal-line RB, 12 TD in last 6, scored in 5; 4 TD last week; best at plus money)",,,,,,,,,Pick,W,,,backfill:tracker
+2026-11-21,NCAAF,cfb_td,Western Kentucky @ Liberty,Anytime TD,"Kam Davis anytime TD, 1:00 PM ET (Liberty RB, TD in all of last 6, 8 TD, 20 carries last game; Lib -17.5; skip if shorter than -300)",,,,,,,,,Pick,L,,,backfill:tracker

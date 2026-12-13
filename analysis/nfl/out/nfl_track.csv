@@ -1,0 +1,126 @@
+date,sport,model,game,market,pick,line,rank,inputs,model_p,fair,take_at,book_price,stake,placed,result,actual,pnl_1,source
+2026-10-04,NFL,nfl_anytime_td,Broncos @ 49ers,Anytime TD,Christian McCaffrey anytime TD,,,tracker_odds=-175,,,,,,No,W,,,backfill:tracker
+2026-10-04,NFL,nfl_anytime_td,Broncos @ 49ers,Anytime TD,George Kittle anytime TD,,,tracker_odds=138,,,,,,No,W,,,backfill:tracker
+2026-10-04,NFL,nfl_anytime_td,Cardinals @ Giants,Anytime TD,Trey McBride anytime TD,,,tracker_odds=160,,,,,,No,L,,,backfill:tracker
+2026-10-04,NFL,nfl_anytime_td,Chargers @ Seahawks,Anytime TD,Jaxon Smith-Njigba anytime TD,,,tracker_odds=-115,,,,,,No,L,,,backfill:tracker
+2026-10-04,NFL,nfl_anytime_td,Chiefs @ Raiders,Anytime TD,Travis Kelce anytime TD,,,tracker_odds=165,,,,,,No,L,,,backfill:tracker
+2026-10-04,NFL,nfl_anytime_td,Jets @ Bears,Anytime TD,Luther Burden anytime TD,,,tracker_odds=225,,,,,,No,L,,,backfill:tracker
+2026-10-04,NFL,nfl_anytime_td,Lions @ Panthers (SNF),Anytime TD,Amon-Ra St. Brown anytime TD,,,tracker_odds=-115,,,,,,No,L,,,backfill:tracker
+2026-10-04,NFL,nfl_anytime_td,Lions @ Panthers (SNF),Anytime TD,Darren Waller anytime TD,,,tracker_odds=270,,,,,,No,L,,,backfill:tracker
+2026-10-04,NFL,nfl_anytime_td,Lions @ Panthers (SNF),Anytime TD,Jahmyr Gibbs anytime TD,,,tracker_odds=-325,,,,,,No,W,,,backfill:tracker
+2026-10-04,NFL,nfl_anytime_td,Titans @ Ravens,Anytime TD,Derrick Henry anytime TD,,,tracker_odds=-220,,,,,,No,W,,,backfill:tracker
+2026-10-04,NFL,nfl_parlay,FanDuel 6-leg SGP+,Parlay,TDs: SGP Amon-Ra St. Brown + Darren Waller (DET@CAR); SGP Christian McCaffrey + George Kittle (DEN@SF); Trey McBride; Luther Burden III,,,,,,,19458,1.00,Yes,L,,-1.00,backfill:tracker
+2026-10-04,NFL,nfl_parlay,FanDuel 8-leg parlay,Parlay,Bills -6.5; Jets +3.5; Texans -3; Cardinals -2.5; Seahawks -7; Raiders +4.5; Broncos +2.5; Panthers +3.5,,,,,,,18190,1.00,Yes,L,,-1.00,backfill:tracker
+2026-10-04,NFL,nfl_parlay,Fliff 11-leg parlay,Parlay,SGP Bengals ML + Jaguars +2.5; Ravens ML; Texans -2.5; Bills ML; Vikings ML; Chiefs ML; Seahawks ML; Broncos +2.5; Lions ML; Packers -3.5,,,,,,,9640,0.20,Yes,L,,-1.00,backfill:tracker
+2026-10-04,NFL,nfl_parlay,Fliff 4-leg parlay,Parlay,TDs: Rashod Bateman; Khalil Shakir; T.J. Hockenson; Jaxon Smith-Njigba,,,,,,,4871,0.50,Yes,L,,-1.00,backfill:tracker
+2026-10-04,NFL,nfl_parlay,Fliff 5-leg parlay,Parlay,TDs: SGP Zay Flowers + Rashod Bateman; Khalil Shakir; T.J. Hockenson; AJ Barner,,,,,,,15852,0.50,Yes,L,,-1.00,backfill:tracker
+2026-10-04,NFL,nfl_parlay,Fliff 8-leg parlay,Parlay,TDs: SGP Zay Flowers + Rashod Bateman; SGP Dalton Kincaid + Khalil Shakir; SGP T.J. Hockenson + Jordan Addison; SGP AJ Barner + Jaxon Smith-Njigba,,,,,,,117880,0.50,Yes,L,,-1.00,backfill:tracker
+2026-10-04,NFL,nfl_props,Cardinals @ Giants,Player prop,Trey McBride over 6.5 rec,,,,,,,,,No,W,,,backfill:tracker
+2026-10-04,NFL,nfl_props,Chargers @ Seahawks,Player prop,Jaxon Smith-Njigba over 6.5 rec,,,,,,,,,No,L,,,backfill:tracker
+2026-10-04,NFL,nfl_props,Chiefs @ Raiders,Player prop,Michael Mayer over 2.5 rec,,,,,,,,,No,W,,,backfill:tracker
+2026-10-04,NFL,nfl_props,Dolphins @ Vikings,Player prop,Malik Willis over 26.5 rush yds,,,,,,,,,No,L,,,backfill:tracker
+2026-10-04,NFL,nfl_props,Jaguars @ Bengals,Player prop,Chase Brown under 66.5 rush yds,,,,,,,,,No,W,,,backfill:tracker
+2026-10-04,NFL,nfl_props,Jets @ Bears,Player prop,Kalif Raymond over 3.5 rec,,,,,,,,,No,L,,,backfill:tracker
+2026-10-04,NFL,nfl_props,Lions @ Panthers (SNF),Player prop,Jahmyr Gibbs over 4.5 rec,,,,,,,,,No,L,,,backfill:tracker
+2026-10-04,NFL,nfl_props,Packers @ Buccaneers,Player prop,Cade Otton over 2.5 rec,,,,,,,,,No,W,,,backfill:tracker
+2026-10-04,NFL,nfl_props,Packers @ Buccaneers,Player prop,Matthew Golden over 4.5 rec,,,,,,,,,No,L,,,backfill:tracker
+2026-10-04,NFL,nfl_props,Packers vs Buccaneers,Player prop,Emeka Egbuka over 38.5 rec yds,,,,,,,,,No,L,,,backfill:tracker
+2026-10-04,NFL,nfl_props,Rams @ Eagles,Player prop,Davante Adams over 4.5 rec,,,,,,,,,No,L,,,backfill:tracker
+2026-10-04,NFL,nfl_props,Rams @ Eagles,Player prop,Kyren Williams over 55.5 rush yds,,,,,,,,,No,W,,,backfill:tracker
+2026-10-04,NFL,nfl_props,Titans @ Ravens,Player prop,Wan'Dale Robinson over 3.5 rec,,,,,,,,,No,L,,,backfill:tracker
+2026-10-04,NFL,nfl_sides,Broncos @ 49ers,Spread,Broncos +3,,,tracker_odds=-110,,,,,,No,L,,,backfill:tracker
+2026-10-04,NFL,nfl_sides,Cardinals @ Giants,Spread,Cardinals -1.5,,,tracker_odds=-110,,,,,,No,L,,,backfill:tracker
+2026-10-04,NFL,nfl_sides,Chargers @ Seahawks,Spread,Seahawks -6.5,,,tracker_odds=-110,,,,,,No,W,,,backfill:tracker
+2026-10-04,NFL,nfl_sides,Chiefs @ Raiders,Spread,Raiders +4.5,,,tracker_odds=-110,,,,,,No,W,,,backfill:tracker
+2026-10-04,NFL,nfl_sides,Colts vs Commanders (London),Spread,Colts -3,,,tracker_odds=-110,,,,,,No,W,,,backfill:tracker
+2026-10-04,NFL,nfl_sides,Cowboys @ Texans,Spread,Texans -2.5,,,tracker_odds=-110,,,,,,No,L,,,backfill:tracker
+2026-10-04,NFL,nfl_sides,Jets @ Bears,Spread,Jets +3.5,,,tracker_odds=-110,,,,,,No,L,,,backfill:tracker
+2026-10-04,NFL,nfl_sides,Lions @ Panthers (SNF),Total,Over 50.5,,,tracker_odds=-110,,,,,,No,W,,,backfill:tracker
+2026-10-04,NFL,nfl_sides,Lions @ Panthers (SNF),Spread,Panthers +3.5,,,tracker_odds=-110,,,,,,No,W,,,backfill:tracker
+2026-10-04,NFL,nfl_sides,Patriots @ Bills,Spread,Bills -6.5,,,tracker_odds=-110,,,,,,No,L,,,backfill:tracker
+2026-10-05,NFL,nfl_parlay,Falcons @ Saints (MNF),Parlay,SGP TDs: Juwan Johnson + Austin Hooper,,,,,,,2303,0.50,Yes,L,,-1.00,backfill:tracker
+2026-10-05,NFL,nfl_props,Falcons @ Saints (MNF),Player prop,Chris Olave 7+ receptions (alt),,,,,,,-136,1.00,Yes,W,,0.74,backfill:tracker
+2026-10-05,NFL,nfl_sides,Falcons @ Saints (MNF),Spread,Falcons +1.5,,,,,,,-110,1.00,Yes,W,,0.91,backfill:tracker
+2026-10-08,NFL,nfl_anytime_td,Buccaneers @ Cowboys (TNF),Anytime TD,"CeeDee Lamb anytime TD - voided, Lamb injured (Bet Protect+)",,,,,,,,1.00,Yes,Push,,,backfill:tracker
+2026-10-08,NFL,nfl_anytime_td,Buccaneers @ Cowboys (TNF),Anytime TD,"Javonte Williams anytime TD (FanDuel, Bet Protect+)",,,,,,,-220,1.00,Yes,W,,0.45,backfill:tracker
+2026-10-08,NFL,nfl_parlay,Buccaneers @ Cowboys (TNF),Parlay,SGP 4-leg: Lamb TD + Williams TD + Lamb 5+ rec + Williams o2.5 rec,,,,,,,405,1.00,Yes,L,,-1.00,backfill:tracker
+2026-10-08,NFL,nfl_parlay,Buccaneers @ Cowboys (TNF),Parlay,"SGP: Lamb 5+ rec + Williams anytime TD (-123; Lamb leg voided, paid $1.46)",,,,,,,-217,1.00,Yes,W,,0.46,backfill:tracker
+2026-10-08,NFL,nfl_props,Buccaneers @ Cowboys (TNF),Player prop,"CeeDee Lamb 5+ receptions (alt) - voided, Lamb injured (Bet Protect+)",,,,,,,,1.00,Yes,Push,,,backfill:tracker
+2026-10-08,NFL,nfl_props,Buccaneers @ Cowboys (TNF),Player prop,Javonte Williams over 2.5 receptions (Bet Protect+),,,,,,,-130,1.00,Yes,L,,-1.00,backfill:tracker
+2026-10-11,NFL,nfl_anytime_td,49ers @ Seahawks,Anytime TD,George Kittle anytime TD,,,tracker_odds=170,,,,,,Pick,L,,,backfill:tracker
+2026-10-11,NFL,nfl_anytime_td,Lions @ Cardinals,Anytime TD,Amon-Ra St. Brown anytime TD,,,tracker_odds=-145,,,,,,Pick,L,,,backfill:tracker
+2026-10-11,NFL,nfl_anytime_td,Lions @ Cardinals,Anytime TD,Jahmyr Gibbs anytime TD,,,tracker_odds=-250,,,,,,Pick,W,,,backfill:tracker
+2026-10-11,NFL,nfl_anytime_td,Lions @ Cardinals,Anytime TD,Trey McBride anytime TD,,,tracker_odds=160,,,,,,Pick,W,,,backfill:tracker
+2026-10-11,NFL,nfl_anytime_td,Ravens @ Falcons (SNF),Anytime TD,Bijan Robinson anytime TD,,,tracker_odds=-160,,,,,,Pick,L,,,backfill:tracker
+2026-10-11,NFL,nfl_anytime_td,Ravens @ Falcons (SNF),Anytime TD,Derrick Henry anytime TD,,,tracker_odds=-150,,,,,,Pick,W,,,backfill:tracker
+2026-10-11,NFL,nfl_first_td,Lions @ Cardinals,First TD,Jahmyr Gibbs first TD,,,,,,,,,Pick,L,,,backfill:tracker
+2026-10-11,NFL,nfl_first_td,Lions @ Cardinals,First TD,"Trey McBride first TD (value; same game as Gibbs, pick one)",,,,,,,,,Pick,L,,,backfill:tracker
+2026-10-11,NFL,nfl_first_td,Ravens @ Falcons (SNF),First TD,Bijan Robinson first TD (not Henry: same game),,,,,,,,,Pick,L,,,backfill:tracker
+2026-10-11,NFL,nfl_props,49ers @ Seahawks,Receptions,Jaxon Smith-Njigba over 5.5 receptions,,,,,,,,,Pick,L,,,backfill:tracker
+2026-10-11,NFL,nfl_props,Lions @ Cardinals,Receptions,Amon-Ra St. Brown over 5.5 receptions,,,,,,,,,Pick,W,,,backfill:tracker
+2026-10-11,NFL,nfl_props,Lions @ Cardinals,Receptions,Jahmyr Gibbs over 3.5 receptions,,,,,,,,,Pick,W,,,backfill:tracker
+2026-10-11,NFL,nfl_props,Lions @ Cardinals,Receptions,Trey McBride over 6.5 receptions,,,,,,,,,Pick,W,,,backfill:tracker
+2026-10-11,NFL,nfl_props,Vikings @ Saints,Receptions,Chris Olave over 7.5 receptions,,,,,,,,,Pick,L,,,backfill:tracker
+2026-10-12,NFL,nfl_anytime_td,Bills @ Rams (MNF),Anytime TD,Josh Allen anytime TD,,,,,,,-120,0.20,Yes,W,,0.83,backfill:tracker
+2026-10-12,NFL,nfl_anytime_td,Bills @ Rams (MNF),Anytime TD,Kyren Williams anytime TD,,,,,,,-160,0.20,Yes,W,,0.62,backfill:tracker
+2026-10-12,NFL,nfl_parlay,Bills @ Rams (MNF),Parlay,SGP: Kyren Williams TD + Josh Allen TD + Nacua 6+ rec,,,,,,,295,0.20,Yes,W,,2.95,backfill:tracker
+2026-10-12,NFL,nfl_props,Bills @ Rams (MNF),Receptions,Puka Nacua 6+ receptions (alt),,,,,,,-320,0.20,Yes,W,,0.31,backfill:tracker
+2026-10-15,NFL,nfl_anytime_td,Seahawks @ Broncos (TNF),Anytime TD,Emanuel Wilson anytime TD,,,,,,,,,Pick,L,,,backfill:tracker
+2026-10-15,NFL,nfl_anytime_td,Seahawks @ Broncos (TNF),Anytime TD,J.K. Dobbins anytime TD,,,,,,,,,Pick,W,,,backfill:tracker
+2026-10-15,NFL,nfl_anytime_td,Seahawks @ Broncos (TNF),Anytime TD,Jaxon Smith-Njigba anytime TD (only if active),,,,,,,,,Pick,L,,,backfill:tracker
+2026-10-15,NFL,nfl_first_td,Seahawks @ Broncos (TNF),First TD,J.K. Dobbins first TD,,,,,,,,,Pick,W,,,backfill:tracker
+2026-10-15,NFL,nfl_parlay,Seahawks @ Broncos (TNF),SGP,2-leg SGP: Dobbins anytime TD + Smith-Njigba 4+ receptions,,,,,,,,,Pick,W,,,backfill:tracker
+2026-10-15,NFL,nfl_props,Seahawks @ Broncos (TNF),Receptions,"Jaxon Smith-Njigba 4+ receptions (alt, only if active)",,,,,,,,,Pick,W,,,backfill:tracker
+2026-10-18,NFL,nfl_anytime_td,Bills @ Raiders,Anytime TD,James Cook anytime TD (alt to Allen),,,,,,,,,Pick,W,,,backfill:tracker
+2026-10-18,NFL,nfl_anytime_td,Bills @ Raiders,Anytime TD,"Josh Allen anytime TD (or Cook, pick one)",,,,,,,,,Pick,L,,,backfill:tracker
+2026-10-18,NFL,nfl_anytime_td,Cardinals @ Rams,Anytime TD,Kyren Williams anytime TD,,,,,,,,,Pick,L,,,backfill:tracker
+2026-10-18,NFL,nfl_anytime_td,Cardinals @ Rams,Anytime TD,Puka Nacua anytime TD (value),,,,,,,,,Pick,L,,,backfill:tracker
+2026-10-18,NFL,nfl_anytime_td,Cowboys @ Packers (SNF),Anytime TD,Javonte Williams anytime TD,,,,,,,,,Pick,W,,,backfill:tracker
+2026-10-18,NFL,nfl_anytime_td,Ravens @ Browns,Anytime TD,Derrick Henry anytime TD (small stake),,,,,,,,,Pick,L,,,backfill:tracker
+2026-10-18,NFL,nfl_props,Bills @ Raiders,Receptions,Brock Bowers 5+ receptions,,,,,,,,,Pick,L,,,backfill:tracker
+2026-10-18,NFL,nfl_props,Cardinals @ Rams,Receptions,Puka Nacua 5+ receptions (low line),,,,,,,,,Pick,W,,,backfill:tracker
+2026-10-18,NFL,nfl_props,Cardinals @ Rams,Receptions,Trey McBride 5+ receptions (low line),,,,,,,,,Pick,W,,,backfill:tracker
+2026-10-18,NFL,nfl_props,Cowboys @ Packers (SNF),Receptions,CeeDee Lamb 5+ receptions,,,,,,,,,Pick,W,,,backfill:tracker
+2026-10-18,NFL,nfl_props,Saints @ Giants,Receptions,Isaiah Likely 4+ receptions,,,,,,,,,Pick,W,,,backfill:tracker
+2026-10-22,NFL,nfl_2td,Patriots @ Bears (TNF),2+ TDs,D'Andre Swift 2+ TDs (small stake; 2+ TDs in 2 of 6),,,,,,,370,1.00,Yes,L,,-1.00,backfill:tracker
+2026-10-22,NFL,nfl_anytime_td,Patriots @ Bears (TNF),Anytime TD,"D'Andre Swift anytime TD (TD in 3 of 6, 4.7 RZ opps/g, Monangai out)",,,,,,,-160,1.00,Yes,W,,0.62,backfill:tracker
+2026-10-22,NFL,nfl_anytime_td,Patriots @ Bears (TNF),Anytime TD,"DeMario Douglas anytime TD (value; 3 TDs last 2 games, Doubs on IR)",,,,,,,320,1.00,Yes,L,,-1.00,backfill:tracker
+2026-10-22,NFL,nfl_anytime_td,Patriots @ Bears (TNF),Anytime TD,"Hunter Henry anytime TD (TD last 2 games; CHI LBs Sanborn out, Edwards doubtful)",,,,,,,,,Pick,L,,,backfill:tracker
+2026-10-22,NFL,nfl_anytime_td,Patriots @ Bears (TNF),Anytime TD,"Roschon Johnson anytime TD (small stake; Monangai out, 3.0 RZ opps/g)",,,,,,,240,1.00,Yes,L,,-1.00,backfill:tracker
+2026-10-22,NFL,nfl_props,Patriots @ Bears (TNF),Receptions,Hunter Henry 3+ receptions (5 of 6),,,,,,,,,Pick,W,,,backfill:tracker
+2026-10-22,NFL,nfl_props,Patriots @ Bears (TNF),Receptions,"Luther Burden III 4+ receptions (5 of 6; NE CBs Canada, Prunty out)",,,,,,,-330,1.00,Yes,W,,0.30,backfill:tracker
+2026-10-22,NFL,nfl_sides,Patriots @ Bears (TNF),Total,Under 50.5 (DraftKings; spread CHI -3 = pass),,,,,,,-108,0.50,Yes,L,,-1.00,backfill:tracker
+2026-10-25,NFL,nfl_anytime_td,49ers @ Falcons,Anytime TD,"Christian McCaffrey anytime TD, 1:00 PM ET (TD in 5 of 6, 74% hit 25+26; ATL #6 softest vs RB; Evans, Deebo out; fair -285, bet only if better)",,,,0.7403,-285,-238,,0.10,Yes,W,,,backfill:tracker
+2026-10-25,NFL,nfl_anytime_td,49ers @ Falcons,Anytime TD,"George Kittle anytime TD, 1:00 PM ET (TD in 4 of 6; ATL #8 softest vs TE; Evans, Deebo out; same game as CMC, pick one for a 2-leg; fair -144)",,,,0.5902,-144,-120,,0.10,Yes,L,,,backfill:tracker
+2026-10-25,NFL,nfl_anytime_td,Bengals @ Ravens,Anytime TD,"Derrick Henry anytime TD, small stake, 1:00 PM ET (TD in 5 of 6; CIN #26 vs RB, tough; Lamar Q, line flipped BAL -3.5 to +1.5; fair about -122)",,,,0.5495,-122,-102,,0.10,Yes,L,,,backfill:tracker
+2026-10-25,NFL,nfl_anytime_td,Colts @ Vikings,Anytime TD,"Jonathan Taylor anytime TD, small stake, 1:00 PM ET (TD in 4 of 6; MIN #29 vs RB, tough; total down 47.5 to 41.5; Warren out; fair about -122)",,,,0.5495,-122,-102,,0.10,Yes,W,,,backfill:tracker
+2026-10-25,NFL,nfl_anytime_td,Packers @ Lions,Anytime TD,"Jahmyr Gibbs anytime TD, 4:25 PM ET (TD in 5 of 5, 7.2 RZ opps/g; GB #2 softest vs RB; total up to 53.5; fair -213, bet only if better)",,,,0.6805,-213,-177,,0.10,Yes,L,,,backfill:tracker
+2026-10-25,NFL,nfl_anytime_td,Rams @ Raiders,Anytime TD,"Kyren Williams anytime TD, 4:25 PM ET (TD in 4 of 6, 61% hit; LV #14 vs RB; Adams IR, Nacua Q; fair -156, bet only if better)",,,,0.6094,-156,-130,,0.10,Yes,W,,,backfill:tracker
+2026-10-25,NFL,nfl_props,49ers @ Falcons,Receptions,"George Kittle 4+ receptions, 1:00 PM ET (5 of 6; ATL #9 vs TE catches; Evans, Deebo out; fair about -300)",,,,0.7500,-300,-250,,0.10,Yes,W,,,backfill:tracker
+2026-10-25,NFL,nfl_props,Broncos @ Cardinals,Receptions,"Trey McBride 5+ receptions, 4:05 PM ET (6 of 6, floor 7: 9 8 9 7 9 7; DEN #18 vs TE catches; fair about -700)",,,,0.8750,-700,-583,,0.10,Yes,W,,,backfill:tracker
+2026-10-25,NFL,nfl_props,Chiefs @ Seahawks (SNF),Receptions,"Jaxon Smith-Njigba 5+ receptions, 8:20 PM ET (6 of 6: 8 9 10 5 5 12; 11 targets/g; KC #29 vs WR, tough; fair about -700)",,,,0.8750,-700,-583,,0.10,Yes,W,,,backfill:tracker
+2026-10-25,NFL,nfl_props,Giants @ Texans,Receptions,"Malik Nabers 5+ receptions, 1:00 PM ET (5 of 6, 11 and 12 last 2; HOU #3 softest vs WR catches; Theo Johnson doubtful; fair about -300)",,,,0.7500,-300,-250,,0.10,Yes,W,,,backfill:tracker
+2026-10-25,NFL,nfl_props,Packers @ Lions,Receptions,"Amon-Ra St. Brown 4+ receptions, 4:25 PM ET (5 of 5: 10 9 4 8 6; GB #4 softest vs WR catches; fair about -600)",,,,0.8571,-600,-500,,0.10,Yes,W,,,backfill:tracker
+2026-10-25,NFL,nfl_props,Packers @ Lions,Receptions,"Jahmyr Gibbs 4+ receptions, 4:25 PM ET (5 of 5: 5 6 7 4 5; GB #16 vs RB catches; fair about -600)",,,,0.8571,-600,-500,,0.10,Yes,W,,,backfill:tracker
+2026-10-25,NFL,nfl_props,Steelers vs Saints (London),Receptions,"Chris Olave 4+ receptions, 9:30 AM ET (6 of 6, 4 and 4 last 2; PIT #14 vs WR catches; fair about -700)",,,,0.8750,-700,-583,,0.10,Yes,W,,,backfill:tracker
+2026-10-26,NFL,nfl_anytime_td,Cowboys @ Eagles (MNF),Anytime TD,"Javonte Williams anytime TD, small stake, Mon 8:15 PM ET (TD in 5 of 6; PHI #21 vs RB; Hurts IR, DAL now -4.5; fair about -150)",,,,0.6000,-150,-125,,0.10,Yes,W,,,backfill:tracker
+2026-11-05,NFL,nfl_anytime_td,Jaguars @ Ravens,Anytime TD,"Derrick Henry anytime TD, 8:15 PM ET (est 50%, fair +100, take +140 or longer, small value only; TD in 6 of 8 games, but JAX is the #30 matchup for RBs and BAL ",,,,0.5000,-100,+140,130,0.20,Yes,L,,-1.00,backfill:tracker
+2026-11-05,NFL,nfl_parlay,Jaguars @ Ravens,SGP,SGP: Zay Flowers 4+ rec + Parker Washington 3+ rec + Mark Andrews 3+ rec + Derrick Henry anytime TD (fair about +546 if independent: 70% x 68% x 65% x 50%; same,,,,0.1548,+546,+655,467,0.20,Yes,L,,-1.00,backfill:tracker
+2026-11-05,NFL,nfl_props,Jaguars @ Ravens,Receptions,"Mark Andrews 3+ receptions, 8:15 PM ET (est 65%, fair -186; 7 of 8 in 2026, 15 of 25 over 2 seasons; safety valve for a backup QB)",,,,0.6500,-186,-155,-130,0.20,Yes,L,,-1.00,backfill:tracker
+2026-11-05,NFL,nfl_props,Jaguars @ Ravens,Receptions,"Parker Washington 3+ receptions, 8:15 PM ET (est 68%, fair -213; 15 of 22 games 25+26; JAX top target, 48 targets in 7 games)",,,,0.6800,-213,-177,-470,0.20,Yes,L,,-1.00,backfill:tracker
+2026-11-05,NFL,nfl_props,Jaguars @ Ravens,Receptions,"Zay Flowers 4+ receptions, 8:15 PM ET (est 70%, fair -233; 4+ in 19 of 24 games 25+26, 6 of 7 in 2026; shaded down, 3rd-string QB Fagnano starts)",,,,0.7000,-233,-194,-245,0.20,Yes,L,,-1.00,backfill:tracker
+2026-11-15,NFL,nfl_2td,Patriots @ Lions,2+ TDs,"Jahmyr Gibbs 2+ TDs (placed in game: 1 TD at 14:46 4th Q, DET 28-3; BP+ $0.03)",,,,,,,600,1.00,Yes,W,,6.00,backfill:tracker
+2026-11-15,NFL,nfl_anytime_td,49ers @ Cowboys,Anytime TD,"Christian McCaffrey anytime TD, 4:25 PM ET (Tim's slip 12:02 PM; BP+ $0.03)",,,,,,,-270,1.00,Yes,W,,0.37,backfill:tracker
+2026-11-15,NFL,nfl_anytime_td,49ers @ Cowboys,Anytime TD,"Javonte Williams anytime TD, 4:25 PM ET (Tim's slip 12:02 PM; BP+ $0.03)",,,,,,,-165,1.00,Yes,L,,-1.00,backfill:tracker
+2026-11-15,NFL,nfl_anytime_td,Bills @ Jets,Anytime TD,"James Cook anytime TD, 1:00 PM ET (Tim's slip 12:02 PM; BP+ $0.03)",,,,,,,-160,1.00,Yes,W,,0.62,backfill:tracker
+2026-11-15,NFL,nfl_anytime_td,Dolphins @ Colts,Anytime TD,"Jonathan Taylor anytime TD, 1:00 PM ET (Tim's slip 12:02 PM; BP+ $0.03)",,,,,,,-110,1.00,Yes,L,,-1.00,backfill:tracker
+2026-11-15,NFL,nfl_first_td,49ers @ Cowboys,First TD,"Christian McCaffrey first TD, 4:25 PM ET (25% profit boost, base +410)",,,,,,,515,1.00,Yes,L,,-1.00,backfill:tracker
+2026-11-15,NFL,nfl_first_td,Dolphins @ Colts,First TD,"Jonathan Taylor first TD, 1:00 PM ET (30% profit boost, base +400)",,,,,,,520,1.00,Yes,L,,-1.00,backfill:tracker
+2026-11-15,NFL,nfl_first_td,Rams @ Cardinals,First TD,"Kyren Williams first TD, 4:05 PM ET (Tim's slip 12:02 PM)",,,,,,,380,1.00,Yes,L,,-1.00,backfill:tracker
+2026-11-15,NFL,nfl_first_td,Seahawks @ Raiders,First TD,"Zach Charbonnet first TD, 4:05 PM ET (Tim's slip 12:02 PM)",,,,,,,550,1.00,Yes,L,,-1.00,backfill:tracker
+2026-11-15,NFL,nfl_parlay,Multi,SGP+ (4 legs),"4-leg SGP+: [SGP McCaffrey ATD + Javonte Williams ATD, +131] + James Cook ATD + Jonathan Taylor ATD (same-game pair correlated; BP+ $0.03)",,,,,,,618,1.00,Yes,L,,-1.00,backfill:tracker
+2026-11-15,NFL,nfl_parlay,Multi,Parlay (4 legs),"4-leg first TD parlay: Taylor +400, Kyren Williams +380, Charbonnet +550, McCaffrey +410 (payout $795.60)",,,,,,,79460,1.00,Yes,L,,-1.00,backfill:tracker
+2026-11-19,NFL,nfl_first_td,Colts @ Texans (TNF),First TD,"David Montgomery first TD, 8:15 PM ET (chain model 12.3%, fair +716, take +879 or longer; placed +440 at 5:02 PM, shorter than fair; payout $1.08; ID us-nc:01m7",,,,0.1230,+713,+879,440,0.20,Yes,L,,-1.00,backfill:tracker
+2026-11-19,NFL,nfl_first_td,Colts @ Texans (TNF),First TD,"Jonathan Taylor first TD, 8:15 PM ET (chain model 7.8%, fair +1188, take +1446 or longer; placed +750 at 5:02 PM, shorter than fair; payout $1.70; ID us-nc:01m7",,,,0.0780,+1182,+1446,750,0.20,Yes,L,,-1.00,backfill:tracker
+2026-11-19,NFL,nfl_first_td,Colts @ Texans (TNF),First TD,"Nico Collins first TD, 8:15 PM ET (chain model 9.9%, fair +907, take +1108 or longer; placed +600 at 5:02 PM, shorter than fair; payout $1.40; ID us-nc:01m7tx98",,,,0.0990,+910,+1108,600,0.20,Yes,W,,6.00,backfill:tracker
+2026-11-19,NFL,nfl_parlay,Colts @ Texans (TNF),SGP (3 legs),"SGP anytime TD: David Montgomery + Nico Collins + Jonathan Taylor (Tim's add; +739 boosted to +923 with 25% profit boost; same game, correlated; payout $10.24; ",,,,,,,923,1.00,Yes,L,,-1.00,backfill:tracker

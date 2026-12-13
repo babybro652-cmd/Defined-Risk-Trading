@@ -1,0 +1,197 @@
+NFL TD model test, run 2026-12-13 (walk-forward, refit weekly on earlier games only)
+Graded weeks: 2025 Weeks 1-18 + 2026 Weeks 1-14. 466 games, 11146 player-games.
+
+====================================================================================================
+1. FIRST TD (chain model)
+====================================================================================================
+-- All: 11146 player-games, 442 first TD scorers --
+  model (chain team x share)           log loss 0.15096  Brier 0.036585  calib err 0.24 pts
+  baseline (spread team x TD share)    log loss 0.15601  Brier 0.036941  calib err 0.48 pts
+  model team x baseline share          log loss 0.15570  Brier 0.036889  calib err 0.41 pts
+  baseline team x model share          log loss 0.15125  Brier 0.036643  calib err 0.31 pts
+  Calibration, model (All):
+       0-3% n= 5800  pred   1.4%  actual   1.4%  (-0.0)
+       3-6% n= 2835  pred   4.3%  actual   4.0%  (-0.3)
+       6-9% n= 1491  pred   7.3%  actual   7.6%  (+0.3)
+      9-12% n=  577  pred  10.3%  actual  10.1%  (-0.2)
+     12-15% n=  268  pred  13.2%  actual  14.2%  (+1.0)
+     15-20% n=  165  pred  16.9%  actual  20.6%  (+3.7)
+    20-100% n=   10  pred  22.3%  actual  40.0%  (+17.7)
+-- 2025: 6461 player-games, 255 first TD scorers --
+  model (chain team x share)           log loss 0.15152  Brier 0.036615  calib err 0.18 pts
+  baseline (spread team x TD share)    log loss 0.15699  Brier 0.036989  calib err 0.78 pts
+  model team x baseline share          log loss 0.15684  Brier 0.036967  calib err 0.65 pts
+  baseline team x model share          log loss 0.15164  Brier 0.036645  calib err 0.27 pts
+  Calibration, model (2025):
+       0-3% n= 3341  pred   1.4%  actual   1.5%  (+0.0)
+       3-6% n= 1612  pred   4.3%  actual   4.1%  (-0.2)
+       6-9% n=  909  pred   7.3%  actual   7.5%  (+0.2)
+      9-12% n=  352  pred  10.2%  actual   9.7%  (-0.6)
+     12-15% n=  149  pred  13.3%  actual  12.8%  (-0.5)
+     15-20% n=   94  pred  16.8%  actual  19.1%  (+2.4)
+    20-100% n=    4  pred  22.2%  actual  25.0%  (+2.8)
+-- 2026: 4685 player-games, 187 first TD scorers --
+  model (chain team x share)           log loss 0.15020  Brier 0.036544  calib err 0.45 pts
+  baseline (spread team x TD share)    log loss 0.15467  Brier 0.036874  calib err 0.64 pts
+  model team x baseline share          log loss 0.15414  Brier 0.036781  calib err 0.59 pts
+  baseline team x model share          log loss 0.15071  Brier 0.036640  calib err 0.52 pts
+  Calibration, model (2026):
+       0-3% n= 2459  pred   1.4%  actual   1.3%  (-0.1)
+       3-6% n= 1223  pred   4.3%  actual   3.8%  (-0.5)
+       6-9% n=  582  pred   7.3%  actual   7.7%  (+0.5)
+      9-12% n=  225  pred  10.4%  actual  10.7%  (+0.3)
+     12-15% n=  119  pred  13.1%  actual  16.0%  (+2.9)
+     15-20% n=   71  pred  17.0%  actual  22.5%  (+5.5)
+    20-100% n=    6  pred  22.4%  actual  50.0%  (+27.6)
+
+#1 / #2 / #3 pick per game, hit vs expected, flat $1 ROI if every pick was bet at fair and at take-at (fair x1.2):
+  All  #1: 72/466 hit (15.5%) vs expected 65.3 (14.0%); ROI at fair +7%, at take-at +29%
+  All  #2: 59/466 hit (12.7%) vs expected 48.7 (10.5%); ROI at fair +22%, at take-at +46%
+  All  #3: 35/466 hit (7.5%) vs expected 40.7 (8.7%); ROI at fair -14%, at take-at +3%
+  2025 #1: 40/272 hit (14.7%) vs expected 37.7 (13.9%); ROI at fair +3%, at take-at +24%
+  2025 #2: 30/272 hit (11.0%) vs expected 28.2 (10.4%); ROI at fair +9%, at take-at +31%
+  2025 #3: 15/272 hit (5.5%) vs expected 23.9 (8.8%); ROI at fair -38%, at take-at -25%
+  2026 #1: 32/194 hit (16.5%) vs expected 27.6 (14.2%); ROI at fair +13%, at take-at +35%
+  2026 #2: 29/194 hit (14.9%) vs expected 20.6 (10.6%); ROI at fair +40%, at take-at +68%
+  2026 #3: 20/194 hit (10.3%) vs expected 16.8 (8.7%); ROI at fair +19%, at take-at +43%
+  Read: ROI at take-at assumes FanDuel offered take-at; it shows what a 20% cushion is worth if our chances are right.
+  Expected ROI at take-at for a perfectly calibrated model = +20%.
+
+Either Player (top-2 combo = our #1 + #2 in the game; P = pA + pB):
+  All : 131/466 (28.1%) vs expected 24.5%; ROI at take-at +36%
+  2025: 70/272 (25.7%) vs expected 24.2%; ROI at take-at +26%
+  2026: 61/194 (31.4%) vs expected 24.8%; ROI at take-at +49%
+
+COMPONENT CHECK (is one input overconfident, like the NBA tip %?)
+  A. Team scores the first offensive TD: model chance vs actual (all team-games)
+      0-30% n=   63  pred  24.7%  actual  31.7%  (+7.1)
+     30-36% n=  102  pred  33.3%  actual  28.4%  (-4.9)
+     36-42% n=  145  pred  39.1%  actual  40.7%  (+1.6)
+     42-48% n=  161  pred  44.3%  actual  47.8%  (+3.5)
+     48-54% n=  176  pred  51.7%  actual  46.0%  (-5.6)
+     54-60% n=  137  pred  56.9%  actual  60.6%  (+3.7)
+    60-100% n=  148  pred  65.8%  actual  64.9%  (-0.9)
+     log loss model 0.66710 vs spread-only 0.67178; Brier 0.23716 vs 0.23947
+     Platt slope (1.00 = calibrated, under 1 = overconfident): 2025 0.80, all 0.91
+  B. Player share of his team's first TD, given his team scored it (model share vs actual):
+       0-5% n= 2269  pred   2.5%  actual   2.2%  (-0.2)
+      5-10% n= 1333  pred   7.3%  actual   7.3%  (-0.0)
+     10-15% n=  908  pred  12.4%  actual  13.3%  (+1.0)
+     15-20% n=  440  pred  17.0%  actual  13.6%  (-3.4)
+     20-25% n=  210  pred  22.2%  actual  22.9%  (+0.7)
+     25-30% n=  118  pred  27.2%  actual  34.7%  (+7.5)
+     30-40% n=   65  pred  32.5%  actual  36.9%  (+4.4)
+     Platt slope: 2025 1.03, all 1.06. Log loss model share 0.25283 vs baseline TD share 0.26414
+  C. Share by position (given team scored first): predicted sum vs actual first TDs
+     RB: expected  153.3, actual  171 (1.12x); shares 25%+: n=176 pred 29.2% actual 36.9%
+     WR: expected  171.2, actual  156 (0.91x); shares 25%+: n=4 pred 26.0% actual 0.0%
+     TE: expected   80.6, actual   85 (1.05x); shares 25%+: n=2 pred 27.3% actual 0.0%
+     QB: expected   35.4, actual   30 (0.85x); shares 25%+: n=1 pred 27.8% actual 0.0%
+  D. Share by goal-line role (prior inside-5 share of team), given team scored first:
+     GL share under 10%   n= 3628 expected  186.2 actual  182 (0.98x)
+     GL 10-25%            n= 1167 expected  140.3 actual  133 (0.95x)
+     GL 25-40%            n=  379 expected   69.7 actual   75 (1.08x)
+     GL 40%+              n=  169 expected   44.4 actual   52 (1.17x)
+  E. Player first TD chance by position (all player-games):
+     RB: pred  153.2 vs actual  171; 12%+ picks n=370 pred 15.0% actual 18.6%
+     WR: pred  170.5 vs actual  156; 12%+ picks n=67 pred 13.5% actual 10.4%
+     TE: pred   80.2 vs actual   85; 12%+ picks n=4 pred 12.5% actual 0.0%
+     QB: pred   35.5 vs actual   30; 12%+ picks n=2 pred 13.5% actual 0.0%
+
+  F. Holdout check: Platt recalibration of the player chance, fit on 2025, tested on 2026:
+     fit a=+0.028 b=1.012. 2026 log loss raw 0.15020 -> recal 0.15018; calib err 0.45 -> 0.39 pts
+
+  G. Proposed fix test: position multipliers on the share (actual / expected by position, fit on 2025 only),
+     renormalized so each team's players keep the same total; team chance unchanged. Tested on 2026:
+     multipliers: RB x1.09, WR x0.91, TE x1.11, QB x0.86
+     2026 (holdout): log loss 0.15020 -> 0.15010; Brier 0.036544 -> 0.036523; calib err 0.45 -> 0.26 pts; #1 pick hits 32 -> 30
+     2025 (fit): log loss 0.15152 -> 0.15123; Brier 0.036615 -> 0.036581; calib err 0.18 -> 0.35 pts; #1 pick hits 40 -> 40
+     2026 calibration after the fix:
+       0-3% n= 2519  pred   1.5%  actual   1.4%  (-0.0)
+       3-6% n= 1186  pred   4.3%  actual   4.2%  (-0.1)
+       6-9% n=  552  pred   7.3%  actual   6.9%  (-0.4)
+      9-12% n=  210  pred  10.3%  actual  11.4%  (+1.1)
+     12-15% n=  122  pred  13.3%  actual  15.6%  (+2.2)
+     15-20% n=   82  pred  17.4%  actual  17.1%  (-0.3)
+    20-100% n=   14  pred  22.2%  actual  42.9%  (+20.7)
+  H. Team-first shrink (Platt fit 2025 b=0.80), tested on 2026: log loss 0.66098 -> 0.66311; Brier 0.23456 -> 0.23544
+
+====================================================================================================
+2. ANYTIME TD (TD model v2)
+====================================================================================================
+Player-games with 3+ prior games: 2025 Weeks 7-18 + 2026 Weeks 2-14, n=6166, base TD rate 22.1%
+-- All (n=6166) --
+  model v2                         log loss 0.49500  Brier 0.15981  calib err 1.43 pts
+  baseline: shrunk hit rate only   log loss 0.50210  Brier 0.16247  calib err 1.41 pts
+  baseline: position rate          log loss 0.52424  Brier 0.17081  calib err 0.46 pts
+  Calibration, model (All):
+      0-10% n=  338  pred   8.4%  actual   8.6%  (+0.2)
+     10-20% n= 2511  pred  15.3%  actual  14.2%  (-1.1)
+     20-30% n= 1919  pred  24.4%  actual  22.5%  (-2.0)
+     30-40% n=  912  pred  34.2%  actual  34.3%  (+0.1)
+     40-50% n=  289  pred  44.6%  actual  40.5%  (-4.1)
+     50-60% n=  159  pred  54.1%  actual  57.2%  (+3.1)
+    60-100% n=   38  pred  64.0%  actual  73.7%  (+9.7)
+-- 2025 (n=3061) --
+  model v2                         log loss 0.49879  Brier 0.16132  calib err 1.82 pts
+  baseline: shrunk hit rate only   log loss 0.50521  Brier 0.16368  calib err 1.89 pts
+  baseline: position rate          log loss 0.52332  Brier 0.17037  calib err 1.34 pts
+  Calibration, model (2025):
+      0-10% n=  158  pred   8.3%  actual   8.9%  (+0.5)
+     10-20% n= 1159  pred  15.5%  actual  14.1%  (-1.5)
+     20-30% n=  984  pred  24.4%  actual  21.4%  (-2.9)
+     30-40% n=  516  pred  34.4%  actual  32.9%  (-1.4)
+     40-50% n=  153  pred  44.5%  actual  44.4%  (-0.1)
+     50-60% n=   84  pred  53.6%  actual  52.4%  (-1.3)
+    60-100% n=    7  pred  63.9%  actual  71.4%  (+7.6)
+-- 2026 (n=3105) --
+  model v2                         log loss 0.49127  Brier 0.15832  calib err 1.59 pts
+  baseline: shrunk hit rate only   log loss 0.49905  Brier 0.16127  calib err 1.69 pts
+  baseline: position rate          log loss 0.52514  Brier 0.17124  calib err 0.54 pts
+  Calibration, model (2026):
+      0-10% n=  180  pred   8.4%  actual   8.3%  (-0.1)
+     10-20% n= 1352  pred  15.1%  actual  14.3%  (-0.8)
+     20-30% n=  935  pred  24.5%  actual  23.5%  (-0.9)
+     30-40% n=  396  pred  34.0%  actual  36.1%  (+2.1)
+     40-50% n=  136  pred  44.7%  actual  36.0%  (-8.6)
+     50-60% n=   75  pred  54.6%  actual  62.7%  (+8.0)
+    60-100% n=   31  pred  64.0%  actual  74.2%  (+10.2)
+  By position (pred vs actual TD rate; 40%+ picks):
+    RB: n= 1668 pred 29.1% actual 28.7%;  40%+: n= 369 pred 50.7% actual 52.0%
+    QB: n=  653 pred 16.2% actual 16.1%;  40%+: n=   1 pred 41.5% actual  0.0%
+    WR: n= 2509 pred 21.8% actual 20.8%;  40%+: n=  78 pred 45.2% actual 37.2%
+    TE: n= 1336 pred 22.0% actual 19.5%;  40%+: n=  38 pred 43.4% actual 39.5%
+  Top anytime pick per game (highest chance), and every 40%+ RB/QB (Tim's rule), hit vs expected and ROI:
+    All  top pick   : 307/714 (43.0%) vs expected 42.0%; ROI at fair +2%, at take-at +14%
+    All  RB/QB 40%+ : 192/370 (51.9%) vs expected 50.7%; ROI at fair +1%, at take-at +11%
+    2025 top pick   : 142/358 (39.7%) vs expected 40.9%; ROI at fair -4%, at take-at +7%
+    2025 RB/QB 40%+ : 90/175 (51.4%) vs expected 49.4%; ROI at fair +5%, at take-at +15%
+    2026 top pick   : 165/356 (46.3%) vs expected 43.1%; ROI at fair +8%, at take-at +20%
+    2026 RB/QB 40%+ : 102/195 (52.3%) vs expected 51.8%; ROI at fair -2%, at take-at +7%
+  Holdout Platt (fit 2025, test 2026): b=1.007; 2026 log loss 0.49127 -> 0.49164, calib err 1.59 -> 1.48 pts
+
+====================================================================================================
+3. 2+ TDs (Poisson from the anytime chance, x0.90; make_ftd_cards.py)
+====================================================================================================
+  Calibration (n=6166, 249 games with 2+ TDs):
+       0-2% n= 2937  pred   1.1%  actual   1.3%  (+0.2)
+       2-4% n= 1593  pred   2.8%  actual   3.0%  (+0.1)
+       4-6% n=  730  pred   4.9%  actual   4.8%  (-0.1)
+       6-8% n=  369  pred   6.9%  actual  11.1%  (+4.2)
+      8-10% n=  167  pred   8.9%  actual   9.6%  (+0.6)
+     10-14% n=  180  pred  11.8%  actual  16.7%  (+4.8)
+    14-100% n=  190  pred  18.3%  actual  22.6%  (+4.3)
+  RB/QB: pred 4.5% actual 6.2%; 8%+ candidates n=394 pred 14.3% actual 18.8%
+  WR/TE: pred 2.7% actual 2.8%; 8%+ candidates n=143 pred 10.3% actual 10.5%
+  2+ TD picks at 10%+ (the card candidates): 73/370 (19.7%) vs pred 15.1%; ROI at take-at +59%
+  Holdout Platt (fit 2025, test 2026): b=1.063; 2026 log loss 0.13873 -> 0.13823
+
+====================================================================================================
+4. REAL FANDUEL PRICES (Bet Tracker rows, NFL TD markets with a logged price and a result)
+====================================================================================================
+  Anytime TD: 27 priced rows, 13-14, flat $1 P&L -5.09 (ROI -19%), avg implied 52%
+    price at or above our fair: 6 rows, 1 won, P&L -3.40; our avg chance 46% vs implied 44%
+    price shorter than our fair: 19 rows, 11 won, P&L -1.31; our avg chance 47% vs implied 56%
+  First TD: 7 priced rows, 1-6, flat $1 P&L +0.00 (ROI +0%), avg implied 16%
+  2+ TDs: 2 priced rows, 1-1, flat $1 P&L +5.00 (ROI +250%), avg implied 18%
+  Read: tiny samples (Tim logs few NFL prices). From here every NFL TD pick logs the FanDuel price (nfl_td_log.csv).
