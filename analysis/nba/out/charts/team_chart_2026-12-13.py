@@ -4,7 +4,7 @@ plt.rcParams['text.parse_math']=False
 from matplotlib.patches import FancyBboxPatch
 d=json.load(open('analysis/nba/out/fb_candidates.json'))
 games=[('BOS','BKN','3:00'),('TOR','OKC','3:30'),('DET','IND','5:00'),('HOU','CHI','6:00'),('LAC','SA','7:00'),('NO','SAC','9:00')]
-play={'LAC@SA'}
+play={'BOS@BKN','LAC@SA'}
 def am(p):
     dec=1/p; return ('+%d'%round((dec-1)*100)) if dec>=2 else ('-%d'%round(100/(dec-1)))
 def take(p):
@@ -15,7 +15,7 @@ for r in d: by.setdefault(r['tm'],[]).append(r)
 BG='#0f1420'; CARD='#1a2233'; TXT='#e8ecf3'; MUTED='#9aa4b5'; GOLD='#f5c542'; BLUE='#5aa9ff'; GREEN='#4cd38a'; RED='#ff6b6b'
 fig=plt.figure(figsize=(7.2,12.9),dpi=200); fig.patch.set_facecolor(BG)
 ax=fig.add_axes([0,0,1,1]); ax.set_xlim(0,100); ax.set_ylim(120,306); ax.axis('off')
-ax.text(5,301,'TEAM FIRST BASKET  •  SUN 12/13 (prelim)',color=TXT,fontsize=16,weight='bold',va='center')
+ax.text(5,301,'TEAM FIRST BASKET  •  SUN 12/13 (2:50 PM)',color=TXT,fontsize=16,weight='bold',va='center')
 ax.text(5,296.6,'Top 2 per team: chance to score his team\'s first points, fair odds, take-at (fair x1.2)',color=MUTED,fontsize=8,va='center')
 ax.text(5,293,'Gold border = tip 60%+ (calibrated) games. Tracking only this week (log FanDuel price), no money',color=GOLD,fontsize=7.6,va='center')
 y=289; h=18.2

@@ -1,110 +1,110 @@
 {
-"BOS": {
-"five": [
-"Jordan Walsh",
-"Hugo Gonzalez",
-"Derrick White",
-"Jayson Tatum",
-"Luka Garza"
-]
-},
-"BKN": {
-"five": [
-"Trey Murphy III",
-"Danny Wolf",
-"Mikel Brown Jr.",
-"Julius Randle",
-"Day'Ron Sharpe"
-]
-},
-"TOR": {
-"five": [
-"Ja'Kobe Walter",
-"RJ Barrett",
-"Immanuel Quickley",
-"Scottie Barnes",
-"Jakob Poeltl"
-]
-},
-"OKC": {
-"five": [
-"Jared McCain",
-"Ajay Mitchell",
-"Shai Gilgeous-Alexander",
-"Alex Caruso",
-"Aday Mara"
-]
-},
-"DET": {
-"five": [
-"Isaiah Joe",
-"Duncan Robinson",
-"Daniss Jenkins",
-"Ausar Thompson",
-"John Collins"
-]
-},
-"IND": {
-"five": [
-"Andrew Nembhard",
-"Aaron Nesmith",
-"Tyrese Haliburton",
-"Pascal Siakam",
-"Ivica Zubac"
-]
-},
-"HOU": {
-"five": [
-"Amen Thompson",
-"Kevin Durant",
-"Fred VanVleet",
-"Jabari Smith Jr.",
-"Alperen Sengun"
-]
-},
-"CHI": {
-"five": [
-"Buddy Hield",
-"Isaac Okoro",
-"Josh Giddey",
-"Matas Buzelis",
-"Jalen Smith"
-]
-},
-"LAC": {
-"five": [
-"Brandon Ingram",
-"Derrick Jones Jr.",
-"Darius Garland",
-"Rui Hachimura",
-"Brook Lopez"
-]
-},
-"SA": {
-"five": [
-"Dylan Harper",
-"Devin Vassell",
-"Stephon Castle",
-"Julian Champagnie",
-"Victor Wembanyama"
-]
-},
-"NO": {
-"five": [
-"Jalen Green",
-"Michael Porter Jr.",
-"Jeremiah Fears",
-"Zion Williamson",
-"Yves Missi"
-]
-},
-"SAC": {
-"five": [
-"Zach LaVine",
-"De'Andre Hunter",
-"Darius Acuff Jr.",
-"Keegan Murray",
-"Domantas Sabonis"
-]
-}
+ "BOS": {
+  "five": [
+   "Ron Harper Jr.",
+   "Jordan Walsh",
+   "Derrick White",
+   "Jayson Tatum",
+   "Mitchell Robinson"
+  ]
+ },
+ "BKN": {
+  "five": [
+   "Trey Murphy III",
+   "Danny Wolf",
+   "Mikel Brown Jr.",
+   "Julius Randle",
+   "Day'Ron Sharpe"
+  ]
+ },
+ "TOR": {
+  "five": [
+   "Ja'Kobe Walter",
+   "RJ Barrett",
+   "Immanuel Quickley",
+   "Scottie Barnes",
+   "Jakob Poeltl"
+  ]
+ },
+ "OKC": {
+  "five": [
+   "Jared McCain",
+   "Ajay Mitchell",
+   "Shai Gilgeous-Alexander",
+   "Alex Caruso",
+   "Aday Mara"
+  ]
+ },
+ "DET": {
+  "five": [
+   "Isaiah Joe",
+   "Duncan Robinson",
+   "Daniss Jenkins",
+   "Ausar Thompson",
+   "John Collins"
+  ]
+ },
+ "IND": {
+  "five": [
+   "Andrew Nembhard",
+   "Aaron Nesmith",
+   "Tyrese Haliburton",
+   "Pascal Siakam",
+   "Ivica Zubac"
+  ]
+ },
+ "HOU": {
+  "five": [
+   "Amen Thompson",
+   "Kevin Durant",
+   "Fred VanVleet",
+   "Jabari Smith Jr.",
+   "Alperen Sengun"
+  ]
+ },
+ "CHI": {
+  "five": [
+   "Buddy Hield",
+   "Isaac Okoro",
+   "Josh Giddey",
+   "Matas Buzelis",
+   "Jalen Smith"
+  ]
+ },
+ "LAC": {
+  "five": [
+   "Brandon Ingram",
+   "Derrick Jones Jr.",
+   "Darius Garland",
+   "Rui Hachimura",
+   "Brook Lopez"
+  ]
+ },
+ "SA": {
+  "five": [
+   "Dylan Harper",
+   "Devin Vassell",
+   "Stephon Castle",
+   "Julian Champagnie",
+   "Victor Wembanyama"
+  ]
+ },
+ "NO": {
+  "five": [
+   "Jalen Green",
+   "Michael Porter Jr.",
+   "Jeremiah Fears",
+   "Zion Williamson",
+   "Yves Missi"
+  ]
+ },
+ "SAC": {
+  "five": [
+   "Zach LaVine",
+   "De'Andre Hunter",
+   "Darius Acuff Jr.",
+   "Keegan Murray",
+   "Domantas Sabonis"
+  ]
+ }
 }

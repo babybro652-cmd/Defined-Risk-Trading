@@ -713,9 +713,9 @@ date,game,rank,player,p,result,odds,pnl_1,tip_raw,tip_cal,team,p_raw,rule_pass,f
 2026-12-12,ORL @ PHI,1,Wendell Carter Jr.,0.1341,L,,,0.62,0.5609,ORL,0.1341,N,,Jalen Suggs,ORL
 2026-12-12,ORL @ PHI,2,Desmond Bane,0.123,L,,,0.62,0.5609,ORL,0.123,N,,Jalen Suggs,ORL
 2026-12-12,ORL @ PHI,3,Franz Wagner,0.112,L,,,0.62,0.5609,ORL,0.112,N,,Jalen Suggs,ORL
-2026-12-13,BOS @ BKN,1,Day'Ron Sharpe,0.1365,,,,0.6218,0.5619,BKN,0.1429,N,,,
-2026-12-13,BOS @ BKN,2,Julius Randle,0.1293,,,,0.6218,0.5619,BKN,0.1345,N,,,
-2026-12-13,BOS @ BKN,3,Jayson Tatum,0.1281,,,,0.3782,0.4381,BOS,0.1226,N,,,
+2026-12-13,BOS @ BKN,1,Jayson Tatum,0.1738,,,,0.8627,0.7148,BOS,0.1896,Y,,,
+2026-12-13,BOS @ BKN,2,Derrick White,0.1137,,,,0.8627,0.7148,BOS,0.1241,Y,,,
+2026-12-13,BOS @ BKN,3,Day'Ron Sharpe,0.1092,,,,0.1373,0.2852,BKN,0.0936,Y,,,
 2026-12-13,DET @ IND,1,Ivica Zubac,0.1489,,,,0.6381,0.5704,IND,0.1568,N,,,
 2026-12-13,DET @ IND,2,John Collins,0.1324,,,,0.3619,0.4296,DET,0.1248,N,,,
 2026-12-13,DET @ IND,3,Andrew Nembhard,0.1113,,,,0.6381,0.5704,IND,0.1163,N,,,
