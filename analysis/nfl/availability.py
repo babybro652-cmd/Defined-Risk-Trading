@@ -96,6 +96,16 @@ def depth_from_nflverse(rows, last):
 def fetch_game_roster(event_id, team_id):
     """{espn_id: 'active' | 'inactive'} once ESPN posts the game roster (about 90 min before kickoff), else None."""
     import build_tracker as bt
+    # 12/13 Week 14: ESPN pre-fills 4 PM / SNF game rosters hours early with stale didNotPlay flags (Bowers flagged at
+    # 11:44 AM though reported playing). Treat the list as posted only within 100 min of kickoff.
+    try:
+        import datetime as _dt
+        ko = _get(f'{bt.CORE}/events/{event_id}', tries=1).get('date', '')
+        ko = _dt.datetime.strptime(ko[:16], '%Y-%m-%dT%H:%M').replace(tzinfo=_dt.timezone.utc)
+        if _dt.datetime.now(_dt.timezone.utc) < ko - _dt.timedelta(minutes=100):
+            return None
+    except Exception:  # noqa  (no date: fall through to the roster check)
+        pass
     try:
         d = _get(f'{bt.CORE}/events/{event_id}/competitions/{event_id}/competitors/{team_id}/roster', tries=1)
     except Exception:  # noqa  (404 until posted)

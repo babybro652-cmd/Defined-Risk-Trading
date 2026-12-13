@@ -79,3 +79,22 @@ Charbonnet 20.5% +387 / +485; Cook 19.3% +417 / +521; Henry 19.0% +426 / +531. 2
 - Gibbs ATD (12-leg, 7-leg): Questionable (ankle). Jacobs ATD (12-leg, 7-leg): Questionable. Bowers 6+ rec (12-leg, 5-leg): Questionable (ankle), Mendoza at QB.
   If one is inactive FanDuel normally voids that leg and reprices the parlay; check the slip Sunday. If he plays limited, the leg is live and weaker.
 - No other leg touched by today's injury news (Nacua, Judkins, Goedert, Bateman, Gordon, Loveland, Vidal are not legs). Vidal out helps Hampton; Reed out helps Golden.
+
+## Sunday inactives rerun (12/13, 11:45 AM ET)
+Runs: `first_td_week.py --week 14 --out "Puka Nacua"`, `build_tracker.py --week 14 --slate 14 --injuries-only`,
+`make_ftd_cards.py --week 14`, `make_ftd_combos.py --week 14`. Game-day roster: 1 PM games POSTED (final); 4 PM and SNF
+NOT posted (preliminary).
+Fix: ESPN pre-fills 4 PM / SNF game rosters hours early with stale didNotPlay flags (Bowers flagged though Pelissero
+reports he plays). `availability.fetch_game_roster` now treats a game roster as posted only within 100 min of kickoff.
+
+Inactive (1 PM): Jahmyr Gibbs (ankle), D'Andre Swift (knee). Next up: DET Sione Vaki / Isiah Pacheco, CHI Kyle Monangai.
+Late games: Bowers expected to play, Jacobs "good to go" (Pelissero); confirm at about 2:35 PM and 6:50 PM.
+
+Changes: TEN@DET top now Vaki 16.1% (+521 / take +646), Pacheco 12.0%, St. Brown 11.4%; pair Vaki or Pacheco 28.0% take +328.
+CHI@MIA top now Monangai 21.1% (+373 / take +467), Odunze 14.3%, Burden 12.2%; pair Monangai or Odunze 35.4% take +239.
+Small bumps elsewhere (Chase 9.1 -> 11.0%, McMillan 9.8 -> 11.1%). Combos lead: Monangai + Hubbard 4.1% take +2831.
+2+ TDs: Gibbs leg gone; top 2-leg now McCaffrey + Jacobs (Q) 7.3% take +1548.
+
+Tim's slips: Gibbs ATD leg (12-leg, 7-leg) inactive -> FanDuel normally voids the leg and reprices. All 1 PM legs active
+(Henry, Walker, St. Brown, Olave). Late legs preliminary, no new injury news. KYM: Drake London active (1 PM);
+James Cook no injury designation (SNF, roster not posted).

@@ -1,21 +1,21 @@
 Type,Legs,Combo,Games,Hit,Fair,Take at,Stake
-First TD,2,D'Andre Swift CHI (Q) + Jahmyr Gibbs DET (Q),CHI@MIA / TEN@DET,4.68%,+2037,+2465,0.10
-First TD,2,Chuba Hubbard CAR + Jonathan Taylor IND,NO@CAR / IND@PHI,3.31%,+2922,+3526,0.10
-First TD,2,Derrick Henry BAL + Christian McCaffrey SF,TB@BAL / LA@SF,2.89%,+3362,+4055,0.10
-First TD,2,Saquon Barkley PHI + Bucky Irving TB,IND@PHI / TB@BAL,2.02%,+4852,+5842,0.10
-First TD,2,Kyle Monangai CHI + Amon-Ra St. Brown DET,CHI@MIA / TEN@DET,1.46%,+6772,+8147,0.10
-First TD,2,Tetairoa McMillan CAR + Kyren Williams LA,NO@CAR / LA@SF,0.98%,+10127,+12173,0.10
-First TD,3,D'Andre Swift CHI (Q) + Jahmyr Gibbs DET (Q) + Chuba Hubbard CAR,CHI@MIA / TEN@DET / NO@CAR,0.89%,+11099,+13339,0.10
-First TD,3,Jonathan Taylor IND + Derrick Henry BAL + Christian McCaffrey SF,IND@PHI / TB@BAL / LA@SF,0.50%,+19867,+23860,0.10
-First TD,3,Amon-Ra St. Brown DET + Saquon Barkley PHI + Bucky Irving TB,TEN@DET / IND@PHI / TB@BAL,0.25%,+40035,+48062,0.10
-First TD,3,Kyle Monangai CHI + Tetairoa McMillan CAR + Kyren Williams LA,CHI@MIA / NO@CAR / LA@SF,0.12%,+86618,+103961,0.10
-First TD,4,D'Andre Swift CHI (Q) + Jahmyr Gibbs DET (Q) + Chuba Hubbard CAR + Jonathan Taylor IND,CHI@MIA / TEN@DET / NO@CAR / IND@PHI,0.15%,+64488,+77405,0.10
-First TD,4,D'Andre Swift CHI (Q) + Jahmyr Gibbs DET (Q) + Chuba Hubbard CAR + Derrick Henry BAL,CHI@MIA / TEN@DET / NO@CAR / TB@BAL,0.15%,+65127,+78173,0.10
-First TD,4,Amon-Ra St. Brown DET + Saquon Barkley PHI + Derrick Henry BAL + Christian McCaffrey SF,TEN@DET / IND@PHI / TB@BAL / LA@SF,0.05%,+208732,+250499,0.10
-First TD,4,Kyle Monangai CHI + Tetairoa McMillan CAR + Bucky Irving TB + Kyren Williams LA,CHI@MIA / NO@CAR / TB@BAL / LA@SF,0.02%,+576918,+692321,0.10
-2+ TDs,2,Christian McCaffrey 2+ TDs + Jahmyr Gibbs 2+ TDs (Q),LA@SF / TEN@DET,8.56%,+1068,+1301,0.10
-2+ TDs,2,Christian McCaffrey 2+ TDs + Josh Jacobs 2+ TDs (Q),LA@SF / BUF@GB,7.12%,+1305,+1586,0.10
-2+ TDs,2,Jahmyr Gibbs 2+ TDs (Q) + Josh Jacobs 2+ TDs (Q),TEN@DET / BUF@GB,6.75%,+1382,+1679,0.10
-2+ TDs,2,Christian McCaffrey 2+ TDs + James Cook III 2+ TDs,LA@SF / BUF@GB,5.81%,+1621,+1965,0.10
-2+ TDs,2,Amon-Ra St. Brown 2+ TDs + Josh Jacobs 2+ TDs (Q),TEN@DET / BUF@GB,2.90%,+3348,+4038,0.10
-2+ TDs,2,Kyren Williams 2+ TDs + James Cook III 2+ TDs,LA@SF / BUF@GB,1.92%,+5118,+6162,0.10
+First TD,2,Kyle Monangai CHI + Chuba Hubbard CAR,CHI@MIA / NO@CAR,4.09%,+2342,+2831,0.10
+First TD,2,Derrick Henry BAL + Jonathan Taylor IND,TB@BAL / IND@PHI,3.03%,+3199,+3858,0.10
+First TD,2,Christian McCaffrey SF + Zach Charbonnet SEA,LA@SF / NYG@SEA,2.83%,+3435,+4142,0.10
+First TD,2,Rome Odunze CHI + Bucky Irving TB,CHI@MIA / TB@BAL,2.17%,+4504,+5424,0.10
+First TD,2,Saquon Barkley PHI + Jaxon Smith-Njigba SEA,IND@PHI / NYG@SEA,1.38%,+7125,+8570,0.10
+First TD,2,Tetairoa McMillan CAR + Kyren Williams LA,NO@CAR / LA@SF,1.11%,+8945,+10754,0.10
+First TD,3,Kyle Monangai CHI + Chuba Hubbard CAR + Derrick Henry BAL,CHI@MIA / NO@CAR / TB@BAL,0.72%,+13869,+16662,0.10
+First TD,3,Jonathan Taylor IND + Christian McCaffrey SF + Zach Charbonnet SEA,IND@PHI / LA@SF / NYG@SEA,0.49%,+20288,+24366,0.10
+First TD,3,Rome Odunze CHI + Bucky Irving TB + Saquon Barkley PHI,CHI@MIA / TB@BAL / IND@PHI,0.27%,+37522,+45046,0.10
+First TD,3,Tetairoa McMillan CAR + Kyren Williams LA + Jaxon Smith-Njigba SEA,NO@CAR / LA@SF / NYG@SEA,0.13%,+79861,+95853,0.10
+First TD,4,Kyle Monangai CHI + Chuba Hubbard CAR + Derrick Henry BAL + Jonathan Taylor IND,CHI@MIA / NO@CAR / TB@BAL / IND@PHI,0.12%,+80459,+96571,0.10
+First TD,4,Kyle Monangai CHI + Chuba Hubbard CAR + Derrick Henry BAL + Christian McCaffrey SF,CHI@MIA / NO@CAR / TB@BAL / LA@SF,0.12%,+82936,+99543,0.10
+First TD,4,Rome Odunze CHI + Bucky Irving TB + Christian McCaffrey SF + Zach Charbonnet SEA,CHI@MIA / TB@BAL / LA@SF / NYG@SEA,0.06%,+162645,+195195,0.10
+First TD,4,Tetairoa McMillan CAR + Saquon Barkley PHI + Kyren Williams LA + Jaxon Smith-Njigba SEA,NO@CAR / IND@PHI / LA@SF / NYG@SEA,0.02%,+653363,+784056,0.10
+2+ TDs,2,Christian McCaffrey 2+ TDs + Josh Jacobs 2+ TDs (Q),LA@SF / BUF@GB,7.28%,+1273,+1548,0.10
+2+ TDs,2,Christian McCaffrey 2+ TDs + Zach Charbonnet 2+ TDs,LA@SF / NYG@SEA,6.05%,+1553,+1884,0.10
+2+ TDs,2,Christian McCaffrey 2+ TDs + James Cook III 2+ TDs,LA@SF / BUF@GB,5.93%,+1587,+1924,0.10
+2+ TDs,2,Josh Jacobs 2+ TDs (Q) + Zach Charbonnet 2+ TDs,BUF@GB / NYG@SEA,4.87%,+1952,+2362,0.10
+2+ TDs,2,James Cook III 2+ TDs + Zach Charbonnet 2+ TDs,BUF@GB / NYG@SEA,3.97%,+2420,+2924,0.10
+2+ TDs,2,Kyren Williams 2+ TDs + Jaxon Smith-Njigba 2+ TDs,LA@SF / NYG@SEA,0.67%,+14879,+17874,0.10
