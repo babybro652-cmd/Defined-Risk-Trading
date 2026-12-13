@@ -13,6 +13,9 @@ python3 analysis/cs2/grade.py                          # fill ledger actuals fro
 
 ## Tracking (12/5)
 - `ledger.csv`: one row per model pick (rank 1-5) plus Tim's own picks (rank "Tim"); played_by_tim Y/N, actual, result W/L/void.
+  12/13: added cutoff ("Higher at 23.5 or lower"), streak ("12/11 B"), streak_pos (1, 2, ...) and map_scope (maps 1+2).
+  Fill them when Tim places a pick. Streak B (12/11) ended 3-1: nafany 18 HS W, nitzie 17 HS W, DYLAN 28 K W, Aleksib 19 K L.
+  The weekly `analysis/reports/model_scorecard.py` reads the ledger.
 - Add each board's top picks ungraded; after the match run `fetch_data.py` then `grade.py` (maps 1+2, first match on the pick date or next day).
 - `grade.py` prints all / model / Tim-played / top-2 records, by prop, Over vs Under, tier, calibration and current streak (slump at 3+ L).
 - `project.py` prints Form: last-5 vs last-20 per-map avg (HOT / COLD at 15%) and straight maps under the line's per-map pace (SLUMP at 3+).

@@ -1,44 +1,44 @@
-date,match,tier,player,prop,line,side,projection,prob,rank,played_by_tim,actual,result,notes
-2026-12-04,B8 vs Lunacy (1 PM board),b,S1zzi,kills,30.5,Under,27.1,0.71,1,N,29,W,
-2026-12-04,B8 vs Lunacy (1 PM board),b,Alex666,kills,25.5,Under,23.1,0.69,2,N,23,W,
-2026-12-04,Betclic (1 PM board),b,Demho,kills,27.5,Under,25.4,0.65,3,N,30,L,
-2026-12-04,WBT (1 PM board),b,DemQQ,kills,32.5,Under,30.3,0.65,4,N,31,W,
-2026-12-04,Hype Tech (1 PM board),b,Dragon,hs,15.5,Over,17.7,0.65,5,N,15,void,bo3.gg shows 3+26 kills / 0+15 HS; partial map 1? left ungraded per coordinator
-2026-12-04,ShindeN vs BARCA,b,tom1jed,kills,28.5,Under,25.5,0.70,1,N,,,
-2026-12-04,Isurus vs RED Canids Academy,b,RivoCS,kills,28.5,Over,32.9,0.70,2,Y,32,W,
-2026-12-04,paiN vs Galorys,b,Rkzinho,kills,28.5,Under,25.8,0.68,3,Y,34,L,
-2026-12-04,paiN vs Galorys,b,tomate,kills,29.5,Over,33.2,0.65,4,N,,,
-2026-12-04,ShindeN vs BARCA,b,abizz,kills,27.5,Over,30.8,0.65,5,Y,32,W,
-2026-12-04,FUT vs Spirit,s,magixx,kills,25.5,Over,25.1,,Tim,Y,33,W,Tim's own pick; model PASS
-2026-12-04,FUT vs Spirit,s,dem0n,hs,19.5,Over,19.8,,Tim,Y,21,W,Tim's own pick; model PASS
-2026-12-05,Ninjas in Pyjamas vs Vitality,s,sjuush,kills,25.5,Over,29.9,0.71,1,Y,22,L,P at NiP win 20%; 77% on Elo (38%)
-2026-12-05,Legacy vs Nemiga,s,ksloks,kills,27.5,Under,24.7,0.69,2,Y,21,W,35 maps; 76% on Elo
-2026-12-05,Legacy vs Nemiga,s,KaiR0N-,kills,32.5,Under,29.3,0.70,3,Y,31,W,P at 50/50 match
-2026-12-05,Legacy vs Nemiga,s,robo,kills,27.5,Under,24.6,0.70,4,N,,,66% on Elo (Nemiga 72%)
-2026-12-05,DONSTU vs FORZE Reload,b,lack1,hs,14.5,Over,,0.74,1,Y,33,W,10 maps; COLD flag; DONSTU only 2 maps in data
-2026-12-05,DONSTU vs FORZE Reload,b,kusme,hs,14.5,Over,,0.68,2,N,,,10 maps; steady form
-2026-12-05,DONSTU vs FORZE Reload,b,lack1,kills,27.5,Over,,0.70,3,N,,,COLD flag
-2026-12-05,BARCA vs Isurus (5 PM),b,RivoCS,kills,23.5,Over,,0.83,1,N,,,24 maps; BARCA mapped to LP roster
-2026-12-05,Low Cortisol BR vs Procyon (5 PM),b,fokiu,kills,27.5,Under,,0.83,2,N,,,7 maps only
-2026-12-05,AXORFY vs BESTIA (5 PM),b,lash,hs,9.5,Over,,0.72,3,N,,,19 maps; HOT kills
-2026-12-05,Low Cortisol BR vs Procyon (5 PM),b,levi,hs,12.5,Over,,0.69,4,N,,,5 maps only
-2026-12-05,AXORFY vs BESTIA (5 PM),b,ckzao,kills,27.5,Over,,0.68,5,N,,,19 maps
-2026-12-06,33 vs Nuclear TigeRES (10 AM),b,executor,hs,9.5,Over,,0.73,1,Y,12,W,7 maps; Over pays 1.71x
-2026-12-06,Hype Tech vs Phantom (10 AM),b,dragon,kills,29.5,Over,,0.67,2,Y,14,L,38 maps; HT mapped to ex-Zero Tenacity roster
-2026-12-06,Hype Tech vs Phantom (10 AM),b,nicoodoz,kills,33.5,Under,,0.66,3,N,,,21 maps; Under pays 1.71x
-2026-12-06,Hype Tech vs Phantom (10 AM),b,dragon,hs,15.5,Over,,0.61,4,N,,,HOT
-2026-12-07,XMETA vs Nuclear TigeRES (6 AM),b,sstinix,kills,30.5,Under,,0.78,1,Y,,void,match voided/refunded by Underdog; 7 maps; avg ~12/map
-2026-12-07,XMETA vs Nuclear TigeRES (6 AM),b,senka,hs,13.5,Under,,0.61,2,Y,,void,match voided/refunded by Underdog; 14 maps; HOT flag
-2026-12-07,XMETA vs Nuclear TigeRES (6 AM),b,flouzer,kills,30.5,Under,,0.59,3,N,,,14 maps
-2026-12-11,1win vs Vitality (4 AM),s,apEX,kills,23.5,Under,21.1,0.66,1,N,,,Streak A; Elo 69% / Vit 1.20 66%; cutoff Lower 22.5+
-2026-12-11,Butterfly vs Nuclear TigeRES (4 AM),b,ayano,kills,25.5,Under,23.3,0.67,2,N,,,Streak A; 9 maps; cutoff Lower 24.5+
-2026-12-11,1win vs Vitality (4 AM),s,nafany,hs,11.5,Over,15.0,0.65,3,N,,,Streak B; raw 72-77% capped 65; cutoff Higher 13.5-
-2026-12-11,Butterfly vs Nuclear TigeRES (4 AM),b,nitzie,hs,10.5,Over,12.5,0.65,4,N,,,Streak B; 9 maps; at cutoff 10.5
-2026-12-11,1win vs Vitality (4 AM),s,FAME,kills,24.5,Over,28.9,0.65,5,N,,,Streak C; Elo 71% / Vit 1.20 65%; cutoff Higher 26.5-
-2026-12-11,Butterfly vs Nuclear TigeRES (4 AM),b,flouzer,kills,31.5,Under,29.8,0.62,6,N,,,Streak C; 14 maps; NTR data through 11/22; at cutoff 31.5
-2026-12-11,1win vs Vitality (4 AM),s,ZywOo,kills,36.5,Under,31.8,0.72,7,N,,,backup; HOT (46 and 59 in 2 of last 3); Elo 75% / Vit 1.20 72%
-2026-12-11,Villainous vs LAG (9 PM),c,DYLAN,kills,26.5,Over,31,0.60,1,Y,,W,Streak pick 3 (3:48 PM board); only 3 maps (12/4 vs OT: 19/18/23); hand projection; cutoff Higher 28.5-
-2026-12-11,Villainous vs LAG (9 PM),c,Bwills,kills,28.5,Over,31.5,0.58,2,N,,,backup; only 3 maps (12/4 vs NuT: 21/22/17); LAG likely favorite; cutoff Higher 29.5-
-2026-12-12,G2 vs NAVI (Sat 4 AM),s,Aleksib,kills,22.5,Over,25.4,0.65,1,N,,,Streak pick 4 (main 3-0); last 3 maps 14/22/19; Elo NAVI 56%; cutoff Higher 23.5-
-2026-12-12,G2 vs NAVI (Sat 4 AM),s,r1nkle,hs,9.5,Over,11.8,0.65,2,N,,,backup; raw 70% HS capped 65; cutoff Higher 10.5-
-2026-12-12,G2 vs NAVI (Sat 4 AM),s,huNter-,kills,26.5,Under,25.6,0.59,3,N,,,lean; at cutoff 26.5
+date,match,tier,player,prop,line,side,projection,prob,rank,played_by_tim,actual,result,notes,cutoff,streak,streak_pos,map_scope
+2026-12-04,B8 vs Lunacy (1 PM board),b,S1zzi,kills,30.5,Under,27.1,0.71,1,N,29,W,,,,,maps 1+2
+2026-12-04,B8 vs Lunacy (1 PM board),b,Alex666,kills,25.5,Under,23.1,0.69,2,N,23,W,,,,,maps 1+2
+2026-12-04,Betclic (1 PM board),b,Demho,kills,27.5,Under,25.4,0.65,3,N,30,L,,,,,maps 1+2
+2026-12-04,WBT (1 PM board),b,DemQQ,kills,32.5,Under,30.3,0.65,4,N,31,W,,,,,maps 1+2
+2026-12-04,Hype Tech (1 PM board),b,Dragon,hs,15.5,Over,17.7,0.65,5,N,15,void,bo3.gg shows 3+26 kills / 0+15 HS; partial map 1? left ungraded per coordinator,,,,maps 1+2
+2026-12-04,ShindeN vs BARCA,b,tom1jed,kills,28.5,Under,25.5,0.70,1,N,,,,,,,maps 1+2
+2026-12-04,Isurus vs RED Canids Academy,b,RivoCS,kills,28.5,Over,32.9,0.70,2,Y,32,W,,,Main 12/4,3,maps 1+2
+2026-12-04,paiN vs Galorys,b,Rkzinho,kills,28.5,Under,25.8,0.68,3,Y,34,L,,,12/4 2:54 PM,1,maps 1+2
+2026-12-04,paiN vs Galorys,b,tomate,kills,29.5,Over,33.2,0.65,4,N,,,,,,,maps 1+2
+2026-12-04,ShindeN vs BARCA,b,abizz,kills,27.5,Over,30.8,0.65,5,Y,32,W,,,12/4 2:54 PM,2,maps 1+2
+2026-12-04,FUT vs Spirit,s,magixx,kills,25.5,Over,25.1,,Tim,Y,33,W,Tim's own pick; model PASS,,Main 12/4,1,maps 1+2
+2026-12-04,FUT vs Spirit,s,dem0n,hs,19.5,Over,19.8,,Tim,Y,21,W,Tim's own pick; model PASS,,Main 12/4,2,maps 1+2
+2026-12-05,Ninjas in Pyjamas vs Vitality,s,sjuush,kills,25.5,Over,29.9,0.71,1,Y,22,L,P at NiP win 20%; 77% on Elo (38%),,Main 12/4,4,maps 1+2
+2026-12-05,Legacy vs Nemiga,s,ksloks,kills,27.5,Under,24.7,0.69,2,Y,21,W,35 maps; 76% on Elo,,LGC 12/5,2,maps 1+2
+2026-12-05,Legacy vs Nemiga,s,KaiR0N-,kills,32.5,Under,29.3,0.70,3,Y,31,W,P at 50/50 match,,LGC 12/5,1,maps 1+2
+2026-12-05,Legacy vs Nemiga,s,robo,kills,27.5,Under,24.6,0.70,4,N,,,66% on Elo (Nemiga 72%),,,,maps 1+2
+2026-12-05,DONSTU vs FORZE Reload,b,lack1,hs,14.5,Over,,0.74,1,Y,33,W,10 maps; COLD flag; DONSTU only 2 maps in data,,LGC 12/5,3,maps 1+2
+2026-12-05,DONSTU vs FORZE Reload,b,kusme,hs,14.5,Over,,0.68,2,N,,,10 maps; steady form,,,,maps 1+2
+2026-12-05,DONSTU vs FORZE Reload,b,lack1,kills,27.5,Over,,0.70,3,N,,,COLD flag,,,,maps 1+2
+2026-12-05,BARCA vs Isurus (5 PM),b,RivoCS,kills,23.5,Over,,0.83,1,N,,,24 maps; BARCA mapped to LP roster,,,,maps 1+2
+2026-12-05,Low Cortisol BR vs Procyon (5 PM),b,fokiu,kills,27.5,Under,,0.83,2,N,,,7 maps only,,,,maps 1+2
+2026-12-05,AXORFY vs BESTIA (5 PM),b,lash,hs,9.5,Over,,0.72,3,N,,,19 maps; HOT kills,,,,maps 1+2
+2026-12-05,Low Cortisol BR vs Procyon (5 PM),b,levi,hs,12.5,Over,,0.69,4,N,,,5 maps only,,,,maps 1+2
+2026-12-05,AXORFY vs BESTIA (5 PM),b,ckzao,kills,27.5,Over,,0.68,5,N,,,19 maps,,,,maps 1+2
+2026-12-06,33 vs Nuclear TigeRES (10 AM),b,executor,hs,9.5,Over,,0.73,1,Y,12,W,7 maps; Over pays 1.71x,,12/6 #1,1,maps 1+2
+2026-12-06,Hype Tech vs Phantom (10 AM),b,dragon,kills,29.5,Over,,0.67,2,Y,14,L,38 maps; HT mapped to ex-Zero Tenacity roster,,12/6 #1,2,maps 1+2
+2026-12-06,Hype Tech vs Phantom (10 AM),b,nicoodoz,kills,33.5,Under,,0.66,3,N,,,21 maps; Under pays 1.71x,,,,maps 1+2
+2026-12-06,Hype Tech vs Phantom (10 AM),b,dragon,hs,15.5,Over,,0.61,4,N,,,HOT,,,,maps 1+2
+2026-12-07,XMETA vs Nuclear TigeRES (6 AM),b,sstinix,kills,30.5,Under,,0.78,1,Y,,void,match voided/refunded by Underdog; 7 maps; avg ~12/map,,,,maps 1+2
+2026-12-07,XMETA vs Nuclear TigeRES (6 AM),b,senka,hs,13.5,Under,,0.61,2,Y,,void,match voided/refunded by Underdog; 14 maps; HOT flag,,,,maps 1+2
+2026-12-07,XMETA vs Nuclear TigeRES (6 AM),b,flouzer,kills,30.5,Under,,0.59,3,N,,,14 maps,,,,maps 1+2
+2026-12-11,1win vs Vitality (4 AM),s,apEX,kills,23.5,Under,21.1,0.66,1,Y,,,Streak A; Elo 69% / Vit 1.20 66%; cutoff Lower 22.5+,Lower at 22.5 or higher,12/11 A,1,maps 1+2
+2026-12-11,Butterfly vs Nuclear TigeRES (4 AM),b,ayano,kills,25.5,Under,23.3,0.67,2,Y,,,Streak A; 9 maps; cutoff Lower 24.5+,Lower at 24.5 or higher,12/11 A,2,maps 1+2
+2026-12-11,1win vs Vitality (4 AM),s,nafany,hs,11.5,Over,15.0,0.65,3,Y,18,W,Streak B; raw 72-77% capped 65; cutoff Higher 13.5-,Higher at 13.5 or lower,12/11 B,1,maps 1+2
+2026-12-11,Butterfly vs Nuclear TigeRES (4 AM),b,nitzie,hs,10.5,Over,12.5,0.65,4,Y,17,W,Streak B; 9 maps; at cutoff 10.5,Higher at 10.5 or lower,12/11 B,2,maps 1+2
+2026-12-11,1win vs Vitality (4 AM),s,FAME,kills,24.5,Over,28.9,0.65,5,Y,,,Streak C; Elo 71% / Vit 1.20 65%; cutoff Higher 26.5-,Higher at 26.5 or lower,12/11 C,1,maps 1+2
+2026-12-11,Butterfly vs Nuclear TigeRES (4 AM),b,flouzer,kills,31.5,Under,29.8,0.62,6,Y,,,Streak C; 14 maps; NTR data through 11/22; at cutoff 31.5,Lower at 31.5 or higher,12/11 C,2,maps 1+2
+2026-12-11,1win vs Vitality (4 AM),s,ZywOo,kills,36.5,Under,31.8,0.72,7,N,,,backup; HOT (46 and 59 in 2 of last 3); Elo 75% / Vit 1.20 72%,,,,maps 1+2
+2026-12-11,Villainous vs LAG (9 PM),c,DYLAN,kills,26.5,Over,31,0.60,1,Y,28,W,Streak pick 3 (3:48 PM board); only 3 maps (12/4 vs OT: 19/18/23); hand projection; cutoff Higher 28.5-,Higher at 28.5 or lower,12/11 B,3,maps 1+2
+2026-12-11,Villainous vs LAG (9 PM),c,Bwills,kills,28.5,Over,31.5,0.58,2,N,,,backup; only 3 maps (12/4 vs NuT: 21/22/17); LAG likely favorite; cutoff Higher 29.5-,Higher at 29.5 or lower,,,maps 1+2
+2026-12-12,G2 vs NAVI (Sat 4 AM),s,Aleksib,kills,22.5,Over,25.4,0.65,1,Y,19,L,Streak pick 4 (main 3-0); last 3 maps 14/22/19; Elo NAVI 56%; cutoff Higher 23.5-,Higher at 23.5 or lower,12/11 B,4,maps 1+2
+2026-12-12,G2 vs NAVI (Sat 4 AM),s,r1nkle,hs,9.5,Over,11.8,0.65,2,N,,,backup; raw 70% HS capped 65; cutoff Higher 10.5-,Higher at 10.5 or lower,,,maps 1+2
+2026-12-12,G2 vs NAVI (Sat 4 AM),s,huNter-,kills,26.5,Under,25.6,0.59,3,N,,,lean; at cutoff 26.5,Lower at 26.5 or higher,,,maps 1+2

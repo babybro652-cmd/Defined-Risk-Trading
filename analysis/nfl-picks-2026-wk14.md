@@ -98,3 +98,25 @@ Small bumps elsewhere (Chase 9.1 -> 11.0%, McMillan 9.8 -> 11.1%). Combos lead: 
 Tim's slips: Gibbs ATD leg (12-leg, 7-leg) inactive -> FanDuel normally voids the leg and reprices. All 1 PM legs active
 (Henry, Walker, St. Brown, Olave). Late legs preliminary, no new injury news. KYM: Drake London active (1 PM);
 James Cook no injury designation (SNF, roster not posted).
+
+## Tim's real-money slips 12/13 (FanDuel), vs our model
+Logged in `analysis/nfl/out/nfl_track.csv` (legs as "Parlay leg", parlay as placed $1). Edge = our chance x real decimal price - 1.
+
+Either Player first TD, 5-leg parlay, $1 at +27204 (pays $273.04):
+| Leg | Price | Ours | Fair | Take-at | Edge |
+|---|---|---|---|---|---|
+| Meyers or Tuten (PIT@JAX Mon) | +245 | 20.1% | +397 | +496 | -31% |
+| Jacobs or Cook (BUF@GB SNF) | +200 | 25.7% | +289 | +367 | -23% |
+| JSN or Charbonnet (NYG@SEA) | +150 | 28.1% | +255 | +327 | -30% |
+| McCaffrey or Kittle (LA@SF) | +215 | 24.7% | +304 | +385 | -22% |
+| Jeanty or Hampton (LAC@LV) | +235 | 26.7% | +274 | +349 | -10% |
+Parlay: ours 0.096% (fair about +103,800) vs +27,204 paid: about -74% EV. Every leg shorter than fair; Jeanty/Hampton closest.
+
+Anytime TD, 4-leg parlay, $1 at +889 (30% boost from +683, pays $9.89):
+| Leg | Price | Ours | Fair | Edge |
+|---|---|---|---|---|
+| Charbonnet | -145 | 58.9% | -143 | 0% |
+| McCaffrey | -195 | 69.6% | -229 | +5% |
+| Jeanty | -110 | 42.7% | +134 | -18% |
+| Cook | -165 | 58.4% | -140 | -6% |
+Parlay: ours 10.2% (fair +878) vs +889 boosted: about +1% EV (break-even); unboosted +683 would be -20%. Jeanty is the weak leg (backup QB cut).

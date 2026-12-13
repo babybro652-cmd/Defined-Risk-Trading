@@ -262,3 +262,28 @@ Run picks about 1 hour before the first game of each sport (after injuries/lineu
     (3-leg only if every leg's edge is really strong).
   - Reuse the card/combo drawing in analysis/nba/make_fb_chart.py and make_combo_chart.py (copy into analysis/nfl/ and
     analysis/mlb/ with the sport's input files) so the look is identical.
+
+## Model tracking, every model (Tim 12/13: "track all data relevant on each model so we can tweak")
+One row per pick with inputs, model %, fair, take-at, real price, result, $1 P&L at the real price. Shared format and CLI:
+`analysis/reports/model_track.py` (add / odds / grade / placed / report). NBA first basket #1-#3 stays in top3_log.csv.
+- Logs: NFL `analysis/nfl/out/nfl_track.csv`, NBA props/method/combos/team FB `analysis/nba/out/props_track.csv`, NHL
+  `analysis/nhl/out/nhl_track.csv`, CBB `analysis/ncaab/out/cbb_track.csv`, CFB `analysis/ncaaf/out/cfb_track.csv`, soccer/UCL
+  `analysis/ucl/out/soccer_track.csv`, Underdog Streaks `analysis/underdog/streaks_track.csv`, CS2 `analysis/cs2/ledger.csv`
+  (now with cutoff, streak, streak_pos, map_scope columns), plus the existing top3_log, dd_log, guard_track, q1_log, ucl picks_log.
+- AT PICK TIME:
+  - NFL: after every first TD run (Thu, Sat, Sun inactives) `python3 analysis/nfl/nfl_track.py plan --week N` (first TD top 2 per
+    game, either top pair, anytime Play/Small stake, 2+ TD, combos; reruns replace ungraded rows).
+  - CBB: `model_track.py add --sport NCAAB --model cbb_spread|cbb_total|cbb_ml --date D --game "A @ H" --market Spread --pick
+    "Team +X" --line X --p <Phi(gap/11) or BPI win % for ML> --inputs "bpi=..; fair_line=..; gap=.."` per pick (MLs too).
+  - NHL (anytime goal, first goal, SOG), NBA points / threes / method / Streaks 2, CFB, soccer: `model_track.py add` with the
+    shortlist's Est % and the inputs that matter (e.g. "blend=..; toi=..; sog_rate=..", "proj=..; line=..").
+  - NBA combos: log each $0.10 combo (`--model nba_fb_combo` / `nba_method_combo`, pick = legs joined by " + ", p = product).
+  - CS2: ledger row per pick with projection, prob, cutoff ("Higher at 23.5 or lower"), streak and streak_pos when Tim places it.
+- PRICES: whenever Tim sends a board or slip, `model_track.py odds --sport S --date D "Pick=+450"`; straights placed
+  `model_track.py placed ... "Pick=0.50"`; parlay legs as rows with placed "Parlay leg" + the parlay itself as a placed row.
+- NEXT MORNING: grade (`nfl_track.py grade --week N` on Tuesday; `model_track.py grade --sport S --date D "Pick=W:actual"`
+  otherwise; CS2 `grade.py`). Refresh the Bet Tracker snapshot weekly (Sheets get_values Bets!A1:I3000 -> 
+  `analysis/reports/data/bets_snapshot.csv`) and run `model_scorecard.py --refresh-tracker`.
+- WEEKLY (Monday, with the bankroll recheck): `python3 analysis/reports/model_scorecard.py` and send Tim each model's bets, hit vs
+  expected, ROI at real prices and any "RECHECK NOW" flag (rerun that model's backtest / calibration, like tip_calib for NBA).
+- NFL TD model test: `python3 analysis/nfl/td_model_test.py` (README "TD model test 12/13/26"); rerun after each Tuesday refresh.

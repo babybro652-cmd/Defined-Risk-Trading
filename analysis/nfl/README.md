@@ -356,3 +356,41 @@ kicked off drop out (`--all` keeps them).
   Check (2024-26 player-games, 30%+ snaps, lagged shrunk hit rate as p): RB/QB at 45%+ Poisson said 18.5%, actual 16.3% (0.88x);
   RB/QB 30-45% said 8.4%, actual 11.3%; WR/TE 30-45% said 7.4%, actual 5.0%. Top candidates are 45%+ RBs, so x0.90. 2+ TD given a TD
   ran 28-31% for RB/QB at 30%+, 16-33% for WR/TE.
+
+## TD model test (12/13/26, Tim: "test our TD model as well")
+
+`python3 analysis/nfl/td_model_test.py` -> `out/td_model_test.txt` / `.json`. Walk-forward (refit weekly on earlier games only), every
+graded week: 2025 Weeks 1-18 + 2026 Weeks 1-14 (466 games, 11,146 player-games for first TD; 6,166 anytime player-games). Read only.
+
+First TD (chain):
+- Calibration good: 0-15% buckets within 1 point. Top bucket runs HOT, not overconfident: 15-20% picks hit 20.6% vs 16.9% (n=165).
+- Log loss 0.1510 vs 0.1560 for the simple baseline (spread split x shrunk TD share). The share model carries the edge
+  (baseline team x our share 0.1513); our team-first piece adds little over the spread (team log loss 0.6671 vs 0.6718).
+- #1 pick per game: 72/466 (15.5%) vs 14.0% expected; 2026 alone 32/194 (16.5%) vs 14.2%. Flat ROI at fair +7%, at take-at +29%.
+- Either top-2 combo: 131/466 (28.1%) vs 24.5% expected (2026: 31.4%). ROI at take-at +36%.
+- Component check (the NBA tip-% failure): team-first Platt slope 0.80 on 2025 but a 2025-fit shrink made 2026 WORSE
+  (log loss 0.6610 -> 0.6631): no fix. Share slope 1.03-1.06: not overconfident. Position tilt: RB shares under (171 actual vs 153
+  expected, 1.12x; RB 12%+ picks hit 18.6% vs 15.0%), WR over (156 vs 171, 0.91x; WR 12%+ hit 10.4% vs 13.5%), QB 0.85x.
+- Proposed fix (NOT adopted, Tim to decide): position multipliers on the share fit on 2025 (RB x1.09, WR x0.91, TE x1.11, QB x0.86),
+  renormalized per team. 2026 holdout: log loss 0.15020 -> 0.15010, calib error 0.45 -> 0.26 pts, #1 hits 32 -> 30. Small gain,
+  recheck at the end of the regular season before adopting.
+
+Anytime TD (v2):
+- Log loss 0.4950 vs 0.5021 (shrunk hit rate only) and 0.5242 (position rate). Calibration within 2 points to 40%.
+- 40-50% bucket runs cold (40.5% vs 44.6%; 2026 36.0% vs 44.7%), driven by WR/TE: WR 40%+ hit 37% vs 45% (n=78), TE 40% vs 43%.
+  RB 40%+ 52.0% vs 50.7% (n=369). Keeps the 11/8 rule (RB/QB main, WR/TE only at +250 or longer).
+- RB/QB 40%+ picks 192/370 (51.9%) vs 50.7%; ROI at take-at +11%, at fair +1%. Top pick per game 43.0% vs 42.0%.
+- Holdout Platt slope 1.007: no recalibration needed.
+
+2+ TDs (Poisson x0.90):
+- Under-predicts the top: 10%+ candidates hit 19.7% vs 15.1% (n=370); RB/QB 8%+ 18.8% vs 14.3%, both seasons (2025 raw Poisson
+  14.8% vs 18.3% actual, 2026 16.9% vs 19.2%). WR/TE fine (10.5% vs 10.3%).
+- Proposed fix (clear miscalibration, Tim to approve): drop the x0.90 for RB/QB (use raw Poisson, still about 2 points
+  conservative); keep x0.90 for WR/TE. Not applied to live Week 14 picks.
+
+Real FanDuel prices (Bet Tracker): anytime TD 27 priced rows 13-14, -$5.09 (ROI -19%); 19 of 25 matched rows were priced shorter
+than our fair. First TD 7 priced rows 1-6, $0.00. Tim's 12/13 either-pair legs were 10-31% below fair. Lesson holds: our chances
+are honest, the price is where it is lost.
+
+Tracking from 12/13: `nfl_track.py plan --week N` after each first TD run (Thu, Sat, Sun inactives), `grade --week N` Tuesday,
+real prices via `analysis/reports/model_track.py odds --sport NFL`. Weekly: `analysis/reports/model_scorecard.py`.

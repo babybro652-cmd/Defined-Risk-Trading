@@ -85,6 +85,8 @@ MODELS = {
     'cbb_spread': ('CBB spreads (BPI)', 100),
     'cbb_total': ('CBB totals', 40),
     'cbb_ml': ('CBB moneylines (BPI)', 50),
+    'cbb_parlay': ('CBB parlays', 20),
+    'cbb_props': ('CBB props (dropped 11/15)', 100),
     'cfb_spread': ('CFB spreads (FPI)', 60),
     'cfb_td': ('CFB TD props', 40),
     'cfb_other': ('CFB other', 20),
@@ -113,11 +115,17 @@ def american(p):
     return f'+{round(100 * (1 - p) / p)}' if p < 0.5 else f'-{round(100 * p / (1 - p))}'
 
 
-def take_at(p, mult=1.2):
-    """Fair with the profit stretched x mult (Tim's rule: +300 fair -> +360; -150 fair -> -125)."""
+# longshot markets price take-at as fair DECIMAL x1.2 (first basket, first TD, either, 2+ TD, combos, first goal);
+# the rest stretch the profit x1.2 (TD model v2 rule: +300 fair -> +360; -150 fair -> -125)
+DEC_MODELS = ('nfl_first_td', 'nfl_either', 'nfl_2td', 'nfl_ftd_combo', 'nba_method', 'nba_fb_combo', 'nba_method_combo',
+              'nba_team_fb', 'nba_fb_placed', 'nhl_first_goal', 'soccer_goal')
+
+
+def take_at(p, mult=1.2, decimal=False):
+    """Take-at price for chance p. decimal=True: fair decimal x mult; else profit x mult."""
     if not p or p <= 0 or p >= 1:
         return ''
-    prof = (1 / p - 1) * mult
+    prof = (1 / p) * mult - 1 if decimal else (1 / p - 1) * mult
     return f'+{round(prof * 100)}' if prof >= 1 else f'-{round(100 / prof)}'
 
 
@@ -168,7 +176,7 @@ def make_row(**kw):
         p = float(p)
         r['model_p'] = f'{p:.4f}'
         r['fair'] = r['fair'] or american(p)
-        r['take_at'] = r['take_at'] or take_at(p)
+        r['take_at'] = r['take_at'] or take_at(p, decimal=r['model'] in DEC_MODELS)
     r['pnl_1'] = pnl(r['result'], r['book_price'])
     return r
 
@@ -228,6 +236,7 @@ def set_field(sport, date, pairs, field, model=None):
 # ---------------------------------------------------------------- report
 def summarize(rows):
     """rows: dicts with model_p (0-1 or ''), result, book_price, placed. Returns stats dict."""
+    rows = [r for r in rows if r.get('placed') != 'Parlay leg']     # legs are scored in leg_edges()
     g = [r for r in rows if r.get('result') in ('W', 'L')]
     n = len(g); w = sum(r['result'] == 'W' for r in g)
     wp = [r for r in g if r.get('model_p') not in ('', None)]
@@ -269,6 +278,15 @@ def report(sport=None, since=None):
             if line:
                 out.append(line)
     return out
+
+
+def leg_edges(rows):
+    """Parlay legs Tim placed: our chance x real decimal price - 1, averaged (negative = book price shorter than our fair)."""
+    lg = [r for r in rows if r.get('placed') == 'Parlay leg' and r.get('model_p') and price_num(r.get('book_price')) is not None]
+    if not lg:
+        return None
+    e = [float(r['model_p']) * to_dec(price_num(r['book_price'])) - 1 for r in lg]
+    return len(lg), sum(e) / len(e), sum(x > 0 for x in e)
 
 
 # ---------------------------------------------------------------- backfill from the Bet Tracker snapshot

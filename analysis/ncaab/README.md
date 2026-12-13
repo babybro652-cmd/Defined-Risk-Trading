@@ -22,6 +22,9 @@ None. Tim, 11/15/26: CBB is sides and totals only, no player props.
 - Log picks as Bets rows, Sport "NCAAB", Placed "Pick", with line, fair and a short reason. Never write J:K.
 - Save `analysis/ncaab/picks-YYYY-MM-DD.md` per slate.
 - Grade from the ESPN summary (final score and box score) in column I only (W, L, Void).
+- Tracking (12/13): every pick, ML included, also goes in `out/cbb_track.csv` via `analysis/reports/model_track.py add` (BPI %,
+  fair line, gap, model cover chance = Phi(gap / 11), ML chance = BPI win %); grade with `model_track.py grade`. Backfill from the
+  picks files: `python3 analysis/ncaab/cbb_track.py backfill` (54 picks; spreads 32-19 vs 65% claimed through 12/12).
 
 ## Log
 - 11/14/26: first slate. Thin Saturday (football day, no Big Ten games). Two big games: LSU @ #14 Gonzaga, Colorado @ Providence (Peacock).
