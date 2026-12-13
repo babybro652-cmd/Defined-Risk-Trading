@@ -59,7 +59,7 @@ def play_games(d):
     if not os.path.exists(p):
         return []
     s = open(p).read()
-    m = re.search(r'Play list \(tip 70%\+\):(.*?)(Skipped|\n)', s)
+    m = re.search(r'Play list \(tip \d+%\+[^)]*\):(.*?)(Skipped|\n)', s)
     if not m:
         return []
     gs = [f'{a}@{h}' for a, h in re.findall(r'\b([A-Z]{2,4})@([A-Z]{2,4})\b', m.group(1))]

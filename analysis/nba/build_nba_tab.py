@@ -82,6 +82,19 @@ JB = {'win': 1.2, 'lose': 0.95, 'cap': 0.9}
 # same total, which pulls 15%+ chances in (they ran 1-3 points hot) and lifts the under-8% names. 0.8 is the 2025-26
 # log-loss optimum (flat from 0.75 to 0.8; the report's guess was about 0.9). Set from the --jumper backtest.
 TOP = {'temp': 0.8}
+# Tip calibration (12/13/26, Tim approved; tip_calib.py, README "Tip calibration 12/13/26"). Our jumper-vs-jumper tip %
+# ran hot: 70%+ favorites won 53 of 85 (62%) 11/4-12/12. logit(p) x b pulls it toward 50%; b 0.5 = fit out of sample
+# (leave-one-date-out 0.41-0.50, fit before 11/29 0.50). 60% -> 55%, 70% -> 60%, 80% -> 67%, 90% -> 75%.
+# Every tip % the build prints and every chance priced from it (chain, team first, fair, take-at) uses the calibrated tip.
+# --tip-b 1 rebuilds with the old raw tip.
+TIP_CAL = {'b': 0.5}
+
+
+def tip_cal(p, b=None):
+    """Calibrated chance the team wins the opening tip from the raw jumper-vs-jumper log5 chance."""
+    b = TIP_CAL['b'] if b is None else b
+    p = min(max(p, 1e-6), 1 - 1e-6)
+    return 1 / (1 + ((1 - p) / p) ** b)
 
 
 def jumper_split(sh, j, ptip, af, jb=JB):
@@ -613,9 +626,11 @@ def build(start, log, lineups=None):
             continue
         ja, jh = main_jumper(e['away']), main_jumper(e['home'])
         ra, rh = (jump_rate(ja) if ja else .5), (jump_rate(jh) if jh else .5)
-        p = ra * (1 - rh) / (ra * (1 - rh) + rh * (1 - ra))
+        p_raw = ra * (1 - rh) / (ra * (1 - rh) + rh * (1 - ra))
+        p = tip_cal(p_raw)   # 12/13/26 tip calibration
         pf = p * a_first + (1 - p) * (1 - a_first)
-        slate_games.append({**e, 'time': et(e['utc']).strftime('%-I:%M'), 'ja': ja, 'jh': jh, 'ptip': p, 'pfirst': pf})
+        slate_games.append({**e, 'time': et(e['utc']).strftime('%-I:%M'), 'ja': ja, 'jh': jh, 'ptip': p, 'pfirst': pf,
+                            'ptip_raw': p_raw})
     side = {}
     for g in slate_games:
         side[g['away']] = (g, '@', g['home'], g['pfirst'])
@@ -702,7 +717,8 @@ def build(start, log, lineups=None):
             cands.append({'pid': pid, 'tm': tm, 'at': at, 'opp': opp, 'pteam': pteam, 'share': pj[pid] / pteam,
                           'p': pj[pid], 'p_raw': pteam * sh, 'jumper': pid == j,
                           'p1': pteam * share(pid), 'mult': mu, 'gid': g['id'], 'inj': st, 'rip': ripple_note(tm),
-                          'time': g['time']})
+                          'time': g['time'], 'ptip': ptip,
+                          'ptip_raw': g['ptip_raw'] if tm == g['away'] else 1 - g['ptip_raw']})
     for gid in ({c['gid'] for c in cands} if not CHAIN else ()):   # 10/30 top-end shrink (not with the chain)
         cg = [c for c in cands if c['gid'] == gid]
         adj = shrink_top({c['pid']: c['p'] for c in cg})
@@ -710,7 +726,8 @@ def build(start, log, lineups=None):
             c['p'] = adj[c['pid']]
     json.dump([{'player': nm(c['pid']), 'tm': c['tm'], 'opp': c['opp'], 'time': c['time'], 'p_v2': round(c['p'], 4), 'p_before_10_30_fix': round(c['p_raw'], 4), 'tip_jumper': c['jumper'],
                 'p_v1': round(c['p1'], 4), 'fair_v2': american(c['p']), 'fair_v1': american(c['p1']),
-                'def_mult': round(c['mult'], 3), 'ripple': c['rip'], 'inj': c['inj'], 'team_share': round(c['share'], 4), 'p_team_first': round(c['pteam'], 4)}
+                'def_mult': round(c['mult'], 3), 'ripple': c['rip'], 'inj': c['inj'], 'team_share': round(c['share'], 4), 'p_team_first': round(c['pteam'], 4),
+                'p_tip_team': round(c['ptip'], 4), 'p_tip_team_raw': round(c['ptip_raw'], 4)}
                for c in sorted(cands, key=lambda c: (c['time'], c['gid'], -c['p']))],
               open(os.path.join(OUT, 'fb_candidates.json'), 'w'), indent=0)
     picks = []
@@ -836,7 +853,7 @@ def build(start, log, lineups=None):
     for p in picks:
         R(*p)
     R('How picked', f'First basket = P(team scores first) x player share (model v2, 10/21). P(team scores first) comes from the '
-      f'two main jumpers\' tip-win rates (log5) and the 25-26 league rate that the tip winner scores first ({round(100 * a_first)}%). '
+      f'two main jumpers\' tip-win rates (log5, pulled toward 50% by the 12/13 tip calibration) and the 25-26 league rate that the tip winner scores first ({round(100 * a_first)}%). '
       'Share = half his share of team first FGs + half his share of team first shots x (his FG% / league FG%), each shrunk '
       'toward 1 in 5; then x the opponent\'s rate of allowing the first FG to his position (G/F/C, shrunk hard, 0.85 to 1.15); '
       'then the probable five are rescaled to sum to 99%, so an Out starter\'s share goes to the rest in proportion. '
@@ -975,7 +992,7 @@ def build(start, log, lineups=None):
                 ra, rh = (jump_rate(ja) if ja else .5), (jump_rate(jh) if jh else .5)
                 R(dt.date.fromisoformat(d).strftime('%a %-m/%-d'), et(e['utc']).strftime('%-I:%M %p'),
                   f"{e['away']} @ {e['home']}", 'Regular' if e['type'] == 2 else 'Preseason',
-                  f'{nm(ja) if ja else "?"} vs {nm(jh) if jh else "?"}', pct(ra * (1 - rh) / (ra * (1 - rh) + rh * (1 - ra))))
+                  f'{nm(ja) if ja else "?"} vs {nm(jh) if jh else "?"}', pct(tip_cal(ra * (1 - rh) / (ra * (1 - rh) + rh * (1 - ra)))))
     d_rng = (s, len(rows))
     R()
     R('Sources', f'ESPN NBA scoreboard, game summaries (boxscore starters and play-by-play) for {nl} 2025-26 regular-season '
@@ -1036,7 +1053,8 @@ def build(start, log, lineups=None):
         f.write('\n## Tip-off\n\n')
         for g in slate_games:
             f.write(f"- {g['away']} @ {g['home']} {g['time']} ET: {nm(g['ja'])} vs {nm(g['jh'])}; away wins tip "
-                    f"{round(100 * g['ptip'])}%, away scores first {round(100 * g['pfirst'])}%\n")
+                    f"{round(100 * g['ptip'])}%, away scores first {round(100 * g['pfirst'])}%; "
+                    f"raw tip {round(100 * g['ptip_raw'])}% (before the 12/13 calibration)\n")
     PAR.write_sections(slate_day)
     log(f'wrote {len(rows)} rows x {width} cols; picks {len(picks)}; meta {meta}')
 
@@ -1051,9 +1069,12 @@ def main():
     ap.add_argument('--jumper-rule', choices=('costart', 'old'), default='costart',
                     help='costart (default since 11/19/26): with a lineup five and no jumper named, pick the jumper from '
                          'the five by co-start tip history; old: this season tip history for any player on the team')
+    ap.add_argument('--tip-b', type=float, default=TIP_CAL['b'],
+                    help='tip calibration slope (default 0.5 since 12/13/26; 1 = the old raw jumper-vs-jumper tip %%)')
     a = ap.parse_args()
     FB_MODEL['name'] = a.fb_model
     JUMPER_RULE['name'] = a.jumper_rule
+    TIP_CAL['b'] = a.tip_b
     lu = json.load(open(a.lineups)) if a.lineups else None
     d = dt.date.fromisoformat(a.date) if a.date else dt.datetime.now(ET).date()
     build(d, lambda m: print(m, file=sys.stderr), lu)

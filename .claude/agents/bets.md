@@ -50,12 +50,17 @@ chats, so read the files below that the task touches before acting.
 - Tim's NBA first basket plan (11/20, replaces the 11/14 volume plan and the 11/15 model-accuracy exception):
   - OUR MODEL is what we trust. StarTool and the cheat sheets are comparison and tracking only: never blend them,
     never let them change a pick, rank, fair price or the play list. Grade them side by side, nothing more.
-  - Tip-edge filter stays: only games where our tip edge is 70%+. No exception games.
+  - Tip-edge filter (CHANGED 12/13, Tim approved; README "Tip calibration 12/13/26"): the build's tip % is now CALIBRATED
+    (raw 70% -> 60%, 80% -> 67%; our raw 70%+ favorites won only 62% of tips). Play list = games where the calibrated
+    tip favorite is 60%+ (the same games the old raw 70% picked) AND the game's #1 pick has a 16%+ chance (fair +525 or
+    shorter). Straight = that #1 pick, at take-at or longer. No exception games. Header "Play list (tip 60%+ calibrated):".
+    Back-test since 11/4: 50 bets, 20.0% hit vs 21.2% expected, paper ROI +14% at take-at (old 70% rule: 13.1% vs 19.7%,
+    -27%). Never quote a tip % from before 12/13 as comparable; `--tip-b 1` rebuilds with the old raw tip.
   - Run the picks about 1 hr before first tip as usual, then RERUN after official lineups (about 30 min before tip)
     and place only off the rerun. Use the confirmed five and the co-start jumper rule.
   - Straights only, $0.20 to $0.50, and only at take-at (fair x1.2) or longer.
   - 3-leg first basket combos (Tim 12/10, replaces "no FB parlays"): every NBA night build 4 three-leg combos, each leg
-    a different game, from our model's top players (prefer the 70%+ tip-edge games, then the next-best tip edges).
+    a different game, from our model's top players (prefer the 60%+ calibrated tip-edge games, then the next-best tip edges).
     Combined chance = product of the legs (different games, independent); fair = 1/combined; take-at = fair x1.2.
     $0.10 each (4 x $0.10 = $0.40 a night). Show each combo with its legs, combined %, fair and take-at, in FanDuel
     format, and add a combos chart or a section on the plan chart. Say the hit chance plainly (usually under 1%).

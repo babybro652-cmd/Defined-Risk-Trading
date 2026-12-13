@@ -67,10 +67,15 @@ Include the first shot and first score for each game in the grading message to T
      pick, rank, fair price or the play list, and are never blended in.
    - Each game's top 3 game first-basket picks (by game chance in `out/fb_candidates.json`, Out players removed) are
      logged as Placed "Pick", odds blank, est % and fair in the text, for top-3 tracking.
-   - Play list: only games where our tip favorite is 70%+ (jumper vs jumper). No exception games. Build
-     `out/play_list_<date>.md` in tip-time order: tip side and %, the straights with fair and take-at (fair x1.2).
+   - Play list (12/13/26 rule, Tim approved; "Tip calibration 12/13/26" below): the tip % the build prints is now
+     CALIBRATED (pulled toward 50%). A game is on the play list when our calibrated tip favorite is 60%+ (the same
+     games the old raw 70% line picked), and the straight is the game's #1 pick only if his chance is 16%+ (fair
+     +525 or shorter). No exception games. Write the header as "Play list (tip 60%+ calibrated): ..." (hotcold.py
+     parses it). Build `out/play_list_<date>.md` in tip-time order: tip side and %, the straights with fair and
+     take-at (fair x1.2).
    - Timing: first run about 1 hr before first tip; RERUN after official lineups (about 30 min before tip) with the
-     confirmed five and the co-start jumper rule, and rebuild the list if a game crosses 70%. Tim places off the rerun.
+     confirmed five and the co-start jumper rule, and rebuild the list if a game crosses 60% (calibrated) or a #1
+     pick crosses 16%. Tim places off the rerun.
    - Straights only, $0.20 to $0.50, and only at take-at or longer. No first basket parlays.
    - Team first basket: log top 2 per team plus FanDuel's team first basket price (Tim's board) for a week from
      11/20; no money there until that sample is reviewed.
@@ -117,7 +122,8 @@ Backfilled 11/4 to 11/13: top 3 held the first scorer in 28 of 70 games (40%); #
 - Estimated FB chance (model v2, 10/21/26) = P(team scores first) x the player's share of his team's
   first FG. P(team scores first) comes from the two main jumpers' tip rates (log5, each shrunk toward 50%
   with 6 pseudo tips) and the 2025-26 league rate that the tip winner scores first (64%).
-  Since 10/30: the jumper split and top-end shrink below ("Model changes 10/30/26"). Since 11/2: the first-3-FGA share
+  Since 12/13: the log5 tip % is calibrated toward 50% before anything is priced from it (`tip_cal`, b 0.5; section
+  "Tip calibration 12/13/26"). Since 10/30: the jumper split and top-end shrink below ("Model changes 10/30/26"). Since 11/2: the first-3-FGA share
   (half the share, "Model change 11/2/26").
 - Share, step by step (code: `V2` and `v2_shares` in build_nba_tab.py):
   1. Accuracy blend: 0.5 x first-FG share + 0.5 x first-shot share x (his FG% / league FG% 47%).
@@ -516,6 +522,77 @@ Calibration by position, all starters (model expected / actual first scorers): C
 - Action: no model or pick change. When a guard and a big are close, the guard at a price past take-at is fine.
   Recheck with real board prices (log FanDuel prices for the top G each night) after 300+ more games.
 
+## Tip calibration 12/13/26 (Tim approved). ADOPTED
+
+Problem (12/13 grading): teams we made 70%+ tip favorites won the tip 53 of 85 (62%) 11/4-12/12 while we priced them
+near 80%; our #1 first basket picks hit 30 of 235 (13%) vs 17% expected. #2, #3 and method longshots were calibrated.
+
+Fix: `tip_cal` in build_nba_tab.py. logit(calibrated) = b x logit(raw jumper-vs-jumper log5 tip %), b = 0.5 (same as
+sqrt odds). Raw 60% -> 55%, 70% -> 60%, 80% -> 67%, 90% -> 75%. Applied where the tip is computed (slate games and the
+7-day "Next NBA games" list), so the chain's first points chances, team first %, fair, take-at, fb_candidates.json,
+shortlist.md, method_longshots.py (reads p_v2) and parlays all use it. fb_candidates.json carries `p_tip_team`
+(calibrated) and `p_tip_team_raw`; make_fb_chart.py and make_combo_chart.py take the tip from there over the AWAYTIP
+argument (stderr "tip check" when they differ). shortlist.md Tip-off lines end with "raw tip X%" so tip_calib.py keeps
+refitting on the raw number. `--tip-b 1` rebuilds with the old raw tip.
+
+Fit (`python3 analysis/nba/tip_calib.py`): live = the tip % we published (last committed shortlist.md per slate, git
+history) vs the real tip winner, 237 games 11/4-12/12; walk-forward = actual jumpers, same rate formula, no lookahead,
+2,820 games 2024-25 to 2026-27. Log loss of the tip (coin flip .6931):
+
+| Check | Raw | Calibrated |
+|---|---|---|
+| Live, leave-one-date-out (b refit without each date: 0.41-0.50) | .6971 | .6740 |
+| Live, fit before 11/29 (b 0.50), test 11/29-12/12 (68 games) | .7241 | .6833 |
+| Walk-forward, leave-one-season-out (b about 0.68) | .6540 | .6481 |
+
+Best b: live 0.45, live with the right jumpers only 0.48 (so not only jumper errors), walk-forward 2026-27 0.57, all
+seasons 0.68. b 0.5 is the out-of-sample live fit; live log loss is flat from 0.45 to 0.55. Our published jumper pair
+was wrong in 44 of 237 games (19%), which adds to the overconfidence the walk-forward does not see.
+
+Last 2 weeks (11/29-12/12), favorite side, model % vs won the tip:
+
+| Bucket | Before: games, model, won | After (b fit on games before 11/29 only): games, model, won |
+|---|---|---|
+| 50-55 | 12, 52%, 50% | 26, 52%, 50% |
+| 55-60 | 14, 57%, 50% | 20, 58%, 55% |
+| 60-65 | 10, 61%, 60% | 8, 63%, 50% |
+| 65-70 | 10, 68%, 50% | 7, 67%, 71% |
+| 70-75 | 6, 72%, 33% | 2, 72%, 100% |
+| 75-80 | 5, 78%, 80% | 4, 76%, 75% |
+| 80+ | 11, 87%, 73% | 1, 80%, 0% |
+
+Since 11/4 raw: 70-75 priced 72% won 45% (31 games), 75-80 77% / 62% (16), 80+ 87% / 76% (38). Walk-forward raw 80+
+priced 86% won 79% (446 games); calibrated 80+ priced 84% won 83%.
+
+What it does NOT fix: the tip moves a player's first points chance only through his team's (about 0.31 per point of
+tip), so #1 picks drop about half a point on average (max 2.5). Live #1 expected 16.8% -> 16.2% vs 12.8% hit: most of
+the #1 gap is not the tip (selection on the highest of noisy estimates, projected fives, variance). Walk-forward first
+scorer log loss is flat to slightly worse with the calibration (25-26 2.2552 -> 2.2561, 26-27 2.2584 -> 2.2613, actual
+jumpers), so the gain is in the tip % and the play-list filter, not in player ranking.
+
+Play-list re-test (`python3 analysis/nba/tip_calib_bt.py`; live = published top 3 picks rescaled to the calibrated
+tip through the team first %; walk-forward = exact chain at the calibrated tip, actual fives). #1 pick per game.
+Paper ROI = every bet paid at take-at (fair x1.2), so it assumes FanDuel offered take-at; real prices are often shorter.
+
+| Rule (#1 pick) | Live 11/4-12/12: bets, hit, expected, ROI | WF 2025-26 | WF 2026-27 |
+|---|---|---|---|
+| All games (before, published %) | 235, 12.8%, 16.8%, -12% | | |
+| All games (after) | 237, 13.5%, 16.2%, -3% | 933, 15.0%, 15.4%, +16% | 363, 14.9%, 16.0%, +9% |
+| Old rule raw tip 70%+ (before) | 84, 13.1%, 19.7%, -27% | | |
+| Same games, calibrated % | 84, 13.1%, 18.4%, -23% | | |
+| Calibrated tip 60%+ (same games as raw 70) | 85, 15.3%, 18.4%, -4% | 268, 20.1%, 16.4%, +44% | 121, 18.2%, 18.1%, +19% |
+| Chance 16%+ only | 90, 18.9%, 19.8%, +15% | 298, 17.1%, 17.9%, +12% | 146, 20.5%, 19.0%, +31% |
+| **NEW: tip 60%+ AND chance 16%+** | **50, 20.0%, 21.2%, +14%** | **114, 23.7%, 18.9%, +47%** | **77, 23.4%, 20.2%, +44%** |
+| Tip 55%+ AND chance 16%+ | 69, 18.8%, 20.3%, +12% | 200, 19.0%, 18.2%, +21% | 117, 23.9%, 19.5%, +52% |
+
+Last 2 weeks: play-list #1 (raw 70%+) 2 of 22 (9%) vs 19.9% published, 18.6% calibrated.
+#2-#3 picks are unchanged in effect: 61 of 467 (13.1%) vs 12.4% published, 12.2% calibrated.
+
+New play-list rule (12/13, Tim approved): calibrated tip favorite 60%+ AND the game's #1 pick at 16%+ chance; straight
+only at take-at or longer. About 1.3 straights a night (50 in 38 slates). The only rule that held in all three samples;
+neighbors (15%, 17%, tip 55%) give the same picture, so it is not a knife-edge fit. Samples are small (50 live bets: one
+SE on the hit rate is about 6 points). Recheck at 100 live bets.
+
 ## Diagnostic 11/19/26 (Tim: "What's missing?")
 
 Full write-up: `analysis/nba/reports/diagnostic-2026-11-19.md`. Scripts: `analysis/nba/reports/diagnostic.py` (live
@@ -533,7 +610,7 @@ published picks), `diagnostic_bt.py` (walk-forward, actual fives, out-of-sample 
 `analysis/nba/hotcold.py <date>` runs after each night's grade (after `top3_coverage.py` and the COMMITS entry). Same rule
 as StarTool: it never changes a pick, rank, fair price or the play list. It says whether a run is more than luck.
 - Model level: hits vs expected (sum of our model chances) for top 3, rank 1/2/3, the play list (top 3 in play-list games;
-  `PLAY_GAMES` in the script through 11/21, later dates parsed from the "Play list (tip 70%+):" line, games "off the play
+  `PLAY_GAMES` in the script through 11/21, later dates parsed from the "Play list (tip 70%+):" line (since 12/13 "Play list (tip 60%+ calibrated):"; any "tip N%+" header parses), games "off the play
   list" dropped), team first basket top 2 (team_share in the committed fb_candidates), method longshots (picks in
   `out/method_longshots_<date>.json`, graded on `data/fdmethod_<season>.json`). Windows: last 7 days and since 11/4.
 - Player level: every starter, 2026-27 season. The published fb_candidates only hold our projected fives, so per-starter
@@ -814,6 +891,6 @@ On game days Tim sends the StarTool Analytics "Game Script" card for each game (
 - 12/5 results (graded 12/6; files only, Bets tab full): no first basket money (no 70% tip game). First points George jumper (BOS@DET, our #2) and Coward fadeaway (MEM@POR, not top 3). Top 3 1 of 2; 11/4 to 12/5: 80 of 205 (39%). Method longshots 0-4. Team first basket top 2: 2 of 4 (George, Avdija). Tips: ours 0 of 2 (DET, MEM won); expected jumpers 2 of 2; tip winner scored first 1 of 2. Streaks 2: Avdija 23 (Higher 22.5) W, Clingan 6 reb (Higher 11.5) L; Tim's Avdija U26.5 W. 1Q tracking (first night, proxy lines): BOS -1.5 L, Tatum O6.5 W (12), Morant O3.5 W (5): 2-1. Caches refreshed without a tab build; COMMITS 12/5 = f84d2d0.
 - 12/6 results (graded 12/7; files only, Bets tab full): play list LAL@OKC Doncic $0.50 and Reaves $0.25 L (LAL won the tip at our 77% and scored first, LaRavia 3). Top 3 2 of 7 (Jokic #1, Durant #2); 11/4 to 12/6: 82 of 212 (39%). Method longshots 1-3 (Durant Other W). Team first basket top 2: 5 of 14. Tips: ours 5 of 7; expected jumpers 6 of 7 (Maluach for PHX); tip winner scored first 4 of 7. Streaks 2: Durant 15 (Higher 17.5) L, Ware 9 reb (Higher 10.5) L. DDs 5-9 (first night of the log). 1Q tracking 3-5, running 5-6. Caches refreshed without a tab build; COMMITS 12/6 = bb410d4 (final 7 PM rerun).
 - 12/10 results (graded 12/11; files only, Bets tab full; no NBA 12/8-12/9): play list Carter L (CHI won the tip at our ORL 83%; Bane 3 first), Jokic W (fair +399); on paper +$1.00 at take-at. Method longshots 2-2 (Jokic Other, Bane 3PT W). Top 3 5 of 13 (#1 Adebayo, Jokic, Clingan; #2 Bane, Brooks); 11/4 to 12/10: 90 of 229 (39%). Team first basket top 2: 13 of 26. Tips: ours 7 of 13 (play list 2 of 4); tip winner scored first 7 of 13. Streaks 2: Towns reb L (10), Zion pts W (31). DDs 11-15, bet-eligible 4-4. 1Q 4-3 (12/7 graded 3-3), running 12-12. No combos (rule from 12/11). Caches refreshed without a tab build; COMMITS 12/7 = a8f3198, 12/10 = 0488941.
-- 12/12 results (graded 12/13; files only, Bets tab full): play list Adebayo L (NY won the tip at our MIA 72%). Top 3 0 of 8; 11/4 to 12/12: 91 of 238 (38%). Tips: ours 3 of 8; tip winner scored first 8 of 8; expected jumpers 7 of 8 (PHI Barlow). Team first basket top 2: 7 of 16. Method 0-4, method combos 0-6, FB combos 0-13 (first night). Top guard 1 of 8 (G. Allen). Streaks 2 1-1 (Towns W, Trae L). DDs 8-8, bet-eligible 5-1. Tim's parlays: core 6-leg W (+$4.36), 15-leg L 13 of 15 (Maxey 2 ast, J. Johnson 1 reb in 9 min; -$5.00). REVIEW 12/13: 70%+ tip favorites won the tip 53 of 85 (62%) 11/4-12/12 vs about 80% priced (15 of 24 in the last 2 weeks); rank 1 first basket 30 of 235 (13%) vs 39.4 expected (17%). The top-end tip % is overconfident; candidate fix (not made, Tim to decide): shrink tip % above 60 toward 50 and re-test the 70% filter. COMMITS 12/12 = 3085b1d.
+- 12/12 results (graded 12/13; files only, Bets tab full): play list Adebayo L (NY won the tip at our MIA 72%). Top 3 0 of 8; 11/4 to 12/12: 91 of 238 (38%). Tips: ours 3 of 8; tip winner scored first 8 of 8; expected jumpers 7 of 8 (PHI Barlow). Team first basket top 2: 7 of 16. Method 0-4, method combos 0-6, FB combos 0-13 (first night). Top guard 1 of 8 (G. Allen). Streaks 2 1-1 (Towns W, Trae L). DDs 8-8, bet-eligible 5-1. Tim's parlays: core 6-leg W (+$4.36), 15-leg L 13 of 15 (Maxey 2 ast, J. Johnson 1 reb in 9 min; -$5.00). REVIEW 12/13: 70%+ tip favorites won the tip 53 of 85 (62%) 11/4-12/12 vs about 80% priced (15 of 24 in the last 2 weeks); rank 1 first basket 30 of 235 (13%) vs 39.4 expected (17%). The top-end tip % is overconfident; candidate fix (not made, Tim to decide): shrink tip % above 60 toward 50 and re-test the 70% filter. COMMITS 12/12 = 3085b1d. Fix adopted 12/13 (Tim approved): "Tip calibration 12/13/26" above; play list now calibrated tip 60%+ and #1 chance 16%+.
 - 12/5 7:00 PM (step 2, BOS@DET, MEM@POR): feed and RotoWire still Expected, fives unchanged, no starter injuries. Tips BOS 54, POR 58: no plays. No pick, Streaks 2 or 1Q changes; charts not re-rendered.
 - 11/29 3:00 PM (step 2, MIA@CLE, LAL@MEM, BOS@SA): feed still "Expected", fives unchanged; Stewart Q (if out, Hendricks jumps, LAL 84%). Tips MIA 52, LAL 89, SA 91. No pick or price changes; charts not re-rendered.

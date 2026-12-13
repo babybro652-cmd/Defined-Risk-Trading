@@ -3,7 +3,7 @@ Legs come from different games. Card style like make_fb_chart.py (big text, 2 co
 Usage: python3 analysis/nba/make_combo_chart.py DATE 'AWAY,HOME,TIME,AWAYTIP;...' [outname] [--method3]
   reads analysis/nba/out/fb_candidates.json and analysis/nba/out/method_longshots_<DATE>.json
   writes analysis/nba/out/charts/combos_fb_<out>.png and combos_method_<out>.png
-FB legs: top 2 scorers of the tip-favored team in each game (Tim 12/12); games ranked tip-edge 70%+ first, then
+FB legs: top 2 scorers of the tip-favored team in each game (Tim 12/12); games ranked tip-edge 60%+ (calibrated, 12/13) first, then
 best leg. Each size uses the top N games and mixes both players per game. Method legs: best player+method per game. Combined = product
 (different games, independent), fair = 1/combined, take-at = fair x 1.2. $0.10 each."""
 import json, collections, sys, itertools
@@ -38,6 +38,15 @@ def take(p):
 fb = [r for r in json.load(open('analysis/nba/out/fb_candidates.json')) if r.get('inj') != 'Out']
 byteam = collections.defaultdict(list)
 for r in fb: byteam[r['tm']].append(r)
+# 12/13/26 tip calibration: use the calibrated tip % the build stored (p_tip_team) over the AWAYTIP argument.
+_tip = {r['tm']: r['p_tip_team'] for r in fb if r.get('p_tip_team') is not None}
+for i, (a, h, tm, ap) in enumerate(games):
+    if a in _tip:
+        cal = round(100 * _tip[a])
+        if abs(cal - ap) > 1:
+            print(f"tip check {a}@{h}: argument {ap}% -> calibrated {cal}% (fb_candidates)", file=sys.stderr)
+        games[i] = (a, h, tm, cal)
+PLAY_TIP = 60   # play-list tip line on the calibrated tip (12/13/26; was 70 on the raw tip, about the same games)
 # Tim 12/12: we play the top 2 scorers from the tip-favored team (e.g. DEN: Jokic AND Murray), so each game
 # offers 2 legs, and the combos mix both.
 fb_games = []
@@ -48,7 +57,7 @@ for a, h, tm, ap in games:
     edge = max(ap, 100 - ap)
     fb_games.append(dict(game=f"{a}@{h}", edge=edge,
                          legs=[dict(game=f"{a}@{h}", label=r['player'], p=r['p_v2']) for r in pool]))
-fb_games.sort(key=lambda G: (G['edge'] < 70, -G['legs'][0]['p']))
+fb_games.sort(key=lambda G: (G['edge'] < PLAY_TIP, -G['legs'][0]['p']))
 
 
 def fb_combos(size, n, games_list=None, pool_games=None):

@@ -17,6 +17,15 @@ d = [r for r in json.load(open('analysis/nba/out/fb_candidates.json')) if r.get(
 t = collections.defaultdict(list)
 for r in d: t[r['tm']].append(r)
 for v in t.values(): v.sort(key=lambda r: -r['p_v2'])
+# 12/13/26 tip calibration: the build stores each team's calibrated tip % in fb_candidates (p_tip_team); use it over the
+# AWAYTIP argument so the card can never show the old raw tip.
+_tip = {r['tm']: r['p_tip_team'] for r in d if r.get('p_tip_team') is not None}
+for i, (a, h, tm, ap) in enumerate(games):
+    if a in _tip:
+        cal = round(100 * _tip[a])
+        if abs(cal - ap) > 1:
+            print(f"tip check {a}@{h}: argument {ap}% -> calibrated {cal}% (fb_candidates)", file=sys.stderr)
+        games[i] = (a, h, tm, cal)
 take = lambda f: f"+{round(((int(f.strip('+')) / 100 + 1) * 1.2 - 1) * 100)}"
 
 # Best player + method bet per game (Tim 12/11), from out/method_longshots_<date>.json if it exists.
