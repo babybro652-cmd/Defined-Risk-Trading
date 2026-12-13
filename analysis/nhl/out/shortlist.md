@@ -29,10 +29,10 @@
 Only categories that beat their price season to date: NBA 3+ threes, NHL 3+ SOG, NFL receptions, soccer 1+ shot on target. No points overs, no first basket / first goal / anytime goal legs. Fair = product of the leg chances (no correlation boost). Take only at the minimum price or longer (fair with a 10% cushion). Legs from the same game are correlated and marked.
 
 ### NBA
-- **2-leg #1:** Stephen Curry 3+ threes (79%, GS @ CLE) + Brandon Miller 3+ threes (60%, CHA @ WSH). Fair +110 (48%); take +131 or longer.
-- **2-leg #2:** Stephen Curry 3+ threes (79%, GS @ CLE) + Klay Thompson 3+ threes (60%, NY @ MIA). Fair +112 (47%); take +133 or longer.
-- **2-leg #3:** Brandon Miller 3+ threes (60%, CHA @ WSH) + James Harden 3+ threes (60%, GS @ CLE). Fair +180 (36%); take +208 or longer.
+- **2-leg #1:** Stephen Curry 3+ threes (79%, GS @ CLE) + Collin Gillespie 3+ threes (61%, MIN @ PHX). Fair +106 (48%); take +127 or longer.
+- **2-leg #2:** Stephen Curry 3+ threes (79%, GS @ CLE) + Brandon Miller 3+ threes (60%, CHA @ WSH). Fair +110 (48%); take +131 or longer.
+- **2-leg #3:** Collin Gillespie 3+ threes (61%, MIN @ PHX) + Brandon Miller 3+ threes (60%, CHA @ WSH). Fair +172 (37%); take +200 or longer.
 - **3-leg #4:** James Harden 3+ threes (60%, GS @ CLE) + Klay Thompson 3+ threes (60%, NY @ MIA) + Nickeil Alexander-Walker 3+ threes (58%, ATL @ POR). Fair +387 (21%); take +436 or longer.
-- **3-leg #5:** Nickeil Alexander-Walker 3+ threes (58%, ATL @ POR) + Desmond Bane 3+ threes (57%, ORL @ PHI) + Lauri Markkanen 3+ threes (56%, DEN @ UTAH). Fair +440 (19%); take +494 or longer.
+- **3-leg #5:** James Harden 3+ threes (60%, GS @ CLE) + Klay Thompson 3+ threes (60%, NY @ MIA) + Desmond Bane 3+ threes (57%, ORL @ PHI). Fair +398 (20%); take +448 or longer.
 
 <!-- parlays:end -->
