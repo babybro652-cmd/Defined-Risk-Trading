@@ -5,7 +5,7 @@ Walk-forward test of the three TD models on every graded week (2025 Weeks 1-18 +
      hit vs expected, either-pair (top-2 combo) hit, ROI at fair and at take-at (fair x1.2), and a component check:
      team-scores-first chance, player share of his team's first TD (by position and goal-line role).
   2. Anytime TD (td_model v2): calibration, Brier / log loss vs baselines, top pick per game, ROI at take-at, by position.
-  3. 2+ TDs (Poisson from the anytime chance, x0.90): calibration.
+  3. 2+ TDs (Poisson from the anytime chance, x0.90 WR/TE only): calibration.
   4. Real FanDuel prices Tim logged in the Bet Tracker (analysis/reports/data/bets_snapshot.csv): flat $1 ROI and our
      chance vs the price.
   5. Holdout calibration (fit on 2025, test on 2026) for any piece that looks overconfident, like analysis/nba/tip_calib.py.
@@ -416,10 +416,11 @@ def anytime():
     # 2+ TDs
     say('')
     say('=' * 100)
-    say('3. 2+ TDs (Poisson from the anytime chance, x0.90; make_ftd_cards.py)')
+    say('3. 2+ TDs (Poisson from the anytime chance, x0.90 WR/TE only since 12/13; make_ftd_cards.py)')
     say('=' * 100)
     lam = -np.log(1 - np.clip(p, 1e-4, 0.95))
-    p2 = TD2_MULT * (1 - np.exp(-lam) * (1 + lam))
+    m2 = np.array([TD2_MULT if r['pos'] in ('WR', 'TE') else 1.0 for r in rows])
+    p2 = m2 * (1 - np.exp(-lam) * (1 + lam))
     y2 = np.array([int(tds.get((r.get('gid'), r['id'], r['key'][0], r['key'][1]), 0) >= 2) for r in rows], float)
     E2 = (0, .02, .04, .06, .08, .10, .14, 1.01)
     btable(f'  Calibration (n={len(y2)}, {int(y2.sum())} games with 2+ TDs):', y2, p2, E2)

@@ -171,20 +171,20 @@ Player-games with 3+ prior games: 2025 Weeks 7-18 + 2026 Weeks 2-14, n=6166, bas
   Holdout Platt (fit 2025, test 2026): b=1.007; 2026 log loss 0.49127 -> 0.49164, calib err 1.59 -> 1.48 pts
 
 ====================================================================================================
-3. 2+ TDs (Poisson from the anytime chance, x0.90; make_ftd_cards.py)
+3. 2+ TDs (Poisson from the anytime chance, x0.90 WR/TE only since 12/13; make_ftd_cards.py)
 ====================================================================================================
   Calibration (n=6166, 249 games with 2+ TDs):
-       0-2% n= 2937  pred   1.1%  actual   1.3%  (+0.2)
-       2-4% n= 1593  pred   2.8%  actual   3.0%  (+0.1)
-       4-6% n=  730  pred   4.9%  actual   4.8%  (-0.1)
-       6-8% n=  369  pred   6.9%  actual  11.1%  (+4.2)
-      8-10% n=  167  pred   8.9%  actual   9.6%  (+0.6)
-     10-14% n=  180  pred  11.8%  actual  16.7%  (+4.8)
-    14-100% n=  190  pred  18.3%  actual  22.6%  (+4.3)
-  RB/QB: pred 4.5% actual 6.2%; 8%+ candidates n=394 pred 14.3% actual 18.8%
+       0-2% n= 2872  pred   1.1%  actual   1.2%  (+0.1)
+       2-4% n= 1604  pred   2.9%  actual   2.6%  (-0.2)
+       4-6% n=  718  pred   4.9%  actual   5.2%  (+0.3)
+       6-8% n=  376  pred   6.9%  actual  10.6%  (+3.7)
+      8-10% n=  185  pred   8.8%  actual   9.2%  (+0.3)
+     10-14% n=  176  pred  11.8%  actual  14.8%  (+3.0)
+    14-100% n=  235  pred  19.2%  actual  22.1%  (+3.0)
+  RB/QB: pred 5.0% actual 6.2%; 8%+ candidates n=453 pred 14.9% actual 17.7%
   WR/TE: pred 2.7% actual 2.8%; 8%+ candidates n=143 pred 10.3% actual 10.5%
-  2+ TD picks at 10%+ (the card candidates): 73/370 (19.7%) vs pred 15.1%; ROI at take-at +59%
-  Holdout Platt (fit 2025, test 2026): b=1.063; 2026 log loss 0.13873 -> 0.13823
+  2+ TD picks at 10%+ (the card candidates): 78/411 (19.0%) vs pred 16.0%; ROI at take-at +45%
+  Holdout Platt (fit 2025, test 2026): b=1.052; 2026 log loss 0.13839 -> 0.13823
 
 ====================================================================================================
 4. REAL FANDUEL PRICES (Bet Tracker rows, NFL TD markets with a logged price and a result)

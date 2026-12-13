@@ -7,7 +7,7 @@ Models logged by `plan` (from the week's run outputs; read only, never changes t
   nfl_either     top-2 combo pair per game (json "either"): P = pA + pB
   nfl_anytime_td every Play / Small stake row of week_shortlist.csv (TD model v2): inputs shrunk hit, implied total,
                  goal-line share, RZ share, RZ target share, QB flag
-  nfl_2td        2 best 2+ TD candidates per game (td2_wk<N>.csv, Poisson x0.90)
+  nfl_2td        2 best 2+ TD candidates per game (td2_wk<N>.csv, Poisson, x0.90 WR/TE only)
   nfl_ftd_combo  the $0.10 combos (ftd_combos_wk<N>.csv), P = product of legs
 
   python3 analysis/nfl/nfl_track.py plan --week 14          # after first_td_week.py + build_tracker + make_ftd_cards/combos
@@ -91,7 +91,7 @@ def plan(week, season=2026):
             game, date = team_game[t]
             rows.append(mt.make_row(date=date, sport='NFL', model='nfl_2td', game=game, market='2+ TDs', pick=r['Player'],
                                     rank=per[r['Game']], model_p=pct(r['2+ TD chance']), source='live',
-                                    inputs=f"team={t}; pos={r['Pos']}; anytime={r['Anytime TD chance']}; mult=0.90; status={r['Status']}"))
+                                    inputs=f"team={t}; pos={r['Pos']}; anytime={r['Anytime TD chance']}; mult={'0.90' if r['Pos'] in ('WR', 'TE') else '1.00'}; status={r['Status']}"))
     cb = os.path.join(OUT, f'ftd_combos_wk{week}.csv')
     if os.path.exists(cb):
         for r in csv.DictReader(open(cb)):

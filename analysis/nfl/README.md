@@ -382,11 +382,13 @@ Anytime TD (v2):
 - RB/QB 40%+ picks 192/370 (51.9%) vs 50.7%; ROI at take-at +11%, at fair +1%. Top pick per game 43.0% vs 42.0%.
 - Holdout Platt slope 1.007: no recalibration needed.
 
-2+ TDs (Poisson x0.90):
+2+ TDs (Poisson x0.90 at test time; WR/TE only since 12/13):
 - Under-predicts the top: 10%+ candidates hit 19.7% vs 15.1% (n=370); RB/QB 8%+ 18.8% vs 14.3%, both seasons (2025 raw Poisson
   14.8% vs 18.3% actual, 2026 16.9% vs 19.2%). WR/TE fine (10.5% vs 10.3%).
-- Proposed fix (clear miscalibration, Tim to approve): drop the x0.90 for RB/QB (use raw Poisson, still about 2 points
-  conservative); keep x0.90 for WR/TE. Not applied to live Week 14 picks.
+- FIX ADOPTED (Tim 12/13): 2+ TD: x0.90 cut WR/TE only (Tim 12/13). RB/QB use raw Poisson (`make_ftd_cards.py` TD2_SHRINK_POS,
+  `td_model_test.py`, `nfl_track.py` inputs mult=1.00/0.90). Rerun: 10%+ candidates 19.0% hit vs 16.0% pred (n=411; was 19.7% vs
+  15.1%, n=370); RB/QB 8%+ 17.7% vs 14.9% (was 18.8% vs 14.3%); 2026 log loss 0.13873 -> 0.13839. Still about 3 points cold.
+  Week 14 4 PM / SNF / MNF rows of td2_wk14.csv and td2_combos_wk14.png rebuilt with it; 1 PM rows kept as logged.
 
 Real FanDuel prices (Bet Tracker): anytime TD 27 priced rows 13-14, -$5.09 (ROI -19%); 19 of 25 matched rows were priced shorter
 than our fair. First TD 7 priced rows 1-6, $0.00. Tim's 12/13 either-pair legs were 10-31% below fair. Lesson holds: our chances

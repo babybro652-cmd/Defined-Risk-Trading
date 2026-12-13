@@ -7,7 +7,8 @@ Usage: python3 analysis/nfl/make_ftd_cards.py --week 14 [--note "..."] [--all]
   Games already kicked off are left out unless --all.
 
 2+ TDs (README "2+ TDs"): anytime chance p -> expected TDs lam = -ln(1 - p) (Poisson), P(2+) = 1 - e^-lam (1 + lam),
-then x0.90 (TD2_SHRINK): out of sample at 45%+ anytime chance Poisson ran about 10% hot (RB/QB 18.5% predicted vs 16.3%).
+then x0.90 (TD2_SHRINK) for WR/TE only (Tim 12/13): the 12/13 TD model test showed raw Poisson already runs cold for RB/QB
+(10%+ candidates hit 19.7% vs 15.1% with the cut), so RB/QB use raw Poisson.
 Fair = 1 / P, take-at = fair decimal x1.2."""
 import csv, json, math, os, sys, textwrap
 from collections import defaultdict
@@ -16,6 +17,7 @@ from datetime import datetime
 HERE = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.join(HERE, 'out')
 TD2_SHRINK = 0.90
+TD2_SHRINK_POS = ('WR', 'TE')   # x0.90 for these only; RB/QB raw Poisson (Tim 12/13)
 TEAM_FIX = {'LAR': 'LA', 'WSH': 'WAS'}       # shortlist (ESPN) codes -> first TD json (nflverse) codes
 DROP_WHY = ('Unavailable', 'Injury status')  # shortlist Skip reasons that mean he is not playing
 
@@ -33,9 +35,10 @@ def take(p):
     return f"+{round((dec - 1) * 100)}" if dec >= 2 else f"-{round(100 / (dec - 1))}"
 
 
-def p_two(p_any):
+def p_two(p_any, pos='RB'):
     lam = -math.log(max(1e-9, 1 - p_any))
-    return TD2_SHRINK * (1 - math.exp(-lam) * (1 + lam))
+    mult = TD2_SHRINK if pos in TD2_SHRINK_POS else 1.0
+    return mult * (1 - math.exp(-lam) * (1 + lam))
 
 
 def kick_label(k):
@@ -90,7 +93,7 @@ def load_td2(week, games):
             pa = float(r['New TD chance'].strip('%')) / 100
         except ValueError:
             continue
-        by[teams[tm]].append(dict(name=r['Player'], team=tm, pos=r['Pos'], p_any=pa, p=p_two(pa),
+        by[teams[tm]].append(dict(name=r['Player'], team=tm, pos=r['Pos'], p_any=pa, p=p_two(pa, r['Pos']),
                                   status='Questionable' if r['Injury status'] == 'Questionable' else ''))
     out = {}
     for g, rows in by.items():
