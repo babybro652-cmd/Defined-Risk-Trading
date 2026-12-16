@@ -278,3 +278,15 @@ date,sport,model,game,market,pick,line,rank,inputs,model_p,fair,take_at,book_pri
 2026-11-19,NHL,nhl_sog,Islanders @ Jets,SOG,"Kyle Connor 3+ SOG, 7:00 PM ET (70%, fair -229; bet only longer; 2+ is 92%, shorter than -300; 3.8 SOG/G; L5 8 4 4 7 4)",,,,0.6960,-229,-191,,,Pick,L,,,backfill:tracker
 2026-11-19,NHL,nhl_sog,Wild @ Flames,SOG,"Kirill Kaprizov 3+ SOG, 8:00 PM ET (71%, fair -242; bet only longer; 3.3 SOG/G; L5 3 3 5 1 5)",,,,0.7076,-242,-202,,,Pick,L,,,backfill:tracker
 2026-11-19,NHL,nhl_sog,Wild @ Flames,SOG,"Matt Boldy 3+ SOG, 8:00 PM ET (72%, fair -262; bet only longer; 3.7 SOG/G; L5 3 3 5 2 2; CGY allows 29.8 SA/G)",,,,0.7238,-262,-218,,,Pick,W,,,backfill:tracker
+2026-12-16,NHL,nhl_anytime_goal,Canucks @ Ducks,Anytime goal,Beckett Sennecke anytime goal,,,blend=0.34; VAN GA/G 4.1; 9:00 PM ET,0.2600,+285,324,,,Pick,,,,live
+2026-12-16,NHL,nhl_anytime_goal,Canucks @ Ducks,Anytime goal,Cutter Gauthier anytime goal,,,blend=0.49; est=0.77xblend; VAN GA/G 4.1; G Merilainen .868 unconfirmed; 9:00 PM ET,0.3800,+163,192,,,Pick,,,,live
+2026-12-16,NHL,nhl_anytime_goal,Canucks @ Ducks,Anytime goal,Leo Carlsson anytime goal,,,blend=0.30; VAN GA/G 4.1; 9:00 PM ET,0.2300,+335,376,,,Pick,,,,live
+2026-12-16,NHL,nhl_anytime_goal,Sharks @ Golden Knights,Anytime goal,Mark Stone anytime goal,,,blend=0.37; SJS GA/G 3.7; G Askarov .884; 10:00 PM ET,0.2900,+245,283,,,Pick,,,,live
+2026-12-16,NHL,nhl_first_goal,Canucks @ Ducks,First goal,Stian Solberg first goal,,,goals_pg=0.31; ANA scores first 50%; D 2nd pair,,,,,,Pick,,,,live
+2026-12-16,NHL,nhl_first_goal,Islanders @ Avalanche,First goal,Artturi Lehkonen first goal,,,goals_pg=0.48; COL scores first 56%; MacKinnon out,,,,,,Pick,,,,live
+2026-12-16,NHL,nhl_first_goal,Islanders @ Avalanche,First goal,Martin Necas first goal,,,goals_pg=0.45; COL scores first 56%; PP1,,,,,,Pick,,,,live
+2026-12-16,NHL,nhl_sog,Canucks @ Ducks,SOG,Cutter Gauthier 3+ SOG,,,blend_over2.5=0.725; 3.9 SOG/G; L5 3 3 3 2 2; VAN 29.8 SA/G,0.7200,-257,-214,,,Pick,,,,live
+2026-12-16,NHL,nhl_sog,Islanders @ Avalanche,SOG,Bo Horvat 3+ SOG,,,1.5 line 88% shorter than -300; 3.1 SOG/G; COL 26.3 SA/G,0.5900,-144,-120,,,Pick,,,,live
+2026-12-16,NHL,nhl_sog,Islanders @ Avalanche,SOG,Cale Makar 3+ SOG,,,1.5 line 83% shorter than -300; 2.9 SOG/G; L5 5 2 4 7 4,0.5100,-104,+115,,,Pick,,,,live
+2026-12-16,NHL,nhl_sog,Islanders @ Avalanche,SOG,Nazem Kadri 3+ SOG,,,1.5 line 78% shorter than -300; 2.7 SOG/G,0.5300,-113,+106,,,Pick,,,,live
+2026-12-16,NHL,nhl_sog,Sharks @ Golden Knights,SOG,Jack Eichel 3+ SOG,,,1.5 line 81% shorter than -300; 3.2 SOG/G; SJS 30.0 SA/G,0.6100,-156,-130,,,Pick,,,,live
