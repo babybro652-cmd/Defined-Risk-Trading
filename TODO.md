@@ -22,6 +22,10 @@ Newest decisions win; move finished items to Done with the date.
 
 - [ ] GitHub: Claude app requested updated permissions (11/12 email). Approve on GitHub if it was expected.
 
+- [ ] Phone widget: ON HOLD (Tim 12/16). Mockups sent (tonight's picks / bills / trading rules / daily dashboard); Jarvis recommends the daily dashboard. Build with the android-widget-builder skill when Tim says go.
+- [ ] Desk upgrade: tiered list in personal/desk-upgrade.md (buy after Verizon/Spotloan are caught up). Find the clap-on light.
+- [ ] Work: PIT TEST Documents (9 photos, 12/15, Work folder): check full-page captures later (Drive can read them as text).
+
 ### Decisions only Tim can make
 - [ ] Shopify / Propa Pit store: keep, pause or close.
 
