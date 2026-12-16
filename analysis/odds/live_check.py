@@ -216,7 +216,7 @@ def live_lines(league, event_teams):
         st = U.odds(league, 'straight', fresh=True, ttl=0)
         out['straight'] = [l for l in U.iter_lines(st, phases=('live',)) if l['book'] == U.fanduel_id(league, 'props')
                            and l['period'] in (1, 3) and all(t in (l['event'] or '') for t in toks)]
-    except RuntimeError as e:
+    except Exception as e:                  # feed error or timeout: report it, keep the ESPN part
         out['note'] += f'straight board error ({e}). '
     bts = [v[0] for v in (NBA_PROPS if league == 'nba' else NFL_PROPS).values()]
     try:
@@ -227,7 +227,7 @@ def live_lines(league, event_teams):
                 p = ppl.get(l['person_id'], {})
                 l['name'] = f"{p.get('firstName', '')} {p.get('lastName', '')}".strip()
                 out['props'].append(l)
-    except RuntimeError as e:
+    except Exception as e:                  # feed error or timeout: report it, keep the ESPN part
         out['note'] += f'props board error ({e}). '
     if not out['straight'] and not out['props']:
         out['note'] += 'No live lines for this game in the free feed right now.'
