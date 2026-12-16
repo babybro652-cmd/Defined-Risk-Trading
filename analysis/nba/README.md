@@ -90,6 +90,8 @@ FanDuel prices + market check (12/16/26, Unabated API; `analysis/odds/README.md`
 `python3 analysis/odds/log_prices.py --sport nba --date <today>` right after top3_track.py plan, dd_model.py picks and the
 props_track adds. It fills fd_odds / book_price / fd_price, writes `analysis/odds/out/market_check.csv` and puts tagged
 FanDuel bet links in out/play_list_<date>.md. Tracking only: it never changes a pick, rank, fair or the play list.
+Halftime (tip + 75 min, games with Tim's open bets, 12/17): `python3 analysis/odds/live_parlay.py --games "AWAY@HOME" --with-check`
+(live check plus halftime live parlays; `analysis/odds/README.md`). Next morning: `live_parlay.py grade --date <yesterday>`.
 
 Grading (nightly): add the date to `COMMITS` in `analysis/reports/source_scorecard.py` (commit of the final
 fb_candidates for that slate), run `python3 analysis/reports/top3_coverage.py <date>` and report top-3 coverage:

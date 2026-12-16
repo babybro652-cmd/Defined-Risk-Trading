@@ -396,7 +396,9 @@ are honest, the price is where it is lost.
 
 FanDuel prices + market check (12/16/26): after `nfl_track.py plan --week N` run
 `python3 analysis/odds/log_prices.py --sport nfl --date <D>` for each game date of the week (Unabated API; `analysis/odds/README.md`).
-Tracking only. Halftime: `python3 analysis/odds/live_check.py --sport nfl --game "AWAY@HOME"` (kickoff + 95 min, games with Tim's open bets).
+Tracking only. Halftime (kickoff + 95 min, games with Tim's open bets): `python3 analysis/odds/live_parlay.py --sport nfl
+--games "AWAY@HOME" --with-check` (live check plus halftime live parlays, 12/17; `analysis/odds/README.md`). Grade Tuesday with
+`live_parlay.py grade --date <game date>`.
 
 Tracking from 12/13: `nfl_track.py plan --week N` after each first TD run (Thu, Sat, Sun inactives), `grade --week N` Tuesday,
 real prices via `analysis/reports/model_track.py odds --sport NFL`. Weekly: `analysis/reports/model_scorecard.py`.

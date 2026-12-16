@@ -91,6 +91,44 @@ python3 analysis/odds/live_check.py --game "NYK@NO" --leg "Jalen Brunson 25+ poi
   chance by 5%+; otherwise no hedge (a fair-price hedge only pays vig).
 - Halftime routine text is in `.claude/agents/bets.md` ("Live checks").
 
+## live_parlay.py: halftime live parlay builder (Tim approved 12/17/26)
+```
+python3 analysis/odds/live_parlay.py --games "NY@NO" --with-check        # the halftime send_later command (NBA)
+python3 analysis/odds/live_parlay.py --sport nfl --games "NE@KC" --with-check
+python3 analysis/odds/live_parlay.py --games "SA@CLE" --date 2026-12-15 --replay                     # historical dry run
+python3 analysis/odds/live_parlay.py --games "SA@CLE" --date 2026-12-15 --replay --replay-board live # no-leg path
+python3 analysis/odds/live_parlay.py grade --date <yesterday>             # next-morning grading
+```
+- Only games Tim has a bet in. Takes every game passed that is at halftime or in Q3 (NFL: halftime or 2nd half);
+  others print as skipped. `--with-check` runs live_check.py per game first.
+- Board: one FanDuel straight pull (2H = period 3, spread 2 / total 3) and one props pull, lines updated after tip only.
+- Leg chance: 2H total = 2H points so far + rest-of-game projection (live_check pace blend), normal with sd 12.5 (NBA) /
+  10 (NFL) per half scaled by time left; 2H spread = 2H margin so far + pregame spread for the time left, sd 9 / 10.
+  NBA props = live_check `nba_player_proj` (box score + pregame line prior). NFL receptions = Poisson on the first-half
+  rate with a 30-min prior at the pregame line; anytime TD = pregame no-vig chance scaled to time left, rushers only.
+- Leg filter: FanDuel price at or past take-at (fair profit x1.2), -300 or longer, 2H total gap 3+ pts, 2H spread 2+ pts.
+  NBA: threes, rebounds, assists Over / Under, points Under only. One line per market (best EV).
+- Parlays: 2 legs; a 3-leg only if all legs have EV 20%+ at FanDuel's price. Different games ranked first. Same-game
+  pairs blocked when they pull against each other (Over + Under, side + opponent's player overs, total Under + player
+  overs, two legs on one player); allowed ones are flagged SGP (no est price: FanDuel reprices SGPs, Tim checks the app
+  price against take-at). Combined = product, fair = 1/combined, take-at = fair decimal x1.2, est price = product of
+  FanDuel leg prices. $0.50 a 2-leg, $0.25 a 3-leg or SGP, max 2. No leg: "No live parlay: nothing past take-at".
+- Log: `out/live_parlays.csv` (legs, leg_json for grading, combined_p, fair, take_at, est_price, stake, result,
+  leg_results, pnl_1 at the est price) and model_track `nba_live_parlay` / `nfl_live_parlay` rows ("Pick", book_price =
+  est price) so `model_scorecard.py` shows them. `--dry-run` / `--replay` log nothing; `--log-file` for tests.
+- Grade: ESPN finals. 2H lines include OT; a push or DNP leg drops out and the parlay pays on the rest.
+- Replay (`--replay`): rebuilds halftime from ESPN play-by-play (points, threes, rebounds, assists, fouls, minutes from
+  substitutions) and uses a SYNTHETIC board (book doubles each first-half stat at -115; 2H lines from the pregame numbers
+  at -110). Tests the pipeline only; its legs and results mean nothing about edge.
+
+### Test log 12/16/26
+- Replay SA@CLE 12/15 (halftime SA 65-59): 38 legs, 2 SGPs (Harris U10.5 reb + Castle U14.5 ast; 3-leg Merrill /
+  Harden / Castle unders), replay graded W, W. DEN@POR: 2 SGPs, W, W. Both games together: parlay 1 crossed games
+  (DeRozan U34.5 pts + Harris U10.5 reb, est +250, $0.50). Grading on a scratch log: 2 of 2 graded.
+- `--replay-board live` on SA@CLE (real feed, game over): "No live parlay: nothing past take-at".
+- Live mode before tip (NY@NO 12/16): "Skipped ... No live parlay: no game at halftime or in the 2nd half".
+- NFL replay PIT@JAX 12/14 (score / 2H lines only): nothing past take-at.
+
 ## Test log 12/16/26 (dry run, before the 6 PM NBA plan)
 - NBA props board for tonight: 13 games, FanDuel first basket for every game (e.g. SGA +410, Wembanyama +390,
   Brunson +430, Luka +430). FanDuel ML / spread / total for all 13 (e.g. NYK -235 / NOP +6.5, total 223.5).

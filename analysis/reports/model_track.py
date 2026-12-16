@@ -69,6 +69,7 @@ MODELS = {
     'nfl_sides': ('NFL spread / total', 50),
     'nfl_kym': ('NFL Keep Your Million', 20),
     'nfl_parlay': ('NFL parlays / SGP', 30),
+    'nfl_live_parlay': ('NFL halftime live parlays (live_parlay.py)', 30),
     'nba_points': ('NBA points', 60),
     'nba_threes': ('NBA threes', 60),
     'nba_method': ('NBA method of first basket', 100),
@@ -77,6 +78,7 @@ MODELS = {
     'nba_team_fb': ('NBA team first basket', 150),
     'nba_fb_placed': ('NBA first basket, Tim placed', 60),
     'nba_parlay': ('NBA parlays', 60),
+    'nba_live_parlay': ('NBA halftime live parlays (live_parlay.py)', 30),
     'nba_streaks': ('Underdog Streaks NBA props', 50),
     'nhl_anytime_goal': ('NHL anytime goal', 100),
     'nhl_first_goal': ('NHL first goal', 100),
@@ -118,7 +120,7 @@ def american(p):
 # longshot markets price take-at as fair DECIMAL x1.2 (first basket, first TD, either, 2+ TD, combos, first goal);
 # the rest stretch the profit x1.2 (TD model v2 rule: +300 fair -> +360; -150 fair -> -125)
 DEC_MODELS = ('nfl_first_td', 'nfl_either', 'nfl_2td', 'nfl_ftd_combo', 'nba_method', 'nba_fb_combo', 'nba_method_combo',
-              'nba_team_fb', 'nba_fb_placed', 'nhl_first_goal', 'soccer_goal')
+              'nba_team_fb', 'nba_fb_placed', 'nhl_first_goal', 'soccer_goal', 'nba_live_parlay', 'nfl_live_parlay')
 
 
 def take_at(p, mult=1.2, decimal=False):

@@ -97,6 +97,8 @@ def box(sport, summ):
                             continue
                         if cat == 'receiving' and lab == 'REC':
                             rec['REC'] = v
+                        if cat == 'rushing' and lab == 'CAR':
+                            rec['RUSH'] = v          # rushing attempts (live_parlay.py: TD legs for rushers only)
                         if lab == 'TD' and cat in ('rushing', 'receiving'):
                             rec['TD'] = rec.get('TD', 0) + v
     return out

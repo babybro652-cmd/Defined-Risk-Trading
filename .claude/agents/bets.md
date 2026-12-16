@@ -122,6 +122,8 @@ chats, so read the files below that the task touches before acting.
 - Run `python3 analysis/first_events.py <date>` for NBA/NHL and include each game's first shot
   and first score in the report (Tim wants first shot even when it missed).
 - Report the day: record, money won/lost on Tim's placed bets, notable hits.
+- Halftime live parlays: `python3 analysis/odds/live_parlay.py grade --date <yesterday>` (grades out/live_parlays.csv and
+  the model_track rows; 2H lines include OT, a DNP or push leg drops out).
 
 ## StarTool comparison
 - Tim sends StarTool Analytics "Game Script" cards (tip %, player model %, star/bomb). Save to
@@ -310,6 +312,19 @@ One row per pick with inputs, model %, fair, take-at, real price, result, $1 P&L
   hedge only when the hedge side is +EV on our live chance. No fast in-play markets.
 - HALFTIME AUTO-CHECK: when Tim has open bets in a game (placed = Yes in props_track / nfl_track or his slips today),
   schedule `send_later` at tip + 75 min (NBA) or kickoff + 95 min (NFL) with the message:
-  "Halftime check: run python3 analysis/odds/live_check.py [--sport nfl] --game "<AWAY>@<HOME>" [--leg "<leg>" ...] and send Tim
-  the short result (score, each open leg on track / at risk / hedge worth it, any 2nd-half line past take-at)."
+  "Halftime check: run python3 analysis/odds/live_parlay.py [--sport nfl] --games "<AWAY>@<HOME>" --with-check [--leg "<leg>" ...]
+  and send Tim the short result (score, each open leg on track / at risk / hedge worth it, any 2nd-half line past take-at,
+  and the live parlays with their bet links, or "No live parlay")."
   One send_later per game; skip games that end before it fires. Push Tim only if a hedge is worth it or a line is past take-at.
+- HALFTIME LIVE PARLAYS (Tim approved 12/17; only games Tim has a bet in): the halftime send_later runs ONE command,
+  `python3 analysis/odds/live_parlay.py [--sport nfl] --games "<AWAY>@<HOME>[,<AWAY>@<HOME>]" --with-check`
+  (--with-check prints live_check.py for each game first, so it replaces the live_check line above). Games not at halftime
+  or in Q3 (NFL: 2nd half) are skipped. Legs: FanDuel 2H spread / total and full-game props at or past our take-at (fair profit
+  x1.2 on the live projection; 2H total also 3+ pt gap, 2H spread 2+ pt), never shorter than -300. NBA props: threes,
+  rebounds, assists, points UNDER only (no points overs); NFL: receptions, anytime TD for rushers only. 2 legs; 3 only if
+  every leg has EV 20%+. Different games first; same-game legs only when they don't pull against each other, flagged SGP
+  (FanDuel reprices those: check the app price vs take-at). Parlay fair = 1/product, take-at = fair decimal x1.2.
+  $0.50 a 2-leg, $0.25 a 3-leg or SGP, max 2 per check. Prints "No live parlay: nothing past take-at" when nothing qualifies:
+  then send Tim only the live check. Every suggestion is logged (analysis/odds/out/live_parlays.csv and model_track
+  nba_live_parlay / nfl_live_parlay as "Pick"). If Tim places one: `model_track.py placed --sport NBA --date D "<first leg>=0.50"`
+  and his slip price with `model_track.py odds`. Scorecard: parlays ran -72% ROI, so keep it strict; never loosen the leg rules.
