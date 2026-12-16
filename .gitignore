@@ -18,3 +18,4 @@ analysis/cs2/data/backtest.csv
 
 # Unabated raw odds snapshots
 analysis/odds/cache/
+*.whl
