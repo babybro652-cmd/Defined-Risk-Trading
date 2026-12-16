@@ -86,6 +86,11 @@ Top 3 tracking (12/13/26, Tim approved; "Top 3 tracking 12/13/26" below): STEP 1
 `python3 analysis/nba/top3_track.py plan --date <today>` right after build_nba_tab.py; when Tim sends the FanDuel first
 basket board run `top3_track.py odds --date <today> "Name=+650" ...`.
 
+FanDuel prices + market check (12/16/26, Unabated API; `analysis/odds/README.md`): STEP 1 and STEP 2 run
+`python3 analysis/odds/log_prices.py --sport nba --date <today>` right after top3_track.py plan, dd_model.py picks and the
+props_track adds. It fills fd_odds / book_price / fd_price, writes `analysis/odds/out/market_check.csv` and puts tagged
+FanDuel bet links in out/play_list_<date>.md. Tracking only: it never changes a pick, rank, fair or the play list.
+
 Grading (nightly): add the date to `COMMITS` in `analysis/reports/source_scorecard.py` (commit of the final
 fb_candidates for that slate), run `python3 analysis/reports/top3_coverage.py <date>` and report top-3 coverage:
 whether the game's first scorer was our #1, #2 or #3, the running hit rate by rank and the $1-straight P&L by rank

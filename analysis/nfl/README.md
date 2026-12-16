@@ -394,5 +394,9 @@ Real FanDuel prices (Bet Tracker): anytime TD 27 priced rows 13-14, -$5.09 (ROI 
 than our fair. First TD 7 priced rows 1-6, $0.00. Tim's 12/13 either-pair legs were 10-31% below fair. Lesson holds: our chances
 are honest, the price is where it is lost.
 
+FanDuel prices + market check (12/16/26): after `nfl_track.py plan --week N` run
+`python3 analysis/odds/log_prices.py --sport nfl --date <D>` for each game date of the week (Unabated API; `analysis/odds/README.md`).
+Tracking only. Halftime: `python3 analysis/odds/live_check.py --sport nfl --game "AWAY@HOME"` (kickoff + 95 min, games with Tim's open bets).
+
 Tracking from 12/13: `nfl_track.py plan --week N` after each first TD run (Thu, Sat, Sun inactives), `grade --week N` Tuesday,
 real prices via `analysis/reports/model_track.py odds --sport NFL`. Weekly: `analysis/reports/model_scorecard.py`.

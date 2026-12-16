@@ -1,0 +1,7 @@
+{
+  "base_url": "https://data.unabated.com",
+  "partner_code": "timwilliams",
+  "min_interval_s": 5.1,
+  "cache_ttl_s": 60,
+  "fanduel_name": "FanDuel"
+}

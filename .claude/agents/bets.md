@@ -287,3 +287,29 @@ One row per pick with inputs, model %, fair, take-at, real price, result, $1 P&L
 - WEEKLY (Monday, with the bankroll recheck): `python3 analysis/reports/model_scorecard.py` and send Tim each model's bets, hit vs
   expected, ROI at real prices and any "RECHECK NOW" flag (rerun that model's backtest / calibration, like tip_calib for NBA).
 - NFL TD model test: `python3 analysis/nfl/td_model_test.py` (README "TD model test 12/13/26"); rerun after each Tuesday refresh.
+
+## Odds feed: Unabated API (Tim approved 12/16; read `analysis/odds/README.md`)
+- Free tier, NFL / NBA / MLB, odds 15 s+ delayed, 1 odds request per 5 s (the client queues it; never loop calls by hand).
+  Key is a network secret (proxy adds it); scripts send `X-Api-Key: placeholder`. Never write a key anywhere.
+- FanDuel = marketSourceId 2. Free has straight odds, player props, first basket (158), team first basket (159), first TD (95),
+  anytime TD (216; alt 1.5 = 2+ TDs), DD (330). NOT on free: Unabated Line / edge, method of first basket, either-player, SSE.
+- Free access needs monthly Gambly deeplink traffic. Partner code `timwilliams` (config.json). Every bet link we give Tim
+  must be the tagged one (`unabated.tracked_link()`; `log_prices.py` does this). Put the bet link next to each pick in
+  reports and play lists so Tim places from it.
+- PRICES AT PLAN TIME (right after the picks are built; does NOT change any pick, rank, fair or play list):
+  - NBA STEP 1 and STEP 2: `python3 analysis/odds/log_prices.py --sport nba --date <today>` after top3_track.py plan,
+    dd_model.py picks and the props_track adds. Fills top3 fd_odds, props_track / guard_track prices, writes the market
+    check and adds "Bet links" to out/play_list_<date>.md.
+  - NFL (Thu, Sat, Sun inactives): after `nfl_track.py plan --week N`, run `log_prices.py --sport nfl --date <D>` for each
+    game date in the week (Thu, Sat if any, Sun, Mon).
+  - In Tim's report: per pick FD price vs take-at (TAKE / SHORT) and the market flag (AGREE / DISAGREE / MKT HIGHER), and
+    the bet link. A Tim board screenshot still wins: log his price with top3_track.py odds / model_track.py odds.
+  - Market check is TRACKING ONLY until tested (about 100 graded picks per model: hit vs expected, AGREE vs DISAGREE).
+- Live checks: `python3 analysis/odds/live_check.py --game "NYK@NO"` (NBA) or `--sport nfl --game "NE@KC"`, on demand.
+  Gives score, pace, 2nd-half lines and props past our take-at, and each open leg of Tim's: ON TRACK / AT RISK / LOSING,
+  hedge only when the hedge side is +EV on our live chance. No fast in-play markets.
+- HALFTIME AUTO-CHECK: when Tim has open bets in a game (placed = Yes in props_track / nfl_track or his slips today),
+  schedule `send_later` at tip + 75 min (NBA) or kickoff + 95 min (NFL) with the message:
+  "Halftime check: run python3 analysis/odds/live_check.py [--sport nfl] --game "<AWAY>@<HOME>" [--leg "<leg>" ...] and send Tim
+  the short result (score, each open leg on track / at risk / hedge worth it, any 2nd-half line past take-at)."
+  One send_later per game; skip games that end before it fires. Push Tim only if a hedge is worth it or a line is past take-at.

@@ -15,3 +15,6 @@ analysis/cs2/data/backtest.csv
 # secrets
 .env
 .env.*
+
+# Unabated raw odds snapshots
+analysis/odds/cache/
