@@ -29,6 +29,13 @@
 
 Only categories that beat their price season to date: NBA 3+ threes, NHL 3+ SOG, NFL receptions, soccer 1+ shot on target. No points overs, no first basket / first goal / anytime goal legs. Fair = product of the leg chances (no correlation boost). Take only at the minimum price or longer (fair with a 10% cushion). Legs from the same game are correlated and marked.
 
+### NBA
+- **2-leg #1:** Luka Doncic 3+ threes (77%, LAL @ MIN) + Michael Porter Jr. 3+ threes (70%, NY @ NO). Fair -119 (54%); take +103 or longer.
+- **2-leg #2:** Luka Doncic 3+ threes (77%, LAL @ MIN) + Klay Thompson 3+ threes (62%, MIA @ MEM). Fair +107 (48%); take +128 or longer.
+- **2-leg #3:** Michael Porter Jr. 3+ threes (70%, NY @ NO) + LaMelo Ball 3+ threes (67%, LAL @ MIN). Fair +114 (47%); take +135 or longer.
+- **3-leg #4:** LaMelo Ball 3+ threes (67%, LAL @ MIN) + Klay Thompson 3+ threes (62%, MIA @ MEM) + James Harden 3+ threes (61%, CLE @ ORL). Fair +291 (26%); take +330 or longer.
+- **3-leg #5:** James Harden 3+ threes (61%, CLE @ ORL) + Duncan Robinson 3+ threes (61%, PHX @ DET) + Brandon Miller 3+ threes (60%, LAC @ CHA). Fair +349 (22%); take +394 or longer.
+
 ### NHL
 - **2-leg #1:** Cutter Gauthier 3+ SOG (72%, VAN @ ANA) + Macklin Celebrini 3+ SOG (65%, SJS @ VGK). Fair +113 (47%); take +135 or longer.
 - **2-leg #2:** Cutter Gauthier 3+ SOG (72%, VAN @ ANA) + Jack Eichel 3+ SOG (61%, SJS @ VGK). Fair +127 (44%); take +150 or longer.
