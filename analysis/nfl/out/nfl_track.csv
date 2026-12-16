@@ -384,3 +384,150 @@ date,sport,model,game,market,pick,line,rank,inputs,model_p,fair,take_at,book_pri
 2026-12-14,NFL,nfl_either,PIT @ JAX,Either first TD (parlay leg),Jakobi Meyers or Bhayshul Tuten [Tim parlay leg],,,slip=either 5-leg +27204,0.2014,+397,+496,+245,,Parlay leg,L,J.K. Dobbins,-1.00,live:slip
 2026-12-14,NFL,nfl_first_td,PIT @ JAX,First TD,Bhayshul Tuten,,1,team=JAX; pos=RB; team_first=0.631; share=0.192; status=Questionable; spread=6.5; total=38.5; p_home_recv=0.564,0.1211,+726,+891,,,Pick,L,J.K. Dobbins,,live
 2026-12-14,NFL,nfl_first_td,PIT @ JAX,First TD,J.K. Dobbins,,2,team=JAX; pos=RB; team_first=0.631; share=0.161; status=; spread=6.5; total=38.5; p_home_recv=0.564,0.1018,+882,+1079,,,Pick,W,J.K. Dobbins,,live
+2026-12-17,NFL,nfl_2td,SF @ LAC,2+ TDs,Christian McCaffrey,,1,team=SF; pos=RB; anytime=72.7%; mult=1.00; status=,0.3730,+168,+222,,,Pick,,,,live
+2026-12-17,NFL,nfl_2td,SF @ LAC,2+ TDs,Omarion Hampton,,2,team=LAC; pos=RB; anytime=47.6%; mult=1.00; status=,0.1370,+630,+776,,,Pick,,,,live
+2026-12-17,NFL,nfl_anytime_td,SF @ LAC,Anytime TD,Christian McCaffrey,,,team=SF; pos=RB; verdict=Play; shrunk_hit=73%; team_implied=30.5; gl_share=48%; rz_share=49%; rz_tgt_share=-; qb_flag=; status=Active,0.7270,-266,-222,,,Pick,,,,live
+2026-12-17,NFL,nfl_anytime_td,SF @ LAC,Anytime TD,George Kittle,,,team=SF; pos=TE; verdict=Small stake; shrunk_hit=52%; team_implied=30.5; gl_share=9%; rz_share=12%; rz_tgt_share=23%; qb_flag=; status=Active,0.4200,+138,+166,,,Pick,,,,live
+2026-12-17,NFL,nfl_anytime_td,SF @ LAC,Anytime TD,Omarion Hampton,,,team=LAC; pos=RB; verdict=Play; shrunk_hit=51%; team_implied=20.0; gl_share=46%; rz_share=38%; rz_tgt_share=-; qb_flag=; status=Active,0.4760,+110,+132,,,Pick,,,,live
+2026-12-17,NFL,nfl_either,SF @ LAC,Either first TD,Christian McCaffrey or Omarion Hampton,,1,teams=SF/LAC; spread=-10.5; total=50.5; p_home_recv=0.452,0.2789,+259,+330,,,Pick,,,,live
+2026-12-17,NFL,nfl_first_td,SF @ LAC,First TD,Christian McCaffrey,,1,team=SF; pos=RB; team_first=0.674; share=0.279; status=; spread=-10.5; total=50.5; p_home_recv=0.452,0.1878,+432,+539,,,Pick,,,,live
+2026-12-17,NFL,nfl_first_td,SF @ LAC,First TD,Omarion Hampton,,2,team=LAC; pos=RB; team_first=0.292; share=0.312; status=; spread=-10.5; total=50.5; p_home_recv=0.452,0.0910,+998,+1218,,,Pick,,,,live
+2026-12-17,NFL,nfl_ftd_combo,MIA@GB / SEA@PHI / SF@LAC,First TD combo 3-leg,Josh Jacobs GB + Zach Charbonnet SEA + Christian McCaffrey SF,,,legs=3; type=First TD,0.0074,+13414,+16116,,,Pick,,,,live
+2026-12-17,NFL,nfl_ftd_combo,MIA@GB / SEA@PHI / SF@LAC / NE@KC,First TD combo 4-leg,Josh Jacobs GB + Zach Charbonnet SEA + Christian McCaffrey SF + Kenneth Walker III KC,,,legs=4; type=First TD,0.0014,+71329,+85614,,,Pick,,,,live
+2026-12-17,NFL,nfl_ftd_combo,MIA@GB / SEA@PHI / SF@LAC / NO@TB,First TD combo 4-leg,Josh Jacobs GB + Zach Charbonnet SEA + Christian McCaffrey SF + Bucky Irving TB (Q),,,legs=4; type=First TD,0.0014,+71329,+85614,,,Pick,,,,live
+2026-12-17,NFL,nfl_ftd_combo,SEA@PHI / SF@LAC,First TD combo 2-leg,Jaxon Smith-Njigba SEA + Omarion Hampton LAC,,,legs=2; type=First TD,0.0117,+8447,+10156,,,Pick,,,,live
+2026-12-17,NFL,nfl_ftd_combo,SF@LAC / DAL@LA,2+ TDs combo 2-leg,Christian McCaffrey 2+ TDs + Javonte Williams 2+ TDs (Q),,,legs=2; type=2+ TDs,0.0915,+993,+1211,,,Pick,,,,live
+2026-12-17,NFL,nfl_ftd_combo,SF@LAC / DAL@LA,2+ TDs combo 2-leg,Christian McCaffrey 2+ TDs + Kyren Williams 2+ TDs,,,legs=2; type=2+ TDs,0.0587,+1604,+1944,,,Pick,,,,live
+2026-12-17,NFL,nfl_ftd_combo,SF@LAC / DAL@LA,2+ TDs combo 2-leg,Omarion Hampton 2+ TDs + Javonte Williams 2+ TDs (Q),,,legs=2; type=2+ TDs,0.0337,+2867,+3461,,,Pick,,,,live
+2026-12-17,NFL,nfl_ftd_combo,SF@LAC / MIA@GB,2+ TDs combo 2-leg,Christian McCaffrey 2+ TDs + Josh Jacobs 2+ TDs,,,legs=2; type=2+ TDs,0.0919,+988,+1206,,,Pick,,,,live
+2026-12-17,NFL,nfl_ftd_combo,SF@LAC / NO@TB,First TD combo 2-leg,Christian McCaffrey SF + Bucky Irving TB (Q),,,legs=2; type=First TD,0.0353,+2733,+3299,,,Pick,,,,live
+2026-12-17,NFL,nfl_ftd_combo,SF@LAC / NO@TB / NE@KC,First TD combo 3-leg,Omarion Hampton LAC + Emeka Egbuka TB + Travis Kelce KC,,,legs=3; type=First TD,0.0007,+142757,+171329,,,Pick,,,,live
+2026-12-17,NFL,nfl_ftd_combo,SF@LAC / NO@TB / NE@KC / IND@TEN,First TD combo 4-leg,Omarion Hampton LAC + Emeka Egbuka TB + Travis Kelce KC + Tony Pollard TEN,,,legs=4; type=First TD,0.0001,+999900,+1199900,,,Pick,,,,live
+2026-12-19,NFL,nfl_2td,CHI @ BUF,2+ TDs,James Cook III,,1,team=BUF; pos=RB; anytime=60.7%; mult=1.00; status=,0.2400,+317,+400,,,Pick,,,,live
+2026-12-19,NFL,nfl_2td,CHI @ BUF,2+ TDs,D'Andre Swift,,2,team=CHI; pos=RB; anytime=51.3%; mult=1.00; status=,0.1630,+513,+636,,,Pick,,,,live
+2026-12-19,NFL,nfl_2td,SEA @ PHI,2+ TDs,Zach Charbonnet,,1,team=SEA; pos=RB; anytime=57.5%; mult=1.00; status=,0.2110,+374,+469,,,Pick,,,,live
+2026-12-19,NFL,nfl_2td,SEA @ PHI,2+ TDs,Jaxon Smith-Njigba,,2,team=SEA; pos=WR; anytime=39.0%; mult=0.90; status=,0.0800,+1150,+1400,,,Pick,,,,live
+2026-12-19,NFL,nfl_anytime_td,CHI @ BUF,Anytime TD,D'Andre Swift,,,team=CHI; pos=RB; verdict=Play; shrunk_hit=53%; team_implied=26.8; gl_share=39%; rz_share=31%; rz_tgt_share=-; qb_flag=; status=Active,0.5130,-105,+114,,,Pick,,,,live
+2026-12-19,NFL,nfl_anytime_td,CHI @ BUF,Anytime TD,DJ Moore,,,team=BUF; pos=WR; verdict=Small stake; shrunk_hit=33%; team_implied=29.8; gl_share=4%; rz_share=9%; rz_tgt_share=21%; qb_flag=; status=Active,0.3390,+195,+234,,,Pick,,,,live
+2026-12-19,NFL,nfl_anytime_td,CHI @ BUF,Anytime TD,James Cook III,,,team=BUF; pos=RB; verdict=Play; shrunk_hit=67%; team_implied=29.8; gl_share=32%; rz_share=36%; rz_tgt_share=-; qb_flag=; status=Active,0.6070,-154,-129,,,Pick,,,,live
+2026-12-19,NFL,nfl_anytime_td,CHI @ BUF,Anytime TD,Josh Allen,,,team=BUF; pos=QB; verdict=Small stake; shrunk_hit=54%; team_implied=29.8; gl_share=28%; rz_share=16%; rz_tgt_share=-; qb_flag=; status=Active,0.4210,+138,+165,,,Pick,,,,live
+2026-12-19,NFL,nfl_anytime_td,CHI @ BUF,Anytime TD,Kyle Monangai,,,team=CHI; pos=RB; verdict=Small stake; shrunk_hit=36%; team_implied=26.8; gl_share=28%; rz_share=26%; rz_tgt_share=-; qb_flag=; status=Active,0.4020,+149,+179,,,Pick,,,,live
+2026-12-19,NFL,nfl_anytime_td,SEA @ PHI,Anytime TD,Jaxon Smith-Njigba,,,team=SEA; pos=WR; verdict=Small stake; shrunk_hit=52%; team_implied=25.5; gl_share=6%; rz_share=12%; rz_tgt_share=28%; qb_flag=; status=Active,0.3900,+156,+188,,,Pick,,,,live
+2026-12-19,NFL,nfl_anytime_td,SEA @ PHI,Anytime TD,Saquon Barkley,,,team=PHI; pos=RB; verdict=Small stake; shrunk_hit=46%; team_implied=14.0; gl_share=30%; rz_share=31%; rz_tgt_share=-; qb_flag=; status=Active,0.3010,+232,+279,,,Pick,,,,live
+2026-12-19,NFL,nfl_anytime_td,SEA @ PHI,Anytime TD,Zach Charbonnet,,,team=SEA; pos=RB; verdict=Play; shrunk_hit=54%; team_implied=25.5; gl_share=51%; rz_share=40%; rz_tgt_share=-; qb_flag=; status=Active,0.5750,-135,-113,,,Pick,,,,live
+2026-12-19,NFL,nfl_either,CHI @ BUF,Either first TD,James Cook or D'Andre Swift,,1,teams=BUF/CHI; spread=3; total=56.5; p_home_recv=0.580,0.2620,+282,+358,,,Pick,,,,live
+2026-12-19,NFL,nfl_either,SEA @ PHI,Either first TD,Zach Charbonnet or Jaxon Smith-Njigba,,1,teams=SEA; spread=-11.5; total=39.5; p_home_recv=0.491,0.3208,+212,+274,,,Pick,,,,live
+2026-12-19,NFL,nfl_first_td,CHI @ BUF,First TD,James Cook,,1,team=BUF; pos=RB; team_first=0.546; share=0.261; status=; spread=3; total=56.5; p_home_recv=0.580,0.1424,+602,+742,,,Pick,,,,live
+2026-12-19,NFL,nfl_first_td,CHI @ BUF,First TD,D'Andre Swift,,2,team=CHI; pos=RB; team_first=0.424; share=0.282; status=; spread=3; total=56.5; p_home_recv=0.580,0.1196,+736,+903,,,Pick,,,,live
+2026-12-19,NFL,nfl_first_td,SEA @ PHI,First TD,Zach Charbonnet,,1,team=SEA; pos=RB; team_first=0.705; share=0.273; status=; spread=-11.5; total=39.5; p_home_recv=0.491,0.1928,+419,+523,,,Pick,,,,live
+2026-12-19,NFL,nfl_first_td,SEA @ PHI,First TD,Jaxon Smith-Njigba,,2,team=SEA; pos=WR; team_first=0.705; share=0.182; status=; spread=-11.5; total=39.5; p_home_recv=0.491,0.1280,+681,+837,,,Pick,,,,live
+2026-12-19,NFL,nfl_ftd_combo,MIA@GB / SEA@PHI,First TD combo 2-leg,Josh Jacobs GB + Zach Charbonnet SEA,,,legs=2; type=First TD,0.0396,+2425,+2930,,,Pick,,,,live
+2026-12-19,NFL,nfl_ftd_combo,MIA@GB / SEA@PHI / IND@TEN,First TD combo 3-leg,Matthew Golden GB + Jaxon Smith-Njigba SEA + Tony Pollard TEN,,,legs=3; type=First TD,0.0025,+39900,+47900,,,Pick,,,,live
+2026-12-19,NFL,nfl_ftd_combo,MIA@GB / SEA@PHI / NE@KC / IND@TEN,First TD combo 4-leg,Matthew Golden GB + Jaxon Smith-Njigba SEA + Kenneth Walker III KC + Jonathan Taylor IND,,,legs=4; type=First TD,0.0005,+199900,+239900,,,Pick,,,,live
+2026-12-20,NFL,nfl_2td,ATL @ WAS,2+ TDs,Jacory Croskey-Merritt,,1,team=WAS; pos=RB; anytime=39.8%; mult=1.00; status=,0.0920,+987,+1204,,,Pick,,,,live
+2026-12-20,NFL,nfl_2td,ATL @ WAS,2+ TDs,Bijan Robinson,,2,team=ATL; pos=RB; anytime=39.2%; mult=1.00; status=,0.0890,+1024,+1248,,,Pick,,,,live
+2026-12-20,NFL,nfl_2td,BAL @ PIT,2+ TDs,Derrick Henry,,1,team=BAL; pos=RB; anytime=51.2%; mult=1.00; status=,0.1620,+517,+641,,,Pick,,,,live
+2026-12-20,NFL,nfl_2td,BAL @ PIT,2+ TDs,Jaylen Warren,,2,team=PIT; pos=RB; anytime=29.5%; mult=1.00; status=,0.0490,+1941,+2349,,,Pick,,,,live
+2026-12-20,NFL,nfl_2td,CIN @ CAR,2+ TDs,Chuba Hubbard,,1,team=CAR; pos=RB; anytime=49.6%; mult=1.00; status=,0.1510,+562,+695,,,Pick,,,,live
+2026-12-20,NFL,nfl_2td,CIN @ CAR,2+ TDs,Chase Brown,,2,team=CIN; pos=RB; anytime=41.5%; mult=1.00; status=,0.1010,+890,+1088,,,Pick,,,,live
+2026-12-20,NFL,nfl_2td,CLE @ NYG,2+ TDs,Cam Skattebo,,1,team=NYG; pos=RB; anytime=43.0%; mult=1.00; status=,0.1100,+809,+991,,,Pick,,,,live
+2026-12-20,NFL,nfl_2td,CLE @ NYG,2+ TDs,Quinshon Judkins,,2,team=CLE; pos=RB; anytime=33.9%; mult=1.00; status=Questionable,0.0650,+1438,+1746,,,Pick,,,,live
+2026-12-20,NFL,nfl_2td,DAL @ LA,2+ TDs,Javonte Williams,,1,team=DAL; pos=RB; anytime=61.3%; mult=1.00; status=Questionable,0.2460,+307,+388,,,Pick,,,,live
+2026-12-20,NFL,nfl_2td,DAL @ LA,2+ TDs,Kyren Williams,,2,team=LA; pos=RB; anytime=50.6%; mult=1.00; status=,0.1580,+533,+659,,,Pick,,,,live
+2026-12-20,NFL,nfl_2td,DEN @ LV,2+ TDs,Jonah Coleman,,1,team=DEN; pos=RB; anytime=54.8%; mult=1.00; status=,0.1890,+429,+535,,,Pick,,,,live
+2026-12-20,NFL,nfl_2td,DEN @ LV,2+ TDs,RJ Harvey,,2,team=DEN; pos=RB; anytime=38.8%; mult=1.00; status=,0.0870,+1049,+1279,,,Pick,,,,live
+2026-12-20,NFL,nfl_2td,DET @ MIN,2+ TDs,Jahmyr Gibbs,,1,team=DET; pos=RB; anytime=56.7%; mult=1.00; status=Questionable,0.2050,+388,+485,,,Pick,,,,live
+2026-12-20,NFL,nfl_2td,DET @ MIN,2+ TDs,Aaron Jones Sr.,,2,team=MIN; pos=RB; anytime=37.8%; mult=1.00; status=,0.0830,+1105,+1346,,,Pick,,,,live
+2026-12-20,NFL,nfl_2td,IND @ TEN,2+ TDs,Jonathan Taylor,,1,team=IND; pos=RB; anytime=53.1%; mult=1.00; status=,0.1760,+468,+582,,,Pick,,,,live
+2026-12-20,NFL,nfl_2td,IND @ TEN,2+ TDs,Tony Pollard,,2,team=TEN; pos=RB; anytime=39.4%; mult=1.00; status=,0.0900,+1011,+1233,,,Pick,,,,live
+2026-12-20,NFL,nfl_2td,JAX @ HOU,2+ TDs,Woody Marks,,1,team=HOU; pos=RB; anytime=50.0%; mult=1.00; status=,0.1530,+554,+684,,,Pick,,,,live
+2026-12-20,NFL,nfl_2td,JAX @ HOU,2+ TDs,Bhayshul Tuten,,2,team=JAX; pos=RB; anytime=48.9%; mult=1.00; status=,0.1460,+585,+722,,,Pick,,,,live
+2026-12-20,NFL,nfl_2td,MIA @ GB,2+ TDs,Josh Jacobs,,1,team=GB; pos=RB; anytime=61.4%; mult=1.00; status=,0.2470,+305,+386,,,Pick,,,,live
+2026-12-20,NFL,nfl_2td,MIA @ GB,2+ TDs,Christian Watson,,2,team=GB; pos=WR; anytime=36.6%; mult=0.90; status=,0.0690,+1349,+1639,,,Pick,,,,live
+2026-12-20,NFL,nfl_2td,NO @ TB,2+ TDs,Bucky Irving,,1,team=TB; pos=RB; anytime=51.1%; mult=1.00; status=Questionable,0.1610,+521,+645,,,Pick,,,,live
+2026-12-20,NFL,nfl_2td,NO @ TB,2+ TDs,Sean Tucker,,2,team=TB; pos=RB; anytime=33.9%; mult=1.00; status=,0.0650,+1438,+1746,,,Pick,,,,live
+2026-12-20,NFL,nfl_2td,NYJ @ ARI,2+ TDs,Tyler Allgeier,,1,team=ARI; pos=RB; anytime=38.3%; mult=1.00; status=,0.0850,+1076,+1312,,,Pick,,,,live
+2026-12-20,NFL,nfl_2td,NYJ @ ARI,2+ TDs,Breece Hall,,2,team=NYJ; pos=RB; anytime=37.9%; mult=1.00; status=,0.0830,+1105,+1346,,,Pick,,,,live
+2026-12-20,NFL,nfl_anytime_td,ATL @ WAS,Anytime TD,Bijan Robinson,,,team=ATL; pos=RB; verdict=Small stake; shrunk_hit=53%; team_implied=18.0; gl_share=36%; rz_share=37%; rz_tgt_share=-; qb_flag=backup QB; status=Active,0.3920,+155,+186,,,Pick,,,,live
+2026-12-20,NFL,nfl_anytime_td,ATL @ WAS,Anytime TD,Jacory Croskey-Merritt,,,team=WAS; pos=RB; verdict=Small stake; shrunk_hit=41%; team_implied=23.5; gl_share=30%; rz_share=27%; rz_tgt_share=-; qb_flag=; status=Active,0.3980,+151,+182,,,Pick,,,,live
+2026-12-20,NFL,nfl_anytime_td,BAL @ PIT,Anytime TD,Derrick Henry,,,team=BAL; pos=RB; verdict=Play; shrunk_hit=59%; team_implied=18.0; gl_share=53%; rz_share=42%; rz_tgt_share=-; qb_flag=; status=Active,0.5120,-105,+114,,,Pick,,,,live
+2026-12-20,NFL,nfl_anytime_td,CIN @ CAR,Anytime TD,Chuba Hubbard,,,team=CAR; pos=RB; verdict=Play; shrunk_hit=48%; team_implied=26.0; gl_share=41%; rz_share=32%; rz_tgt_share=-; qb_flag=; status=Active,0.4960,+102,+122,,,Pick,,,,live
+2026-12-20,NFL,nfl_anytime_td,CIN @ CAR,Anytime TD,Ja'Marr Chase,,,team=CIN; pos=WR; verdict=Small stake; shrunk_hit=39%; team_implied=29.5; gl_share=7%; rz_share=14%; rz_tgt_share=25%; qb_flag=; status=Active,0.4010,+149,+179,,,Pick,,,,live
+2026-12-20,NFL,nfl_anytime_td,CIN @ CAR,Anytime TD,Samaje Perine,,,team=CIN; pos=RB; verdict=Small stake; shrunk_hit=25%; team_implied=29.5; gl_share=13%; rz_share=16%; rz_tgt_share=-; qb_flag=; status=Active,0.3100,+223,+267,,,Pick,,,,live
+2026-12-20,NFL,nfl_anytime_td,CIN @ CAR,Anytime TD,Tee Higgins,,,team=CIN; pos=WR; verdict=Small stake; shrunk_hit=49%; team_implied=29.5; gl_share=8%; rz_share=12%; rz_tgt_share=20%; qb_flag=; status=Active,0.4040,+148,+177,,,Pick,,,,live
+2026-12-20,NFL,nfl_anytime_td,CIN @ CAR,Anytime TD,Tetairoa McMillan,,,team=CAR; pos=WR; verdict=Small stake; shrunk_hit=32%; team_implied=26.0; gl_share=12%; rz_share=10%; rz_tgt_share=20%; qb_flag=; status=Active,0.3180,+214,+257,,,Pick,,,,live
+2026-12-20,NFL,nfl_anytime_td,CLE @ NYG,Anytime TD,Cam Skattebo,,,team=NYG; pos=RB; verdict=Small stake; shrunk_hit=42%; team_implied=22.2; gl_share=29%; rz_share=35%; rz_tgt_share=-; qb_flag=; status=Active,0.4300,+133,+159,,,Pick,,,,live
+2026-12-20,NFL,nfl_anytime_td,CLE @ NYG,Anytime TD,Isaiah Likely,,,team=NYG; pos=TE; verdict=Small stake; shrunk_hit=30%; team_implied=22.2; gl_share=16%; rz_share=16%; rz_tgt_share=30%; qb_flag=; status=Active,0.3250,+208,+249,,,Pick,,,,live
+2026-12-20,NFL,nfl_anytime_td,DAL @ LA,Anytime TD,Blake Corum,,,team=LA; pos=RB; verdict=Small stake; shrunk_hit=39%; team_implied=27.5; gl_share=22%; rz_share=17%; rz_tgt_share=-; qb_flag=; status=Active,0.3600,+178,+213,,,Pick,,,,live
+2026-12-20,NFL,nfl_anytime_td,DAL @ LA,Anytime TD,George Pickens,,,team=DAL; pos=WR; verdict=Small stake; shrunk_hit=39%; team_implied=24.0; gl_share=8%; rz_share=11%; rz_tgt_share=20%; qb_flag=; status=Active,0.3160,+216,+260,,,Pick,,,,live
+2026-12-20,NFL,nfl_anytime_td,DAL @ LA,Anytime TD,Javonte Williams,,,team=DAL; pos=RB; verdict=Small stake; shrunk_hit=64%; team_implied=24.0; gl_share=48%; rz_share=44%; rz_tgt_share=-; qb_flag=; status=Questionable,0.6130,-158,-132,,,Pick,,,,live
+2026-12-20,NFL,nfl_anytime_td,DAL @ LA,Anytime TD,Kyren Williams,,,team=LA; pos=RB; verdict=Play; shrunk_hit=56%; team_implied=27.5; gl_share=26%; rz_share=31%; rz_tgt_share=-; qb_flag=; status=Active,0.5060,-102,+117,,,Pick,,,,live
+2026-12-20,NFL,nfl_anytime_td,DEN @ LV,Anytime TD,Ashton Jeanty,,,team=LV; pos=RB; verdict=Small stake; shrunk_hit=36%; team_implied=19.5; gl_share=37%; rz_share=38%; rz_tgt_share=-; qb_flag=backup QB; status=Active,0.3730,+168,+202,,,Pick,,,,live
+2026-12-20,NFL,nfl_anytime_td,DEN @ LV,Anytime TD,Jonah Coleman,,,team=DEN; pos=RB; verdict=Play; shrunk_hit=66%; team_implied=26.0; gl_share=34%; rz_share=33%; rz_tgt_share=-; qb_flag=; status=Active,0.5480,-121,-101,,,Pick,,,,live
+2026-12-20,NFL,nfl_anytime_td,DEN @ LV,Anytime TD,RJ Harvey,,,team=DEN; pos=RB; verdict=Small stake; shrunk_hit=46%; team_implied=26.0; gl_share=20%; rz_share=21%; rz_tgt_share=-; qb_flag=; status=Active,0.3880,+158,+189,,,Pick,,,,live
+2026-12-20,NFL,nfl_anytime_td,DET @ MIN,Anytime TD,Aaron Jones Sr.,,,team=MIN; pos=RB; verdict=Small stake; shrunk_hit=36%; team_implied=25.0; gl_share=19%; rz_share=27%; rz_tgt_share=-; qb_flag=; status=Active,0.3780,+165,+197,,,Pick,,,,live
+2026-12-20,NFL,nfl_anytime_td,DET @ MIN,Anytime TD,Amon-Ra St. Brown,,,team=DET; pos=WR; verdict=Small stake; shrunk_hit=42%; team_implied=20.5; gl_share=17%; rz_share=18%; rz_tgt_share=34%; qb_flag=; status=Active,0.3770,+165,+198,,,Pick,,,,live
+2026-12-20,NFL,nfl_anytime_td,DET @ MIN,Anytime TD,Jahmyr Gibbs,,,team=DET; pos=RB; verdict=Small stake; shrunk_hit=69%; team_implied=20.5; gl_share=40%; rz_share=43%; rz_tgt_share=-; qb_flag=; status=Questionable,0.5670,-131,-109,,,Pick,,,,live
+2026-12-20,NFL,nfl_anytime_td,DET @ MIN,Anytime TD,Jordan Mason,,,team=MIN; pos=RB; verdict=Small stake; shrunk_hit=36%; team_implied=25.0; gl_share=20%; rz_share=24%; rz_tgt_share=-; qb_flag=; status=Active,0.3600,+178,+213,,,Pick,,,,live
+2026-12-20,NFL,nfl_anytime_td,DET @ MIN,Anytime TD,Justin Jefferson,,,team=MIN; pos=WR; verdict=Small stake; shrunk_hit=22%; team_implied=25.0; gl_share=19%; rz_share=14%; rz_tgt_share=24%; qb_flag=; status=Active,0.3110,+222,+266,,,Pick,,,,live
+2026-12-20,NFL,nfl_anytime_td,IND @ TEN,Anytime TD,Jonathan Taylor,,,team=IND; pos=RB; verdict=Play; shrunk_hit=56%; team_implied=23.5; gl_share=49%; rz_share=42%; rz_tgt_share=-; qb_flag=backup QB; status=Active,0.5310,-113,+106,,,Pick,,,,live
+2026-12-20,NFL,nfl_anytime_td,IND @ TEN,Anytime TD,Tony Pollard,,,team=TEN; pos=RB; verdict=Small stake; shrunk_hit=31%; team_implied=25.0; gl_share=31%; rz_share=29%; rz_tgt_share=-; qb_flag=; status=Active,0.3940,+154,+185,,,Pick,,,,live
+2026-12-20,NFL,nfl_anytime_td,JAX @ HOU,Anytime TD,Bhayshul Tuten,,,team=JAX; pos=RB; verdict=Play; shrunk_hit=59%; team_implied=19.8; gl_share=45%; rz_share=36%; rz_tgt_share=-; qb_flag=; status=Active,0.4890,+104,+125,,,Pick,,,,live
+2026-12-20,NFL,nfl_anytime_td,JAX @ HOU,Anytime TD,J.K. Dobbins,,,team=JAX; pos=RB; verdict=Small stake; shrunk_hit=37%; team_implied=19.8; gl_share=0%; rz_share=30%; rz_tgt_share=-; qb_flag=; status=Active,0.3100,+223,+267,,,Pick,,,,live
+2026-12-20,NFL,nfl_anytime_td,JAX @ HOU,Anytime TD,Nico Collins,,,team=HOU; pos=WR; verdict=Small stake; shrunk_hit=39%; team_implied=22.8; gl_share=11%; rz_share=14%; rz_tgt_share=25%; qb_flag=; status=Active,0.3360,+198,+237,,,Pick,,,,live
+2026-12-20,NFL,nfl_anytime_td,JAX @ HOU,Anytime TD,Woody Marks,,,team=HOU; pos=RB; verdict=Small stake; shrunk_hit=28%; team_implied=22.8; gl_share=43%; rz_share=49%; rz_tgt_share=-; qb_flag=; status=Active,0.5000,-100,+120,,,Pick,,,,live
+2026-12-20,NFL,nfl_anytime_td,MIA @ GB,Anytime TD,Christian Watson,,,team=GB; pos=WR; verdict=Small stake; shrunk_hit=48%; team_implied=28.0; gl_share=11%; rz_share=9%; rz_tgt_share=17%; qb_flag=; status=Active,0.3660,+173,+208,,,Pick,,,,live
+2026-12-20,NFL,nfl_anytime_td,MIA @ GB,Anytime TD,Josh Jacobs,,,team=GB; pos=RB; verdict=Play; shrunk_hit=62%; team_implied=28.0; gl_share=49%; rz_share=38%; rz_tgt_share=-; qb_flag=; status=Active,0.6140,-159,-133,,,Pick,,,,live
+2026-12-20,NFL,nfl_anytime_td,MIA @ GB,Anytime TD,Matthew Golden,,,team=GB; pos=WR; verdict=Small stake; shrunk_hit=26%; team_implied=28.0; gl_share=6%; rz_share=10%; rz_tgt_share=20%; qb_flag=; status=Active,0.3060,+227,+272,,,Pick,,,,live
+2026-12-20,NFL,nfl_anytime_td,NO @ TB,Anytime TD,Bucky Irving,,,team=TB; pos=RB; verdict=Small stake; shrunk_hit=52%; team_implied=24.5; gl_share=29%; rz_share=38%; rz_tgt_share=-; qb_flag=; status=Questionable,0.5110,-104,+115,,,Pick,,,,live
+2026-12-20,NFL,nfl_anytime_td,NO @ TB,Anytime TD,Sean Tucker,,,team=TB; pos=RB; verdict=Small stake; shrunk_hit=40%; team_implied=24.5; gl_share=29%; rz_share=16%; rz_tgt_share=-; qb_flag=; status=Active,0.3390,+195,+234,,,Pick,,,,live
+2026-12-20,NFL,nfl_anytime_td,NYJ @ ARI,Anytime TD,Trey McBride,,,team=ARI; pos=TE; verdict=Small stake; shrunk_hit=50%; team_implied=19.5; gl_share=14%; rz_share=19%; rz_tgt_share=29%; qb_flag=backup QB; status=Active,0.3250,+208,+249,,,Pick,,,,live
+2026-12-20,NFL,nfl_anytime_td,NYJ @ ARI,Anytime TD,Tyler Allgeier,,,team=ARI; pos=RB; verdict=Small stake; shrunk_hit=44%; team_implied=19.5; gl_share=35%; rz_share=37%; rz_tgt_share=-; qb_flag=backup QB; status=Active,0.3830,+161,+193,,,Pick,,,,live
+2026-12-20,NFL,nfl_either,ATL @ WAS,Either first TD,Bijan Robinson or Jacory Croskey-Merritt,,1,teams=ATL/WAS; spread=5.5; total=41.5; p_home_recv=0.334,0.2385,+319,+403,,,Pick,,,,live
+2026-12-20,NFL,nfl_either,BAL @ PIT,Either first TD,Derrick Henry or Jaylen Warren,,1,teams=BAL/PIT; spread=2.5; total=38.5; p_home_recv=0.455,0.2455,+307,+389,,,Pick,,,,live
+2026-12-20,NFL,nfl_either,CIN @ CAR,Either first TD,Chuba Hubbard or Chase Brown,,1,teams=CAR/CIN; spread=-3.5; total=55.5; p_home_recv=0.330,0.2503,+300,+379,,,Pick,,,,live
+2026-12-20,NFL,nfl_either,CLE @ NYG,Either first TD,Cam Skattebo or Isaiah Likely,,1,teams=NYG; spread=3; total=41.5; p_home_recv=0.525,0.2007,+398,+498,,,Pick,,,,live
+2026-12-20,NFL,nfl_either,DAL @ LA,Either first TD,Javonte Williams (Q) or Kyren Williams,,1,teams=DAL/LA; spread=3.5; total=51.5; p_home_recv=0.303,0.2822,+254,+325,,,Pick,,,,live
+2026-12-20,NFL,nfl_either,DEN @ LV,Either first TD,Jonah Coleman or RJ Harvey,,1,teams=DEN; spread=-6.5; total=44.5; p_home_recv=0.333,0.2427,+312,+394,,,Pick,,,,live
+2026-12-20,NFL,nfl_either,DET @ MIN,Either first TD,Jahmyr Gibbs (Q) or Aaron Jones,,1,teams=DET/MIN; spread=4.5; total=45.5; p_home_recv=0.571,0.2280,+339,+426,,,Pick,,,,live
+2026-12-20,NFL,nfl_either,IND @ TEN,Either first TD,Jonathan Taylor or Tony Pollard,,1,teams=IND/TEN; spread=1.5; total=47.5; p_home_recv=0.538,0.3288,+204,+265,,,Pick,,,,live
+2026-12-20,NFL,nfl_either,JAX @ HOU,Either first TD,Woody Marks or Bhayshul Tuten,,1,teams=HOU/JAX; spread=3.5; total=42.5; p_home_recv=0.436,0.2447,+309,+390,,,Pick,,,,live
+2026-12-20,NFL,nfl_either,MIA @ GB,Either first TD,Josh Jacobs or Matthew Golden,,1,teams=GB; spread=13.5; total=42.5; p_home_recv=0.485,0.3336,+200,+260,,,Pick,,,,live
+2026-12-20,NFL,nfl_either,NO @ TB,Either first TD,Bucky Irving (Q) or Emeka Egbuka,,1,teams=TB; spread=6.5; total=42.5; p_home_recv=0.537,0.2701,+270,+344,,,Pick,,,,live
+2026-12-20,NFL,nfl_either,NYJ @ ARI,Either first TD,Trey McBride or Breece Hall,,1,teams=ARI/NYJ; spread=-4.5; total=43.5; p_home_recv=0.562,0.2233,+348,+437,,,Pick,,,,live
+2026-12-20,NFL,nfl_first_td,ATL @ WAS,First TD,Bijan Robinson,,1,team=ATL; pos=RB; team_first=0.392; share=0.342; status=; spread=5.5; total=41.5; p_home_recv=0.334,0.1340,+646,+795,,,Pick,,,,live
+2026-12-20,NFL,nfl_first_td,ATL @ WAS,First TD,Jacory Croskey-Merritt,,2,team=WAS; pos=RB; team_first=0.556; share=0.188; status=; spread=5.5; total=41.5; p_home_recv=0.334,0.1045,+857,+1048,,,Pick,,,,live
+2026-12-20,NFL,nfl_first_td,BAL @ PIT,First TD,Derrick Henry,,1,team=BAL; pos=RB; team_first=0.435; share=0.310; status=; spread=2.5; total=38.5; p_home_recv=0.455,0.1349,+641,+789,,,Pick,,,,live
+2026-12-20,NFL,nfl_first_td,BAL @ PIT,First TD,Jaylen Warren,,2,team=PIT; pos=RB; team_first=0.503; share=0.220; status=; spread=2.5; total=38.5; p_home_recv=0.455,0.1106,+805,+985,,,Pick,,,,live
+2026-12-20,NFL,nfl_first_td,CIN @ CAR,First TD,Chuba Hubbard,,1,team=CAR; pos=RB; team_first=0.394; share=0.341; status=; spread=-3.5; total=55.5; p_home_recv=0.330,0.1343,+645,+793,,,Pick,,,,live
+2026-12-20,NFL,nfl_first_td,CIN @ CAR,First TD,Chase Brown,,2,team=CIN; pos=RB; team_first=0.576; share=0.201; status=; spread=-3.5; total=55.5; p_home_recv=0.330,0.1160,+762,+935,,,Pick,,,,live
+2026-12-20,NFL,nfl_first_td,CLE @ NYG,First TD,Cam Skattebo,,1,team=NYG; pos=RB; team_first=0.534; share=0.214; status=; spread=3; total=41.5; p_home_recv=0.525,0.1142,+776,+951,,,Pick,,,,live
+2026-12-20,NFL,nfl_first_td,CLE @ NYG,First TD,Isaiah Likely,,2,team=NYG; pos=TE; team_first=0.534; share=0.162; status=; spread=3; total=41.5; p_home_recv=0.525,0.0865,+1056,+1287,,,Pick,,,,live
+2026-12-20,NFL,nfl_first_td,DAL @ LA,First TD,Javonte Williams,,1,team=DAL; pos=RB; team_first=0.456; share=0.313; status=Questionable; spread=3.5; total=51.5; p_home_recv=0.303,0.1425,+602,+742,,,Pick,,,,live
+2026-12-20,NFL,nfl_first_td,DAL @ LA,First TD,Kyren Williams,,2,team=LA; pos=RB; team_first=0.510; share=0.274; status=; spread=3.5; total=51.5; p_home_recv=0.303,0.1396,+616,+759,,,Pick,,,,live
+2026-12-20,NFL,nfl_first_td,DEN @ LV,First TD,Jonah Coleman,,1,team=DEN; pos=RB; team_first=0.640; share=0.235; status=; spread=-6.5; total=44.5; p_home_recv=0.333,0.1503,+565,+698,,,Pick,,,,live
+2026-12-20,NFL,nfl_first_td,DEN @ LV,First TD,RJ Harvey,,2,team=DEN; pos=RB; team_first=0.640; share=0.144; status=; spread=-6.5; total=44.5; p_home_recv=0.333,0.0924,+982,+1199,,,Pick,,,,live
+2026-12-20,NFL,nfl_first_td,DET @ MIN,First TD,Jahmyr Gibbs,,1,team=DET; pos=RB; team_first=0.415; share=0.292; status=Questionable; spread=4.5; total=45.5; p_home_recv=0.571,0.1211,+726,+891,,,Pick,,,,live
+2026-12-20,NFL,nfl_first_td,DET @ MIN,First TD,Aaron Jones,,2,team=MIN; pos=RB; team_first=0.541; share=0.198; status=; spread=4.5; total=45.5; p_home_recv=0.571,0.1069,+836,+1023,,,Pick,,,,live
+2026-12-20,NFL,nfl_first_td,IND @ TEN,First TD,Jonathan Taylor,,1,team=IND; pos=RB; team_first=0.479; share=0.363; status=; spread=1.5; total=47.5; p_home_recv=0.538,0.1736,+476,+591,,,Pick,,,,live
+2026-12-20,NFL,nfl_first_td,IND @ TEN,First TD,Tony Pollard,,2,team=TEN; pos=RB; team_first=0.482; share=0.322; status=; spread=1.5; total=47.5; p_home_recv=0.538,0.1552,+544,+673,,,Pick,,,,live
+2026-12-20,NFL,nfl_first_td,JAX @ HOU,First TD,Woody Marks,,1,team=HOU; pos=RB; team_first=0.518; share=0.297; status=; spread=3.5; total=42.5; p_home_recv=0.436,0.1539,+550,+680,,,Pick,,,,live
+2026-12-20,NFL,nfl_first_td,JAX @ HOU,First TD,Bhayshul Tuten,,2,team=JAX; pos=RB; team_first=0.432; share=0.210; status=; spread=3.5; total=42.5; p_home_recv=0.436,0.0908,+1001,+1221,,,Pick,,,,live
+2026-12-20,NFL,nfl_first_td,MIA @ GB,First TD,Josh Jacobs,,1,team=GB; pos=RB; team_first=0.738; share=0.278; status=; spread=13.5; total=42.5; p_home_recv=0.485,0.2055,+387,+484,,,Pick,,,,live
+2026-12-20,NFL,nfl_first_td,MIA @ GB,First TD,Matthew Golden,,2,team=GB; pos=WR; team_first=0.738; share=0.174; status=; spread=13.5; total=42.5; p_home_recv=0.485,0.1281,+681,+837,,,Pick,,,,live
+2026-12-20,NFL,nfl_first_td,NO @ TB,First TD,Bucky Irving,,1,team=TB; pos=RB; team_first=0.627; share=0.299; status=Questionable; spread=6.5; total=42.5; p_home_recv=0.537,0.1877,+433,+539,,,Pick,,,,live
+2026-12-20,NFL,nfl_first_td,NO @ TB,First TD,Emeka Egbuka,,2,team=TB; pos=WR; team_first=0.627; share=0.131; status=; spread=6.5; total=42.5; p_home_recv=0.537,0.0824,+1114,+1357,,,Pick,,,,live
+2026-12-20,NFL,nfl_first_td,NYJ @ ARI,First TD,Trey McBride,,1,team=ARI; pos=TE; team_first=0.406; share=0.277; status=; spread=-4.5; total=43.5; p_home_recv=0.562,0.1127,+787,+964,,,Pick,,,,live
+2026-12-20,NFL,nfl_first_td,NYJ @ ARI,First TD,Breece Hall,,2,team=NYJ; pos=RB; team_first=0.546; share=0.203; status=; spread=-4.5; total=43.5; p_home_recv=0.562,0.1106,+804,+985,,,Pick,,,,live
+2026-12-20,NFL,nfl_ftd_combo,MIA@GB / DAL@LA,2+ TDs combo 2-leg,Christian Watson 2+ TDs + Kyren Williams 2+ TDs,,,legs=2; type=2+ TDs,0.0109,+9074,+10909,,,Pick,,,,live
+2026-12-20,NFL,nfl_ftd_combo,MIA@GB / DAL@LA,2+ TDs combo 2-leg,Josh Jacobs 2+ TDs + Javonte Williams 2+ TDs (Q),,,legs=2; type=2+ TDs,0.0606,+1550,+1880,,,Pick,,,,live
+2026-12-20,NFL,nfl_ftd_combo,MIA@GB / IND@TEN,First TD combo 2-leg,Matthew Golden GB + Tony Pollard TEN,,,legs=2; type=First TD,0.0199,+4925,+5930,,,Pick,,,,live
+2026-12-20,NFL,nfl_ftd_combo,NE@KC / IND@TEN,First TD combo 2-leg,Kenneth Walker III KC + Jonathan Taylor IND,,,legs=2; type=First TD,0.0316,+3065,+3697,,,Pick,,,,live
+2026-12-20,NFL,nfl_ftd_combo,NO@TB / NE@KC,First TD combo 2-leg,Emeka Egbuka TB + Travis Kelce KC,,,legs=2; type=First TD,0.0075,+13233,+15900,,,Pick,,,,live
+2026-12-20,NFL,nfl_ftd_combo,NO@TB / NE@KC / IND@TEN,First TD combo 3-leg,Bucky Irving TB (Q) + Kenneth Walker III KC + Jonathan Taylor IND,,,legs=3; type=First TD,0.0059,+16849,+20239,,,Pick,,,,live
+2026-12-21,NFL,nfl_2td,NE @ KC,2+ TDs,Kenneth Walker III,,1,team=KC; pos=RB; anytime=53.1%; mult=1.00; status=,0.1760,+468,+582,,,Pick,,,,live
+2026-12-21,NFL,nfl_2td,NE @ KC,2+ TDs,Rashee Rice,,2,team=KC; pos=WR; anytime=35.3%; mult=0.90; status=,0.0640,+1462,+1775,,,Pick,,,,live
+2026-12-21,NFL,nfl_anytime_td,NE @ KC,Anytime TD,Kenneth Walker III,,,team=KC; pos=RB; verdict=Play; shrunk_hit=37%; team_implied=24.5; gl_share=46%; rz_share=45%; rz_tgt_share=-; qb_flag=; status=Active,0.5310,-113,+106,,,Pick,,,,live
+2026-12-21,NFL,nfl_either,NE @ KC,Either first TD,Kenneth Walker III or Travis Kelce,,1,teams=KC; spread=10.5; total=38.5; p_home_recv=0.536,0.2728,+267,+340,,,Pick,,,,live
+2026-12-21,NFL,nfl_first_td,NE @ KC,First TD,Kenneth Walker III,,1,team=KC; pos=RB; team_first=0.690; share=0.264; status=; spread=10.5; total=38.5; p_home_recv=0.536,0.1822,+449,+558,,,Pick,,,,live
+2026-12-21,NFL,nfl_first_td,NE @ KC,First TD,Travis Kelce,,2,team=KC; pos=TE; team_first=0.690; share=0.131; status=; spread=10.5; total=38.5; p_home_recv=0.536,0.0906,+1004,+1225,,,Pick,,,,live
