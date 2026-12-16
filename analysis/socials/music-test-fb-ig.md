@@ -72,3 +72,5 @@ return no views (a sync gap, not zero).
 | 2026-12-10 | 8:10 PM | facebook | 8380735 (sub d0aac521-be3f-4ca0-8b1b-cc531868e442) | Thu lifestyle reel, rendered moving drawn chart, ember palette (building with my son in mind, define risk) | music | once_more_with_you | | |
 | 2026-12-13 | 12:30 PM | instagram | 8500476 (sub 6d2d9d99-a1b5-4064-a8bb-11604f1c214a) | Rendered education reel, plum palette (Friday's last price before the Sunday reopen; reused unposted 12/12 card) | music | soft_as_a_dry_pillow | | |
 | 2026-12-13 | 5:00 PM | facebook | 8500539 (sub 98d67923-b2e2-487c-ab1e-3b6932898711) | Rendered education reel, plum palette (new week, same 5 rules) | music | one_cool_minute | | |
+| 2026-12-16 | 12:30 PM | instagram | 8680016 (sub d803a2a1-bd3b-40d5-b63b-545079d63bd7) | Rendered journey reel, cream palette (learning timeline 8/6/1/3/2 months) | music | old_key | | |
+| 2026-12-16 | 5:00 PM | facebook | 8680020 (sub e1eda212-6a7e-4cba-b087-f4b1f2e96419) | Rendered day-job reel, cream palette (lunch break, phones off the floor, night review) | music | sugar_and_coffee | | |
