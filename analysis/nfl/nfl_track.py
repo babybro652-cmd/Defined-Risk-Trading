@@ -29,7 +29,8 @@ ALIAS = {'LAR': 'LA', 'JAC': 'JAX', 'WSH': 'WAS', 'LVR': 'LV', 'OAK': 'LV', 'SD'
 
 
 def nm(s):
-    s = re.sub(r'\((?:Q|D|O|P)\)', '', str(s))
+    s = re.sub(r'\[[^\]]*\]', '', str(s))          # "[Tim parlay leg]" tags (fixed 12/16)
+    s = re.sub(r'\((?:Q|D|O|P)\)', '', s)
     s = re.sub(r'\b(jr|sr|ii|iii|iv)\.?$', '', s.strip().lower().replace('.', ''))
     return re.sub(r'[^a-z]', '', s)
 
