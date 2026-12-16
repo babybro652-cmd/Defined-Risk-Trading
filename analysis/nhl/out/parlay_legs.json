@@ -1,878 +1,1222 @@
 {
- "date": "2026-12-09",
+ "date": "2026-12-16",
  "sport": "NHL",
  "legs": [
   {
    "player": "Zack Ostapchuk",
    "team": "SJS",
-   "game": "SJS @ LAK",
+   "game": "SJS @ VGK",
    "market": "3+ SOG",
-   "p": 0.067,
+   "p": 0.063,
    "note": "0.8 SOG/G"
   },
   {
-   "player": "Corey Perry",
-   "team": "LAK",
-   "game": "SJS @ LAK",
+   "player": "Jaroslav Chmelar",
+   "team": "NYR",
+   "game": "NYR @ PHI",
    "market": "3+ SOG",
-   "p": 0.167,
-   "note": "1.4 SOG/G"
+   "p": 0.075,
+   "note": "0.8 SOG/G"
+  },
+  {
+   "player": "Brent Burns",
+   "team": "COL",
+   "game": "NYI @ COL",
+   "market": "3+ SOG",
+   "p": 0.271,
+   "note": "1.7 SOG/G"
   },
   {
    "player": "Adam Gaudette",
    "team": "SJS",
-   "game": "SJS @ LAK",
+   "game": "SJS @ VGK",
    "market": "3+ SOG",
-   "p": 0.133,
+   "p": 0.13,
    "note": "1.2 SOG/G"
+  },
+  {
+   "player": "Vladislav Gavrikov",
+   "team": "NYR",
+   "game": "NYR @ PHI",
+   "market": "3+ SOG",
+   "p": 0.217,
+   "note": "1.5 SOG/G"
   },
   {
    "player": "Mason Marchment",
    "team": "SJS",
-   "game": "SJS @ LAK",
+   "game": "SJS @ VGK",
    "market": "3+ SOG",
-   "p": 0.287,
+   "p": 0.289,
    "note": "1.8 SOG/G"
   },
   {
-   "player": "John Tavares",
-   "team": "TOR",
-   "game": "TOR @ DAL",
+   "player": "Brayden Schenn",
+   "team": "NYI",
+   "game": "NYI @ COL",
    "market": "3+ SOG",
-   "p": 0.421,
-   "note": "2.3 SOG/G"
+   "p": 0.218,
+   "note": "1.5 SOG/G"
   },
   {
-   "player": "Oliver Ekman-Larsson",
-   "team": "TOR",
-   "game": "TOR @ DAL",
+   "player": "Nazem Kadri",
+   "team": "COL",
+   "game": "NYI @ COL",
    "market": "3+ SOG",
-   "p": 0.143,
-   "note": "1.1 SOG/G"
+   "p": 0.534,
+   "note": "2.7 SOG/G"
+  },
+  {
+   "player": "Brayden McNabb",
+   "team": "VGK",
+   "game": "SJS @ VGK",
+   "market": "3+ SOG",
+   "p": 0.091,
+   "note": "1.2 SOG/G"
   },
   {
    "player": "Dmitry Orlov",
    "team": "SJS",
-   "game": "SJS @ LAK",
+   "game": "SJS @ VGK",
    "market": "3+ SOG",
-   "p": 0.087,
+   "p": 0.083,
    "note": "1.1 SOG/G"
   },
   {
-   "player": "Brian Dumoulin",
-   "team": "LAK",
-   "game": "SJS @ LAK",
+   "player": "Arshdeep Bains",
+   "team": "VAN",
+   "game": "VAN @ ANA",
    "market": "3+ SOG",
-   "p": 0.055,
-   "note": "0.7 SOG/G"
+   "p": 0.023,
+   "note": "0.5 SOG/G"
   },
   {
-   "player": "Auston Matthews",
-   "team": "TOR",
-   "game": "TOR @ DAL",
+   "player": "Adam Fox",
+   "team": "NYR",
+   "game": "NYR @ PHI",
    "market": "3+ SOG",
-   "p": 0.634,
-   "note": "3.3 SOG/G"
-  },
-  {
-   "player": "Alex DeBrincat",
-   "team": "DET",
-   "game": "DET @ NJD",
-   "market": "3+ SOG",
-   "p": 0.704,
-   "note": "3.4 SOG/G"
-  },
-  {
-   "player": "Sam Steel",
-   "team": "DAL",
-   "game": "TOR @ DAL",
-   "market": "3+ SOG",
-   "p": 0.106,
-   "note": "1.1 SOG/G"
-  },
-  {
-   "player": "Marco Kasper",
-   "team": "DET",
-   "game": "DET @ NJD",
-   "market": "3+ SOG",
-   "p": 0.239,
-   "note": "1.8 SOG/G"
-  },
-  {
-   "player": "Ben Chiarot",
-   "team": "DET",
-   "game": "DET @ NJD",
-   "market": "3+ SOG",
-   "p": 0.059,
-   "note": "1.1 SOG/G"
-  },
-  {
-   "player": "Erik Haula",
-   "team": "LAK",
-   "game": "SJS @ LAK",
-   "market": "3+ SOG",
-   "p": 0.21,
+   "p": 0.208,
    "note": "1.5 SOG/G"
   },
   {
-   "player": "Troy Stecher",
-   "team": "TOR",
-   "game": "TOR @ DAL",
+   "player": "Casey Cizikas",
+   "team": "NYI",
+   "game": "NYI @ COL",
    "market": "3+ SOG",
-   "p": 0.102,
+   "p": 0.072,
+   "note": "0.8 SOG/G"
+  },
+  {
+   "player": "Cutter Gauthier",
+   "team": "ANA",
+   "game": "VAN @ ANA",
+   "market": "3+ SOG",
+   "p": 0.725,
+   "note": "3.9 SOG/G"
+  },
+  {
+   "player": "Logan Stanley",
+   "team": "NYI",
+   "game": "NYI @ COL",
+   "market": "3+ SOG",
+   "p": 0.139,
    "note": "1.0 SOG/G"
   },
   {
-   "player": "Nick Blankenburg",
-   "team": "TOR",
-   "game": "TOR @ DAL",
+   "player": "Jonathan Lekkerim\u00e4ki",
+   "team": "VAN",
+   "game": "VAN @ ANA",
    "market": "3+ SOG",
-   "p": 0.127,
+   "p": 0.157,
+   "note": "1.5 SOG/G"
+  },
+  {
+   "player": "Tristan Luneau",
+   "team": "ANA",
+   "game": "VAN @ ANA",
+   "market": "3+ SOG",
+   "p": 0.198,
+   "note": "1.5 SOG/G"
+  },
+  {
+   "player": "Taylor Raddysh",
+   "team": "NYR",
+   "game": "NYR @ PHI",
+   "market": "3+ SOG",
+   "p": 0.042,
+   "note": "0.6 SOG/G"
+  },
+  {
+   "player": "Pavel Mintyukov",
+   "team": "ANA",
+   "game": "VAN @ ANA",
+   "market": "3+ SOG",
+   "p": 0.114,
    "note": "1.1 SOG/G"
   },
   {
-   "player": "Brandon Duhaime",
-   "team": "TOR",
-   "game": "TOR @ DAL",
+   "player": "Liam Ohgren",
+   "team": "VAN",
+   "game": "VAN @ ANA",
+   "market": "3+ SOG",
+   "p": 0.218,
+   "note": "1.6 SOG/G"
+  },
+  {
+   "player": "Filip Hronek",
+   "team": "VAN",
+   "game": "VAN @ ANA",
+   "market": "3+ SOG",
+   "p": 0.2,
+   "note": "1.6 SOG/G"
+  },
+  {
+   "player": "Nic Dowd",
+   "team": "VGK",
+   "game": "SJS @ VGK",
+   "market": "3+ SOG",
+   "p": 0.023,
+   "note": "0.7 SOG/G"
+  },
+  {
+   "player": "Marc Gatcomb",
+   "team": "VGK",
+   "game": "SJS @ VGK",
+   "market": "3+ SOG",
+   "p": 0.127,
+   "note": "1.3 SOG/G"
+  },
+  {
+   "player": "Elias Pettersson",
+   "team": "VAN",
+   "game": "VAN @ ANA",
    "market": "3+ SOG",
    "p": 0.08,
    "note": "0.8 SOG/G"
   },
   {
-   "player": "Brenden Dillon",
-   "team": "NJD",
-   "game": "DET @ NJD",
+   "player": "Noah Laba",
+   "team": "NYR",
+   "game": "NYR @ PHI",
    "market": "3+ SOG",
-   "p": 0.015,
-   "note": "0.5 SOG/G"
+   "p": 0.04,
+   "note": "0.9 SOG/G"
   },
   {
-   "player": "Anton Johansson",
-   "team": "DET",
-   "game": "DET @ NJD",
+   "player": "Dylan Coghlan",
+   "team": "VGK",
+   "game": "SJS @ VGK",
    "market": "3+ SOG",
-   "p": 0.069,
-   "note": "1.1 SOG/G"
+   "p": 0.167,
+   "note": "1.6 SOG/G"
   },
   {
-   "player": "Trevor Moore",
-   "team": "LAK",
-   "game": "SJS @ LAK",
+   "player": "Cole Knuble",
+   "team": "PHI",
+   "game": "NYR @ PHI",
    "market": "3+ SOG",
-   "p": 0.361,
-   "note": "2.2 SOG/G"
+   "p": 0.15,
+   "note": "1.4 SOG/G"
   },
   {
-   "player": "Zack MacEwen",
-   "team": "TOR",
-   "game": "TOR @ DAL",
+   "player": "Braeden Bowman",
+   "team": "VGK",
+   "game": "SJS @ VGK",
    "market": "3+ SOG",
-   "p": 0.043,
-   "note": "1.1 SOG/G"
-  },
-  {
-   "player": "Mats Zuccarello",
-   "team": "LAK",
-   "game": "SJS @ LAK",
-   "market": "3+ SOG",
-   "p": 0.265,
-   "note": "1.7 SOG/G"
+   "p": 0.137,
+   "note": "1.2 SOG/G"
   },
   {
    "player": "Tyler Toffoli",
    "team": "SJS",
-   "game": "SJS @ LAK",
+   "game": "SJS @ VGK",
    "market": "3+ SOG",
-   "p": 0.304,
+   "p": 0.294,
    "note": "2.0 SOG/G"
   },
   {
-   "player": "Justin Faulk",
-   "team": "DET",
-   "game": "DET @ NJD",
+   "player": "Brock Nelson",
+   "team": "COL",
+   "game": "NYI @ COL",
    "market": "3+ SOG",
-   "p": 0.273,
-   "note": "1.7 SOG/G"
+   "p": 0.378,
+   "note": "2.2 SOG/G"
   },
   {
-   "player": "Tyler Seguin",
-   "team": "DAL",
-   "game": "TOR @ DAL",
+   "player": "Vladimir Tarasenko",
+   "team": "NYR",
+   "game": "NYR @ PHI",
    "market": "3+ SOG",
-   "p": 0.307,
+   "p": 0.3,
    "note": "1.9 SOG/G"
   },
   {
-   "player": "Mikey Anderson",
-   "team": "LAK",
-   "game": "SJS @ LAK",
+   "player": "Jaden Schwartz",
+   "team": "COL",
+   "game": "NYI @ COL",
    "market": "3+ SOG",
-   "p": 0.025,
-   "note": "0.7 SOG/G"
-  },
-  {
-   "player": "Nico Hischier",
-   "team": "NJD",
-   "game": "DET @ NJD",
-   "market": "3+ SOG",
-   "p": 0.429,
-   "note": "2.4 SOG/G"
-  },
-  {
-   "player": "Jesper Boqvist",
-   "team": "NJD",
-   "game": "DET @ NJD",
-   "market": "3+ SOG",
-   "p": 0.087,
-   "note": "1.1 SOG/G"
-  },
-  {
-   "player": "Jason Robertson",
-   "team": "DAL",
-   "game": "TOR @ DAL",
-   "market": "3+ SOG",
-   "p": 0.704,
-   "note": "3.5 SOG/G"
-  },
-  {
-   "player": "Miro Heiskanen",
-   "team": "DAL",
-   "game": "TOR @ DAL",
-   "market": "3+ SOG",
-   "p": 0.262,
-   "note": "1.8 SOG/G"
-  },
-  {
-   "player": "Luca Cagnoni",
-   "team": "SJS",
-   "game": "SJS @ LAK",
-   "market": "3+ SOG",
-   "p": 0.294,
-   "note": "1.8 SOG/G"
-  },
-  {
-   "player": "Easton Cowan",
-   "team": "TOR",
-   "game": "TOR @ DAL",
-   "market": "3+ SOG",
-   "p": 0.233,
+   "p": 0.275,
    "note": "1.7 SOG/G"
   },
   {
-   "player": "Nate Danielson",
-   "team": "DET",
-   "game": "DET @ NJD",
+   "player": "Mikael Granlund",
+   "team": "ANA",
+   "game": "VAN @ ANA",
    "market": "3+ SOG",
-   "p": 0.029,
-   "note": "0.7 SOG/G"
+   "p": 0.312,
+   "note": "1.9 SOG/G"
   },
   {
-   "player": "Lenni Hameenaho",
-   "team": "NJD",
-   "game": "DET @ NJD",
+   "player": "Brendan Gallagher",
+   "team": "VAN",
+   "game": "VAN @ ANA",
    "market": "3+ SOG",
-   "p": 0.167,
+   "p": 0.189,
    "note": "1.4 SOG/G"
   },
   {
-   "player": "Will Smith",
-   "team": "SJS",
-   "game": "SJS @ LAK",
+   "player": "Mark Stone",
+   "team": "VGK",
+   "game": "SJS @ VGK",
    "market": "3+ SOG",
-   "p": 0.462,
-   "note": "2.4 SOG/G"
+   "p": 0.36,
+   "note": "1.9 SOG/G"
   },
   {
-   "player": "Colin Blackwell",
-   "team": "DAL",
-   "game": "TOR @ DAL",
+   "player": "Elias Pettersson",
+   "team": "VAN",
+   "game": "VAN @ ANA",
    "market": "3+ SOG",
-   "p": 0.091,
-   "note": "0.9 SOG/G"
+   "p": 0.224,
+   "note": "1.5 SOG/G"
   },
   {
-   "player": "Emmitt Finnie",
-   "team": "DET",
-   "game": "DET @ NJD",
+   "player": "Owen Tippett",
+   "team": "PHI",
+   "game": "NYR @ PHI",
    "market": "3+ SOG",
-   "p": 0.225,
-   "note": "1.8 SOG/G"
+   "p": 0.444,
+   "note": "2.5 SOG/G"
   },
   {
-   "player": "Joel Edmundson",
-   "team": "LAK",
-   "game": "SJS @ LAK",
+   "player": "Martin Necas",
+   "team": "COL",
+   "game": "NYI @ COL",
    "market": "3+ SOG",
-   "p": 0.123,
+   "p": 0.467,
+   "note": "2.5 SOG/G"
+  },
+  {
+   "player": "Max Sasson",
+   "team": "NYR",
+   "game": "NYR @ PHI",
+   "market": "3+ SOG",
+   "p": 0.115,
    "note": "1.1 SOG/G"
   },
   {
-   "player": "Dougie Hamilton",
-   "team": "NJD",
-   "game": "DET @ NJD",
-   "market": "3+ SOG",
-   "p": 0.494,
-   "note": "2.7 SOG/G"
-  },
-  {
-   "player": "Joel Armia",
-   "team": "LAK",
-   "game": "SJS @ LAK",
-   "market": "3+ SOG",
-   "p": 0.128,
-   "note": "1.4 SOG/G"
-  },
-  {
-   "player": "Stefan Noesen",
-   "team": "NJD",
-   "game": "DET @ NJD",
-   "market": "3+ SOG",
-   "p": 0.105,
-   "note": "1.2 SOG/G"
-  },
-  {
-   "player": "Michael Brandsegg-Nyg\u00e5rd",
-   "team": "DET",
-   "game": "DET @ NJD",
-   "market": "3+ SOG",
-   "p": 0.267,
-   "note": "1.6 SOG/G"
-  },
-  {
-   "player": "Macklin Celebrini",
-   "team": "SJS",
-   "game": "SJS @ LAK",
-   "market": "3+ SOG",
-   "p": 0.663,
-   "note": "3.7 SOG/G"
-  },
-  {
-   "player": "Sam Dickinson",
-   "team": "SJS",
-   "game": "SJS @ LAK",
-   "market": "3+ SOG",
-   "p": 0.086,
-   "note": "1.1 SOG/G"
-  },
-  {
-   "player": "Barclay Goodrow",
-   "team": "SJS",
-   "game": "SJS @ LAK",
-   "market": "3+ SOG",
-   "p": 0.066,
-   "note": "0.7 SOG/G"
-  },
-  {
-   "player": "Justin Hryckowian",
-   "team": "DAL",
-   "game": "TOR @ DAL",
+   "player": "Denver Barkey",
+   "team": "PHI",
+   "game": "NYR @ PHI",
    "market": "3+ SOG",
    "p": 0.125,
    "note": "1.1 SOG/G"
   },
   {
-   "player": "Kiefer Sherwood",
+   "player": "Oliver Bonk",
+   "team": "PHI",
+   "game": "NYR @ PHI",
+   "market": "3+ SOG",
+   "p": 0.038,
+   "note": "0.9 SOG/G"
+  },
+  {
+   "player": "Luca Cagnoni",
    "team": "SJS",
-   "game": "SJS @ LAK",
+   "game": "SJS @ VGK",
+   "market": "3+ SOG",
+   "p": 0.3,
+   "note": "1.8 SOG/G"
+  },
+  {
+   "player": "Leo Carlsson",
+   "team": "ANA",
+   "game": "VAN @ ANA",
+   "market": "3+ SOG",
+   "p": 0.331,
+   "note": "2.2 SOG/G"
+  },
+  {
+   "player": "Cale Makar",
+   "team": "COL",
+   "game": "NYI @ COL",
+   "market": "3+ SOG",
+   "p": 0.512,
+   "note": "2.9 SOG/G"
+  },
+  {
+   "player": "Ryan Poehling",
+   "team": "ANA",
+   "game": "VAN @ ANA",
+   "market": "3+ SOG",
+   "p": 0.114,
+   "note": "1.3 SOG/G"
+  },
+  {
+   "player": "Will Smith",
+   "team": "SJS",
+   "game": "SJS @ VGK",
+   "market": "3+ SOG",
+   "p": 0.472,
+   "note": "2.4 SOG/G"
+  },
+  {
+   "player": "Tom Willander",
+   "team": "VAN",
+   "game": "VAN @ ANA",
+   "market": "3+ SOG",
+   "p": 0.054,
+   "note": "0.8 SOG/G"
+  },
+  {
+   "player": "Sam Malinski",
+   "team": "COL",
+   "game": "NYI @ COL",
+   "market": "3+ SOG",
+   "p": 0.298,
+   "note": "1.9 SOG/G"
+  },
+  {
+   "player": "Noah Cates",
+   "team": "PHI",
+   "game": "NYR @ PHI",
+   "market": "3+ SOG",
+   "p": 0.139,
+   "note": "1.3 SOG/G"
+  },
+  {
+   "player": "Matvei Michkov",
+   "team": "PHI",
+   "game": "NYR @ PHI",
+   "market": "3+ SOG",
+   "p": 0.256,
+   "note": "1.8 SOG/G"
+  },
+  {
+   "player": "Ty Mueller",
+   "team": "VAN",
+   "game": "VAN @ ANA",
+   "market": "3+ SOG",
+   "p": 0.071,
+   "note": "0.8 SOG/G"
+  },
+  {
+   "player": "Ondrej Palat",
+   "team": "NYI",
+   "game": "NYI @ COL",
+   "market": "3+ SOG",
+   "p": 0.078,
+   "note": "1.1 SOG/G"
+  },
+  {
+   "player": "Sean Durzi",
+   "team": "NYR",
+   "game": "NYR @ PHI",
+   "market": "3+ SOG",
+   "p": 0.072,
+   "note": "1.1 SOG/G"
+  },
+  {
+   "player": "Parker Kelly",
+   "team": "COL",
+   "game": "NYI @ COL",
+   "market": "3+ SOG",
+   "p": 0.16,
+   "note": "1.3 SOG/G"
+  },
+  {
+   "player": "Nick Seeler",
+   "team": "PHI",
+   "game": "NYR @ PHI",
+   "market": "3+ SOG",
+   "p": 0.078,
+   "note": "0.9 SOG/G"
+  },
+  {
+   "player": "Jean-Gabriel Pageau",
+   "team": "NYI",
+   "game": "NYI @ COL",
+   "market": "3+ SOG",
+   "p": 0.116,
+   "note": "1.2 SOG/G"
+  },
+  {
+   "player": "Mike Reilly",
+   "team": "COL",
+   "game": "NYI @ COL",
+   "market": "3+ SOG",
+   "p": 0.126,
+   "note": "1.1 SOG/G"
+  },
+  {
+   "player": "Scott Mayfield",
+   "team": "NYI",
+   "game": "NYI @ COL",
+   "market": "3+ SOG",
+   "p": 0.044,
+   "note": "0.8 SOG/G"
+  },
+  {
+   "player": "William Karlsson",
+   "team": "VGK",
+   "game": "SJS @ VGK",
+   "market": "3+ SOG",
+   "p": 0.328,
+   "note": "2.1 SOG/G"
+  },
+  {
+   "player": "Gabriel Landeskog",
+   "team": "COL",
+   "game": "NYI @ COL",
+   "market": "3+ SOG",
+   "p": 0.245,
+   "note": "1.8 SOG/G"
+  },
+  {
+   "player": "Mika Zibanejad",
+   "team": "NYR",
+   "game": "NYR @ PHI",
+   "market": "3+ SOG",
+   "p": 0.394,
+   "note": "2.2 SOG/G"
+  },
+  {
+   "player": "Sean Couturier",
+   "team": "PHI",
+   "game": "NYR @ PHI",
+   "market": "3+ SOG",
+   "p": 0.175,
+   "note": "1.4 SOG/G"
+  },
+  {
+   "player": "Jamie Oleksiak",
+   "team": "VAN",
+   "game": "VAN @ ANA",
+   "market": "3+ SOG",
+   "p": 0.056,
+   "note": "0.9 SOG/G"
+  },
+  {
+   "player": "J.T. Miller",
+   "team": "NYR",
+   "game": "NYR @ PHI",
+   "market": "3+ SOG",
+   "p": 0.288,
+   "note": "2.0 SOG/G"
+  },
+  {
+   "player": "Beckett Sennecke",
+   "team": "ANA",
+   "game": "VAN @ ANA",
+   "market": "3+ SOG",
+   "p": 0.429,
+   "note": "2.4 SOG/G"
+  },
+  {
+   "player": "Macklin Celebrini",
+   "team": "SJS",
+   "game": "SJS @ VGK",
+   "market": "3+ SOG",
+   "p": 0.647,
+   "note": "3.6 SOG/G"
+  },
+  {
+   "player": "Trevor Connelly",
+   "team": "VGK",
+   "game": "SJS @ VGK",
    "market": "3+ SOG",
    "p": 0.353,
    "note": "2.1 SOG/G"
   },
   {
-   "player": "Collin Graf",
+   "player": "Sam Dickinson",
    "team": "SJS",
-   "game": "SJS @ LAK",
+   "game": "SJS @ VGK",
    "market": "3+ SOG",
-   "p": 0.175,
-   "note": "1.3 SOG/G"
-  },
-  {
-   "player": "Arttu Hyry",
-   "team": "DAL",
-   "game": "TOR @ DAL",
-   "market": "3+ SOG",
-   "p": 0.262,
-   "note": "1.6 SOG/G"
-  },
-  {
-   "player": "Ty Dellandrea",
-   "team": "SJS",
-   "game": "SJS @ LAK",
-   "market": "3+ SOG",
-   "p": 0.074,
-   "note": "1.0 SOG/G"
-  },
-  {
-   "player": "Nils Lundkvist",
-   "team": "DAL",
-   "game": "TOR @ DAL",
-   "market": "3+ SOG",
-   "p": 0.094,
-   "note": "0.9 SOG/G"
-  },
-  {
-   "player": "Michael Kesselring",
-   "team": "SJS",
-   "game": "SJS @ LAK",
-   "market": "3+ SOG",
-   "p": 0.173,
-   "note": "1.4 SOG/G"
-  },
-  {
-   "player": "Kirill Marchenko",
-   "team": "TOR",
-   "game": "TOR @ DAL",
-   "market": "3+ SOG",
-   "p": 0.519,
-   "note": "2.7 SOG/G"
-  },
-  {
-   "player": "Morgan Rielly",
-   "team": "TOR",
-   "game": "TOR @ DAL",
-   "market": "3+ SOG",
-   "p": 0.214,
-   "note": "1.5 SOG/G"
-  },
-  {
-   "player": "Scott Laughton",
-   "team": "LAK",
-   "game": "SJS @ LAK",
-   "market": "3+ SOG",
-   "p": 0.147,
-   "note": "1.3 SOG/G"
-  },
-  {
-   "player": "Cody Ceci",
-   "team": "LAK",
-   "game": "SJS @ LAK",
-   "market": "3+ SOG",
-   "p": 0.046,
-   "note": "0.8 SOG/G"
-  },
-  {
-   "player": "Jacob Trouba",
-   "team": "SJS",
-   "game": "SJS @ LAK",
-   "market": "3+ SOG",
-   "p": 0.292,
-   "note": "1.8 SOG/G"
-  },
-  {
-   "player": "Declan Chisholm",
-   "team": "NJD",
-   "game": "DET @ NJD",
-   "market": "3+ SOG",
-   "p": 0.027,
-   "note": "0.7 SOG/G"
-  },
-  {
-   "player": "Esa Lindell",
-   "team": "DAL",
-   "game": "TOR @ DAL",
-   "market": "3+ SOG",
-   "p": 0.104,
+   "p": 0.082,
    "note": "1.1 SOG/G"
   },
   {
-   "player": "Colton Sissons",
-   "team": "TOR",
-   "game": "TOR @ DAL",
-   "market": "3+ SOG",
-   "p": 0.065,
-   "note": "1.1 SOG/G"
-  },
-  {
-   "player": "Teddy Blueger",
-   "team": "TOR",
-   "game": "TOR @ DAL",
-   "market": "3+ SOG",
-   "p": 0.133,
-   "note": "1.2 SOG/G"
-  },
-  {
-   "player": "Jake McCabe",
-   "team": "TOR",
-   "game": "TOR @ DAL",
-   "market": "3+ SOG",
-   "p": 0.098,
-   "note": "1.0 SOG/G"
-  },
-  {
-   "player": "Connor Brown",
-   "team": "NJD",
-   "game": "DET @ NJD",
-   "market": "3+ SOG",
-   "p": 0.243,
-   "note": "1.7 SOG/G"
-  },
-  {
-   "player": "Michael Misa",
+   "player": "Barclay Goodrow",
    "team": "SJS",
-   "game": "SJS @ LAK",
-   "market": "3+ SOG",
-   "p": 0.163,
-   "note": "1.4 SOG/G"
-  },
-  {
-   "player": "Nick Paul",
-   "team": "TOR",
-   "game": "TOR @ DAL",
-   "market": "3+ SOG",
-   "p": 0.097,
-   "note": "1.3 SOG/G"
-  },
-  {
-   "player": "Kirby Dach",
-   "team": "DET",
-   "game": "DET @ NJD",
-   "market": "3+ SOG",
-   "p": 0.041,
-   "note": "0.9 SOG/G"
-  },
-  {
-   "player": "Andrew Copp",
-   "team": "DET",
-   "game": "DET @ NJD",
-   "market": "3+ SOG",
-   "p": 0.175,
-   "note": "1.5 SOG/G"
-  },
-  {
-   "player": "Alex Turcotte",
-   "team": "LAK",
-   "game": "SJS @ LAK",
-   "market": "3+ SOG",
-   "p": 0.092,
-   "note": "1.1 SOG/G"
-  },
-  {
-   "player": "Moritz Seider",
-   "team": "DET",
-   "game": "DET @ NJD",
-   "market": "3+ SOG",
-   "p": 0.349,
-   "note": "2.1 SOG/G"
-  },
-  {
-   "player": "J.T. Compher",
-   "team": "DET",
-   "game": "DET @ NJD",
-   "market": "3+ SOG",
-   "p": 0.115,
-   "note": "1.2 SOG/G"
-  },
-  {
-   "player": "Jack Hughes",
-   "team": "NJD",
-   "game": "DET @ NJD",
-   "market": "3+ SOG",
-   "p": 0.695,
-   "note": "3.8 SOG/G"
-  },
-  {
-   "player": "Thomas Harley",
-   "team": "DAL",
-   "game": "TOR @ DAL",
-   "market": "3+ SOG",
-   "p": 0.248,
-   "note": "1.7 SOG/G"
-  },
-  {
-   "player": "Darnell Nurse",
-   "team": "SJS",
-   "game": "SJS @ LAK",
-   "market": "3+ SOG",
-   "p": 0.309,
-   "note": "1.8 SOG/G"
-  },
-  {
-   "player": "Alexander Wennberg",
-   "team": "SJS",
-   "game": "SJS @ LAK",
-   "market": "3+ SOG",
-   "p": 0.226,
-   "note": "1.5 SOG/G"
-  },
-  {
-   "player": "Albert Johansson",
-   "team": "DET",
-   "game": "DET @ NJD",
-   "market": "3+ SOG",
-   "p": 0.074,
-   "note": "1.0 SOG/G"
-  },
-  {
-   "player": "Dakota Mermis",
-   "team": "TOR",
-   "game": "TOR @ DAL",
-   "market": "3+ SOG",
-   "p": 0.064,
-   "note": "0.7 SOG/G"
-  },
-  {
-   "player": "Joel Kiviranta",
-   "team": "DAL",
-   "game": "TOR @ DAL",
-   "market": "3+ SOG",
-   "p": 0.07,
-   "note": "0.9 SOG/G"
-  },
-  {
-   "player": "Arseny Gritsyuk",
-   "team": "NJD",
-   "game": "DET @ NJD",
-   "market": "3+ SOG",
-   "p": 0.39,
-   "note": "2.4 SOG/G"
-  },
-  {
-   "player": "Andre Lee",
-   "team": "LAK",
-   "game": "SJS @ LAK",
-   "market": "3+ SOG",
-   "p": 0.037,
-   "note": "0.9 SOG/G"
-  },
-  {
-   "player": "Ivar Stenberg",
-   "team": "SJS",
-   "game": "SJS @ LAK",
-   "market": "3+ SOG",
-   "p": 0.206,
-   "note": "1.6 SOG/G"
-  },
-  {
-   "player": "William Nylander",
-   "team": "TOR",
-   "game": "TOR @ DAL",
-   "market": "3+ SOG",
-   "p": 0.443,
-   "note": "2.4 SOG/G"
-  },
-  {
-   "player": "Kevin Fiala",
-   "team": "LAK",
-   "game": "SJS @ LAK",
-   "market": "3+ SOG",
-   "p": 0.404,
-   "note": "2.3 SOG/G"
-  },
-  {
-   "player": "Adrian Kempe",
-   "team": "LAK",
-   "game": "SJS @ LAK",
-   "market": "3+ SOG",
-   "p": 0.547,
-   "note": "2.8 SOG/G"
-  },
-  {
-   "player": "Lucas Raymond",
-   "team": "DET",
-   "game": "DET @ NJD",
-   "market": "3+ SOG",
-   "p": 0.401,
-   "note": "2.3 SOG/G"
-  },
-  {
-   "player": "Quinton Byfield",
-   "team": "LAK",
-   "game": "SJS @ LAK",
-   "market": "3+ SOG",
-   "p": 0.448,
-   "note": "2.3 SOG/G"
-  },
-  {
-   "player": "Viktor Arvidsson",
-   "team": "DET",
-   "game": "DET @ NJD",
-   "market": "3+ SOG",
-   "p": 0.551,
-   "note": "2.7 SOG/G"
-  },
-  {
-   "player": "Luke Evangelista",
-   "team": "NJD",
-   "game": "DET @ NJD",
-   "market": "3+ SOG",
-   "p": 0.442,
-   "note": "2.3 SOG/G"
-  },
-  {
-   "player": "Dakota Joshua",
-   "team": "TOR",
-   "game": "TOR @ DAL",
-   "market": "3+ SOG",
-   "p": 0.052,
-   "note": "0.9 SOG/G"
-  },
-  {
-   "player": "Alex Laferriere",
-   "team": "LAK",
-   "game": "SJS @ LAK",
-   "market": "3+ SOG",
-   "p": 0.503,
-   "note": "2.9 SOG/G"
-  },
-  {
-   "player": "William Wallinder",
-   "team": "DET",
-   "game": "DET @ NJD",
-   "market": "3+ SOG",
-   "p": 0.062,
-   "note": "1.0 SOG/G"
-  },
-  {
-   "player": "Jamie Benn",
-   "team": "DAL",
-   "game": "TOR @ DAL",
-   "market": "3+ SOG",
-   "p": 0.177,
-   "note": "1.3 SOG/G"
-  },
-  {
-   "player": "Darren Raddysh",
-   "team": "TOR",
-   "game": "TOR @ DAL",
-   "market": "3+ SOG",
-   "p": 0.488,
-   "note": "2.7 SOG/G"
-  },
-  {
-   "player": "David Perron",
-   "team": "DAL",
-   "game": "TOR @ DAL",
-   "market": "3+ SOG",
-   "p": 0.159,
-   "note": "1.2 SOG/G"
-  },
-  {
-   "player": "Jonas Siegenthaler",
-   "team": "NJD",
-   "game": "DET @ NJD",
+   "game": "SJS @ VGK",
    "market": "3+ SOG",
    "p": 0.063,
    "note": "0.7 SOG/G"
   },
   {
-   "player": "Timo Meier",
-   "team": "NJD",
-   "game": "DET @ NJD",
-   "market": "3+ SOG",
-   "p": 0.665,
-   "note": "3.5 SOG/G"
-  },
-  {
-   "player": "Mikko Rantanen",
-   "team": "DAL",
-   "game": "TOR @ DAL",
-   "market": "3+ SOG",
-   "p": 0.397,
-   "note": "2.2 SOG/G"
-  },
-  {
-   "player": "Keegan Kolesar",
-   "team": "DET",
-   "game": "DET @ NJD",
-   "market": "3+ SOG",
-   "p": 0.006,
-   "note": "0.6 SOG/G"
-  },
-  {
-   "player": "Roope Hintz",
-   "team": "DAL",
-   "game": "TOR @ DAL",
-   "market": "3+ SOG",
-   "p": 0.293,
-   "note": "2.0 SOG/G"
-  },
-  {
-   "player": "Jack Roslovic",
-   "team": "TOR",
-   "game": "TOR @ DAL",
-   "market": "3+ SOG",
-   "p": 0.418,
-   "note": "2.3 SOG/G"
-  },
-  {
-   "player": "Evan Rodrigues",
-   "team": "NJD",
-   "game": "DET @ NJD",
-   "market": "3+ SOG",
-   "p": 0.29,
-   "note": "1.9 SOG/G"
-  },
-  {
-   "player": "Artemi Panarin",
-   "team": "LAK",
-   "game": "SJS @ LAK",
-   "market": "3+ SOG",
-   "p": 0.558,
-   "note": "2.9 SOG/G"
-  },
-  {
-   "player": "Luke Hughes",
-   "team": "NJD",
-   "game": "DET @ NJD",
-   "market": "3+ SOG",
-   "p": 0.36,
-   "note": "2.2 SOG/G"
-  },
-  {
-   "player": "Nolan Allan",
+   "player": "Kiefer Sherwood",
    "team": "SJS",
-   "game": "SJS @ LAK",
+   "game": "SJS @ VGK",
    "market": "3+ SOG",
-   "p": 0.059,
+   "p": 0.333,
+   "note": "2.1 SOG/G"
+  },
+  {
+   "player": "Stian Solberg",
+   "team": "ANA",
+   "game": "VAN @ ANA",
+   "market": "3+ SOG",
+   "p": 0.385,
+   "note": "2.1 SOG/G"
+  },
+  {
+   "player": "Ryan McLeod",
+   "team": "NYR",
+   "game": "NYR @ PHI",
+   "market": "3+ SOG",
+   "p": 0.053,
+   "note": "1.1 SOG/G"
+  },
+  {
+   "player": "Joseph Veleno",
+   "team": "NYR",
+   "game": "NYR @ PHI",
+   "market": "3+ SOG",
+   "p": 0.055,
+   "note": "0.8 SOG/G"
+  },
+  {
+   "player": "Collin Graf",
+   "team": "SJS",
+   "game": "SJS @ VGK",
+   "market": "3+ SOG",
+   "p": 0.167,
+   "note": "1.3 SOG/G"
+  },
+  {
+   "player": "Ty Dellandrea",
+   "team": "SJS",
+   "game": "SJS @ VGK",
+   "market": "3+ SOG",
+   "p": 0.074,
    "note": "1.0 SOG/G"
   },
   {
-   "player": "Samuel Helenius",
-   "team": "LAK",
-   "game": "SJS @ LAK",
+   "player": "Michael Kesselring",
+   "team": "SJS",
+   "game": "SJS @ VGK",
    "market": "3+ SOG",
-   "p": 0.076,
-   "note": "0.7 SOG/G"
+   "p": 0.183,
+   "note": "1.5 SOG/G"
   },
   {
-   "player": "Brandt Clarke",
-   "team": "LAK",
-   "game": "SJS @ LAK",
+   "player": "Tomas Hertl",
+   "team": "VGK",
+   "game": "SJS @ VGK",
    "market": "3+ SOG",
-   "p": 0.276,
-   "note": "1.8 SOG/G"
+   "p": 0.44,
+   "note": "2.4 SOG/G"
   },
   {
-   "player": "Wyatt Johnston",
-   "team": "DAL",
-   "game": "TOR @ DAL",
+   "player": "Jacob Trouba",
+   "team": "SJS",
+   "game": "SJS @ VGK",
    "market": "3+ SOG",
-   "p": 0.515,
-   "note": "2.7 SOG/G"
+   "p": 0.278,
+   "note": "1.7 SOG/G"
   },
   {
-   "player": "Drew Doughty",
-   "team": "LAK",
-   "game": "SJS @ LAK",
+   "player": "Adam Pelech",
+   "team": "NYI",
+   "game": "NYI @ COL",
    "market": "3+ SOG",
-   "p": 0.087,
+   "p": 0.188,
+   "note": "1.4 SOG/G"
+  },
+  {
+   "player": "Linus Karlsson",
+   "team": "VAN",
+   "game": "VAN @ ANA",
+   "market": "3+ SOG",
+   "p": 0.219,
+   "note": "1.7 SOG/G"
+  },
+  {
+   "player": "Paul Cotter",
+   "team": "VAN",
+   "game": "VAN @ ANA",
+   "market": "3+ SOG",
+   "p": 0.082,
+   "note": "0.8 SOG/G"
+  },
+  {
+   "player": "Brett Kulak",
+   "team": "COL",
+   "game": "NYI @ COL",
+   "market": "3+ SOG",
+   "p": 0.137,
+   "note": "1.1 SOG/G"
+  },
+  {
+   "player": "Ben Hutton",
+   "team": "NYI",
+   "game": "NYI @ COL",
+   "market": "3+ SOG",
+   "p": 0.147,
+   "note": "1.4 SOG/G"
+  },
+  {
+   "player": "Simon Benoit",
+   "team": "PHI",
+   "game": "NYR @ PHI",
+   "market": "3+ SOG",
+   "p": 0.031,
+   "note": "0.8 SOG/G"
+  },
+  {
+   "player": "Cole Reinhardt",
+   "team": "VAN",
+   "game": "VAN @ ANA",
+   "market": "3+ SOG",
+   "p": 0.105,
+   "note": "0.8 SOG/G"
+  },
+  {
+   "player": "Logan O'Connor",
+   "team": "COL",
+   "game": "NYI @ COL",
+   "market": "3+ SOG",
+   "p": 0.051,
+   "note": "1.0 SOG/G"
+  },
+  {
+   "player": "Matthew Schaefer",
+   "team": "NYI",
+   "game": "NYI @ COL",
+   "market": "3+ SOG",
+   "p": 0.552,
+   "note": "3.1 SOG/G"
+  },
+  {
+   "player": "Victor Eklund",
+   "team": "NYI",
+   "game": "NYI @ COL",
+   "market": "3+ SOG",
+   "p": 0.24,
+   "note": "1.3 SOG/G"
+  },
+  {
+   "player": "Michael Misa",
+   "team": "SJS",
+   "game": "SJS @ VGK",
+   "market": "3+ SOG",
+   "p": 0.192,
+   "note": "1.5 SOG/G"
+  },
+  {
+   "player": "Porter Martone",
+   "team": "PHI",
+   "game": "NYR @ PHI",
+   "market": "3+ SOG",
+   "p": 0.248,
+   "note": "1.7 SOG/G"
+  },
+  {
+   "player": "Matthew Robertson",
+   "team": "NYR",
+   "game": "NYR @ PHI",
+   "market": "3+ SOG",
+   "p": 0.118,
+   "note": "1.0 SOG/G"
+  },
+  {
+   "player": "Trevor Zegras",
+   "team": "PHI",
+   "game": "NYR @ PHI",
+   "market": "3+ SOG",
+   "p": 0.333,
+   "note": "1.9 SOG/G"
+  },
+  {
+   "player": "Raphael Lavoie",
+   "team": "VGK",
+   "game": "SJS @ VGK",
+   "market": "3+ SOG",
+   "p": 0.052,
+   "note": "0.9 SOG/G"
+  },
+  {
+   "player": "Judd Caulfield",
+   "team": "ANA",
+   "game": "VAN @ ANA",
+   "market": "3+ SOG",
+   "p": 0.182,
    "note": "1.2 SOG/G"
   },
   {
-   "player": "Tyler Myers",
-   "team": "DAL",
-   "game": "TOR @ DAL",
+   "player": "Shea Theodore",
+   "team": "VGK",
+   "game": "SJS @ VGK",
+   "market": "3+ SOG",
+   "p": 0.285,
+   "note": "1.7 SOG/G"
+  },
+  {
+   "player": "Cam York",
+   "team": "PHI",
+   "game": "NYR @ PHI",
+   "market": "3+ SOG",
+   "p": 0.097,
+   "note": "1.1 SOG/G"
+  },
+  {
+   "player": "Drew Helleson",
+   "team": "ANA",
+   "game": "VAN @ ANA",
    "market": "3+ SOG",
    "p": 0.099,
    "note": "0.9 SOG/G"
   },
   {
-   "player": "Carter Mazur",
-   "team": "DET",
-   "game": "DET @ NJD",
+   "player": "Artturi Lehkonen",
+   "team": "COL",
+   "game": "NYI @ COL",
    "market": "3+ SOG",
-   "p": 0.046,
+   "p": 0.367,
+   "note": "2.3 SOG/G"
+  },
+  {
+   "player": "Rasmus Ristolainen",
+   "team": "PHI",
+   "game": "NYR @ PHI",
+   "market": "3+ SOG",
+   "p": 0.188,
+   "note": "1.3 SOG/G"
+  },
+  {
+   "player": "Bo Horvat",
+   "team": "NYI",
+   "game": "NYI @ COL",
+   "market": "3+ SOG",
+   "p": 0.587,
+   "note": "3.1 SOG/G"
+  },
+  {
+   "player": "Darnell Nurse",
+   "team": "SJS",
+   "game": "SJS @ VGK",
+   "market": "3+ SOG",
+   "p": 0.311,
+   "note": "1.8 SOG/G"
+  },
+  {
+   "player": "Simon Holmstrom",
+   "team": "NYI",
+   "game": "NYI @ COL",
+   "market": "3+ SOG",
+   "p": 0.191,
+   "note": "1.5 SOG/G"
+  },
+  {
+   "player": "Alexander Wennberg",
+   "team": "SJS",
+   "game": "SJS @ VGK",
+   "market": "3+ SOG",
+   "p": 0.232,
+   "note": "1.5 SOG/G"
+  },
+  {
+   "player": "Jackson LaCombe",
+   "team": "ANA",
+   "game": "VAN @ ANA",
+   "market": "3+ SOG",
+   "p": 0.139,
+   "note": "1.3 SOG/G"
+  },
+  {
+   "player": "Matias Maccelli",
+   "team": "NYI",
+   "game": "NYI @ COL",
+   "market": "3+ SOG",
+   "p": 0.112,
+   "note": "1.4 SOG/G"
+  },
+  {
+   "player": "Nikita Nesterenko",
+   "team": "ANA",
+   "game": "VAN @ ANA",
+   "market": "3+ SOG",
+   "p": 0.133,
+   "note": "1.0 SOG/G"
+  },
+  {
+   "player": "Tye Kartye",
+   "team": "NYR",
+   "game": "NYR @ PHI",
+   "market": "3+ SOG",
+   "p": 0.193,
+   "note": "1.6 SOG/G"
+  },
+  {
+   "player": "Ivar Stenberg",
+   "team": "SJS",
+   "game": "SJS @ VGK",
+   "market": "3+ SOG",
+   "p": 0.27,
+   "note": "1.8 SOG/G"
+  },
+  {
+   "player": "Travis Sanheim",
+   "team": "PHI",
+   "game": "NYR @ PHI",
+   "market": "3+ SOG",
+   "p": 0.177,
+   "note": "1.4 SOG/G"
+  },
+  {
+   "player": "Tony DeAngelo",
+   "team": "NYI",
+   "game": "NYI @ COL",
+   "market": "3+ SOG",
+   "p": 0.291,
+   "note": "1.7 SOG/G"
+  },
+  {
+   "player": "Drew O'Connor",
+   "team": "VAN",
+   "game": "VAN @ ANA",
+   "market": "3+ SOG",
+   "p": 0.226,
+   "note": "1.6 SOG/G"
+  },
+  {
+   "player": "Ivan Barbashev",
+   "team": "VGK",
+   "game": "SJS @ VGK",
+   "market": "3+ SOG",
+   "p": 0.217,
+   "note": "1.5 SOG/G"
+  },
+  {
+   "player": "Marcus Pettersson",
+   "team": "NYR",
+   "game": "NYR @ PHI",
+   "market": "3+ SOG",
+   "p": 0.033,
    "note": "0.7 SOG/G"
+  },
+  {
+   "player": "Mitchell Chaffee",
+   "team": "NYI",
+   "game": "NYI @ COL",
+   "market": "3+ SOG",
+   "p": 0.123,
+   "note": "1.1 SOG/G"
+  },
+  {
+   "player": "T.J. Hughes",
+   "team": "COL",
+   "game": "NYI @ COL",
+   "market": "3+ SOG",
+   "p": 0.333,
+   "note": "2.1 SOG/G"
+  },
+  {
+   "player": "Marco Rossi",
+   "team": "VAN",
+   "game": "VAN @ ANA",
+   "market": "3+ SOG",
+   "p": 0.237,
+   "note": "1.6 SOG/G"
+  },
+  {
+   "player": "Christian Dvorak",
+   "team": "PHI",
+   "game": "NYR @ PHI",
+   "market": "3+ SOG",
+   "p": 0.286,
+   "note": "1.7 SOG/G"
+  },
+  {
+   "player": "Alexis Lafreni\u00e8re",
+   "team": "NYR",
+   "game": "NYR @ PHI",
+   "market": "3+ SOG",
+   "p": 0.342,
+   "note": "2.1 SOG/G"
+  },
+  {
+   "player": "Sam Colangelo",
+   "team": "ANA",
+   "game": "VAN @ ANA",
+   "market": "3+ SOG",
+   "p": 0.12,
+   "note": "1.2 SOG/G"
+  },
+  {
+   "player": "Devon Toews",
+   "team": "COL",
+   "game": "NYI @ COL",
+   "market": "3+ SOG",
+   "p": 0.305,
+   "note": "1.8 SOG/G"
+  },
+  {
+   "player": "Jamie Drysdale",
+   "team": "PHI",
+   "game": "NYR @ PHI",
+   "market": "3+ SOG",
+   "p": 0.126,
+   "note": "1.3 SOG/G"
+  },
+  {
+   "player": "Michael Bunting",
+   "team": "PHI",
+   "game": "NYR @ PHI",
+   "market": "3+ SOG",
+   "p": 0.201,
+   "note": "1.6 SOG/G"
+  },
+  {
+   "player": "Will Cuylle",
+   "team": "NYR",
+   "game": "NYR @ PHI",
+   "market": "3+ SOG",
+   "p": 0.402,
+   "note": "2.1 SOG/G"
+  },
+  {
+   "player": "Tyson Foerster",
+   "team": "PHI",
+   "game": "NYR @ PHI",
+   "market": "3+ SOG",
+   "p": 0.366,
+   "note": "2.2 SOG/G"
+  },
+  {
+   "player": "Alex Killorn",
+   "team": "ANA",
+   "game": "VAN @ ANA",
+   "market": "3+ SOG",
+   "p": 0.225,
+   "note": "1.6 SOG/G"
+  },
+  {
+   "player": "Ian Moore",
+   "team": "ANA",
+   "game": "VAN @ ANA",
+   "market": "3+ SOG",
+   "p": 0.134,
+   "note": "1.3 SOG/G"
+  },
+  {
+   "player": "Victor Olofsson",
+   "team": "VGK",
+   "game": "SJS @ VGK",
+   "market": "3+ SOG",
+   "p": 0.284,
+   "note": "2.0 SOG/G"
+  },
+  {
+   "player": "Jeff Malott",
+   "team": "ANA",
+   "game": "VAN @ ANA",
+   "market": "3+ SOG",
+   "p": 0.163,
+   "note": "1.3 SOG/G"
+  },
+  {
+   "player": "Matt Rempe",
+   "team": "NYR",
+   "game": "NYR @ PHI",
+   "market": "3+ SOG",
+   "p": 0.014,
+   "note": "0.5 SOG/G"
+  },
+  {
+   "player": "Frank Vatrano",
+   "team": "ANA",
+   "game": "VAN @ ANA",
+   "market": "3+ SOG",
+   "p": 0.149,
+   "note": "1.3 SOG/G"
+  },
+  {
+   "player": "Emil Heineman",
+   "team": "NYI",
+   "game": "NYI @ COL",
+   "market": "3+ SOG",
+   "p": 0.26,
+   "note": "1.8 SOG/G"
+  },
+  {
+   "player": "Noah Hanifin",
+   "team": "VGK",
+   "game": "SJS @ VGK",
+   "market": "3+ SOG",
+   "p": 0.27,
+   "note": "1.7 SOG/G"
+  },
+  {
+   "player": "Rasmus Andersson",
+   "team": "VGK",
+   "game": "SJS @ VGK",
+   "market": "3+ SOG",
+   "p": 0.284,
+   "note": "1.9 SOG/G"
+  },
+  {
+   "player": "Jack Eichel",
+   "team": "VGK",
+   "game": "SJS @ VGK",
+   "market": "3+ SOG",
+   "p": 0.608,
+   "note": "3.2 SOG/G"
+  },
+  {
+   "player": "A.J. Greer",
+   "team": "ANA",
+   "game": "VAN @ ANA",
+   "market": "3+ SOG",
+   "p": 0.144,
+   "note": "1.4 SOG/G"
+  },
+  {
+   "player": "Matthew Kessel",
+   "team": "NYI",
+   "game": "NYI @ COL",
+   "market": "3+ SOG",
+   "p": 0.042,
+   "note": "0.7 SOG/G"
+  },
+  {
+   "player": "Travis Konecny",
+   "team": "PHI",
+   "game": "NYR @ PHI",
+   "market": "3+ SOG",
+   "p": 0.336,
+   "note": "2.2 SOG/G"
+  },
+  {
+   "player": "Brock Boeser",
+   "team": "VAN",
+   "game": "VAN @ ANA",
+   "market": "3+ SOG",
+   "p": 0.344,
+   "note": "2.0 SOG/G"
+  },
+  {
+   "player": "Mathew Barzal",
+   "team": "NYI",
+   "game": "NYI @ COL",
+   "market": "3+ SOG",
+   "p": 0.405,
+   "note": "2.3 SOG/G"
+  },
+  {
+   "player": "Glenn Gawdin",
+   "team": "NYR",
+   "game": "NYR @ PHI",
+   "market": "3+ SOG",
+   "p": 0.3,
+   "note": "1.6 SOG/G"
+  },
+  {
+   "player": "Parker Wotherspoon",
+   "team": "VGK",
+   "game": "SJS @ VGK",
+   "market": "3+ SOG",
+   "p": 0.035,
+   "note": "0.9 SOG/G"
+  },
+  {
+   "player": "Noah Juulsen",
+   "team": "COL",
+   "game": "NYI @ COL",
+   "market": "3+ SOG",
+   "p": 0.017,
+   "note": "0.5 SOG/G"
+  },
+  {
+   "player": "Nicolas Roy",
+   "team": "COL",
+   "game": "NYI @ COL",
+   "market": "3+ SOG",
+   "p": 0.116,
+   "note": "1.2 SOG/G"
+  },
+  {
+   "player": "Jeremy Lauzon",
+   "team": "VGK",
+   "game": "SJS @ VGK",
+   "market": "3+ SOG",
+   "p": 0.1,
+   "note": "1.1 SOG/G"
+  },
+  {
+   "player": "Mitch Marner",
+   "team": "VGK",
+   "game": "SJS @ VGK",
+   "market": "3+ SOG",
+   "p": 0.452,
+   "note": "2.2 SOG/G"
+  },
+  {
+   "player": "Noel Acciari",
+   "team": "PHI",
+   "game": "NYR @ PHI",
+   "market": "3+ SOG",
+   "p": 0.089,
+   "note": "1.1 SOG/G"
+  },
+  {
+   "player": "Scott Morrow",
+   "team": "NYR",
+   "game": "NYR @ PHI",
+   "market": "3+ SOG",
+   "p": 0.186,
+   "note": "1.4 SOG/G"
+  },
+  {
+   "player": "Nolan Allan",
+   "team": "SJS",
+   "game": "SJS @ VGK",
+   "market": "3+ SOG",
+   "p": 0.059,
+   "note": "1.0 SOG/G"
+  },
+  {
+   "player": "Tyson Hinds",
+   "team": "ANA",
+   "game": "VAN @ ANA",
+   "market": "3+ SOG",
+   "p": 0.123,
+   "note": "1.3 SOG/G"
+  },
+  {
+   "player": "Zachary L'Heureux",
+   "team": "COL",
+   "game": "NYI @ COL",
+   "market": "3+ SOG",
+   "p": 0.175,
+   "note": "1.3 SOG/G"
+  },
+  {
+   "player": "Luke Schenn",
+   "team": "VAN",
+   "game": "VAN @ ANA",
+   "market": "3+ SOG",
+   "p": 0.033,
+   "note": "0.8 SOG/G"
+  },
+  {
+   "player": "Fedor Svechkov",
+   "team": "COL",
+   "game": "NYI @ COL",
+   "market": "3+ SOG",
+   "p": 0.083,
+   "note": "0.9 SOG/G"
   }
  ]
 }

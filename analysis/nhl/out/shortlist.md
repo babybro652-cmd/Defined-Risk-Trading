@@ -1,36 +1,38 @@
-# NHL shortlist 2026-12-09 (not guaranteed)
+# NHL shortlist 2026-12-16 (not guaranteed)
 
-- **Anytime goal: Jason Robertson** (DAL vs TOR). Est 31% (fair +228) = 0.77 x 40% blend; 26-27: 15 G in 29 GP; TOR allows 3.4 GA/G; faces Sergei Bobrovsky (unconfirmed, SV .878); bet only at +260 or longer (never shorter than +150)
-- **Anytime goal: Wyatt Johnston** (DAL vs TOR). Est 30% (fair +231) = 0.77 x 39% blend; 26-27: 11 G in 27 GP; TOR allows 3.4 GA/G; faces Sergei Bobrovsky (unconfirmed, SV .878); bet only at +264 or longer (never shorter than +150)
-- **Anytime goal: Macklin Celebrini** (SJS @ LAK). Est 33% (fair +200) = 0.77 x 43% blend; 26-27: 15 G in 32 GP; LAK allows 3.1 GA/G; faces Darcy Kuemper (unconfirmed, SV .891); bet only at +230 or longer (never shorter than +150)
-- **Anytime goal: Artemi Panarin** (LAK vs SJS). Est 27% (fair +274) = 0.77 x 35% blend; 26-27: 11 G in 23 GP; SJS allows 3.7 GA/G; faces Yaroslav Askarov (unconfirmed, SV .885); bet only at +312 or longer (never shorter than +150)
-- **First goal: Mikko Rantanen** (DAL vs TOR). Scored first in 1/64 games in 25-26, 2/29 in 26-27; 0.44 goals/G (blend); DAL scores first 53%; Top 6 PP1
-- **First goal: Jack Hughes** (NJD vs DET). Scored first in 3/61 games in 25-26, 1/31 in 26-27; 0.47 goals/G (blend); NJD scores first 52%; Top 6
-- **First goal: Adrian Kempe** (LAK vs SJS). Scored first in 9/81 games in 25-26, 2/26 in 26-27; 0.38 goals/G (blend); LAK scores first 47%; Top 6
-- **SOG over 2.5: Jason Robertson** (DAL vs TOR). Over 2.5 in 70% of games (blend); 3.5 SOG/G; L5: 3 5 4 5 6; TOR allows 30.7 SA/G
-- **SOG over 2.5: Alex DeBrincat** (DET @ NJD). Over 2.5 in 70% of games (blend); 3.4 SOG/G; L5: 1 3 5 2 2; NJD allows 26.7 SA/G
-- **SOG over 1.5: Jack Hughes** (NJD vs DET). Over 1.5 in 93% of games (blend); 3.8 SOG/G; L5: 5 5 2 4 7; DET allows 26.5 SA/G; fair -1300 is shorter than -300, so take over 2.5 instead (69%, fair -228)
-- **SOG over 1.5: Wyatt Johnston** (DAL vs TOR). Over 1.5 in 80% of games (blend); 2.7 SOG/G; L5: 5 3 6 2 3; TOR allows 30.7 SA/G; fair -394 is shorter than -300, so take over 2.5 instead (52%, fair -106)
-- **SOG over 1.5: Alex Laferriere** (LAK vs SJS). Over 1.5 in 80% of games (blend); 2.9 SOG/G; L5: 3 2 7 4 3; SJS allows 30.0 SA/G; fair -394 is shorter than -300, so take over 2.5 instead (50%, fair -101)
+- **Anytime goal: Cutter Gauthier** (ANA vs VAN). Est 38% (fair +166) = 0.77 x 49% blend; 26-27: 28 G in 34 GP; VAN allows 4.1 GA/G; faces Leevi Merilainen (unconfirmed, SV .868); bet only at +192 or longer (never shorter than +150)
+- **Anytime goal: Beckett Sennecke** (ANA vs VAN). Est 26% (fair +285) = 0.77 x 34% blend; 26-27: 17 G in 31 GP; VAN allows 4.1 GA/G; faces Leevi Merilainen (unconfirmed, SV .868); bet only at +324 or longer (never shorter than +150)
+- **Anytime goal: Mark Stone** (VGK vs SJS). Est 29% (fair +248) = 0.77 x 37% blend; 26-27: 13 G in 30 GP; SJS allows 3.7 GA/G; faces Yaroslav Askarov (unconfirmed, SV .884); bet only at +283 or longer (never shorter than +150)
+- **Anytime goal: Leo Carlsson** (ANA vs VAN). Est 23% (fair +333) = 0.77 x 30% blend; 26-27: 9 G in 30 GP; VAN allows 4.1 GA/G; faces Leevi Merilainen (unconfirmed, SV .868); bet only at +376 or longer (never shorter than +150)
+- **First goal: Artturi Lehkonen** (COL vs NYI). Scored first in 4/70 games in 25-26, 1/33 in 26-27; 0.48 goals/G (blend); COL scores first 56%; Top 6
+- **First goal: Martin Necas** (COL vs NYI). Scored first in 9/78 games in 25-26, 1/29 in 26-27; 0.45 goals/G (blend); COL scores first 56%; Top 6 PP1
+- **First goal: Stian Solberg** (ANA vs VAN). Scored first in 0/0 games in 25-26, 1/13 in 26-27; 0.31 goals/G (blend); ANA scores first 50%; 2nd pair
+- **SOG over 2.5: Cutter Gauthier** (ANA vs VAN). Over 2.5 in 72% of games (blend); 3.9 SOG/G; L5: 3 3 3 2 2; VAN allows 29.8 SA/G
+- **SOG over 1.5: Jack Eichel** (VGK vs SJS). Over 1.5 in 81% of games (blend); 3.2 SOG/G; L5: 3 2 5 1 4; SJS allows 30.0 SA/G; fair -418 is shorter than -300, so take over 2.5 instead (61%, fair -155)
+- **SOG over 1.5: Cale Makar** (COL vs NYI). Over 1.5 in 83% of games (blend); 2.9 SOG/G; L5: 5 2 4 7 4; NYI allows 28.4 SA/G; fair -479 is shorter than -300, so take over 2.5 instead (51%, fair -105)
+- **SOG over 1.5: Bo Horvat** (NYI @ COL). Over 1.5 in 88% of games (blend); 3.1 SOG/G; L5: 2 3 8 3 1; COL allows 26.3 SA/G; fair -735 is shorter than -300, so take over 2.5 instead (59%, fair -142)
+- **SOG over 1.5: Nazem Kadri** (COL vs NYI). Over 1.5 in 78% of games (blend); 2.7 SOG/G; L5: 1 3 1 3 4; NYI allows 28.4 SA/G; fair -351 is shorter than -300, so take over 2.5 instead (53%, fair -115)
 
 ## Goalies
 
-- DET @ NJD 7:00 ET: Daniil Tarasov (Confirmed) / Connor Hellebuyck (Unconfirmed)
-- TOR @ DAL 7:30 ET: Sergei Bobrovsky (Unconfirmed) / Jake Oettinger (Unconfirmed)
-- SJS @ LAK 9:30 ET: Yaroslav Askarov (Unconfirmed) / Darcy Kuemper (Unconfirmed)
+- NYR @ PHI 7:30 ET: Dylan Garand (Unconfirmed) / Joseph Woll (Unconfirmed)
+- NYI @ COL 9:00 ET: Semyon Varlamov (Unconfirmed) / Scott Wedgewood (Unconfirmed)
+- VAN @ ANA 9:00 ET: Leevi Merilainen (Unconfirmed) / Ville Husso (Unconfirmed)
+- SJS @ VGK 10:00 ET: Yaroslav Askarov (Unconfirmed) / Carter Hart (Unconfirmed)
 
 ## StarTool check (side by side, no blend)
 
 - No StarTool cards saved for this slate yet. Add lines to out/startool/star_bomb.txt (date|AWAY @ HOME|star,star|bomb,bomb) and rerun.
 
 <!-- parlays:begin -->
-## Parlays 2026-12-13 (2-3 legs, $0.10 to $0.20)
+## Parlays 2026-12-16 (2-3 legs, $0.10 to $0.20)
 
 Only categories that beat their price season to date: NBA 3+ threes, NHL 3+ SOG, NFL receptions, soccer 1+ shot on target. No points overs, no first basket / first goal / anytime goal legs. Fair = product of the leg chances (no correlation boost). Take only at the minimum price or longer (fair with a 10% cushion). Legs from the same game are correlated and marked.
 
-### NBA
-- **2-leg #1:** Michael Porter Jr. 3+ threes (69%, NO @ SAC) + Duncan Robinson 3+ threes (62%, DET @ IND). Fair +137 (42%); take +160 or longer.
-- **2-leg #2:** Michael Porter Jr. 3+ threes (69%, NO @ SAC) + Fred VanVleet 3+ threes (60%, HOU @ CHI). Fair +143 (41%); take +167 or longer.
-- **2-leg #3:** Duncan Robinson 3+ threes (62%, DET @ IND) + Fred VanVleet 3+ threes (60%, HOU @ CHI). Fair +171 (37%); take +198 or longer.
+### NHL
+- **2-leg #1:** Cutter Gauthier 3+ SOG (72%, VAN @ ANA) + Macklin Celebrini 3+ SOG (65%, SJS @ VGK). Fair +113 (47%); take +135 or longer.
+- **2-leg #2:** Cutter Gauthier 3+ SOG (72%, VAN @ ANA) + Jack Eichel 3+ SOG (61%, SJS @ VGK). Fair +127 (44%); take +150 or longer.
+- **2-leg #3:** Macklin Celebrini 3+ SOG (65%, SJS @ VGK) + Bo Horvat 3+ SOG (59%, NYI @ COL). Fair +163 (38%); take +190 or longer.
+- **3-leg #4:** Jack Eichel 3+ SOG (61%, SJS @ VGK) + Bo Horvat 3+ SOG (59%, NYI @ COL) + Matthew Schaefer 3+ SOG (55%, NYI @ COL). Fair +408 (20%); take +458 or longer; same game, correlated, fair price is optimistic.
 
 <!-- parlays:end -->

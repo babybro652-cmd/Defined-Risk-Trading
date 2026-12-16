@@ -26,21 +26,21 @@ date,game,scope,team,player,pos,model_pct,fair,take_at,fd_price,first_scorer,res
 2026-12-12,ATL@POR,game,POR,Ja Morant,G,11.1,+798,+977,,Jayson Kent,L
 2026-12-12,ATL@POR,team,ATL,Nickeil Alexander-Walker,G,9.7,+931,+1137,,Dyson Daniels (ATL first),L
 2026-12-12,ATL@POR,team,POR,Ja Morant,G,11.1,+798,+977,,Jayson Kent (POR first),L
-2026-12-13,BOS@BKN,game,BKN,Mikel Brown Jr.,G,10.7,+834,+1020,,,
-2026-12-13,BOS@BKN,team,BOS,Derrick White,G,8.4,+1092,+1330,,,
-2026-12-13,BOS@BKN,team,BKN,Mikel Brown Jr.,G,10.7,+834,+1020,,,
-2026-12-13,TOR@OKC,game,OKC,Shai Gilgeous-Alexander,G,11.6,+761,+934,,,
-2026-12-13,TOR@OKC,team,TOR,Ja'Kobe Walter,G,7.2,+1279,+1555,,,
-2026-12-13,TOR@OKC,team,OKC,Shai Gilgeous-Alexander,G,11.6,+761,+934,,,
-2026-12-13,DET@IND,game,IND,Andrew Nembhard,G,11.1,+798,+978,,,
-2026-12-13,DET@IND,team,DET,Isaiah Joe,G,11.0,+809,+991,,,
-2026-12-13,DET@IND,team,IND,Andrew Nembhard,G,11.1,+798,+978,,,
-2026-12-13,HOU@CHI,game,HOU,Amen Thompson,G,11.2,+794,+972,,,
-2026-12-13,HOU@CHI,team,HOU,Amen Thompson,G,11.2,+794,+972,,,
-2026-12-13,HOU@CHI,team,CHI,Buddy Hield,G,8.1,+1130,+1376,,,
-2026-12-13,LAC@SA,game,SA,Devin Vassell,G,11.1,+799,+979,,,
-2026-12-13,LAC@SA,team,LAC,Darius Garland,G,8.7,+1055,+1286,,,
-2026-12-13,LAC@SA,team,SA,Devin Vassell,G,11.1,+799,+979,,,
-2026-12-13,NO@SAC,game,NO,Jeremiah Fears,G,10.0,+898,+1098,,,
-2026-12-13,NO@SAC,team,NO,Jeremiah Fears,G,10.0,+898,+1098,,,
-2026-12-13,NO@SAC,team,SAC,Zach LaVine,G,9.1,+1001,+1222,,,
+2026-12-13,BOS@BKN,game,BKN,Mikel Brown Jr.,G,10.7,+834,+1020,,Ron Harper Jr.,L
+2026-12-13,BOS@BKN,team,BOS,Derrick White,G,8.4,+1092,+1330,,Ron Harper Jr. (BOS first),L
+2026-12-13,BOS@BKN,team,BKN,Mikel Brown Jr.,G,10.7,+834,+1020,,Mikel Brown Jr. (BKN first),W
+2026-12-13,TOR@OKC,game,OKC,Shai Gilgeous-Alexander,G,11.6,+761,+934,,Ja'Kobe Walter,L
+2026-12-13,TOR@OKC,team,TOR,Ja'Kobe Walter,G,7.2,+1279,+1555,,Ja'Kobe Walter (TOR first),W
+2026-12-13,TOR@OKC,team,OKC,Shai Gilgeous-Alexander,G,11.6,+761,+934,,Aday Mara (OKC first),L
+2026-12-13,DET@IND,game,IND,Andrew Nembhard,G,11.1,+798,+978,,Ivica Zubac,L
+2026-12-13,DET@IND,team,DET,Isaiah Joe,G,11.0,+809,+991,,Ausar Thompson (DET first),L
+2026-12-13,DET@IND,team,IND,Andrew Nembhard,G,11.1,+798,+978,,Ivica Zubac (IND first),L
+2026-12-13,HOU@CHI,game,HOU,Amen Thompson,G,11.2,+794,+972,,Isaac Okoro,L
+2026-12-13,HOU@CHI,team,HOU,Amen Thompson,G,11.2,+794,+972,,Amen Thompson (HOU first),W
+2026-12-13,HOU@CHI,team,CHI,Buddy Hield,G,8.1,+1130,+1376,,Isaac Okoro (CHI first),L
+2026-12-13,LAC@SA,game,SA,Devin Vassell,G,11.1,+799,+979,,Derrick Jones Jr.,L
+2026-12-13,LAC@SA,team,LAC,Darius Garland,G,8.7,+1055,+1286,,Derrick Jones Jr. (LAC first),L
+2026-12-13,LAC@SA,team,SA,Devin Vassell,G,11.1,+799,+979,,Julian Champagnie (SA first),L
+2026-12-13,NO@SAC,game,NO,Jeremiah Fears,G,10.0,+898,+1098,,De'Andre Hunter,L
+2026-12-13,NO@SAC,team,NO,Jeremiah Fears,G,10.0,+898,+1098,,Zion Williamson (NO first),L
+2026-12-13,NO@SAC,team,SAC,Zach LaVine,G,9.1,+1001,+1222,,De'Andre Hunter (SAC first),L

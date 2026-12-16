@@ -713,21 +713,21 @@ date,game,rank,player,p,result,odds,pnl_1,tip_raw,tip_cal,team,p_raw,rule_pass,f
 2026-12-12,ORL @ PHI,1,Wendell Carter Jr.,0.1341,L,,,0.62,0.5609,ORL,0.1341,N,,Jalen Suggs,ORL
 2026-12-12,ORL @ PHI,2,Desmond Bane,0.123,L,,,0.62,0.5609,ORL,0.123,N,,Jalen Suggs,ORL
 2026-12-12,ORL @ PHI,3,Franz Wagner,0.112,L,,,0.62,0.5609,ORL,0.112,N,,Jalen Suggs,ORL
-2026-12-13,BOS @ BKN,1,Jayson Tatum,0.1738,,,,0.8627,0.7148,BOS,0.1896,Y,,,
-2026-12-13,BOS @ BKN,2,Derrick White,0.1137,,,,0.8627,0.7148,BOS,0.1241,Y,,,
-2026-12-13,BOS @ BKN,3,Day'Ron Sharpe,0.1092,,,,0.1373,0.2852,BKN,0.0936,Y,,,
-2026-12-13,DET @ IND,1,Ivica Zubac,0.1489,,,,0.6381,0.5704,IND,0.1568,N,,,
-2026-12-13,DET @ IND,2,John Collins,0.1324,,,,0.3619,0.4296,DET,0.1248,N,,,
-2026-12-13,DET @ IND,3,Andrew Nembhard,0.1113,,,,0.6381,0.5704,IND,0.1163,N,,,
-2026-12-13,HOU @ CHI,1,Alperen Sengun,0.1622,,,,0.6747,0.5902,HOU,0.1724,N,,,
-2026-12-13,HOU @ CHI,2,Jalen Smith,0.1399,,,,0.3253,0.4098,CHI,0.1281,N,,,
-2026-12-13,HOU @ CHI,3,Kevin Durant,0.1379,,,,0.6747,0.5902,HOU,0.1452,N,,,
-2026-12-13,LAC @ SA,1,Brook Lopez,0.1324,,,,0.6358,0.5692,LAC,0.1394,N,800,,
-2026-12-13,LAC @ SA,2,Luke Kornet,0.1242,,,,0.3642,0.4308,SA,0.1172,N,800,,
-2026-12-13,LAC @ SA,3,Brandon Ingram,0.118,,,,0.6358,0.5692,LAC,0.1232,N,550,,
-2026-12-13,NO @ SAC,1,Domantas Sabonis,0.1762,,,,0.5538,0.527,SAC,0.18,N,,,
-2026-12-13,NO @ SAC,2,Michael Porter Jr.,0.1216,,,,0.4462,0.473,NO,0.1192,N,,,
-2026-12-13,NO @ SAC,3,Jeremiah Fears,0.1002,,,,0.4462,0.473,NO,0.0983,N,,,
-2026-12-13,TOR @ OKC,1,Scottie Barnes,0.1627,,,,0.5577,0.5289,TOR,0.1661,N,,,
-2026-12-13,TOR @ OKC,2,Aday Mara,0.1499,,,,0.4423,0.4711,OKC,0.1461,N,,,
-2026-12-13,TOR @ OKC,3,RJ Barrett,0.1106,,,,0.5577,0.5289,TOR,0.1129,N,,,
+2026-12-13,BOS @ BKN,1,Jayson Tatum,0.1738,L,,,0.8627,0.7148,BOS,0.1896,Y,,Ron Harper Jr.,BKN
+2026-12-13,BOS @ BKN,2,Derrick White,0.1137,L,,,0.8627,0.7148,BOS,0.1241,Y,,Ron Harper Jr.,BKN
+2026-12-13,BOS @ BKN,3,Day'Ron Sharpe,0.1092,L,,,0.1373,0.2852,BKN,0.0936,Y,,Ron Harper Jr.,BKN
+2026-12-13,DET @ IND,1,Ivica Zubac,0.1489,W,,,0.6381,0.5704,IND,0.1568,N,,Ivica Zubac,IND
+2026-12-13,DET @ IND,2,John Collins,0.1324,L,,,0.3619,0.4296,DET,0.1248,N,,Ivica Zubac,IND
+2026-12-13,DET @ IND,3,Andrew Nembhard,0.1113,L,,,0.6381,0.5704,IND,0.1163,N,,Ivica Zubac,IND
+2026-12-13,HOU @ CHI,1,Alperen Sengun,0.1622,L,,,0.6747,0.5902,HOU,0.1724,N,,Isaac Okoro,HOU
+2026-12-13,HOU @ CHI,2,Jalen Smith,0.1399,L,,,0.3253,0.4098,CHI,0.1281,N,,Isaac Okoro,HOU
+2026-12-13,HOU @ CHI,3,Kevin Durant,0.1379,L,,,0.6747,0.5902,HOU,0.1452,N,,Isaac Okoro,HOU
+2026-12-13,LAC @ SA,1,Brook Lopez,0.1324,L,,-1.0,0.6358,0.5692,LAC,0.1394,N,800,Derrick Jones Jr.,SA
+2026-12-13,LAC @ SA,2,Luke Kornet,0.1242,L,,-1.0,0.3642,0.4308,SA,0.1172,N,800,Derrick Jones Jr.,SA
+2026-12-13,LAC @ SA,3,Brandon Ingram,0.118,L,,-1.0,0.6358,0.5692,LAC,0.1232,N,550,Derrick Jones Jr.,SA
+2026-12-13,NO @ SAC,1,Domantas Sabonis,0.1762,L,,,0.5538,0.527,SAC,0.18,N,,De'Andre Hunter,SAC
+2026-12-13,NO @ SAC,2,Michael Porter Jr.,0.1216,L,,,0.4462,0.473,NO,0.1192,N,,De'Andre Hunter,SAC
+2026-12-13,NO @ SAC,3,Jeremiah Fears,0.1002,L,,,0.4462,0.473,NO,0.0983,N,,De'Andre Hunter,SAC
+2026-12-13,TOR @ OKC,1,Scottie Barnes,0.1627,L,,,0.5577,0.5289,TOR,0.1661,N,,Ja'Kobe Walter,TOR
+2026-12-13,TOR @ OKC,2,Aday Mara,0.1499,L,,,0.4423,0.4711,OKC,0.1461,N,,Ja'Kobe Walter,TOR
+2026-12-13,TOR @ OKC,3,RJ Barrett,0.1106,L,,,0.5577,0.5289,TOR,0.1129,N,,Ja'Kobe Walter,TOR

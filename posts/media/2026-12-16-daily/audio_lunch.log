@@ -1,0 +1,33 @@
+{
+  "video": "lunch.mp4",
+  "duration_s": 19.2,
+  "music": "sugar_and_coffee.mp3",
+  "integrated_lufs": -17.8,
+  "true_peak_dbfs": -5.8,
+  "clipped_samples": 0,
+  "target_lufs": -18.0,
+  "checks": [
+    {
+      "check": "audio stream present",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "loudness near target",
+      "pass": true,
+      "detail": "-17.8 LUFS (target -18)"
+    },
+    {
+      "check": "no clipping",
+      "pass": true,
+      "detail": "0 clipped samples, true peak -5.8 dBFS"
+    },
+    {
+      "check": "length matches video",
+      "pass": true,
+      "detail": "19.20 s vs 19.20 s"
+    }
+  ],
+  "contact_sheet": "sheet_lunch.png"
+}
+AUDIO QA: PASS

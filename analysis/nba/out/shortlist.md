@@ -80,13 +80,14 @@ Best player + method (fair price; bet only if the book pays more):
 - NO @ SAC 9:00 ET: Yves Missi vs Domantas Sabonis; away wins tip 47%, away scores first 49%; raw tip 45% (before the 12/13 calibration)
 
 <!-- parlays:begin -->
-## Parlays 2026-12-13 (2-3 legs, $0.10 to $0.20)
+## Parlays 2026-12-16 (2-3 legs, $0.10 to $0.20)
 
 Only categories that beat their price season to date: NBA 3+ threes, NHL 3+ SOG, NFL receptions, soccer 1+ shot on target. No points overs, no first basket / first goal / anytime goal legs. Fair = product of the leg chances (no correlation boost). Take only at the minimum price or longer (fair with a 10% cushion). Legs from the same game are correlated and marked.
 
-### NBA
-- **2-leg #1:** Michael Porter Jr. 3+ threes (69%, NO @ SAC) + Duncan Robinson 3+ threes (62%, DET @ IND). Fair +137 (42%); take +160 or longer.
-- **2-leg #2:** Michael Porter Jr. 3+ threes (69%, NO @ SAC) + Fred VanVleet 3+ threes (60%, HOU @ CHI). Fair +143 (41%); take +167 or longer.
-- **2-leg #3:** Duncan Robinson 3+ threes (62%, DET @ IND) + Fred VanVleet 3+ threes (60%, HOU @ CHI). Fair +171 (37%); take +198 or longer.
+### NHL
+- **2-leg #1:** Cutter Gauthier 3+ SOG (72%, VAN @ ANA) + Macklin Celebrini 3+ SOG (65%, SJS @ VGK). Fair +113 (47%); take +135 or longer.
+- **2-leg #2:** Cutter Gauthier 3+ SOG (72%, VAN @ ANA) + Jack Eichel 3+ SOG (61%, SJS @ VGK). Fair +127 (44%); take +150 or longer.
+- **2-leg #3:** Macklin Celebrini 3+ SOG (65%, SJS @ VGK) + Bo Horvat 3+ SOG (59%, NYI @ COL). Fair +163 (38%); take +190 or longer.
+- **3-leg #4:** Jack Eichel 3+ SOG (61%, SJS @ VGK) + Bo Horvat 3+ SOG (59%, NYI @ COL) + Matthew Schaefer 3+ SOG (55%, NYI @ COL). Fair +408 (20%); take +458 or longer; same game, correlated, fair price is optimistic.
 
 <!-- parlays:end -->
