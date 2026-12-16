@@ -130,3 +130,22 @@ cards and combos stand (committed files kept). 4:25 rosters (NYG@SEA, LA@SF) not
 Tim's legs: Bowers Q (expected active, official list not confirmed), Hampton, Jeanty, McCaffrey, Kittle, JSN, Charbonnet:
 no injury designation, active. Jacobs (Q) / Cook: SNF, check about 6:50 PM. Meyers / Tuten (Q): Monday.
 Lesson: ESPN core game roster didNotPlay is unreliable even inside 90 min; confirm a star's inactive with a news source.
+
+## RESULTS (graded 12/16 catch-up; Tuesday routine missed, system paused 12/13 night to 12/16)
+Runs: `build_tracker.py --week 14` (all 14 Week 14 games incl. MNF), `first_td_data.py --download`, `nfl_track.py grade --week 14`.
+Fix: `nfl_track.nm()` now strips "[Tim parlay leg]" tags; before the fix every Tim leg graded Void/L by name mismatch.
+
+First TDs: CLE R. Sanders, BUF J. Cook (rec), CHI K. Raymond, DEN P. Bryant, HOU X. Hutchinson, IND Q. Watkins, CIN Burrow (rush),
+LAC McConkey, SF Kittle, MIN J. Mason, CAR Tremble, SEA Charbonnet, JAX Dobbins (MNF), BAL Cuevas, DET Goff (rush).
+
+Tim's slips (all $1, all lost, -$5.00 plus $0.03 Bet Protect+):
+- 12-leg +25041: L. Gibbs void (inactive). Missed: K. Walker 0 TD, McCaffrey 0 TD, Golden 4 rec (6+), Bowers 3 rec (6+). 7 of 11 live legs hit.
+- 7-leg ATD +2679: L. Gibbs void; K. Walker and McCaffrey 0 TD (Cook 2, Jacobs 1, Henry 1, Hampton 1 hit).
+- 5-leg receptions +1046: L. St. Brown 10, Olave 7, JSN 7 hit; Golden 4, Bowers 3 missed.
+- Either-pair 5-leg +27204: L, 3 of 5 (Jacobs/Cook W via Cook, CMC/Kittle W via Kittle, JSN/Charbonnet W via Charbonnet; Jeanty/Hampton L McConkey; Meyers/Tuten L Dobbins). Our top MNF pair was Tuten or Dobbins (W).
+- Anytime 4-leg +889 boosted: L. Cook 2 TD, Charbonnet 1 TD hit; McCaffrey 0, Jeanty 0.
+KYM: Tim London Higher 56.5 rec yds W (126 yds); entered OVER $44,000 / UNDER $66,000 (reversed), so he keeps $44,000 of $110,000 (planned split would keep $66,000).
+Girlfriend Cook Higher 93.5 rush yds W (96 yds), keeps $130,000 of $200,000.
+
+Model (nfl_track.csv): first TD top 2 per game 3 of 30 (Cook, Charbonnet, Dobbins) vs 3.9 expected; either top pair 3 of 15;
+anytime TD Play/Small 18 of 35 (51%) vs 43% expected; 2+ TD 3 of 28 (Cook, Hubbard 3, JSN 3); first TD combos 0 of 20.

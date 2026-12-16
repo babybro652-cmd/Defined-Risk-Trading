@@ -56,25 +56,25 @@ date,sport,model,game,market,pick,line,rank,inputs,model_p,fair,take_at,book_pri
 2026-12-12,NCAAB,cbb_spread,Mississippi St at Marquette,Spread,MARQ -8.5,-8.5,,bpi=86.3; fair_line=MARQ -12.0; gap=3.5,0.6248,-167,-139,,,Pick,W,"73-59, by 14",,backfill:picks-md
 2026-12-12,NCAAB,cbb_spread,UNC at Georgetown,Spread,UNC +2.5,+2.5,,bpi=57.8; fair_line=UNC -2.2; gap=4.7,0.6654,-199,-166,,,Pick,W,won 79-71 at Georgetown,,backfill:picks-md
 2026-12-12,NCAAB,cbb_spread,Villanova vs Wisconsin (neutral),Spread,WIS +4.5,+4.5,,bpi=48.5; fair_line=VILL -0.4; gap=4.1,0.6453,-182,-152,,,Pick,L,"lost 60-52, by 8",,backfill:picks-md
-2026-12-13,NCAAB,cbb_ml,CCSU game,Moneyline,Central Conn ML -120,,,fair CCSU -3.5 (near miss); listed=-120,0.6248,-167,-139,,,Pick,,,,live
-2026-12-13,NCAAB,cbb_ml,CCSU game,Moneyline (parlay leg),Central Conn ML [Tim parlay leg],,,"near-miss spread CCSU -1.5 gap 2.0 -> fair CCSU -3.5; win% from fair line, sd 11",0.6248,-167,-139,-120,,Parlay leg,,,,live:slip
-2026-12-13,NCAAB,cbb_ml,Drexel @ NJIT,Moneyline,Drexel ML -177,,,fair DREX -5.7 (near miss); listed=-177,0.6978,-231,-192,,,Pick,,,,live
-2026-12-13,NCAAB,cbb_ml,Drexel @ NJIT,Moneyline (parlay leg),Drexel ML [Tim parlay leg],,,"near-miss spread Drexel -3.5 gap 2.2 -> fair DREX -5.7; win% from fair line, sd 11",0.6978,-231,-192,-177,,Parlay leg,,,,live:slip
-2026-12-13,NCAAB,cbb_ml,East Carolina @ App State,Moneyline,App State ML -220,,,bpi_app=80.4; listed=-220,0.8040,-410,-342,,,Pick,,,,live
-2026-12-13,NCAAB,cbb_ml,Portland game,Moneyline,Portland ML -156,,,no BPI logged; listed=-156,,,,,,Pick,,,,live
-2026-12-13,NCAAB,cbb_ml,Portland game,Moneyline (parlay leg),Portland ML [Tim parlay leg],,,BPI not recorded in the picks file,,,,-156,,Parlay leg,,,,live:slip
-2026-12-13,NCAAB,cbb_ml,Radford @ Virginia Tech,Moneyline,Radford ML +1560,,,bpi_rad=8.3; listed=+1560,0.0830,+1105,+1326,,,Pick,,,,live
-2026-12-13,NCAAB,cbb_ml,UMES game,Moneyline,UMES ML +700,,,NOT placed (tracking only); no BPI logged; listed=+700,,,,,,Pick,,,,live
-2026-12-13,NCAAB,cbb_parlay,6 games,Parlay (6 legs),"CBB 6-leg: RAD +19.5, APP -4.5, HOU -10.5, Drexel ML, Portland ML, CCSU ML",,,legs=6; payout=32.50; model product of 5 known legs=0.1167,,,,+3150,1.00,Yes,,,,live:slip
-2026-12-13,NCAAB,cbb_spread,,Spread,App State -5.5,-5.5,,bpi=80.4; fair_line=APP -9.4 (80.4%); gap=3.9,0.6385,-177,-147,,,Pick,,,,backfill:picks-md
-2026-12-13,NCAAB,cbb_spread,,Spread,Houston -10.5,-10.5,,bpi=89.1; fair_line=HOU -13.6 (89.1%); gap=3.1,0.6110,-157,-131,,,Pick,,,,backfill:picks-md
-2026-12-13,NCAAB,cbb_spread,,Spread,Radford +19.5,+19.5,,bpi=91.7; fair_line=RAD +15.2 (VT 91.7%); gap=4.3,0.6521,-187,-156,,,Pick,,,,backfill:picks-md
-2026-12-13,NCAAB,cbb_spread,East Carolina @ App State,Spread (parlay leg),App State -4.5 [Tim parlay leg],,,"bpi_app=80.4; fair_line=APP -9.4; gap=4.9 (picked at -5.5, gap 3.9); sd=11",0.6720,-205,-171,-115,,Parlay leg,,,,live:slip
-2026-12-13,NCAAB,cbb_spread,East Carolina @ App State,Spread,App State -5.5,,,bpi_app=80.4; fair_line=APP -9.4; gap=3.9; stake_plan=0.75,0.6385,-177,-147,,,Pick,,,,live
-2026-12-13,NCAAB,cbb_spread,LSU vs Houston (Houston),Spread,Houston -10.5,,,bpi_hou=89.1; fair_line=HOU -13.6; gap=3.1; stake_plan=0.50,0.6110,-157,-131,,,Pick,,,,live
-2026-12-13,NCAAB,cbb_spread,LSU vs Houston (Houston),Spread (parlay leg),Houston -10.5 [Tim parlay leg],,,bpi_hou=89.1; fair_line=HOU -13.6; gap=3.1; sd=11,0.6110,-157,-131,-109,,Parlay leg,,,,live:slip
-2026-12-13,NCAAB,cbb_spread,Radford @ Virginia Tech,Spread,Radford +19.5,,,bpi_vt=91.7; fair_line=RAD +15.2; gap=4.3; stake_plan=0.75,0.6521,-187,-156,,,Pick,,,,live
-2026-12-13,NCAAB,cbb_spread,Radford @ Virginia Tech,Spread (parlay leg),Radford +19.5 [Tim parlay leg],,,bpi_vt=91.7; fair_line=RAD +15.2; gap=4.3; sd=11,0.6521,-187,-156,-108,,Parlay leg,,,,live:slip
+2026-12-13,NCAAB,cbb_ml,CCSU game,Moneyline,Central Conn ML -120,,,fair CCSU -3.5 (near miss); listed=-120,0.6248,-167,-139,,,Pick,L,lost 69-53 at L-MD,,live
+2026-12-13,NCAAB,cbb_ml,CCSU game,Moneyline (parlay leg),Central Conn ML [Tim parlay leg],,,"near-miss spread CCSU -1.5 gap 2.0 -> fair CCSU -3.5; win% from fair line, sd 11",0.6248,-167,-139,-120,,Parlay leg,L,lost 69-53 at L-MD,-1.00,live:slip
+2026-12-13,NCAAB,cbb_ml,Drexel @ NJIT,Moneyline,Drexel ML -177,,,fair DREX -5.7 (near miss); listed=-177,0.6978,-231,-192,,,Pick,W,won 62-50,,live
+2026-12-13,NCAAB,cbb_ml,Drexel @ NJIT,Moneyline (parlay leg),Drexel ML [Tim parlay leg],,,"near-miss spread Drexel -3.5 gap 2.2 -> fair DREX -5.7; win% from fair line, sd 11",0.6978,-231,-192,-177,,Parlay leg,W,won 62-50,0.56,live:slip
+2026-12-13,NCAAB,cbb_ml,East Carolina @ App State,Moneyline,App State ML -220,,,bpi_app=80.4; listed=-220,0.8040,-410,-342,,,Pick,W,won 89-62,,live
+2026-12-13,NCAAB,cbb_ml,Portland game,Moneyline,Portland ML -156,,,no BPI logged; listed=-156,,,,,,Pick,L,lost 89-72 to EWU,,live
+2026-12-13,NCAAB,cbb_ml,Portland game,Moneyline (parlay leg),Portland ML [Tim parlay leg],,,BPI not recorded in the picks file,,,,-156,,Parlay leg,L,lost 89-72 to EWU,-1.00,live:slip
+2026-12-13,NCAAB,cbb_ml,Radford @ Virginia Tech,Moneyline,Radford ML +1560,,,bpi_rad=8.3; listed=+1560,0.0830,+1105,+1326,,,Pick,L,lost 86-48,,live
+2026-12-13,NCAAB,cbb_ml,UMES game,Moneyline,UMES ML +700,,,NOT placed (tracking only); no BPI logged; listed=+700,,,,,,Pick,L,lost 75-42 to American,,live
+2026-12-13,NCAAB,cbb_parlay,6 games,Parlay (6 legs),"CBB 6-leg: RAD +19.5, APP -4.5, HOU -10.5, Drexel ML, Portland ML, CCSU ML",,,legs=6; payout=32.50; model product of 5 known legs=0.1167,,,,+3150,1.00,Yes,L,"2 of 6 legs (App St, Drexel W)",-1.00,live:slip
+2026-12-13,NCAAB,cbb_spread,,Spread,App State -5.5,-5.5,,bpi=80.4; fair_line=APP -9.4 (80.4%); gap=3.9,0.6385,-177,-147,,,Pick,W,won 89-62 (by 27),,backfill:picks-md
+2026-12-13,NCAAB,cbb_spread,,Spread,Houston -10.5,-10.5,,bpi=89.1; fair_line=HOU -13.6 (89.1%); gap=3.1,0.6110,-157,-131,,,Pick,L,lost 76-63 to LSU,,backfill:picks-md
+2026-12-13,NCAAB,cbb_spread,,Spread,Radford +19.5,+19.5,,bpi=91.7; fair_line=RAD +15.2 (VT 91.7%); gap=4.3,0.6521,-187,-156,,,Pick,L,lost 86-48 (by 38),,backfill:picks-md
+2026-12-13,NCAAB,cbb_spread,East Carolina @ App State,Spread (parlay leg),App State -4.5 [Tim parlay leg],,,"bpi_app=80.4; fair_line=APP -9.4; gap=4.9 (picked at -5.5, gap 3.9); sd=11",0.6720,-205,-171,-115,,Parlay leg,W,won 89-62 (by 27),0.87,live:slip
+2026-12-13,NCAAB,cbb_spread,East Carolina @ App State,Spread,App State -5.5,,,bpi_app=80.4; fair_line=APP -9.4; gap=3.9; stake_plan=0.75,0.6385,-177,-147,,,Pick,W,won 89-62 (by 27),,live
+2026-12-13,NCAAB,cbb_spread,LSU vs Houston (Houston),Spread,Houston -10.5,,,bpi_hou=89.1; fair_line=HOU -13.6; gap=3.1; stake_plan=0.50,0.6110,-157,-131,,,Pick,L,lost 76-63 to LSU,,live
+2026-12-13,NCAAB,cbb_spread,LSU vs Houston (Houston),Spread (parlay leg),Houston -10.5 [Tim parlay leg],,,bpi_hou=89.1; fair_line=HOU -13.6; gap=3.1; sd=11,0.6110,-157,-131,-109,,Parlay leg,L,lost 76-63 to LSU,-1.00,live:slip
+2026-12-13,NCAAB,cbb_spread,Radford @ Virginia Tech,Spread,Radford +19.5,,,bpi_vt=91.7; fair_line=RAD +15.2; gap=4.3; stake_plan=0.75,0.6521,-187,-156,,,Pick,L,lost 86-48 (by 38),,live
+2026-12-13,NCAAB,cbb_spread,Radford @ Virginia Tech,Spread (parlay leg),Radford +19.5 [Tim parlay leg],,,bpi_vt=91.7; fair_line=RAD +15.2; gap=4.3; sd=11,0.6521,-187,-156,-108,,Parlay leg,L,lost 86-48 (by 38),-1.00,live:slip
 2026-12-16,NCAAB,cbb_ml,Alabama @ South Florida,Moneyline,South Florida ML,,,bpi_usf=30.0; fair_line=ALA -5.8 vs -7.5; gap=1.7; ev_at_+276=+12.8%; tip=7:00 PM ESPN2,0.3000,+233,260,276,0.25,Pick,,,,live
 2026-12-16,NCAAB,cbb_ml,Louisiana Tech @ Troy,Moneyline,Troy ML,,,bpi_troy=49.0; fair_line=LT -0.3 vs -2.5; gap=2.2; ev_at_+128=+11.7%; tip=8:30 PM ESPN+,0.4900,+104,120,128,0.25,Pick,,,,live
 2026-12-16,NCAAB,cbb_ml,Oakland @ Toledo,Moneyline,Toledo ML,,,bpi_tol=84.1; ev_at_-239=+19.3%; tip=7:00 PM,0.8410,-529,-352,-239,0.50,Pick,,,,live
