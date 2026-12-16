@@ -1,0 +1,418 @@
+{
+ "combos_fb_2026-12-16": [
+  {
+   "section": "2-leg",
+   "legs": [
+    {
+     "label": "Bam Adebayo",
+     "game": "MIA@MEM",
+     "p": 0.2218
+    },
+    {
+     "label": "Victor Wembanyama",
+     "game": "SA@TOR",
+     "p": 0.22
+    }
+   ],
+   "p": 0.048796,
+   "fair": "+1949",
+   "take": "+2359"
+  },
+  {
+   "section": "2-leg",
+   "legs": [
+    {
+     "label": "Giannis Antetokounmpo",
+     "game": "MIA@MEM",
+     "p": 0.1384
+    },
+    {
+     "label": "Victor Wembanyama",
+     "game": "SA@TOR",
+     "p": 0.22
+    }
+   ],
+   "p": 0.030448,
+   "fair": "+3184",
+   "take": "+3841"
+  },
+  {
+   "section": "2-leg",
+   "legs": [
+    {
+     "label": "Bam Adebayo",
+     "game": "MIA@MEM",
+     "p": 0.2218
+    },
+    {
+     "label": "Devin Vassell",
+     "game": "SA@TOR",
+     "p": 0.1096
+    }
+   ],
+   "p": 0.02430928,
+   "fair": "+4014",
+   "take": "+4836"
+  },
+  {
+   "section": "2-leg",
+   "legs": [
+    {
+     "label": "Giannis Antetokounmpo",
+     "game": "MIA@MEM",
+     "p": 0.1384
+    },
+    {
+     "label": "Devin Vassell",
+     "game": "SA@TOR",
+     "p": 0.1096
+    }
+   ],
+   "p": 0.01516864,
+   "fair": "+6493",
+   "take": "+7811"
+  },
+  {
+   "section": "3-leg",
+   "legs": [
+    {
+     "label": "Bam Adebayo",
+     "game": "MIA@MEM",
+     "p": 0.2218
+    },
+    {
+     "label": "Victor Wembanyama",
+     "game": "SA@TOR",
+     "p": 0.22
+    },
+    {
+     "label": "Karl-Anthony Towns",
+     "game": "NY@NO",
+     "p": 0.183
+    }
+   ],
+   "p": 0.008929668,
+   "fair": "+11099",
+   "take": "+13338"
+  },
+  {
+   "section": "3-leg",
+   "legs": [
+    {
+     "label": "Bam Adebayo",
+     "game": "MIA@MEM",
+     "p": 0.2218
+    },
+    {
+     "label": "Victor Wembanyama",
+     "game": "SA@TOR",
+     "p": 0.22
+    },
+    {
+     "label": "Jalen Brunson",
+     "game": "NY@NO",
+     "p": 0.1583
+    }
+   ],
+   "p": 0.0077244068,
+   "fair": "+12846",
+   "take": "+15435"
+  },
+  {
+   "section": "3-leg",
+   "legs": [
+    {
+     "label": "Giannis Antetokounmpo",
+     "game": "MIA@MEM",
+     "p": 0.1384
+    },
+    {
+     "label": "Victor Wembanyama",
+     "game": "SA@TOR",
+     "p": 0.22
+    },
+    {
+     "label": "Karl-Anthony Towns",
+     "game": "NY@NO",
+     "p": 0.183
+    }
+   ],
+   "p": 0.0055719839999999994,
+   "fair": "+17847",
+   "take": "+21436"
+  },
+  {
+   "section": "3-leg",
+   "legs": [
+    {
+     "label": "Bam Adebayo",
+     "game": "MIA@MEM",
+     "p": 0.2218
+    },
+    {
+     "label": "Devin Vassell",
+     "game": "SA@TOR",
+     "p": 0.1096
+    },
+    {
+     "label": "Karl-Anthony Towns",
+     "game": "NY@NO",
+     "p": 0.183
+    }
+   ],
+   "p": 0.00444859824,
+   "fair": "+22379",
+   "take": "+26875"
+  },
+  {
+   "section": "4-leg",
+   "legs": [
+    {
+     "label": "Bam Adebayo",
+     "game": "MIA@MEM",
+     "p": 0.2218
+    },
+    {
+     "label": "Victor Wembanyama",
+     "game": "SA@TOR",
+     "p": 0.22
+    },
+    {
+     "label": "Karl-Anthony Towns",
+     "game": "NY@NO",
+     "p": 0.183
+    },
+    {
+     "label": "Ivica Zubac",
+     "game": "GS@IND",
+     "p": 0.1709
+    }
+   ],
+   "p": 0.0015260802612,
+   "fair": "+65427",
+   "take": "+78533"
+  },
+  {
+   "section": "4-leg",
+   "legs": [
+    {
+     "label": "Bam Adebayo",
+     "game": "MIA@MEM",
+     "p": 0.2218
+    },
+    {
+     "label": "Victor Wembanyama",
+     "game": "SA@TOR",
+     "p": 0.22
+    },
+    {
+     "label": "Jalen Brunson",
+     "game": "NY@NO",
+     "p": 0.1583
+    },
+    {
+     "label": "Ivica Zubac",
+     "game": "GS@IND",
+     "p": 0.1709
+    }
+   ],
+   "p": 0.00132010112212,
+   "fair": "+75652",
+   "take": "+90802"
+  },
+  {
+   "section": "4-leg",
+   "legs": [
+    {
+     "label": "Bam Adebayo",
+     "game": "MIA@MEM",
+     "p": 0.2218
+    },
+    {
+     "label": "Victor Wembanyama",
+     "game": "SA@TOR",
+     "p": 0.22
+    },
+    {
+     "label": "Karl-Anthony Towns",
+     "game": "NY@NO",
+     "p": 0.183
+    },
+    {
+     "label": "Andrew Nembhard",
+     "game": "GS@IND",
+     "p": 0.1158
+    }
+   ],
+   "p": 0.0010340555544,
+   "fair": "+96607",
+   "take": "+115948"
+  },
+  {
+   "section": "4-leg",
+   "legs": [
+    {
+     "label": "Giannis Antetokounmpo",
+     "game": "MIA@MEM",
+     "p": 0.1384
+    },
+    {
+     "label": "Victor Wembanyama",
+     "game": "SA@TOR",
+     "p": 0.22
+    },
+    {
+     "label": "Karl-Anthony Towns",
+     "game": "NY@NO",
+     "p": 0.183
+    },
+    {
+     "label": "Ivica Zubac",
+     "game": "GS@IND",
+     "p": 0.1709
+    }
+   ],
+   "p": 0.0009522520655999999,
+   "fair": "+104914",
+   "take": "+125917"
+  },
+  {
+   "section": "4-leg",
+   "legs": [
+    {
+     "label": "Bam Adebayo",
+     "game": "MIA@MEM",
+     "p": 0.2218
+    },
+    {
+     "label": "Devin Vassell",
+     "game": "SA@TOR",
+     "p": 0.1096
+    },
+    {
+     "label": "Karl-Anthony Towns",
+     "game": "NY@NO",
+     "p": 0.183
+    },
+    {
+     "label": "Ivica Zubac",
+     "game": "GS@IND",
+     "p": 0.1709
+    }
+   ],
+   "p": 0.0007602654392159999,
+   "fair": "+131433",
+   "take": "+157740"
+  }
+ ],
+ "combos_method_2026-12-16": [
+  {
+   "section": "2-leg",
+   "legs": [
+    {
+     "label": "Bam Adebayo - Other",
+     "game": "MIA@MEM",
+     "p": 0.11125740437165207
+    },
+    {
+     "label": "Luka Doncic - Other",
+     "game": "LAL@MIN",
+     "p": 0.10231009561970154
+    }
+   ],
+   "p": 0.011382755679663525,
+   "fair": "+8685",
+   "take": "+10442"
+  },
+  {
+   "section": "2-leg",
+   "legs": [
+    {
+     "label": "Bam Adebayo - Other",
+     "game": "MIA@MEM",
+     "p": 0.11125740437165207
+    },
+    {
+     "label": "Jalen Brunson - Other",
+     "game": "NY@NO",
+     "p": 0.08222262503455849
+    }
+   ],
+   "p": 0.009147875841968597,
+   "fair": "+10831",
+   "take": "+13018"
+  },
+  {
+   "section": "2-leg",
+   "legs": [
+    {
+     "label": "Luka Doncic - Other",
+     "game": "LAL@MIN",
+     "p": 0.10231009561970154
+    },
+    {
+     "label": "Jalen Brunson - Other",
+     "game": "NY@NO",
+     "p": 0.08222262503455849
+    }
+   ],
+   "p": 0.008412204629388544,
+   "fair": "+11787",
+   "take": "+14165"
+  },
+  {
+   "section": "2-leg",
+   "legs": [
+    {
+     "label": "Bam Adebayo - Other",
+     "game": "MIA@MEM",
+     "p": 0.11125740437165207
+    },
+    {
+     "label": "Karl-Anthony Towns - Layup",
+     "game": "NY@NO",
+     "p": 0.05893217040568068
+    }
+   ],
+   "p": 0.006556640313323923,
+   "fair": "+15152",
+   "take": "+18202"
+  },
+  {
+   "section": "2-leg",
+   "legs": [
+    {
+     "label": "Klay Thompson - Three Point FG",
+     "game": "MIA@MEM",
+     "p": 0.058820608402405675
+    },
+    {
+     "label": "Luka Doncic - Other",
+     "game": "LAL@MIN",
+     "p": 0.10231009561970154
+    }
+   ],
+   "p": 0.006017942070059144,
+   "fair": "+16517",
+   "take": "+19840"
+  },
+  {
+   "section": "2-leg",
+   "legs": [
+    {
+     "label": "Bam Adebayo - Other",
+     "game": "MIA@MEM",
+     "p": 0.11125740437165207
+    },
+    {
+     "label": "LaMelo Ball - Three Point FG",
+     "game": "LAL@MIN",
+     "p": 0.05340061042193098
+    }
+   ],
+   "p": 0.0059412133074058324,
+   "fair": "+16732",
+   "take": "+20098"
+  }
+ ]
+}

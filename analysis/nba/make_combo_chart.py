@@ -130,7 +130,14 @@ def draw_card(ax, x0, ytop, combo, title):
             ha='left', va='center', fontsize=15, fontweight='bold', color=GREEN)
 
 
+DUMP = {}   # 12/16: also write the combos as data (out/combos_<out>.json) for model_track logging and reports
+
+
 def render(sections, heading, name):
+    import math as _m
+    DUMP[name] = [dict(section=st, legs=[dict(label=L['label'], game=L['game'], p=L['p']) for L in c],
+                       p=_m.prod(L['p'] for L in c), fair=am(_m.prod(L['p'] for L in c)),
+                       take=take(_m.prod(L['p'] for L in c))) for st, cs in sections for c in cs]
     rows = []   # (section title, [combos]) laid out 2 per row
     H = 1.6
     layout = []
@@ -173,3 +180,4 @@ if m_legs:
     if METHOD3:
         secs.append(("3-leg (strong edge only)", fb_combos(3, 4, m_games)))
     render(secs, f"First Basket Method Combos  {date}", f"combos_method_{out}")
+json.dump(DUMP, open(f'analysis/nba/out/combos_{out}.json', 'w'), indent=1)
