@@ -388,7 +388,7 @@ Shortcut: instead of a new flow, open the v3 flow and change the File in the Run
 4. Type HOURS MISSED = 8, run the flow: PIT STATUS turns IN PROGRESS. Type HOURS MADE UP = 8, run again: back to ON SCHEDULE.
 5. Type RT1 DATE = today. On the two log rows type CATEGORY, START TIME and END TIME, and pick issues. ROAD TEST and ROADTEST SUMMARY update on the tracker. Make one machine take 30 minutes: OVER TIME shows OVER and ROAD TEST shows Auto Fail.
 6. Type RT2 DATE = today, run the flow: two ROAD TEST # 2 rows appear (same machines).
-7. INCIDENTS: in the first empty row pick BADGE 99999 and TYPE Near Miss. Leave DATE, LOCATION, EQUIPMENT blank. Run the flow: DATE = today, LOCATION = Main, EQUIPMENT = END RIDER (no Teams message). CHARGED TO lists all three trainers (Main charges beginning, middle and ending).
+7. INCIDENTS: in the first empty row pick BADGE 99999 and TYPE Near Miss. Leave DATE, LOCATION, EQUIPMENT blank. Run the flow: DATE = today, LOCATION = Campus South (the test row is still in a Campus South phase), EQUIPMENT = END RIDER (no Teams message). CHARGED TO shows the beginning trainer. Change LOCATION to Main: CHARGED TO lists all three trainers (Main charges beginning, middle and ending).
 8. PIT TRACKER: set PIT STATUS and COMP STATUS to COMPLETED, add a sign-off date, run again. STATUS DATE fills, the row shows on the COMPLETED tab, and the sign-off message posts with "Trainers: X (start), Y (middle), Z (end)".
 9. Clean up: clear the test row's typed cells (select, press Delete). Do not delete table rows; the formula columns must stay. PIT TRACKER: the dark green (typed) columns, MOVED TO PIT, STATUS DATE. CORRECTIONS LOG: BADGE, ROAD TEST #, PIT TYPE, CATEGORY, times, issues. INCIDENTS: DATE, BADGE, TYPE, LOCATION, EQUIPMENT.
 
