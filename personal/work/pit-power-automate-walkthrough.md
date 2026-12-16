@@ -1,6 +1,6 @@
 # PIT Tracker: Power Automate walkthrough (v4, updated 12/16/2026)
 
-For PIT_TRACKER_v4.xlsx. Same setup as v3 (one scheduled flow, every 15 minutes, one script), with v4 changes. Each run:
+For PIT_TRACKER_v4.xlsx. A training day is 8 hours (shift 6:00 AM to 2:30 PM, 30-minute lunch); every hours number uses 8 per day. The forklift is the reach truck at this site, so v4 has one machine for both: FORKLIFT (REACH TRUCK), forklift form, 25 minutes. Same setup as v3 (one scheduled flow, every 15 minutes, one script), with v4 changes. Each run:
 1. MOVED TO PIT: stamps HIRE DATE + 1 day (date only) when HIRE DATE is filled and MOVED TO PIT is blank, once that day has arrived (or sooner, if PIT PHASE already shows a PIT or FZ phase). It never changes a MOVED TO PIT you typed.
 2. PIT STATUS (new): ON SCHEDULE turns IN PROGRESS when HOURS BEHIND (HOURS MISSED minus HOURS MADE UP) reaches 8 or more, and turns back to ON SCHEDULE once the missed hours are made up (under 8 behind). It never touches NOT STARTED, ON HOLD, ON LEAVE, COMPLETED or NOT APPLICABLE, and it leaves an IN PROGRESS alone when no hours were ever missed.
 3. STATUS DATE: stamps date and time when COMP STATUS turns COMPLETED or TERMINATED (drives the Completed / Terminated tabs and stops WEEK, DAYS PIT and PIT HOURS).
@@ -8,7 +8,7 @@ For PIT_TRACKER_v4.xlsx. Same setup as v3 (one scheduled flow, every 15 minutes,
    - Trainee is ACTIVE, MOVED TO PIT is filled, and the badge has no ROAD TEST 1 rows yet: adds one ROAD TEST 1 row per required machine, PIT TYPE filled in. Required machines come from ReqTable (LIST tab), using TRAINING FOR when it is filled, else TEAM.
    - RT2 DATE is filled and the badge has no ROAD TEST 2 rows yet: adds ROAD TEST 2 rows for the same machines as road test 1.
    - It never adds a second set and never deletes a row. You type CATEGORY, START / END TIME and the ISSUES.
-5. INCIDENTS: fills DATE (today), LOCATION (Campus South or Main) and EQUIPMENT from the trainee's PIT PHASE if you left them blank. Incidents do NOT post to Teams.
+5. INCIDENTS: fills DATE (today), LOCATION (Campus South or Main) and EQUIPMENT from the trainee's PIT PHASE if you left them blank. Incidents do NOT post to Teams. CHARGED TO is a formula: CHARGED TO OVERRIDE if filled, else Campus South = beginning trainer, Main = middle trainer (ending trainer if no middle).
 6. Builds a ready-to-post Teams message for every newly completed trainee (once, when STATUS DATE is stamped). Trainers line: "Trainers: X (start), Y (middle), Z (end)" (the middle part only shows when MIDDLE TRAINER is filled).
 
 It only fills empty cells, plus the ON SCHEDULE / IN PROGRESS switch. It never moves or deletes anything.
@@ -22,7 +22,7 @@ Order matters: import first, flow second. If the flow runs first, it creates new
 5. Fill TRAINING FOR for any SUPERVISOR, MANAGER or CROSSTRAIN trainees (MISSING shows "Pick TRAINING FOR" until you do), MIDDLE TRAINER where one helped, and HOURS MISSED for anyone behind.
 6. Turn off the v3 flow, then build the v4 flow (Part 2) pointing at PIT_TRACKER_v4.xlsx. Do not run both flows at once.
 
-How old log rows convert: v3 had one row per badge for all machines. Each v3 road test becomes one v4 row (ROAD TEST # 1 or 2, the old PIT TYPE, CATEGORY, ISSUE 1 to 4, NOTES "Imported from v3"). Results stay the same because v4 totals corrections across all rows of the same badge and road test. Trainees with no corrections yet in v3 get no imported rows, so the flow adds their per-machine rows.
+How old log rows convert: v3 had one row per badge for all machines. Each v3 road test becomes one v4 row (ROAD TEST # 1 or 2, the old PIT TYPE, CATEGORY, ISSUE 1 to 4, NOTES "Imported from v3"). Results stay the same because v4 totals corrections across all rows of the same badge and road test. Old Forklift and Reach_Truck rows become FORKLIFT (REACH TRUCK); when v3 has both SO FORKLIFT and SO REACH TRUCK dates, the later one is kept. Trainees with no corrections yet in v3 get no imported rows, so the flow adds their per-machine rows.
 
 ## Part 1. Save the scripts in the workbook
 1. Open the file in Excel (browser).
@@ -52,16 +52,16 @@ function main(workbook: ExcelScript.Workbook): string[] {
     return (d.getUTCMonth() + 1) + "/" + d.getUTCDate() + "/" + d.getUTCFullYear();
   };
   const equipFromPhase = (p: string): string => {
-    const map: string[][] = [["END RIDER", "END RIDER"], ["CENTER RIDER", "CENTER RIDER"], ["FORKLIFT", "FORKLIFT"],
-      ["DOCK TRUCK", "DOCK TRUCK"], ["REACH", "REACH TRUCK"], ["CHERRY", "CHERRY PICKER"],
-      ["SIT DOWN", "SIT DOWN LIFT"], ["SELECTION", "END RIDER"]];
+    const map: string[][] = [["END RIDER", "END RIDER"], ["CENTER RIDER", "CENTER RIDER"],
+      ["FORKLIFT", "FORKLIFT (REACH TRUCK)"], ["REACH", "FORKLIFT (REACH TRUCK)"], ["DOCK TRUCK", "DOCK TRUCK"],
+      ["CHERRY", "CHERRY PICKER"], ["SIT DOWN", "SIT DOWN LIFT"], ["SELECTION", "END RIDER"]];
     for (const m of map) { if (p.indexOf(m[0]) >= 0) { return m[1]; } }
     return "";
   };
-  // ReqTable equipment header -> CORRECTIONS LOG PIT TYPE
+  // ReqTable equipment header -> CORRECTIONS LOG PIT TYPE (the forklift is the reach truck at this site)
   const PIT_TYPE: Map<string, string> = new Map<string, string>([
-    ["END RIDER", "End_Rider_Pallet_Jack"], ["CENTER RIDER", "Center_Rider_Pallet_Jack"], ["FORKLIFT", "Forklift"],
-    ["DOCK TRUCK", "Dock_Truck"], ["REACH TRUCK", "Reach_Truck"], ["CHERRY PICKER", "Cherry_Picker"],
+    ["END RIDER", "End_Rider_Pallet_Jack"], ["CENTER RIDER", "Center_Rider_Pallet_Jack"],
+    ["FORKLIFT (REACH TRUCK)", "Forklift_Reach_Truck"], ["DOCK TRUCK", "Dock_Truck"], ["CHERRY PICKER", "Cherry_Picker"],
     ["SIT DOWN LIFT", "Sit_Down_Lift"]]);
 
   // ---- PIT TRACKER ----
@@ -289,7 +289,17 @@ function main(workbook: ExcelScript.Workbook): string[] {
   const TRACKER_INPUTS: string[] = ["BADGE", "NAME", "TEAM", "TRAINING FOR", "SCH", "HIRE TYPE", "PIT PHASE", "PIT STATUS",
     "HIRE DATE", "BEGINNING TRAINER", "MIDDLE TRAINER", "COMP STATUS", "RT1 DATE", "RT2 DATE", "SIGN OFF DATE",
     "ENDING TRAINER", "MOVED TO PIT", "STATUS DATE", "HOURS MISSED", "HOURS MADE UP", "SO END RIDER", "SO CENTER RIDER",
-    "SO FORKLIFT", "SO DOCK TRUCK", "SO REACH TRUCK", "SO CHERRY PICKER", "SO SIT DOWN LIFT", "NOTES"];
+    "SO DOCK TRUCK", "SO CHERRY PICKER", "SO SIT DOWN LIFT", "NOTES"];
+  // v3 had separate FORKLIFT and REACH TRUCK; v4 has one machine (the forklift is the reach truck here).
+  const SO_MERGED: string = "SO FORKLIFT (REACH TRUCK)";
+  const mergeSO = (a: Cell, b: Cell): Cell => {
+    if (typeof a === "number" && typeof b === "number") { return Math.max(a, b); }
+    return blank(a) ? b : a;
+  };
+  const machine = (x: Cell): Cell => {
+    const u: string = upper(x).replace(/ /g, "_");
+    return u === "FORKLIFT" || u === "REACH_TRUCK" ? "Forklift_Reach_Truck" : x;
+  };
   const t: ExcelScript.Table = workbook.getTable("PITTrackerTable");
   const tHeads: string[] = t.getHeaderRowRange().getValues()[0].map((h: Cell) => upper(h));
   const have: Set<string> = new Set<string>(t.getRangeBetweenHeaderAndTotal().getValues()
@@ -303,6 +313,10 @@ function main(workbook: ExcelScript.Workbook): string[] {
       if (b === "" || have.has(b)) { return; }
       const rec: Map<string, Cell> = new Map<string, Cell>();
       TRACKER_INPUTS.forEach((h: string) => { const i: number = h3.indexOf(h); if (i >= 0) { rec.set(h, row[i]); } });
+      const fl: number = h3.indexOf("SO FORKLIFT");
+      const rt: number = h3.indexOf("SO REACH TRUCK");
+      const so: Cell = mergeSO(fl >= 0 ? row[fl] : "", rt >= 0 ? row[rt] : "");
+      if (!blank(so)) { rec.set(SO_MERGED, so); }
       tRecs.push(rec);
       have.add(b);
     });
@@ -327,7 +341,7 @@ function main(workbook: ExcelScript.Workbook): string[] {
         const parts: Cell[] = [get("CATEGORY"), get("PIT TYPE"), get("ISSUE 1"), get("ISSUE 2"), get("ISSUE 3"), get("ISSUE 4")];
         if (parts.every((x: Cell) => blank(x)) || logHave.has(b + "|" + n)) { return; }
         const rec: Map<string, Cell> = new Map<string, Cell>();
-        rec.set("BADGE", row[0]); rec.set("ROAD TEST #", n); rec.set("PIT TYPE", parts[1]); rec.set("CATEGORY", parts[0]);
+        rec.set("BADGE", row[0]); rec.set("ROAD TEST #", n); rec.set("PIT TYPE", machine(parts[1])); rec.set("CATEGORY", parts[0]);
         rec.set("ISSUE 1", parts[2]); rec.set("ISSUE 2", parts[3]); rec.set("ISSUE 3", parts[4]); rec.set("ISSUE 4", parts[5]);
         rec.set("NOTES", "Imported from v3 (one row for all machines)");
         lRecs.push(rec);
@@ -353,6 +367,10 @@ function main(workbook: ExcelScript.Workbook): string[] {
       if (blank(row[h3.indexOf("BADGE")])) { return; }
       const rec: Map<string, Cell> = new Map<string, Cell>();
       INC_INPUTS.forEach((h: string) => { const i: number = h3.indexOf(h); if (i >= 0) { rec.set(h, row[i]); } });
+      if (rec.has("EQUIPMENT")) {
+        const e: string = upper(rec.get("EQUIPMENT") as Cell);
+        if (e === "FORKLIFT" || e === "REACH TRUCK") { rec.set("EQUIPMENT", "FORKLIFT (REACH TRUCK)"); }
+      }
       iRecs.push(rec);
     });
   }
@@ -388,7 +406,7 @@ Shortcut: instead of a new flow, open the v3 flow and change the File in the Run
 4. Type HOURS MISSED = 8, run the flow: PIT STATUS turns IN PROGRESS. Type HOURS MADE UP = 8, run again: back to ON SCHEDULE.
 5. Type RT1 DATE = today. On the two log rows type CATEGORY, START TIME and END TIME, and pick issues. ROAD TEST and ROADTEST SUMMARY update on the tracker. Make one machine take 30 minutes: OVER TIME shows OVER and ROAD TEST shows Auto Fail.
 6. Type RT2 DATE = today, run the flow: two ROAD TEST # 2 rows appear (same machines).
-7. INCIDENTS: in the first empty row pick BADGE 99999 and TYPE Near Miss. Leave DATE, LOCATION, EQUIPMENT blank. Run the flow: DATE = today, LOCATION = Campus South (the test row is still in a Campus South phase), EQUIPMENT = END RIDER (no Teams message). CHARGED TO shows the beginning trainer. Change LOCATION to Main: CHARGED TO lists all three trainers (Main charges beginning, middle and ending).
+7. INCIDENTS: in the first empty row pick BADGE 99999 and TYPE Near Miss. Leave DATE, LOCATION, EQUIPMENT blank. Run the flow: DATE = today, LOCATION = Campus South (the test row is still in a Campus South phase), EQUIPMENT = END RIDER (no Teams message). CHARGED TO shows the beginning trainer. Change LOCATION to Main: CHARGED TO shows the middle trainer. Pick a name in CHARGED TO OVERRIDE: CHARGED TO shows that name.
 8. PIT TRACKER: set PIT STATUS and COMP STATUS to COMPLETED, add a sign-off date, run again. STATUS DATE fills, the row shows on the COMPLETED tab, and the sign-off message posts with "Trainers: X (start), Y (middle), Z (end)".
 9. Clean up: clear the test row's typed cells (select, press Delete). Do not delete table rows; the formula columns must stay. PIT TRACKER: the dark green (typed) columns, MOVED TO PIT, STATUS DATE. CORRECTIONS LOG: BADGE, ROAD TEST #, PIT TYPE, CATEGORY, times, issues. INCIDENTS: DATE, BADGE, TYPE, LOCATION, EQUIPMENT.
 

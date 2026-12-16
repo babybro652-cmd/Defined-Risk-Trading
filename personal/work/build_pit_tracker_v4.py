@@ -62,14 +62,16 @@ HIRE = ["New Hire", "Rehire", "INTERNAL TRANSFER"]
 PSTAT = ["NOT STARTED", "IN PROGRESS", "ON SCHEDULE", "ON HOLD", "ON LEAVE", "COMPLETED", "NOT APPLICABLE"]
 CSTAT = ["ACTIVE", "COMPLETED", "TERMINATED"]
 RTCAT = ["Safety", "Coaching", "Clean Pass"]
-PITTYPES = ["End_Rider_Pallet_Jack", "Center_Rider_Pallet_Jack", "Forklift", "Dock_Truck", "Sit_Down_Lift",
-            "Cherry_Picker", "Reach_Truck"]
-EQUIP = ["END RIDER", "CENTER RIDER", "FORKLIFT", "DOCK TRUCK", "REACH TRUCK", "CHERRY PICKER", "SIT DOWN LIFT"]
-PIT_OF = {"END RIDER": "End_Rider_Pallet_Jack", "CENTER RIDER": "Center_Rider_Pallet_Jack", "FORKLIFT": "Forklift",
-          "DOCK TRUCK": "Dock_Truck", "SIT DOWN LIFT": "Sit_Down_Lift", "CHERRY PICKER": "Cherry_Picker",
-          "REACH TRUCK": "Reach_Truck"}
-TIME_LIMIT = {"End_Rider_Pallet_Jack": 25, "Center_Rider_Pallet_Jack": 25, "Forklift": 25, "Dock_Truck": 23,
-              "Sit_Down_Lift": 23, "Cherry_Picker": "None", "Reach_Truck": "None"}
+# Forklift (FL) IS the reach truck at this site: one machine, forklift form, 25 min.
+FLRT = "Forklift_Reach_Truck"
+PITTYPES = ["End_Rider_Pallet_Jack", "Center_Rider_Pallet_Jack", FLRT, "Dock_Truck", "Sit_Down_Lift", "Cherry_Picker"]
+EQUIP = ["END RIDER", "CENTER RIDER", "FORKLIFT (REACH TRUCK)", "DOCK TRUCK", "CHERRY PICKER", "SIT DOWN LIFT"]
+NE = len(EQUIP)
+REQ_LAST = CL(17 + NE)   # last ReqTable column (W)
+PIT_OF = {"END RIDER": "End_Rider_Pallet_Jack", "CENTER RIDER": "Center_Rider_Pallet_Jack", "FORKLIFT (REACH TRUCK)": FLRT,
+          "DOCK TRUCK": "Dock_Truck", "SIT DOWN LIFT": "Sit_Down_Lift", "CHERRY PICKER": "Cherry_Picker"}
+TIME_LIMIT = {"End_Rider_Pallet_Jack": 25, "Center_Rider_Pallet_Jack": 25, FLRT: 25, "Dock_Truck": 23,
+              "Sit_Down_Lift": 23, "Cherry_Picker": "None"}
 LABELS = [("Pre-Trip", "Pre-Op & PPE"), ("PPE/Battery", "Battery, Door & Attendance"),
           ("Battery/Charge", "Battery, Door & Attendance"), ("Pedestrian", "Horn, Stop & 4-Point"),
           ("Staging", "Horn, Stop & 4-Point"), ("Hazard", "Clearance & Obstacles"), ("Course", "Clearance & Obstacles"),
@@ -85,10 +87,10 @@ BUCKETS = [("Pre-Op & PPE", "Walk the full pre-trip checklist with the trainee e
            ("Safety Absolute", "Stop and retrain the absolute before any more drive time"),
            ("Other Coaching", "Review the road test notes with the trainee")]
 REQ = {  # team -> equipment indexes required (EQUIP order)
-    "DRY INVENTORY": [0, 2, 5], "DRY INVENTORY (3RD)": [0, 2, 5], "DRY LOADER": [0, 3], "DRY SANITATION": [0, 3],
+    "DRY INVENTORY": [0, 2, 4], "DRY INVENTORY (3RD)": [0, 2, 4], "DRY LOADER": [0, 3], "DRY SANITATION": [0, 3],
     "DRY TUGGER (F)": [0, 3], "DRY TUGGER (M)": [0, 3], "FULLCASE": [1], "FULL CASE FL": [1, 2], "FZ FL": [0, 2],
-    "FZ SELECTOR": [0], "FZ INVENTORY": [0, 2, 5], "FZ SANITATION": [0, 3], "MAINTENANCE": [0, 1, 2, 3, 4, 5, 6],
-    "S&R DRY FL": [0, 2], "FZ RECEIVING": [0, 2, 5], "FZ CHERRYPICK": [5],
+    "FZ SELECTOR": [0], "FZ INVENTORY": [0, 2, 4], "FZ SANITATION": [0, 3], "MAINTENANCE": [0, 1, 2, 3, 4, 5],
+    "S&R DRY FL": [0, 2], "FZ RECEIVING": [0, 2, 4], "FZ CHERRYPICK": [4],
     "SUPERVISOR": [], "MANAGER": [], "CROSSTRAIN": []}
 for j, e in enumerate(EQUIP):          # single-machine rows, used through TRAINING FOR
     REQ[e] = [j]
@@ -165,7 +167,7 @@ FL = ["Pre-Trip: IWarehouse inspection incomplete or incorrect",
       "Replenishment: Did not lower the forks to the floor after the put-away",
       "Replenishment: Did not bring the stack back down and rebuild one combined stack",
       "Load Handling: Did not split the stack in half at the 300 dock (top stack beside the bottom)",
-      "Coaching: Other site-specific road test coaching (forklift)",
+      "Coaching: Other site-specific road test coaching (forklift / reach truck)",
       AF + "Exited the battery room without the IWarehouse inspection",
       AF + "Missed an IWarehouse inspection question"]
 CP = ["Pre-Trip: IWarehouse inspection incomplete or incorrect",
@@ -218,11 +220,10 @@ PJ_GEN = [x for x in GEN_AUTOFAIL if "Striking any" not in x and "Losing control
 CORR = {
     "End_Rider_Pallet_Jack": ordered(PJ, True, PJ_GEN),
     "Center_Rider_Pallet_Jack": ordered(PJ, True, PJ_GEN),
-    "Forklift": ordered(FL, True, GEN_AUTOFAIL),
+    FLRT: ordered(FL, True, GEN_AUTOFAIL),
     "Dock_Truck": ordered(DK, True, GEN_AUTOFAIL),
     "Sit_Down_Lift": ordered(DK, True, GEN_AUTOFAIL),
     "Cherry_Picker": ordered(CP, False, GEN_AUTOFAIL),
-    "Reach_Truck": ordered(RT_GENERAL, False, GEN_AUTOFAIL),
 }
 LBLS = [l for l, _ in LABELS]
 for k, xs in CORR.items():
@@ -278,7 +279,7 @@ for r, t in enumerate(REQ_ROWS):
     L.cell(r + 2, 17, t)
     for j in REQ[t]:
         L.cell(r + 2, 18 + j, "X").alignment = Alignment(horizontal="center")
-tab = Table(displayName="ReqTable", ref=f"Q1:X{LR}")
+tab = Table(displayName="ReqTable", ref=f"Q1:{REQ_LAST}{LR}")
 tab.tableStyleInfo = TableStyleInfo(name="TableStyleLight1", showRowStripes=True)
 L.add_table(tab)
 INCTYPES = ["Incident", "Impact", "Near Miss", "Checklist Failure"]
@@ -301,8 +302,8 @@ for i, p in enumerate(PITTYPES):
     L.cell(i + 2, 39, {"End_Rider_Pallet_Jack": "Pallet jack (Standard / End Rider form)",
                        "Center_Rider_Pallet_Jack": "Pallet jack (Center Rider form)",
                        "Dock_Truck": "Dock Lift / Sit Down Lift form", "Sit_Down_Lift": "Dock Lift / Sit Down Lift form",
-                       "Cherry_Picker": "No time limit on the form", "Reach_Truck": "No form yet",
-                       "Forklift": "Forklift form"}[p])
+                       "Cherry_Picker": "No time limit on the form",
+                       FLRT: "Forklift form (the forklift is the reach truck here)"}[p])
 L["AJ10"] = ("Time limits exclude idle time outside the operator's control (congestion, waiting on other operators). "
              "Type that idle time in IDLE MIN on the Corrections Log.")
 L["AJ10"].alignment = TOPWRAP
@@ -350,7 +351,7 @@ for row in R.iter_rows(min_row=2, max_row=80, max_col=10):
 R["L1"] = "From the DC road test forms (12/2026). Each machine column is a named range (rows 2-80) used by the ISSUE dropdowns."
 R["L2"] = "Keep 'Label:' at the start of each line (e.g. 'Pedestrian: ...') so buckets work."
 R["L3"] = "Every automatic failure contains 'Auto Fail'; any issue with those words makes the road test an Auto Fail."
-R["L4"] = "Add your own lines in the empty cells under a machine (up to row 80). Reach Truck has no form yet: add its items there."
+R["L4"] = "Add your own lines in the empty cells under a machine (up to row 80). FORKLIFT (REACH TRUCK) is one machine here."
 R["L1"].font = BOLD
 R.column_dimensions["L"].width = 100
 R.freeze_panes = "A2"
@@ -403,7 +404,7 @@ def lg(h):
 
 # Incidents columns
 IH = ["INC ID", "DATE", "BADGE", "NAME", "TEAM", "BEG TRAINER", "MID TRAINER", "END TRAINER", "TYPE", "LOCATION",
-      "EQUIPMENT", "CHARGED TO", "PAPERWORK REQUIRED", "PAPERWORK DONE", "TRAINEE STATEMENT", "TRAINER STATEMENT",
+      "EQUIPMENT", "CHARGED TO OVERRIDE", "CHARGED TO", "PAPERWORK REQUIRED", "PAPERWORK DONE", "TRAINEE STATEMENT", "TRAINER STATEMENT",
       "TRAINEE: TAUGHT CHECKLIST CORRECTLY?", "TRAINER: TAUGHT CHECKLIST CORRECTLY?", "ANSWERS MATCH",
       "ACTION TAKEN", "NOTES", "STATUS", "DAYS OPEN", "RETENTION"]
 IC = {h: CL(i + 1) for i, h in enumerate(IH)}
@@ -433,7 +434,7 @@ def row_formulas(r):
     f["WEEK"] = f'=IF(OR({a}="",{hd}=""),"",INT(({ENDX}-{hd})/7)+1)'
     f["REQ KEY"] = f'=IF({a}="","",IF(TRIM({x("TRAINING FOR")})<>"",TRIM({x("TRAINING FOR")}),TRIM({x("TEAM")})))'
     m = f'MATCH({x("REQ KEY")},LIST!$Q$2:$Q${LR},0)'
-    f["REQ ROW"] = (f'=IF(OR({a}="",{x("REQ KEY")}=""),"",IFERROR(IF(COUNTIF(INDEX(LIST!$R$2:$X${LR},{m},0),"X")=0,"",'
+    f["REQ ROW"] = (f'=IF(OR({a}="",{x("REQ KEY")}=""),"",IFERROR(IF(COUNTIF(INDEX(LIST!$R$2:${REQ_LAST}${LR},{m},0),"X")=0,"",'
                     f'{m}),""))')
     for t, date, cnt, res, summ, afc in [(1, "RT1 DATE", "RT1 CORRECTIONS", "ROAD TEST", "ROADTEST SUMMARY", "RT1 AUTO FAILS"),
                                          (2, "RT2 DATE", "RT2 CORRECTIONS", "ROAD TEST 2", "ROADTEST SUMMARY 2", "RT2 AUTO FAILS")]:
@@ -459,13 +460,13 @@ def row_formulas(r):
     ph = x("TRAINED HOURS")
     f["PACE"] = (f'=IF({ph}="","",IF({ph}>60,"Held back",IF(AND({ph}<40,{x("SIGN OFF DATE")}<>""),"Rushed",'
                  f'IF({ph}<40,"In progress","On pace"))))')
-    reqrow = f"INDEX(LIST!$R$2:$X${LR},{rq},0)"
+    reqrow = f"INDEX(LIST!$R$2:${REQ_LAST}${LR},{rq},0)"
     so_rng = f"{x(SO_COLS[0])}:{x(SO_COLS[-1])}"
     f["REQUIRED"] = f'=IF(OR({a}="",{rq}=""),"",COUNTIF({reqrow},"X"))'
     f["SIGNED"] = f'=IF(OR({a}="",{rq}=""),"",SUMPRODUCT(({reqrow}="X")*({so_rng}<>"")))'
     f["EQUIP PROGRESS"] = f'=IF({x("REQUIRED")}="","",{x("SIGNED")}&" of "&{x("REQUIRED")})'
     mparts = []
-    for j in range(7):
+    for j in range(NE):
         lc = CL(18 + j)
         mparts.append(f'IF(AND(INDEX(LIST!${lc}$2:${lc}${LR},{rq})="X",{x(SO_COLS[j])}=""),", "&LIST!${lc}$1,"")')
     f["MISSING"] = (f'=IF({a}="","",IF({rq}="",IF({x("TEAM")}<>"","Pick TRAINING FOR",""),'
@@ -584,7 +585,7 @@ dv_list(G, f"INDIRECT(${GC['PIT TYPE']}2)", f"{GC['ISSUE 1']}2:{GC['ISSUE 4']}{L
 # ---------------- INCIDENTS ----------------
 I = S["INCIDENTS"]
 header(I, 1, 1, IH, height=48)
-IINPUT = ("DATE", "BADGE", "TYPE", "LOCATION", "EQUIPMENT", "PAPERWORK DONE", "TRAINEE STATEMENT", "TRAINER STATEMENT",
+IINPUT = ("DATE", "BADGE", "TYPE", "LOCATION", "EQUIPMENT", "CHARGED TO OVERRIDE", "PAPERWORK DONE", "TRAINEE STATEMENT", "TRAINER STATEMENT",
           "TRAINEE: TAUGHT CHECKLIST CORRECTLY?", "TRAINER: TAUGHT CHECKLIST CORRECTLY?", "ACTION TAKEN", "NOTES")
 for h in IH:
     if h in IINPUT:
@@ -599,8 +600,8 @@ for r in range(2, ILAST + 1):
         I[f"{IC[col]}{r}"] = f'=IF({b}="","",IFERROR(INDEX({tr(src)},{m})&"",""))'
     main = f'TRIM({q("LOCATION", r)})="Main"'
     bg, md, en = q("BEG TRAINER", r), q("MID TRAINER", r), q("END TRAINER", r)
-    I[f"{IC['CHARGED TO']}{r}"] = (f'=IF({b}="","",{bg}&IF(AND({main},{md}<>"",{md}<>{bg})," + "&{md},"")&'
-                                   f'IF(AND({main},{en}<>"",{en}<>{bg},{en}<>{md})," + "&{en},""))')
+    ov = q("CHARGED TO OVERRIDE", r)
+    I[f"{IC['CHARGED TO']}{r}"] = (f'=IF({b}="","",IF({ov}<>"",{ov},IF({main},IF({md}<>"",{md},IF({en}<>"",{en},{bg})),{bg})))')
     ty = q("TYPE", r)
     I[f"{IC['PAPERWORK REQUIRED']}{r}"] = f'=IF(OR({b}="",{ty}=""),"",IF({ty}="Checklist Failure","Checklist questions","Yes"))'
     p1, p2 = q("TRAINEE: TAUGHT CHECKLIST CORRECTLY?", r), q("TRAINER: TAUGHT CHECKLIST CORRECTLY?", r)
@@ -623,7 +624,7 @@ tab = Table(displayName="IncidentsLog", ref=f"A1:{CL(len(IH))}{ILAST}")
 tab.tableStyleInfo = TableStyleInfo(name="TableStyleLight1", showRowStripes=False)
 I.add_table(tab)
 I.freeze_panes = "D2"
-iw = [9, 11, 10, 20, 16, 14, 14, 14, 16, 13, 15, 30, 14, 11, 45, 45, 16, 16, 13, 18, 30, 10, 8, 22]
+iw = [9, 11, 10, 20, 16, 14, 14, 14, 16, 13, 15, 14, 14, 14, 11, 45, 45, 16, 16, 13, 18, 30, 10, 8, 22]
 for h, w in zip(IH, iw):
     I.column_dimensions[IC[h]].width = w
 
@@ -639,6 +640,8 @@ dv_list(I, "LIST!$AF$2:$AF$8", irng("EQUIPMENT"))
 dv_list(I, "LIST!$AE$2:$AE$3", " ".join(irng(h) for h in ["PAPERWORK DONE", "TRAINEE: TAUGHT CHECKLIST CORRECTLY?",
                                                          "TRAINER: TAUGHT CHECKLIST CORRECTLY?"]))
 dv_list(I, "LIST!$AD$2:$AD$7", irng("ACTION TAKEN"))
+dv_list(I, "LIST!$B$2:$B$30", irng("CHARGED TO OVERRIDE"))
+assert len(iw) == len(IH)
 
 # ---------------- TRAINER AUDIT ----------------
 AU = S["TRAINER AUDIT"]
@@ -783,13 +786,13 @@ for col in "BCDE":
     D[f"{col}{trow}"] = f"=SUM({col}{T0+1}:{col}{trow-1})"; D[f"{col}{trow}"].font = BOLD
 er = trow + 3
 header(D, er, 1, ["EQUIPMENT", "IN TRAINING (phase)", "SIGNED OFF", "STILL NEEDS SIGN-OFF (active)"])
-pats = ["*End Rider*", "*Center Rider*", "*Forklift*", "*Dock Truck*", "*Reach*", "*Cherry*", "*Sit Down*"]
+pats = [["*End Rider*"], ["*Center Rider*"], ["*Forklift*", "*Reach*"], ["*Dock Truck*"], ["*Cherry*"], ["*Sit Down*"]]
 for j, e in enumerate(EQUIP):
     r = er + 1 + j
     so = tr("SO " + e)
     lc = CL(18 + j)
     D[f"A{r}"] = e
-    D[f"B{r}"] = f'=COUNTIFS({tr("PIT PHASE")},"{pats[j]}",{tr("COMP STATUS")},"ACTIVE")'
+    D[f"B{r}"] = "=" + "+".join(f'COUNTIFS({tr("PIT PHASE")},"{pt}",{tr("COMP STATUS")},"ACTIVE")' for pt in pats[j])
     D[f"C{r}"] = f"=COUNT({so})"
     D[f"D{r}"] = (f'=SUMPRODUCT(({tr("COMP STATUS")}="ACTIVE")*({so}="")*'
                   f'(COUNTIFS(LIST!$Q$2:$Q${LR},{tr("REQ KEY")},LIST!${lc}$2:${lc}${LR},"X")>0))')
@@ -838,7 +841,7 @@ D.column_dimensions["F"].width = 11
 # ---------------- TRAINER ANALYTICS ----------------
 A = S["TRAINER ANALYTICS"]
 A["A1"] = ("TRAINER ANALYTICS  (road test 1 credits the beginning, middle and ending trainer; road test 2 credits "
-           "the ending trainer only)")
+           "the middle and ending trainer; incidents count for the CHARGED TO trainer)")
 A["A1"].font = TFONT
 A["A2"] = ("Shared trainees count in full for every trainer named on them, so a trainee with 3 trainers adds 1 to each. "
            "Column totals can be higher than the number of trainees.")
@@ -854,7 +857,7 @@ for i in range(NT):
     r = 4 + i
     A[f"A{r}"] = f'=IF(LIST!$B${i+2}="","",LIST!$B${i+2})'
     any3 = f"--((({beg}=$A{r})+({mid}=$A{r})+({end}=$A{r}))>0)"
-    onlyend = f"--({end}=$A{r})"
+    onlyend = f"--((({mid}=$A{r})+({end}=$A{r}))>0)"   # road test 2: middle + ending trainer
     rt, rt2 = tr("ROAD TEST"), tr("ROAD TEST 2")
     fx = {
         "B": f'SUMPRODUCT({any3},--({tr("COMP STATUS")}="ACTIVE"))',
@@ -879,11 +882,10 @@ for i in range(NT):
         "AA": f'IFERROR(AVERAGEIFS({au("OVERALL AVG")},{au("TRAINER")},$A{r}),"")',
         "AB": f'COUNTIFS({au("TRAINER")},$A{r},{au("FOLLOW-UP")},"Planned",{au("FOLLOW-UP DONE DATE")},"")'}
     five = f'--({ir("DATE")}>=EDATE(TODAY(),-60))'
-    mainloc = f'(TRIM({ir("LOCATION")})="Main")'
-    chg = f'--((({ir("BEG TRAINER")}=$A{r})+(({ir("MID TRAINER")}=$A{r})+({ir("END TRAINER")}=$A{r}))*{mainloc})>0),{five}'
+    chg = f'--({ir("CHARGED TO")}=$A{r}),{five}'
     for col, ty in zip("RSTU", ["Incident", "Impact", "Near Miss", "Checklist Failure"]):
         fx[col] = f'SUMPRODUCT({chg},--({ir("TYPE")}="{ty}"))'
-    fx["V"] = (f'SUMPRODUCT(--({ir("BEG TRAINER")}=$A{r}),{five},--({ir("TYPE")}="Checklist Failure"),'
+    fx["V"] = (f'SUMPRODUCT(--({ir("CHARGED TO")}=$A{r}),{five},--({ir("TYPE")}="Checklist Failure"),'
                f'--((({ir("ANSWERS MATCH")}="Teaching gap")+({ir("TRAINEE: TAUGHT CHECKLIST CORRECTLY?")}="No"))>0))')
     fx["W"] = f'SUMPRODUCT({chg},--({ir("STATUS")}="Open"))'
     for col, xx in fx.items():
@@ -907,7 +909,7 @@ for i in range(NT):
     any3 = f"--((({beg}=$A{r})+({mid}=$A{r})+({end}=$A{r}))>0)"
     for j, (b, _) in enumerate(BUCKETS):
         c1, c2 = tr("RT1 " + b), tr("RT2 " + b)
-        A.cell(r, 2 + j, f'=IF($A{r}="","",SUMPRODUCT({any3},{c1})+SUMPRODUCT(--({end}=$A{r}),{c2}))')
+        A.cell(r, 2 + j, f'=IF($A{r}="","",SUMPRODUCT({any3},{c1})+SUMPRODUCT(--((({mid}=$A{r})+({end}=$A{r}))>0),{c2}))')
     A[f"J{r}"] = (f'=IF($A{r}="","",IF(MAX(B{r}:I{r})=0,"None",'
                   f'INDEX(LIST!$O$2:$O$9,MATCH(MAX(B{r}:I{r}),B{r}:I{r},0))))')
 A.column_dimensions["A"].width = 18
@@ -1027,6 +1029,7 @@ how = [
     ("Add new things in the NEXT EMPTY ROW of the table (no gaps, never below the table).", None),
     ("", None),
     ("STEP 1. NEW TRAINEE (day 1, Campus South)", "h"),
+    ("A training day = 8 hours (shift 6:00 AM to 2:30 PM, 8 hours paid with a 30-minute lunch). Every hours number on the sheet uses 8 hours per day.", "i"),
     ("Tab: PIT TRACKER, next empty row. Type or pick:", None),
     ("   BADGE, NAME, TEAM, SCH, HIRE TYPE, HIRE DATE (day 1)", None),
     ("   TRAINING FOR: only when TEAM is SUPERVISOR, MANAGER or CROSSTRAIN. Pick the job they train for (CROSSTRAIN: pick the one machine the supervisor asked for). Leave blank for everyone else.", None),
@@ -1053,7 +1056,7 @@ how = [
     ("The flow only ever changes ON SCHEDULE and IN PROGRESS. It never touches ON HOLD, ON LEAVE, COMPLETED, NOT STARTED or NOT APPLICABLE.", "box"),
     ("", None),
     ("STEP 4. EQUIPMENT SIGN-OFFS", "h"),
-    ("When they are signed off on a machine, type the date in that SO column (SO END RIDER, SO FORKLIFT ...).", None),
+    ("When they are signed off on a machine, type the date in that SO column (SO END RIDER, SO FORKLIFT (REACH TRUCK) ...).", None),
     ("Updates by itself: SIGNED, EQUIP PROGRESS (2 of 3), MISSING shrinks. Pink SO cell = still needed. Grey = not needed for this team.", "auto"),
     ("", None),
     ("STEP 5. ROAD TEST 1", "h"),
@@ -1067,7 +1070,7 @@ how = [
     ("", None),
     ("ROAD TEST RULES", "ruleh"),
     ("3 corrections are allowed (all machines on the road test added together). The 4th correction is a failed attempt.", "rule"),
-    ("Any 'Auto Fail' issue, or going over the time limit (pallet jack 25 min, forklift 25 min, dock truck / sit down lift 23 min), is an Auto Fail. Idle time outside the operator's control does not count.", "rule"),
+    ("Any 'Auto Fail' issue, or going over the time limit (pallet jack 25 min, forklift / reach truck 25 min, dock truck / sit down lift 23 min), is an Auto Fail. Idle time outside the operator's control does not count.", "rule"),
     ("After a 1st fail: 10 more hours of training before the retest.", "rule"),
     ("A 2nd fail can mean termination, depending on alternative role availability.", "rule"),
     ("Forklift, existing associate: after a 2nd fail, wait 6 months before restarting. No third attempt after failing twice again.", "rule"),
@@ -1088,6 +1091,8 @@ how = [
     ("", None),
     ("INCIDENTS (impact, near miss, incident, checklist failure)", "h"),
     ("Tab: INCIDENTS, next empty row: pick BADGE and TYPE. The flow fills DATE, LOCATION and EQUIPMENT (fix them if wrong).", None),
+    ("CHARGED TO fills by itself: Campus South = the BEGINNING trainer. Main = the MIDDLE trainer, or the ENDING trainer if there is no middle trainer.", "auto"),
+    ("If a different trainer was actually with them, pick that trainer in CHARGED TO OVERRIDE. It wins over the automatic choice.", None),
     ("Then fill: PAPERWORK DONE, TRAINEE STATEMENT, TRAINER STATEMENT (or for a Checklist Failure the two TAUGHT CHECKLIST answers), and ACTION TAKEN.", None),
     ("STATUS turns Complete when everything is in. Incidents do not post to Teams.", "auto"),
     ("", None),
@@ -1144,8 +1149,11 @@ grey = PatternFill("solid", fgColor="F2F2F2")
 V3_TH = ["BADGE", "NAME", "TEAM", "SCH", "HIRE TYPE", "WEEK", "PIT PHASE", "PIT STATUS", "HIRE DATE",
          "BEGINNING TRAINER", "COMP STATUS", "RT1 DATE", "ROAD TEST", "RT2 DATE", "ROAD TEST 2", "SIGN OFF DATE",
          "ENDING TRAINER", "OPPORTUNITY", "ROADTEST SUMMARY", "ROADTEST SUMMARY 2", "RT1 CORRECTIONS",
-         "RT2 CORRECTIONS", "MOVED TO PIT", "STATUS DATE", "DAYS CAMPUS SOUTH", "DAYS PIT", "PIT HOURS", "PACE"] + SO_COLS
-V3_INPUTS = [h for h in V3_TH if h in INPUTS or h in FLOWCOLS]
+         "RT2 CORRECTIONS", "MOVED TO PIT", "STATUS DATE", "DAYS CAMPUS SOUTH", "DAYS PIT", "PIT HOURS", "PACE",
+         "SO END RIDER", "SO CENTER RIDER", "SO FORKLIFT", "SO DOCK TRUCK", "SO REACH TRUCK", "SO CHERRY PICKER",
+         "SO SIT DOWN LIFT"]
+V3_TO_V4 = {"SO FORKLIFT": "SO FORKLIFT (REACH TRUCK)", "SO REACH TRUCK": "SO FORKLIFT (REACH TRUCK)"}
+V3_INPUTS = [h for h in V3_TH if V3_TO_V4.get(h, h) in INPUTS or h in FLOWCOLS]
 lines = [
     ("PIT TRACKER v4: SETUP (one time; no trainee data in this file)", TFONT),
     ("Daily use is on the HOW TO USE (DAILY) tab. This tab is for setting the file up and for moving from v3.", None),
@@ -1210,7 +1218,8 @@ flow = [
     ("3. HOURS MISSED = 8, run: PIT STATUS = IN PROGRESS. HOURS MADE UP = 8, run: back to ON SCHEDULE.", None),
     ("4. RT1 DATE = today; on the log rows type CATEGORY, times (one of them 30 minutes) and issues. ROAD TEST = Auto Fail (over time).", None),
     ("5. RT2 DATE = today, run: 2 ROAD TEST # 2 rows appear.", None),
-    ("6. INCIDENTS: BADGE 99999, TYPE Near Miss, run: DATE, LOCATION (Campus South), EQUIPMENT fill. Set LOCATION = Main: CHARGED TO lists all 3 trainers.", None),
+    ("6. INCIDENTS: BADGE 99999, TYPE Near Miss, run: DATE, LOCATION (Campus South), EQUIPMENT fill. CHARGED TO = beginning trainer;", None),
+    ("   set LOCATION = Main: CHARGED TO = middle trainer. Pick a name in CHARGED TO OVERRIDE: it shows that name instead.", None),
     ("7. PIT STATUS and COMP STATUS = COMPLETED + SIGN OFF DATE, run: STATUS DATE fills, COMPLETED tab shows it, Teams message posts.", None),
     ("8. Clean up: clear the cells you typed (select, Delete) on all three tabs. Do not delete table rows.", None),
     ("", None),
@@ -1220,10 +1229,12 @@ flow = [
     ("  4+ corrections = Fail - 4+ Corrections; 1-3 = Pass w/ Corrections; 0 = Pass.", None),
     ("- Required machines: ReqTable on LIST, using TRAINING FOR when filled, else TEAM. SUPERVISOR / MANAGER / CROSSTRAIN rows are blank", None),
     ("  on purpose; the single-machine rows under the teams serve CROSSTRAIN.", None),
-    ("- CHARGED TO (incidents): Campus South = beginning trainer. Main = beginning + middle + ending (each name once).", None),
-    ("- Trainer credit: road test 1 counts for beginning, middle and ending trainer; road test 2 for the ending trainer only.", None),
+    ("- CHARGED TO (incidents): one trainer. CHARGED TO OVERRIDE if filled; else Campus South = beginning trainer;", None),
+    ("  Main = middle trainer, or the ending trainer when there is no middle (beginning if both are blank).", None),
+    ("- Trainer credit: road test 1 counts for beginning, middle and ending trainer; road test 2 for the middle and ending trainer", None),
+    ("  (ending only when there is no middle). Incident counts and teaching gaps go to the CHARGED TO trainer.", None),
     ("- WEEK, DAYS PIT, PIT HOURS stop at SIGN OFF DATE, else at STATUS DATE once COMPLETED/TERMINATED, else today.", None),
-    ("- PIT HOURS = weekdays from the day after hire x 8. TRAINED HOURS = PIT HOURS minus HOURS BEHIND. PACE uses TRAINED HOURS:", None),
+    ("- Training day = 8 hours (shift 6:00 AM-2:30 PM, 30-min lunch). PIT HOURS = weekdays from the day after hire x 8. TRAINED HOURS = PIT HOURS minus HOURS BEHIND. PACE uses TRAINED HOURS:", None),
     ("  over 60 Held back; under 40 and signed off Rushed.", None),
     ("- 5-YEAR RESET (once a year): INCIDENTS > filter RETENTION = 'Past 5 yrs - OK to clear' > archive if wanted > clear typed cells.", None),
     ("- If the flow fails: open it > Run history > the failed run shows the step and the error.", None),
@@ -1241,7 +1252,8 @@ flow = [
 for t, fnt in flow:
     put(t, fnt)
 for h in V3_INPUTS:
-    put(f"   {CL(V3_TH.index(h)+1)} {h}  >  {C[h]} {h}")
+    h4 = V3_TO_V4.get(h, h)
+    put(f"   {CL(V3_TH.index(h)+1)} {h}  >  {C[h4]} {h4}" + ("  (if both v3 dates are filled, use the later one)" if h in V3_TO_V4 else ""))
 put("   New in v4, fill by hand: " + ", ".join(f"{C[h]} {h}" for h in ["TRAINING FOR", "MIDDLE TRAINER", "HOURS MISSED",
                                                                       "HOURS MADE UP", "NOTES"]))
 put("   Old corrections by hand: for each v3 road test, one v4 log row: BADGE, ROAD TEST # (1 or 2), PIT TYPE, CATEGORY, ISSUE 1-4.")
@@ -1333,7 +1345,7 @@ if TEST:
                 "HIRE DATE": d(15), "BEGINNING TRAINER": "TRAINER 1", "MIDDLE TRAINER": "TRAINER 4",
                 "ENDING TRAINER": "TRAINER 3", "COMP STATUS": "COMPLETED", "RT1 DATE": d(4), "SIGN OFF DATE": d(1),
                 "MOVED TO PIT": d(14), "STATUS DATE": now, "SO END RIDER": d(6), "NOTES": "Fake note, wraps in the cell"}),
-        dict(BADGE=9004, NAME="Fake Cross", TEAM="CROSSTRAIN", **{"TRAINING FOR": "REACH TRUCK"}, SCH="D",
+        dict(BADGE=9004, NAME="Fake Cross", TEAM="CROSSTRAIN", **{"TRAINING FOR": "FORKLIFT (REACH TRUCK)"}, SCH="D",
              **{"HIRE TYPE": "INTERNAL TRANSFER", "PIT PHASE": "PIT - Reach Truck", "PIT STATUS": "ON LEAVE",
                 "HIRE DATE": d(6), "BEGINNING TRAINER": "TRAINER 4", "COMP STATUS": "ACTIVE", "RT1 DATE": d(1),
                 "MOVED TO PIT": d(5)}),
@@ -1348,7 +1360,8 @@ if TEST:
     for i, rw in enumerate(rows):
         for h, v in rw.items():
             T[f"{C[h]}{2+i}"] = v
-    E1, CR1, F1, DT1, SD1, CP1, R1 = PITTYPES[0], PITTYPES[1], PITTYPES[2], PITTYPES[3], PITTYPES[4], PITTYPES[5], PITTYPES[6]
+    E1, CR1, F1, DT1, SD1, CP1 = PITTYPES
+    R1 = F1
     logs = [  # badge, test, pit, cat, start, end, idle, coast, issues
         (9001, 1, E1, "Safety", tm(9, 0), tm(9, 20), None, "Yes", [CORR[E1][3], CORR[E1][8]]),
         (9001, 1, DT1, "Coaching", tm(9, 30), tm(9, 50), None, None, [CORR[DT1][5], "Coaching: Other site-specific road test coaching (dock truck / sit down lift)"]),
@@ -1358,12 +1371,11 @@ if TEST:
         (9002, 1, CR1, "Coaching", tm(7, 25), tm(7, 45), None, "Yes", [CORR[CR1][9]]),
         (9002, 1, F1, "Safety", tm(8, 0), tm(8, 35), 5, None, []),     # 35 - 5 idle = 30 > 25: OVER
         (9002, 1, DT1, "Clean Pass", tm(9, 0), tm(9, 20), None, None, []),
-        (9002, 1, R1, "Clean Pass", tm(9, 30), tm(10, 30), None, None, []),
         (9002, 1, CP1, "Clean Pass", tm(10, 40), tm(11, 0), None, None, []),
         (9002, 1, SD1, "Clean Pass", tm(23, 50), tm(0, 10), None, None, []),   # past midnight: 20 min
         (9003, 1, E1, "Coaching", tm(9, 0), tm(9, 22), None, "Yes", [CORR[E1][4]]),
         (9003, 1, F1, "Safety", tm(9, 30), tm(9, 50), None, None, [CORR[F1][12]]),
-        (9004, 1, R1, "Clean Pass", tm(10, 0), tm(10, 40), None, None, []),
+        (9004, 1, R1, "Clean Pass", tm(10, 0), tm(10, 20), None, None, []),
     ]
     for i, (b, t, p, cat, st, en, idle, coast, iss) in enumerate(logs):
         r = 2 + i
@@ -1375,11 +1387,12 @@ if TEST:
             G[f"{GC['COAST CERTIFIED']}{r}"] = coast
         for k, v in enumerate(iss):
             G[f"{GC['ISSUE ' + str(k+1)]}{r}"] = v
-    incs = [(today, 9001, "Near Miss", "Main", "END RIDER"), (d(1), 9002, "Impact", "Campus South", "FORKLIFT"),
-            (d(2), 9003, "Checklist Failure", "Main", "FORKLIFT")]
+    incs = [(today, 9001, "Near Miss", "Main", "END RIDER"), (d(1), 9002, "Impact", "Campus South", "FORKLIFT (REACH TRUCK)"),
+            (d(2), 9003, "Checklist Failure", "Main", "FORKLIFT (REACH TRUCK)")]
     for i, (dt_, b, ty, loc, eq) in enumerate(incs):
         for h, v in zip(["DATE", "BADGE", "TYPE", "LOCATION", "EQUIPMENT"], [dt_, b, ty, loc, eq]):
             I[f"{IC[h]}{2+i}"] = v
+    I[f"{IC['CHARGED TO OVERRIDE']}3"] = "TRAINER 5"
     I[f"{IC['TRAINEE: TAUGHT CHECKLIST CORRECTLY?']}4"] = "No"
     I[f"{IC['TRAINER: TAUGHT CHECKLIST CORRECTLY?']}4"] = "No"
     audits = [("TRAINER 1", "Observer A", now - datetime.timedelta(days=3), [3, 3, 2, "N/O", 3, 2, 2, 3, 3, "N/A",
