@@ -533,6 +533,31 @@ Calibration by position, all starters (model expected / actual first scorers): C
 - Action: no model or pick change. When a guard and a big are close, the guard at a price past take-at is fine.
   Recheck with real board prices (log FanDuel prices for the top G each night) after 300+ more games.
 
+## Test 12/16/26: guard switch (Tim approved: "test the guard switch"). Not adopted
+
+Idea (fb_consistency_2026-12-16.md): on a 60%+ calibrated tip team, play the team's TOP GUARD (highest model chance
+among its G starters, ESPN box position) instead of our #1 (usually the center). Script `python3 analysis/nba/guard_switch_bt.py`
+(writes out/guard_switch_bt.json). Play-list games = 12/13 rule (cal tip 60%+ AND #1 16%+). Live = last committed
+fb_candidates.json per slate, rescaled to the calibrated tip (tip_calib_bt method); WF = walk-forward chain with the tip
+calibrated inside the chain (b 0.5), actual starters. 2025-26 WF is the holdout (the guard lean was found on 2026-27 data).
+Paper ROI = paid at take-at (fair x1.2); (SE) in points.
+
+| Rule | Live 11/4-12/13: n, hit, exp, ROI | WF 2025-26 HOLDOUT | WF 2026-27 | Live Dec / WF Dec |
+|---|---|---|---|---|
+| (a) #1 (current) | 52, 19.2%, 21.1%, +10% (32) | 118, 22.9%, 18.8%, +42% (24) | 84, 23.8%, 20.3%, +45% | 1/9, 3/16 |
+| (b) guard instead | 52, 13.5%, 13.1%, +30% (49) | 118, 13.6%, 12.4%, +33% (32) | 84, 13.1%, 12.8%, +28% | 0/9, 1/16 |
+| (c) guard + #1 | 95, 15.8%, 16.5%, +20% (31) | 212, 17.9%, 15.4%, +36% (21) | 150, 18.7%, 16.0%, +41% | 1/16, 4/29 |
+| (d) guard if #1 is C, else #1 | 52, 13.5%, 17.6%, -11% (35) | 118, 21.2%, 16.5%, +55% (30) | 84, 17.9%, 17.0%, +26% | 0/9, 2/16 |
+| (d2) guard only when #1 is C | 23, 4.3%, 11.2%, -38% | 36, 13.9%, 11.2%, +57% (68) | 34, 8.8%, 10.6%, +10% | 0/3, 1/6 |
+| (b2) guard, every 60%+ tip game | 86, 19.8%, 12.5%, +96% (44) | 287, 13.2%, 12.0%, +29% (20) | 134, 14.9%, 12.4%, +49% | 3/16, 4/22 |
+
+- Real FanDuel prices: only 2 to 5 bets per rule (top3_odds, guard_track, Tim's slips). Unreadable.
+- Verdict: neither (b) nor (d) beats (a). (b) wins only in the live sample, where the pattern was found (selection bias),
+  and loses in both walk-forward samples; (d) wins only the holdout (+13 points, half an SE) and loses the other two.
+  Every gap is under 1 SE. The guard is priced about right (hit near expected everywhere); the #1 keeps the most hits.
+  December: guards 0 of 9 live. No live test, no play-list change. guard_track.csv (top guard, tracking only) continues;
+  revisit with real FanDuel guard prices after about 100 graded guard_track rows with fd_price.
+
 ## Tip calibration 12/13/26 (Tim approved). ADOPTED
 
 Problem (12/13 grading): teams we made 70%+ tip favorites won the tip 53 of 85 (62%) 11/4-12/12 while we priced them
