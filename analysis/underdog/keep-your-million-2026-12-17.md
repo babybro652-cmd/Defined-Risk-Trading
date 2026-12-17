@@ -52,3 +52,5 @@ $44,000, app order (Over first).
 
 ## Results
 (grade after the game)
+
+- 12/17 6:05 PM: Tim locked Purdy rush 18.5 REVERSED (bigger amount on Under). Expected OVER $27,300 / UNDER $16,700; actual likely OVER $16,700 / UNDER $27,300.

@@ -250,6 +250,8 @@ Run picks about 1 hour before the first game of each sport (after injuries/lineu
 - Keep Your Million wording (Tim 12/12, split entered backwards twice): always give the split in the app's order and in dollars,
   exactly as he will type it: "OVER $66,000 / UNDER $44,000" (Over line first, like the app), never "60/40" alone, and add
   "double-check Over shows the bigger number before you lock it."
+- 12/17: reversed a THIRD time (Purdy). New format: lead with the side, one line per box, e.g.
+  "PICK: OVER. Over box: $27,300. Under box: $16,700." Never lead with the split pair alone.
 - Same chart + combo format for NFL and MLB (Tim 12/12): whenever we run first scorer picks, use the NBA format.
   - NFL (first TD runs Thu/Sat 3:23 PM and Sunday inactives): phone cards in a 2 x 2 grid per game (top 2 first TD
     scorers per team, chance | fair | take-at, the favored side bold), plus a combo chart with 2-, 3- and 4-leg first TD
