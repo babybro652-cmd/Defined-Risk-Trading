@@ -11,5 +11,5 @@ date,sport,model,game,market,pick,line,rank,inputs,model_p,fair,take_at,book_pri
 2026-12-10,Underdog,nba_streaks,NBA,Streaks pick,Donovan Clingan Rebounds Higher 11.5,,,,,,,,,Yes,L,10; cutoff was Higher at 10.5 (past the cutoff),,backfill:research/underdog-streaks.md
 2026-12-13,Underdog,nba_streaks,NO @ SAC,Streaks pick,Domantas Sabonis Rebounds Higher 9.5,9.5,,proj=13.1,0.8600,-614,-512,,,Pick,L,7 (19 min),,live
 2026-12-13,Underdog,nba_streaks,TOR @ OKC,Streaks pick,Shai Gilgeous-Alexander Points Higher 24.5,24.5,,proj=31.3; l10=32.4,0.8700,-669,-558,,,Pick,W,32,,live
-2026-12-16,Underdog,nba_streaks,NY @ NO,Streaks pick,Karl-Anthony Towns Rebounds Higher 10.5,10.5,,proj=12.8; season=13.2; l10=12.0; sd=2.5; min=32,0.8000,-400,-200,,,Pick,,,,live
-2026-12-16,Underdog,nba_streaks,SAC @ OKC,Streaks pick,Shai Gilgeous-Alexander Points Higher 25.5,25.5,,proj=31.5; season=31.3; l10=31.9; sd=6.5; min=36,0.8000,-400,-200,,,Pick,,,,live
+2026-12-16,Underdog,nba_streaks,NY @ NO,Streaks pick,Karl-Anthony Towns Rebounds Higher 10.5,10.5,,proj=12.8; season=13.2; l10=12.0; sd=2.5; min=32,0.8000,-400,-200,,,Pick,W,11 reb (16/11/4),,live
+2026-12-16,Underdog,nba_streaks,SAC @ OKC,Streaks pick,Shai Gilgeous-Alexander Points Higher 25.5,25.5,,proj=31.5; season=31.3; l10=31.9; sd=6.5; min=36,0.8000,-400,-200,,,Pick,W,27 pts,,live
