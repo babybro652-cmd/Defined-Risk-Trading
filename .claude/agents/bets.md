@@ -328,3 +328,9 @@ One row per pick with inputs, model %, fair, take-at, real price, result, $1 P&L
   then send Tim only the live check. Every suggestion is logged (analysis/odds/out/live_parlays.csv and model_track
   nba_live_parlay / nfl_live_parlay as "Pick"). If Tim places one: `model_track.py placed --sport NBA --date D "<first leg>=0.50"`
   and his slip price with `model_track.py odds`. Scorecard: parlays ran -72% ROI, so keep it strict; never loosen the leg rules.
+
+## Combo bet links (Tim 12/16)
+Every FB combo and method combo sent to Tim (2-, 3- and 4-leg) lists each leg's Gambly bet link
+(from analysis/odds/out/market_check.csv bet_link, or analysis/odds/unabated.py, always tagged
+?utm_campaign=timwilliams) and its FanDuel price, so Tim taps the legs in order to build the parlay in FanDuel.
+Send combos early enough that no leg's game has tipped; flag any combo with a leg already started.
