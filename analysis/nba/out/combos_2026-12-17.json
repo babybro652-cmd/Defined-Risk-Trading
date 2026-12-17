@@ -1,0 +1,278 @@
+{
+ "combos_fb_2026-12-17": [
+  {
+   "section": "2-leg",
+   "legs": [
+    {
+     "label": "Nikola Jokic",
+     "game": "ATL@DEN",
+     "p": 0.1798
+    },
+    {
+     "label": "Donovan Clingan",
+     "game": "POR@IND",
+     "p": 0.1294
+    }
+   ],
+   "p": 0.023266119999999998,
+   "fair": "+4198",
+   "take": "+5058"
+  },
+  {
+   "section": "2-leg",
+   "legs": [
+    {
+     "label": "Nikola Jokic",
+     "game": "ATL@DEN",
+     "p": 0.1798
+    },
+    {
+     "label": "Deni Avdija",
+     "game": "POR@IND",
+     "p": 0.1251
+    }
+   ],
+   "p": 0.022492979999999996,
+   "fair": "+4346",
+   "take": "+5235"
+  },
+  {
+   "section": "2-leg",
+   "legs": [
+    {
+     "label": "Jamal Murray",
+     "game": "ATL@DEN",
+     "p": 0.127
+    },
+    {
+     "label": "Donovan Clingan",
+     "game": "POR@IND",
+     "p": 0.1294
+    }
+   ],
+   "p": 0.0164338,
+   "fair": "+5985",
+   "take": "+7202"
+  },
+  {
+   "section": "2-leg",
+   "legs": [
+    {
+     "label": "Jamal Murray",
+     "game": "ATL@DEN",
+     "p": 0.127
+    },
+    {
+     "label": "Deni Avdija",
+     "game": "POR@IND",
+     "p": 0.1251
+    }
+   ],
+   "p": 0.015887699999999998,
+   "fair": "+6194",
+   "take": "+7453"
+  },
+  {
+   "section": "3-leg",
+   "legs": [
+    {
+     "label": "Nikola Jokic",
+     "game": "ATL@DEN",
+     "p": 0.1798
+    },
+    {
+     "label": "Donovan Clingan",
+     "game": "POR@IND",
+     "p": 0.1294
+    },
+    {
+     "label": "Jaylen Brown",
+     "game": "DAL@PHI",
+     "p": 0.1213
+    }
+   ],
+   "p": 0.002822180356,
+   "fair": "+35334",
+   "take": "+42420"
+  },
+  {
+   "section": "3-leg",
+   "legs": [
+    {
+     "label": "Nikola Jokic",
+     "game": "ATL@DEN",
+     "p": 0.1798
+    },
+    {
+     "label": "Deni Avdija",
+     "game": "POR@IND",
+     "p": 0.1251
+    },
+    {
+     "label": "Jaylen Brown",
+     "game": "DAL@PHI",
+     "p": 0.1213
+    }
+   ],
+   "p": 0.0027283984739999998,
+   "fair": "+36552",
+   "take": "+43882"
+  },
+  {
+   "section": "3-leg",
+   "legs": [
+    {
+     "label": "Nikola Jokic",
+     "game": "ATL@DEN",
+     "p": 0.1798
+    },
+    {
+     "label": "Donovan Clingan",
+     "game": "POR@IND",
+     "p": 0.1294
+    },
+    {
+     "label": "Joel Embiid",
+     "game": "DAL@PHI",
+     "p": 0.1149
+    }
+   ],
+   "p": 0.0026732771879999996,
+   "fair": "+37307",
+   "take": "+44789"
+  },
+  {
+   "section": "3-leg",
+   "legs": [
+    {
+     "label": "Jamal Murray",
+     "game": "ATL@DEN",
+     "p": 0.127
+    },
+    {
+     "label": "Donovan Clingan",
+     "game": "POR@IND",
+     "p": 0.1294
+    },
+    {
+     "label": "Jaylen Brown",
+     "game": "DAL@PHI",
+     "p": 0.1213
+    }
+   ],
+   "p": 0.00199341994,
+   "fair": "+50065",
+   "take": "+60098"
+  }
+ ],
+ "combos_method_2026-12-17": [
+  {
+   "section": "2-leg",
+   "legs": [
+    {
+     "label": "Nikola Jokic - Other",
+     "game": "ATL@DEN",
+     "p": 0.08640667166644886
+    },
+    {
+     "label": "Deni Avdija - Layup",
+     "game": "POR@IND",
+     "p": 0.058184570432748495
+    }
+   ],
+   "p": 0.005027535073435867,
+   "fair": "+19790",
+   "take": "+23769"
+  },
+  {
+   "section": "2-leg",
+   "legs": [
+    {
+     "label": "Nikola Jokic - Other",
+     "game": "ATL@DEN",
+     "p": 0.08640667166644886
+    },
+    {
+     "label": "Joel Embiid - Other",
+     "game": "DAL@PHI",
+     "p": 0.058021155319648264
+    }
+   ],
+   "p": 0.00501341491741288,
+   "fair": "+19846",
+   "take": "+23836"
+  },
+  {
+   "section": "2-leg",
+   "legs": [
+    {
+     "label": "Nikola Jokic - Other",
+     "game": "ATL@DEN",
+     "p": 0.08640667166644886
+    },
+    {
+     "label": "Ivica Zubac - Other",
+     "game": "POR@IND",
+     "p": 0.05786378536663469
+    }
+   ],
+   "p": 0.004999817103552672,
+   "fair": "+19901",
+   "take": "+23901"
+  },
+  {
+   "section": "2-leg",
+   "legs": [
+    {
+     "label": "Nikola Jokic - Other",
+     "game": "ATL@DEN",
+     "p": 0.08640667166644886
+    },
+    {
+     "label": "Cooper Flagg - Other",
+     "game": "DAL@PHI",
+     "p": 0.05768803870213739
+    }
+   ],
+   "p": 0.0049846314192169795,
+   "fair": "+19962",
+   "take": "+23974"
+  },
+  {
+   "section": "2-leg",
+   "legs": [
+    {
+     "label": "Deni Avdija - Layup",
+     "game": "POR@IND",
+     "p": 0.058184570432748495
+    },
+    {
+     "label": "Joel Embiid - Other",
+     "game": "DAL@PHI",
+     "p": 0.058021155319648264
+    }
+   ],
+   "p": 0.0033759359982855146,
+   "fair": "+29521",
+   "take": "+35446"
+  },
+  {
+   "section": "2-leg",
+   "legs": [
+    {
+     "label": "Cameron Johnson - Three Point FG",
+     "game": "ATL@DEN",
+     "p": 0.057676997475390866
+    },
+    {
+     "label": "Deni Avdija - Layup",
+     "game": "POR@IND",
+     "p": 0.058184570432748495
+    }
+   ],
+   "p": 0.003355911321956337,
+   "fair": "+29698",
+   "take": "+35658"
+  }
+ ]
+}

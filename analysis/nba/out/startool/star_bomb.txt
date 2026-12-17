@@ -202,3 +202,6 @@
 2026-12-05|BOS @ DET|Jayson Tatum,John Collins|Paul George,Duncan Robinson
 2026-12-05|MEM @ POR|Ty Jerome,Deni Avdija|Cedric Coward,Ja Morant
 2026-12-11|SA @ BOS|Victor Wembanyama,Jayson Tatum|De'Aaron Fox,Paul George
+2026-12-17|POR @ IND|Deni Avdija,Pascal Siakam|Ja Morant,Andrew Nembhard
+2026-12-17|DAL @ PHI|Cooper Flagg,Jaylen Brown|Santi Aldama,Tyrese Maxey
+2026-12-17|ATL @ DEN|Nickeil Alexander-Walker,Jamal Murray|Onyeka Okongwu,Nikola Jokic

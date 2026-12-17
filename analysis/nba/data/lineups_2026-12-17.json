@@ -1,0 +1,56 @@
+{
+ "POR": {
+  "five": [
+   "Jayson Kent",
+   "Toumani Camara",
+   "Ja Morant",
+   "Deni Avdija",
+   "Donovan Clingan"
+  ]
+ },
+ "IND": {
+  "five": [
+   "Andrew Nembhard",
+   "Aaron Nesmith",
+   "Braden Smith",
+   "Pascal Siakam",
+   "Ivica Zubac"
+  ]
+ },
+ "DAL": {
+  "five": [
+   "Caleb Martin",
+   "Zaccharie Risacher",
+   "Cooper Flagg",
+   "Morez Johnson Jr.",
+   "Daniel Gafford"
+  ]
+ },
+ "PHI": {
+  "five": [
+   "VJ Edgecombe",
+   "Jaylen Brown",
+   "Tyrese Maxey",
+   "LeBron James",
+   "Joel Embiid"
+  ]
+ },
+ "ATL": {
+  "five": [
+   "Nickeil Alexander-Walker",
+   "Dyson Daniels",
+   "Kingston Flemings",
+   "Luguentz Dort",
+   "Onyeka Okongwu"
+  ]
+ },
+ "DEN": {
+  "five": [
+   "Julian Strawther",
+   "Christian Braun",
+   "Jamal Murray",
+   "Cameron Johnson",
+   "Nikola Jokic"
+  ]
+ }
+}

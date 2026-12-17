@@ -173,11 +173,12 @@ def render(sections, heading, name):
     print(path)
 
 
-render([("2-leg", fb_combos(2, 4)), ("3-leg", fb_combos(3, 4)), ("4-leg", fb_combos(4, 4))],
+# 12/17: small slates (2-3 games) cannot fill a 4-leg (or 3-leg) combo with legs from different games; skip those sizes.
+render([(f"{n}-leg", fb_combos(n, 4)) for n in (2, 3, 4) if n <= len(fb_games)],
        f"First Basket Combos  {date}", f"combos_fb_{out}")
 if m_legs:
     secs = [("2-leg", fb_combos(2, 6, m_games, pool_games=3))]
-    if METHOD3:
+    if METHOD3 and len(m_games) >= 3:
         secs.append(("3-leg (strong edge only)", fb_combos(3, 4, m_games)))
     render(secs, f"First Basket Method Combos  {date}", f"combos_method_{out}")
 json.dump(DUMP, open(f'analysis/nba/out/combos_{out}.json', 'w'), indent=1)
