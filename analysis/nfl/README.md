@@ -342,6 +342,7 @@ The 15-20% first TD bucket now runs hotter than predicted (16.8% vs 20.4%), so t
 ```
 python3 analysis/nfl/make_ftd_cards.py --week 14    # out/charts/ftd_cards_wk14[_pN].png, out/td2_wk14.csv
 python3 analysis/nfl/make_ftd_combos.py --week 14   # out/charts/ftd_combos_wk14.png, td2_combos_wk14.png, out/ftd_combos_wk14.csv
+python3 analysis/nfl/make_either_cards.py --week 14  # out/charts/ftd_either_cards_wk14[_pN].png + ftd_table_cards_wk14[_pN].png (12/17)
 ```
 Run after `first_td_week.py` and the `build_tracker.py --injuries-only` shortlist (Thu, Sat, Sunday inactives runs). Games already
 kicked off drop out (`--all` keeps them).
