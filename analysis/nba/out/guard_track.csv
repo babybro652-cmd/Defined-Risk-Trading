@@ -83,11 +83,11 @@ date,game,scope,team,player,pos,model_pct,fair,take_at,fd_price,first_scorer,res
 2026-12-16,LAL@MIN,game,LAL,Luka Doncic,G,20.3,+394,+492,+430,Luka Doncic,W
 2026-12-16,LAL@MIN,team,LAL,Luka Doncic,G,20.3,+394,+492,+165,doncic:l (LAL first),W
 2026-12-16,LAL@MIN,team,MIN,LaMelo Ball,G,10.3,+874,+1068,+300,gobert:r (MIN first),L
-2026-12-17,POR@IND,game,POR,Ja Morant,G,11.0,+811,+993,+550,,
-2026-12-17,POR@IND,team,POR,Ja Morant,G,11.0,+811,+993,+260,,
-2026-12-17,POR@IND,team,IND,Andrew Nembhard,G,10.6,+840,+1028,+310,,
-2026-12-17,DAL@PHI,game,PHI,Jaylen Brown,G,12.1,+724,+889,+550,,
-2026-12-17,DAL@PHI,team,PHI,Jaylen Brown,G,12.1,+724,+889,+290,,
-2026-12-17,ATL@DEN,game,DEN,Jamal Murray,G,12.7,+687,+845,+450,,
-2026-12-17,ATL@DEN,team,ATL,Nickeil Alexander-Walker,G,10.7,+838,+1026,+230,,
-2026-12-17,ATL@DEN,team,DEN,Jamal Murray,G,12.7,+687,+845,+210,,
+2026-12-17,POR@IND,game,POR,Ja Morant,G,11.0,+811,+993,+550,Ja Morant,W
+2026-12-17,POR@IND,team,POR,Ja Morant,G,11.0,+811,+993,+260,morant:j (POR first),W
+2026-12-17,POR@IND,team,IND,Andrew Nembhard,G,10.6,+840,+1028,+310,nesmith:a (IND first),L
+2026-12-17,DAL@PHI,game,PHI,Jaylen Brown,G,12.1,+724,+889,+550,Cooper Flagg,L
+2026-12-17,DAL@PHI,team,PHI,Jaylen Brown,G,12.1,+724,+889,+290,brown:j (PHI first),W
+2026-12-17,ATL@DEN,game,DEN,Jamal Murray,G,12.7,+687,+845,+450,Nikola Jokic,L
+2026-12-17,ATL@DEN,team,ATL,Nickeil Alexander-Walker,G,10.7,+838,+1026,+230,dort:l (ATL first),L
+2026-12-17,ATL@DEN,team,DEN,Jamal Murray,G,12.7,+687,+845,+210,jokic:n (DEN first),L
