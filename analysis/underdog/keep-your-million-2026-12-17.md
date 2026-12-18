@@ -54,3 +54,17 @@ $44,000, app order (Over first).
 (grade after the game)
 
 - 12/17 6:05 PM: Tim locked Purdy rush 18.5 REVERSED (bigger amount on Under). Expected OVER $27,300 / UNDER $16,700; actual likely OVER $16,700 / UNDER $27,300.
+
+## Graded 12/18 (SF 21 @ LAC 31, ESPN box)
+Model picks 4-6:
+- Purdy rush O18.5: 15, LOSS (Tim reversed by mistake = his side WON)
+- Herbert pass U220.5: 291, LOSS
+- Hampton rush U54.5: 44, WIN
+- McCaffrey rush O61.5: 39, LOSS
+- K. Mitchell rush U4.5: 6, LOSS
+- Hampton rec U8.5: 22, LOSS
+- Gadsden rec U7.5: 7, WIN
+- Q. Johnston rec U37.5: 62, LOSS
+- McConkey rec U64.5: 33, WIN
+- K. Black rush U32.5: 31, WIN
+Lesson: SF -10 script was wrong (LAC won by 10); Unders on LAC passing game all lost. Game-script-driven picks were correlated.
