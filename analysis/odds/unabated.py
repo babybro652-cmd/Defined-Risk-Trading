@@ -308,6 +308,17 @@ def _game_match(event_name, game):
     return all(t in en for t in toks)
 
 
+
+def parlay_link(line_ids, points=None, partner_code=None):
+    """One Gambly deeplink with ALL legs on the slip (Tim 12/18: parlays, not straights).
+    line_ids: market line ids, same book. points: list (None/'_' for no points).
+    Returns (url_tagged, status_string). status 'full_support' = every leg lands on the slip."""
+    params = [('ids', ','.join(str(i) for i in line_ids))]
+    if points:
+        params.append(('points', ','.join('_' if p in (None, '', '_') else str(p) for p in points)))
+    data = get('/deeplink', params, ttl=0, fresh=True) or {}
+    return tracked_link(data.get('url', ''), partner_code), data.get('statusString', '')
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('cmd', choices=['leagues', 'sources', 'bettypes', 'events', 'board', 'fanduel', 'people'])
