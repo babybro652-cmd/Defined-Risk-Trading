@@ -81,7 +81,7 @@ REQ_LAST = CL(17 + NE)   # last ReqTable column (W)
 PIT_OF = {"END RIDER": "End_Rider_Pallet_Jack", "CENTER RIDER": "Center_Rider_Pallet_Jack", "FORKLIFT (REACH TRUCK)": FLRT,
           "DOCK TRUCK": "Dock_Truck", "SIT DOWN LIFT": "Sit_Down_Lift", "CHERRY PICKER": "Cherry_Picker"}
 TIME_LIMIT = {"End_Rider_Pallet_Jack": 25, "Center_Rider_Pallet_Jack": 25, FLRT: 25, "Dock_Truck": 23,
-              "Sit_Down_Lift": 23, "Cherry_Picker": "None", FZPJ: "None", FZFL: "None"}
+              "Sit_Down_Lift": 23, "Cherry_Picker": "None", FZPJ: 25, FZFL: 25}
 MACHINE_NAME = {FZPJ: "FZ PALLET JACK (END RIDER)", FZFL: "FZ FORKLIFT (REACH TRUCK)"}   # display names on the log
 LABELS = [("Pre-Trip", "Pre-Op & PPE"), ("PPE/Battery", "Battery, Door & Attendance"),
           ("Battery/Charge", "Battery, Door & Attendance"), ("Pedestrian", "Horn, Stop & 4-Point"),
@@ -303,8 +303,8 @@ CORR = {
     "Sit_Down_Lift": ordered(DK, True, GEN_AUTOFAIL),
     "Cherry_Picker": ordered(CP, False, GEN_AUTOFAIL),
     # freezer: freezer route + freezer items, then the general machine items and every general auto fail
-    FZPJ: ordered(PJ, False, PJ_GEN + FZ_AUTOFAIL, FZ_ROUTE, FZ_PJ),
-    FZFL: ordered(FL, False, GEN_AUTOFAIL + FZ_AUTOFAIL, FZ_ROUTE, FZ_FL),
+    FZPJ: ordered(PJ, True, PJ_GEN + FZ_AUTOFAIL, FZ_ROUTE, FZ_PJ),
+    FZFL: ordered(FL, True, GEN_AUTOFAIL + FZ_AUTOFAIL, FZ_ROUTE, FZ_FL),
 }
 LBLS = [l for l, _ in LABELS]
 for k, xs in CORR.items():
@@ -386,8 +386,8 @@ for i, p in enumerate(PITTYPES):
                        "Center_Rider_Pallet_Jack": "Pallet jack (Center Rider form)",
                        "Dock_Truck": "Dock Lift / Sit Down Lift form", "Sit_Down_Lift": "Dock Lift / Sit Down Lift form",
                        "Cherry_Picker": "No time limit on the form",
-                       FZPJ: "Freezer pallet jack form (FZ teams). No time limit on the form; type minutes if one is set",
-                       FZFL: "Freezer forklift form (FZ teams). No time limit on the form; type minutes if one is set",
+                       FZPJ: "Freezer pallet jack form (FZ teams). Same 25 min limit as dry",
+                       FZFL: "Freezer forklift form (FZ teams). Same 25 min limit as dry",
                        FLRT: "Forklift form (the forklift is the reach truck here)"}[p])
 L[f"AJ{PT_LAST+1}"] = ("Time limits exclude idle time outside the operator's control (congestion, waiting on other operators). "
              "Type that idle time in IDLE MIN on the Corrections Log.")
@@ -1245,7 +1245,7 @@ how = [
     ("Each machine on the road test is scored on its own. 3 corrections are allowed PER MACHINE; corrections on different machines never add together.", "rule"),
     ("Example: FULL CASE FL road test = center rider + forklift. 2 corrections on the center rider and 3 on the forklift = both machines PASS.", "rule"),
     ("The 4th correction on a machine fails THAT machine only. A trainee can pass the pallet jack and fail the forklift.", "rule"),
-    ("Any 'Auto Fail' issue, or going over the time limit (pallet jack 25 min, forklift / reach truck 25 min, dock truck / sit down lift 23 min), fails that machine. Idle time outside the operator's control does not count. The freezer forms have no time limit.", "rule"),
+    ("Any 'Auto Fail' issue, or going over the time limit (pallet jack 25 min, forklift / reach truck 25 min, dock truck / sit down lift 23 min), fails that machine. Idle time outside the operator's control does not count. The freezer forms use the same limits as dry.", "rule"),
     ("After a fail: 10 more hours of training before retesting the failed machine (RETEST OK FROM = the 2nd workday after RT1). RT2 SCHEDULED or RT2 DATE earlier than that turns red.", "rule"),
     ("A 2nd fail on a machine can mean termination, depending on alternative role availability.", "rule"),
     ("Forklift, existing associate: after a 2nd fail, wait 6 months before restarting. No third attempt after failing twice again.", "rule"),
