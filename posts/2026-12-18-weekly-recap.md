@@ -1,4 +1,4 @@
-# Weekly trade recap, Mon 12/14 to Fri 12/18/2026 (TRADE POST). DRAFT, NOT SCHEDULED: needs Tim's go.
+# Weekly trade recap, Mon 12/14 to Fri 12/18/2026 (TRADE POST). APPROVED (Tim: "draft"), SCHEDULED 12/18.
 
 Routine: DRT Friday recap (prompt in disabled trig_01CgC1RonbscetrWJhFAWLZp), run Fri 12/18 ~5 PM ET. Steps 1-5 only.
 Sources: posts/2026-12-17-trade.md (Tim's answers), blotato_list_posts since 12/14, blotato_list_schedules (empty),
@@ -30,3 +30,12 @@ TikTok DRT 125 chars, personal 141. Each ends with its own question. Day-by-day 
 Tonight: FB 7:30 PM, TikTok DRT 8:00 PM, IG 8:15 PM, personal TikTok 8:45 PM ET.
 If Tim approves after ~7:15 PM: Sat 12/19 FB 10:00, TikTok DRT 10:30, IG 11:00, personal TikTok 11:30 AM ET.
 Trending-audio draft flow not used this week; offered for the DRT TikTok.
+
+## Scheduled (Tim replied "draft", Fri 12/18 ~5:04 PM ET; Step 6 trending-audio flow)
+| Platform | Time (ET) | Submission id | Schedule id | Status |
+|---|---|---|---|---|
+| TikTok DRT 58063 | sent 12/18 ~5:05 PM, isDraft true | 680ca23a-6343-4301-9b00-bb6b3f4de241 | n/a | published to Tim's TikTok inbox as a draft. Tim re-pastes the caption, picks a sound, publishes |
+| Facebook 50185 (page 993318963868124) | Fri 12/18 7:30 PM | b87b0a94-a3c6-43a2-b361-0b0427fe5067 | 8811448 | scheduled |
+| Instagram reel 68887 | Fri 12/18 8:15 PM | 0714f6dd-da4d-4536-bbe3-31362a847e8c | 8811459 | scheduled |
+| TikTok personal 59764 | Fri 12/18 8:45 PM | 7afa684d-06dc-48c5-9891-79f0a60c0291 | 8811466 | scheduled (public, isAiGenerated true) |
+All use the music version (aeroplane) and the approved captions in captions.json, unchanged. Confirmed with blotato_list_schedules.
