@@ -6,8 +6,8 @@ Tip winner scores first 66% (25-26).
 - **First basket: Bam Adebayo** (MIA vs LAC 8:00). Est 21% (fair +367; old model 18%; tip jumper x1.2 if his team wins the tip; chain model): MIA scores first 56%; first pts 23/73 and first shot 33/73 starts 25-26, 9/26 26-27, first 3 FGA 1.03 per start, FG 48%; LAC vs C x0.92
 - **First basket: Luka Doncic** (LAL @ MIN 8:00). Est 21% (fair +376; old model 21%; chain model): LAL scores first 54%; first pts 22/65 and first shot 33/65 starts 25-26, 11/22 26-27, first 3 FGA 1.15 per start, FG 46%; MIN vs G x1.06; Day-To-Day
 - **First basket: Domantas Sabonis** (SAC @ NO 8:00). Est 19% (fair +413; old model 16%; tip jumper x1.2 if his team wins the tip; chain model): SAC scores first 52%; first pts 4/15 and first shot 5/15 starts 25-26, 9/24 26-27, first 3 FGA 0.67 per start, FG 56%; NO vs F x1.05
-- **First basket: Anthony Davis** (WSH vs NY 7:00). Est 16% (fair +512; old model 11%; tip jumper x1.2 if his team wins the tip; chain model): WSH scores first 50%; first pts 5/20 and first shot 7/20 starts 25-26, 8/24 26-27, first 3 FGA 0.89 per start, FG 51%; NY vs F x1.02; Day-To-Day
-- **First basket: Karl-Anthony Towns** (NY @ WSH 7:00). Est 16% (fair +519; old model 10%; tip jumper x1.2 if his team wins the tip; chain model): NY scores first 50%; first pts 17/77 and first shot 15/77 starts 25-26, 4/25 26-27, first 3 FGA 0.60 per start, FG 52%; WSH vs C x1.15
+- **First basket: Karl-Anthony Towns** (NY @ WSH 7:00). Est 17% (fair +485; old model 11%; tip jumper x1.2 if his team wins the tip; chain model): NY scores first 53%; first pts 17/77 and first shot 15/77 starts 25-26, 4/25 26-27, first 3 FGA 0.60 per start, FG 52%; WSH vs C x1.15
+- **First basket: Jalen Brunson** (NY @ WSH 7:00). Est 16% (fair +542; old model 15%; chain model): NY scores first 53%; first pts 20/78 and first shot 22/78 starts 25-26, 7/27 26-27, first 3 FGA 0.89 per start, FG 45%; WSH vs G x0.89
 - **First basket: Aday Mara** (OKC @ CHA 7:00). Est 15% (fair +558; old model 23%; tip jumper x1.2 if his team wins the tip; chain model): OKC scores first 56%; first pts 0/0 and first shot 0/0 starts 25-26, 5/8 26-27, first 3 FGA 0.75 per start, FG 59%; CHA vs C x1.07
 - **First basket: Alperen Sengun** (HOU @ MEM 8:00). Est 15% (fair +566; old model 10%; tip jumper x1.2 if his team wins the tip; chain model): HOU scores first 51%; first pts 20/72 and first shot 23/72 starts 25-26, 3/24 26-27, first 3 FGA 0.82 per start, FG 54%; MEM vs C x0.85
 - **Team first basket: Victor Wembanyama** (SA vs CHI). Model share of SA's first points 40% (old 38%); raw 25-26 24/57, first shot 22/57, FG 52%; De'Aaron Fox out (26% share spread to the rest)
@@ -28,18 +28,18 @@ Tip winner scores first 66% (25-26).
 - OKC @ CHA 7:00: tip OKC 55% (Aday Mara vs Moussa Diabate); OKC scores first 56%
   - OKC: 1st-shot pick Aday Mara 15% (fair +558; scores on OKC's first shot 12%); 2nd-chance pick Shai Gilgeous-Alexander 12% (fair +701; after a miss 12%)
   - CHA: 1st-shot pick Grayson Allen 12% (fair +759; scores on CHA's first shot 12%); 2nd-chance pick Naz Reid 9% (fair +986; after a miss 13%)
-- NY @ WSH 7:00: tip WSH 52% (Karl-Anthony Towns vs Anthony Davis); NY scores first 50%
-  - WSH: 1st-shot pick Anthony Davis 16% (fair +512; scores on WSH's first shot 13%); 2nd-chance pick Alex Sarr 10% (fair +927; after a miss 12%)
-  - NY: 1st-shot pick Jalen Brunson 15% (fair +576; scores on NY's first shot 16%); 2nd-chance pick Karl-Anthony Towns 16% (fair +519; after a miss 16%)
+- NY @ WSH 7:00: tip NY 52% (Karl-Anthony Towns vs Alex Sarr); NY scores first 53%
+  - NY: 1st-shot pick Jalen Brunson 16% (fair +542; scores on NY's first shot 16%); 2nd-chance pick Karl-Anthony Towns 17% (fair +485; after a miss 16%)
+  - WSH: 1st-shot pick AJ Dybantsa 11% (fair +832; scores on WSH's first shot 10%); 2nd-chance pick Alex Sarr 12% (fair +747; after a miss 14%)
 - GS @ TOR 7:00: tip GS 53% (Charles Bassey vs Jakob Poeltl); GS scores first 52%
   - GS: 1st-shot pick Stephen Curry 13% (fair +669; scores on GS's first shot 13%); 2nd-chance pick Charles Bassey 12% (fair +745; after a miss 14%)
   - TOR: 1st-shot pick RJ Barrett 12% (fair +727; scores on TOR's first shot 12%); 2nd-chance pick Jakob Poeltl 12% (fair +720; after a miss 13%)
 - UTAH @ BOS 7:30: tip UTAH 65% (Jusuf Nurkic vs Neemias Queta); UTAH scores first 54%
   - UTAH: 1st-shot pick Ace Bailey 14% (fair +639; scores on UTAH's first shot 12%); 2nd-chance pick Lauri Markkanen 14% (fair +633; after a miss 15%)
   - BOS: 1st-shot pick Paul George 12% (fair +712; scores on BOS's first shot 13%); 2nd-chance pick Neemias Queta 9% (fair +998; after a miss 14%)
-- ORL @ BKN 7:30: tip ORL 61% (Wendell Carter Jr. vs Day'Ron Sharpe); ORL scores first 55%
-  - ORL: 1st-shot pick Desmond Bane 12% (fair +706; scores on ORL's first shot 11%); 2nd-chance pick Wendell Carter Jr. 13% (fair +651; after a miss 13%)
-  - BKN: 1st-shot pick Julius Randle 11% (fair +801; scores on BKN's first shot 11%); 2nd-chance pick Day'Ron Sharpe 11% (fair +799; after a miss 14%)
+- ORL @ BKN 7:30: tip ORL 56% (Goga Bitadze vs Day'Ron Sharpe); ORL scores first 52%
+  - ORL: 1st-shot pick Desmond Bane 12% (fair +708; scores on ORL's first shot 11%); 2nd-chance pick Goga Bitadze 13% (fair +699; after a miss 12%)
+  - BKN: 1st-shot pick Julius Randle 12% (fair +747; scores on BKN's first shot 11%); 2nd-chance pick Day'Ron Sharpe 12% (fair +741; after a miss 14%)
 - CLE @ DET 7:30: tip CLE 61% (Jarrett Allen vs Jalen Duren); CLE scores first 53%
   - CLE: 1st-shot pick Evan Mobley 13% (fair +657; scores on CLE's first shot 12%); 2nd-chance pick Jarrett Allen 14% (fair +607; after a miss 13%)
   - DET: 1st-shot pick Jalen Duren 14% (fair +594; scores on DET's first shot 13%); 2nd-chance pick John Collins 10% (fair +899; after a miss 12%)
@@ -67,10 +67,10 @@ Tip winner scores first 66% (25-26).
 Dunk/layup includes tip-ins and putbacks; 2pt jumper includes floaters and hooks (book rules vary). First points counts free throws; first basket is the first made FG (FanDuel). Sample: 1235 games 25-26, 399 games 26-27.
 
 - OKC @ CHA 7:00: first points Dunk/layup 35% (+182), 2pt jumper 25% (+298), 3-pointer 31% (+224), Free throw 9% (+1066); first basket Dunk/layup 38% (+165), 2pt jumper 27% (+265), 3-pointer 35% (+187)
-- NY @ WSH 7:00: first points Dunk/layup 32% (+217), 2pt jumper 25% (+298), 3-pointer 30% (+231), Free throw 13% (+659); first basket Dunk/layup 36% (+179), 2pt jumper 29% (+243), 3-pointer 35% (+186)
+- NY @ WSH 7:00: first points Dunk/layup 32% (+217), 2pt jumper 25% (+296), 3-pointer 30% (+230), Free throw 13% (+674); first basket Dunk/layup 36% (+179), 2pt jumper 29% (+241), 3-pointer 35% (+187)
 - GS @ TOR 7:00: first points Dunk/layup 33% (+204), 2pt jumper 27% (+276), 3-pointer 32% (+213), Free throw 9% (+1065); first basket Dunk/layup 36% (+178), 2pt jumper 29% (+241), 3-pointer 35% (+188)
 - UTAH @ BOS 7:30: first points Dunk/layup 28% (+263), 2pt jumper 29% (+243), 3-pointer 36% (+178), Free throw 7% (+1276); first basket Dunk/layup 28% (+254), 2pt jumper 32% (+210), 3-pointer 40% (+153)
-- ORL @ BKN 7:30: first points Dunk/layup 37% (+169), 2pt jumper 26% (+292), 3-pointer 27% (+268), Free throw 10% (+879); first basket Dunk/layup 40% (+151), 2pt jumper 26% (+288), 3-pointer 34% (+191)
+- ORL @ BKN 7:30: first points Dunk/layup 37% (+170), 2pt jumper 26% (+285), 3-pointer 27% (+270), Free throw 10% (+901); first basket Dunk/layup 40% (+152), 2pt jumper 26% (+281), 3-pointer 34% (+194)
 - CLE @ DET 7:30: first points Dunk/layup 35% (+187), 2pt jumper 26% (+285), 3-pointer 22% (+362), Free throw 18% (+469); first basket Dunk/layup 41% (+145), 2pt jumper 31% (+228), 3-pointer 29% (+249)
 - LAC @ MIA 8:00: first points Dunk/layup 33% (+201), 2pt jumper 28% (+253), 3-pointer 27% (+273), Free throw 12% (+760); first basket Dunk/layup 37% (+167), 2pt jumper 31% (+222), 3-pointer 31% (+218)
 - HOU @ MEM 8:00: first points Dunk/layup 30% (+230), 2pt jumper 34% (+193), 3-pointer 29% (+245), Free throw 7% (+1412); first basket Dunk/layup 33% (+201), 2pt jumper 36% (+174), 3-pointer 30% (+230)
@@ -85,9 +85,9 @@ Best player + method (fair price; bet only if the book pays more):
 - **Victor Wembanyama first basket: Dunk/layup** (SA vs CHI 8:00). Est 14.9% (fair +570) = FB 26% x 58% if he scores first; his first-FG sample 54, made FGs 1530
 - **Jalen Duren first basket: Dunk/layup** (DET vs CLE 7:30). Est 12.0% (fair +732) = FB 14% x 83% if he scores first; his first-FG sample 21, made FGs 568
 - **Luka Doncic first basket: 2pt jumper** (LAL @ MIN 8:00). Est 11.9% (fair +741) = FB 21% x 57% if he scores first; his first-FG sample 53, made FGs 1456
+- **Goga Bitadze first basket: Dunk/layup** (ORL @ BKN 7:30). Est 11.4% (fair +778) = FB 13% x 91% if he scores first; his first-FG sample 9, made FGs 311
 - **Bam Adebayo first basket: 2pt jumper** (MIA vs LAC 8:00). Est 11.1% (fair +803) = FB 21% x 52% if he scores first; his first-FG sample 50, made FGs 1031
 - **Aday Mara first basket: Dunk/layup** (OKC @ CHA 7:00). Est 10.7% (fair +836) = FB 15% x 70% if he scores first; his first-FG sample 12, made FGs 303
-- **Goga Bitadze first basket: Dunk/layup** (ORL @ BKN 7:30). Est 10.3% (fair +871) = FB 11% x 91% if he scores first; his first-FG sample 9, made FGs 311
 - **Giannis Antetokounmpo first basket: Dunk/layup** (MIA vs LAC 8:00). Est 10.1% (fair +887) = FB 14% x 75% if he scores first; his first-FG sample 24, made FGs 1138
 
 ## StarTool check (side by side, no blend)
@@ -97,10 +97,10 @@ Best player + method (fair price; bet only if the book pays more):
 ## Tip-off
 
 - OKC @ CHA 7:00 ET: Aday Mara vs Moussa Diabate; away wins tip 55%, away scores first 56%; raw tip 60% (before the 12/13 calibration)
-- NY @ WSH 7:00 ET: Karl-Anthony Towns vs Anthony Davis; away wins tip 48%, away scores first 50%; raw tip 45% (before the 12/13 calibration)
+- NY @ WSH 7:00 ET: Karl-Anthony Towns vs Alex Sarr; away wins tip 52%, away scores first 53%; raw tip 54% (before the 12/13 calibration)
 - GS @ TOR 7:00 ET: Charles Bassey vs Jakob Poeltl; away wins tip 53%, away scores first 52%; raw tip 55% (before the 12/13 calibration)
 - UTAH @ BOS 7:30 ET: Jusuf Nurkic vs Neemias Queta; away wins tip 65%, away scores first 54%; raw tip 77% (before the 12/13 calibration)
-- ORL @ BKN 7:30 ET: Wendell Carter Jr. vs Day'Ron Sharpe; away wins tip 61%, away scores first 55%; raw tip 71% (before the 12/13 calibration)
+- ORL @ BKN 7:30 ET: Goga Bitadze vs Day'Ron Sharpe; away wins tip 56%, away scores first 52%; raw tip 61% (before the 12/13 calibration)
 - CLE @ DET 7:30 ET: Jarrett Allen vs Jalen Duren; away wins tip 61%, away scores first 53%; raw tip 70% (before the 12/13 calibration)
 - LAC @ MIA 8:00 ET: Brook Lopez vs Bam Adebayo; away wins tip 43%, away scores first 44%; raw tip 35% (before the 12/13 calibration)
 - HOU @ MEM 8:00 ET: Alperen Sengun vs Zach Edey; away wins tip 51%, away scores first 51%; raw tip 52% (before the 12/13 calibration)

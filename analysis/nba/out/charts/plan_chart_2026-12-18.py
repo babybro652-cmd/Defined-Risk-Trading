@@ -9,8 +9,8 @@ top=[r for r in csv.DictReader(open('analysis/nba/out/top3_log.csv')) if r['date
 TIME={'OKC @ CHA':'7:00','NY @ WSH':'7:00','GS @ TOR':'7:00','UTAH @ BOS':'7:30','ORL @ BKN':'7:30','CLE @ DET':'7:30'}
 NOTE={'CHI @ SA':'PLAY LIST game. Wemby FD +270 SHORT of +369: no straight yet','LAC @ MIA':'Tip 57%: off list. Bam FD +550 past take, tracking only',
  'SAC @ NO':'Tip 56%: off list. Sabonis FD +650 past take, tracking only','LAL @ MIN':'Doncic Q (calf). Tip 58%: off list',
- 'GS @ TOR':'Curry Q, Draymond OUT. Coin-flip tip','NY @ WSH':'A. Davis Q (back). Coin-flip tip','UTAH @ BOS':'Tip 65% but #1 only 13.6%: off list',
- 'ORL @ BKN':'Tip 61% but #1 only 13.3%: off list','CLE @ DET':'Tip 61% but #1 only 14.4%: off list','PHX @ MIL':'Herro Q. Coin-flip tip',
+ 'GS @ TOR':'Curry Q, Draymond OUT. Coin-flip tip','NY @ WSH':'Davis OUT, Sarr jumps. Tip NY 52%. Towns FD +650 past take: tracking','UTAH @ BOS':'Tip 65% but #1 only 13.6%: off list',
+ 'ORL @ BKN':'Carter OUT, Bitadze jumps. Tip 56%: off list','CLE @ DET':'Tip 61% but #1 only 14.4%: off list','PHX @ MIL':'Herro Q. Coin-flip tip',
  'OKC @ CHA':'Mara 15.2%, tip 55%: off list. No FD price yet','HOU @ MEM':'Coin-flip tip: off list'}
 ORDER=['OKC @ CHA','NY @ WSH','GS @ TOR','UTAH @ BOS','ORL @ BKN','CLE @ DET','LAC @ MIA','HOU @ MEM','PHX @ MIL','LAL @ MIN','SAC @ NO','CHI @ SA']
 TIPF={'OKC @ CHA':'OKC 55%','NY @ WSH':'WSH 52%','GS @ TOR':'GS 53%','UTAH @ BOS':'UTAH 65%','ORL @ BKN':'ORL 61%','CLE @ DET':'CLE 61%','LAC @ MIA':'MIA 57%','HOU @ MEM':'HOU 51%','PHX @ MIL':'PHX 50%','LAL @ MIN':'LAL 58%','SAC @ NO':'SAC 56%','CHI @ SA':'SA 81%'}
@@ -22,7 +22,7 @@ for r in top:
 fig=plt.figure(figsize=(7.2,20.5),dpi=170); fig.patch.set_facecolor(BG)
 ax=fig.add_axes([0,0,1,1]); ax.set_xlim(0,100); ax.set_ylim(0,410); ax.axis('off')
 def card(x,y,w,h,ec='#2c3850',lw=1): ax.add_patch(FancyBboxPatch((x,y),w,h,boxstyle='round,pad=0.4,rounding_size=1.5',fc=CARD,ec=ec,lw=lw))
-ax.text(5,405,'NBA PLAN  •  FRI 12/18 (6:15 PM, PRELIM)',color=TXT,fontsize=16,weight='bold',va='center')
+ax.text(5,405,'NBA PLAN  •  FRI 12/18 (6:35 PM, STEP 2)',color=TXT,fontsize=16,weight='bold',va='center')
 ax.text(5,400.5,'Play list (tip 60%+ calibrated, #1 16%+): CHI@SA Wembanyama only. FD +270 < take +369: SHORT.',color=MUTED,fontsize=8.3,va='center')
 ax.text(5,396.8,'FB straights $0 unless Wemby reaches +369. Fives expected, rerun after official lineups.',color=MUTED,fontsize=8.3,va='center')
 ax.text(5,392,'FIRST BASKET  (top 3; chance  fair / take-at  FD price)',color=GOLD,fontsize=11,weight='bold',va='center')
@@ -46,6 +46,6 @@ for g,rs in games:
     ax.text(9,y-h+2.6,NOTE.get(g,''),color=GOLD if on else RED,fontsize=8,va='center',style='italic')
     y-=h+3
 ax.text(5,y,'DD bets (bigs, $0.25): Diabate DD FD +230 (take +142) TAKE; Kessler DD FD +120 (take +103) TAKE.',color=TXT,fontsize=8.2,va='center')
-ax.text(5,y-4,'Q: Curry, Doncic, Herro, A. Davis. OUT: Draymond. Kuminga starts (MIN). Murray-Boyles not in TOR five.',color=MUTED,fontsize=8,va='center')
+ax.text(5,y-4,'Q: Curry, Doncic, Herro. OUT: Draymond, A. Davis, W. Carter Jr. Kuminga starts (MIN). Murray-Boyles not in TOR five.',color=MUTED,fontsize=8,va='center')
 ax.text(5,y-8,'Bet only at take-at or longer. First basket is mostly noise; small stakes.',color=MUTED,fontsize=8,va='center')
 fig.savefig(OUT,facecolor=BG); print(OUT)

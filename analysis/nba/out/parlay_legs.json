@@ -115,14 +115,6 @@
    "note": "23 starts"
   },
   {
-   "player": "Anthony Davis",
-   "team": "WSH",
-   "game": "NY @ WSH",
-   "market": "3+ threes",
-   "p": 0.033,
-   "note": "44 starts"
-  },
-  {
    "player": "Alex Sarr",
    "team": "WSH",
    "game": "NY @ WSH",
@@ -267,20 +259,20 @@
    "note": "106 starts"
   },
   {
+   "player": "Anthony Black",
+   "team": "ORL",
+   "game": "ORL @ BKN",
+   "market": "3+ threes",
+   "p": 0.266,
+   "note": "53 starts"
+  },
+  {
    "player": "Tristan da Silva",
    "team": "ORL",
    "game": "ORL @ BKN",
    "market": "3+ threes",
    "p": 0.391,
    "note": "38 starts"
-  },
-  {
-   "player": "Wendell Carter Jr.",
-   "team": "ORL",
-   "game": "ORL @ BKN",
-   "market": "3+ threes",
-   "p": 0.078,
-   "note": "103 starts"
   },
   {
    "player": "Trey Murphy III",

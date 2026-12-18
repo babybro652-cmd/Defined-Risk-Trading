@@ -183,14 +183,14 @@
      "p": 0.1364
     },
     {
-     "label": "Wendell Carter Jr.",
-     "game": "ORL@BKN",
-     "p": 0.1332
+     "label": "Bam Adebayo",
+     "game": "LAC@MIA",
+     "p": 0.2139
     }
    ],
-   "p": 0.0006571066835519999,
-   "fair": "+152082",
-   "take": "+182519"
+   "p": 0.0010552186157039998,
+   "fair": "+94667",
+   "take": "+113621"
   },
   {
    "section": "4-leg",
@@ -211,14 +211,14 @@
      "p": 0.1353
     },
     {
-     "label": "Wendell Carter Jr.",
-     "game": "ORL@BKN",
-     "p": 0.1332
+     "label": "Bam Adebayo",
+     "game": "LAC@MIA",
+     "p": 0.2139
     }
    ],
-   "p": 0.0006518074361039999,
-   "fair": "+153320",
-   "take": "+184003"
+   "p": 0.001046708788158,
+   "fair": "+95438",
+   "take": "+114545"
   },
   {
    "section": "4-leg",
@@ -239,14 +239,14 @@
      "p": 0.1364
     },
     {
-     "label": "Wendell Carter Jr.",
-     "game": "ORL@BKN",
-     "p": 0.1332
+     "label": "Bam Adebayo",
+     "game": "LAC@MIA",
+     "p": 0.2139
     }
    ],
-   "p": 0.0006134543667648,
-   "fair": "+162911",
-   "take": "+195514"
+   "p": 0.0009851192871696,
+   "fair": "+101411",
+   "take": "+121713"
   },
   {
    "section": "4-leg",
@@ -267,14 +267,14 @@
      "p": 0.1364
     },
     {
-     "label": "Desmond Bane",
-     "game": "ORL@BKN",
-     "p": 0.124
+     "label": "Giannis Antetokounmpo",
+     "game": "LAC@MIA",
+     "p": 0.1356
     }
    ],
-   "p": 0.0006117209366399999,
-   "fair": "+163373",
-   "take": "+196068"
+   "p": 0.0006689464436159999,
+   "fair": "+149389",
+   "take": "+179287"
   },
   {
    "section": "4-leg",
@@ -295,14 +295,14 @@
      "p": 0.1364
     },
     {
-     "label": "Wendell Carter Jr.",
-     "game": "ORL@BKN",
-     "p": 0.1332
+     "label": "Bam Adebayo",
+     "game": "LAC@MIA",
+     "p": 0.2139
     }
    ],
-   "p": 0.000310557462336,
-   "fair": "+321902",
-   "take": "+386302"
+   "p": 0.000498710519472,
+   "fair": "+200417",
+   "take": "+240521"
   }
  ],
  "combos_method_2026-12-18": [
