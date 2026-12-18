@@ -68,3 +68,6 @@ Model picks 4-6:
 - McConkey rec U64.5: 33, WIN
 - K. Black rush U32.5: 31, WIN
 Lesson: SF -10 script was wrong (LAC won by 10); Unders on LAC passing game all lost. Game-script-driven picks were correlated.
+
+## Entry status 12/18
+Balance $27,300 after 4 of 20 picks (AJ Barner, Jordan Mason U50.5 won $110,000 of $200k, Drake London O56.5 won $44,000 of $110k, Purdy U18.5 won $27,300 of $44k). 16 picks left, ends in 49 days. One pick at a time ("Add next pick").
