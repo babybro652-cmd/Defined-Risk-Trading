@@ -1,14 +1,15 @@
 # PIT Tracker: Power Automate walkthrough (v5, 12/18/2026)
 
-For PIT_TRACKER_v5.xlsx. Same setup as v4: one scheduled flow, every 15 minutes, one script (StampAndNotify), one Teams step. A training day is 8 hours (shift 6:00 AM to 2:30 PM, 30-minute lunch). The forklift is the reach truck at this site: FORKLIFT (REACH TRUCK), one machine.
+For PIT_TRACKER_v5.xlsx. Same setup as v3: one scheduled flow, every 15 minutes, one script (StampAndNotify), one Teams step. A training day is 8 hours (shift 6:00 AM to 2:30 PM, 30-minute lunch). The forklift is the reach truck at this site: FORKLIFT (REACH TRUCK), one machine.
 
-## What changed from v4
+## What changed in v5
 - Road tests are scored PER MACHINE. Each Corrections Log row (one machine on one road test) has its own RESULT. 3 corrections are allowed per machine, and corrections on different machines never add together. A fail on one machine does not fail the others.
 - New PIT TRACKER columns: RT1 SCHEDULED, RT2 SCHEDULED (you type them), RT1 BY MACHINE, RT2 BY MACHINE, RETEST OK FROM, ROAD TEST OVERALL (formulas). ROAD TEST / ROAD TEST 2 now read Pass, Pass w/ Corrections, or "Fail: " plus the failed machines.
 - New Corrections Log columns: RESULT, RETEST, TEST DATE (formulas) and FAIL POSTED (the flow fills it).
 - Freezer road test lists: FZ_Pallet_Jack and FZ_Forklift. The flow uses them for FZ teams.
 - COMP STATUS JOB CHANGED (works like TERMINATED). CROSSTRAIN moved from TEAM to HIRE TYPE.
 - Three Teams messages instead of one: road test scheduled, road test fail, and a shorter sign-off message.
+- Your live data is in v3 (v4 was never used), so v5 imports straight from v3. Also new since v3 (from v4): MIDDLE TRAINER, TRAINING FOR, HOURS MISSED / HOURS MADE UP, NOTES, the TRAINER AUDIT tab, and FORKLIFT (REACH TRUCK) as one machine.
 
 ## What the flow does each run
 1. MOVED TO PIT: stamps HIRE DATE + 1 day when HIRE DATE is filled and MOVED TO PIT is blank, once that day has arrived (or sooner if PIT PHASE already shows a PIT or FZ phase). It never changes a MOVED TO PIT you typed.
@@ -66,29 +67,32 @@ PIT hours (est.): 104
 ```
 (Team shows "(training for X)" after the team when TRAINING FOR is filled. The middle trainer part only shows when MIDDLE TRAINER is filled.)
 
-## Moving from v4 (one time, before the v5 flow runs)
-Order matters: import first, flow second. If the v5 flow runs first, it makes new road test 1 rows and the import then skips those badges' old rows for the same machine.
-1. Turn off the v4 flow.
-2. Upload PIT_TRACKER_v5.xlsx next to v4 and open it in Excel (browser).
-3. For each v4 tab: click the corner box above row 1 (select all), Ctrl+C. In v5, click A1 of the matching grey tab, Ctrl+Shift+V (values only):
-   - PIT TRACKER > V4 TRACKER
-   - CORRECTIONS LOG > V4 LOG
-   - INCIDENTS > V4 INCIDENTS
-   - TRAINER AUDIT > V4 AUDIT
-   - LIST > V4 LIST
-   - Road Test Corrections List > V4 RT LIST
-4. v5: Automate tab > New Script, paste ImportFromV4 (Part 1b), name it ImportFromV4, Save, Run. It returns a short summary. Running it again does not duplicate anything.
-5. Check the summary. Badges listed under CROSSTRAIN had TEAM = CROSSTRAIN in v4: they now have HIRE TYPE = CROSSTRAIN and a blank TEAM, with the old hire type in NOTES. Pick their real TEAM.
-6. Check PIT TRACKER, CORRECTIONS LOG, INCIDENTS, TRAINER AUDIT and LIST. Then clear the six V4 tabs (select all, Delete).
+## Moving from v3 (one time, before the v5 flow runs)
+Your live data is in PIT_TRACKER_v3.xlsx. v4 was never used, so v5 imports straight from v3.
+Order matters: import first, flow second. If the v5 flow runs first, it makes new road test 1 rows and the import then skips those badges' old v3 road tests.
+1. Turn off the v3 flow (PIT Tracker - Stamp and Notify).
+2. Upload PIT_TRACKER_v5.xlsx next to v3 and open it in Excel (browser).
+3. For each v3 tab: click the corner box above row 1 (select all), Ctrl+C. In v5, click A1 of the matching grey tab, Ctrl+Shift+V (values only):
+   - PIT TRACKER > V3 TRACKER
+   - CORRECTIONS LOG > V3 LOG
+   - INCIDENTS > V3 INCIDENTS
+   - LIST > V3 LIST
+   - Road Test Corrections List > V3 RT LIST
+
+   The other v3 tabs (DAILY SUMMARY, DASHBOARD, TRAINER ANALYTICS, COMPLETED, TERMINATED, ON LEAVE, SETUP) are formulas or text: nothing to copy. v3 has no TRAINER AUDIT tab.
+4. v5: Automate tab > New Script, paste ImportFromV3 (Part 1b), name it ImportFromV3, Save, Run. It returns a short summary. Running it again does not duplicate anything.
+5. Check the summary. Badges listed under CROSSTRAIN had TEAM = CROSSTRAIN in v3: they now have HIRE TYPE = CROSSTRAIN and a blank TEAM, with the old hire type in NOTES. Pick their real TEAM and TRAINING FOR. Badges listed under "no PIT TYPE": pick the machine on that Corrections Log row.
+6. v3 had no MIDDLE TRAINER, HOURS MISSED or HOURS MADE UP: fill them where needed. Check PIT TRACKER, CORRECTIONS LOG, INCIDENTS and LIST. Then clear the five V3 tabs (select all, Delete).
 7. Point the flow at v5 (Part 2) and turn it on.
 
 What the import does:
-- Trainees: every typed column plus MOVED TO PIT and STATUS DATE, matched by column name. Badges already in v5 are skipped.
-- Corrections Log: every v4 row (v4 already had one row per machine), same columns. Rows that had already failed in v4 (any auto fail, or 4 corrections) get FAIL POSTED = "Imported from v4", so old fails do not post to Teams. A v4 row is skipped if v5 already has a row with the same badge, road test number and PIT TYPE.
-- Incidents and Trainer Audit: copied only into empty v5 tabs.
-- LIST: trainer names (only while v5 still shows TRAINER 1..13 / BACKUP), PIT phases, teams and TRAINING FOR entries you added (CROSSTRAIN is dropped), and the ReqTable X marks for every team or machine row.
-- Road Test Corrections List: any line you added under a machine in v4 is added under the same machine in v5 (empty cells up to row 80).
-- Old completed trainees already have a STATUS DATE, so no sign-off messages repeat. Nobody has a scheduled date yet, so no scheduled messages post.
+- Trainees: every typed v3 column plus MOVED TO PIT and STATUS DATE, matched by column name. Badges already in v5 are skipped. SO FORKLIFT and SO REACH TRUCK become SO FORKLIFT (REACH TRUCK) (the later date when both are filled). MIDDLE TRAINER stays blank. A blank MOVED TO PIT gets HIRE DATE + 1 day (once that day has arrived; the flow fills later ones).
+- Corrections Log: v3 kept one row per badge, with RT1 and RT2 for all machines together. Each v3 road test with a CATEGORY or an issue becomes one v5 row (ROAD TEST # 1 or 2) on the machine v3 named in its PIT TYPE (Forklift and Reach_Truck become Forklift_Reach_Truck), or on the first required machine when v3 left PIT TYPE blank. NOTES says "imported from v3 (overall result)". The corrections stay on that one row: they are not split or made up for other machines, so for teams with two or more machines the other machines show under "Not tested" in ROAD TEST OVERALL. To score them, add a row (BADGE, ROAD TEST #, PIT TYPE) and fill it.
+- Rows that had already failed in v3 (any auto fail, or 4 issues) get FAIL POSTED = "Imported from v3", so old fails do not post to Teams. A v3 road test is skipped if v5 already has a row with the same badge and road test number. v3 rows with only a badge (or only a PIT TYPE) are not copied: the flow makes those trainees' per-machine rows.
+- Incidents: copied only into an empty v5 INCIDENTS tab. FORKLIFT or REACH TRUCK equipment becomes FORKLIFT (REACH TRUCK). CHARGED TO works as in v3 (Campus South = beginning trainer, Main = ending trainer while MIDDLE TRAINER is blank).
+- LIST: trainer names (only while v5 still shows TRAINER 1..13 / BACKUP), PIT phases and teams you added (CROSSTRAIN is dropped), and each v3 ReqTable row's X marks (FORKLIFT or REACH TRUCK = FORKLIFT (REACH TRUCK)). Teams v5 does not have get a new row. Teams and single-machine rows that only v5 has stay as they are.
+- Road Test Corrections List: v3 lines that v5 does not already have are added under the same machine (Forklift and Reach_Truck under Forklift_Reach_Truck; Safety and Coaching under theirs), in the empty cells up to row 80.
+- Old completed trainees already have a STATUS DATE from the v3 flow, so no sign-off messages repeat. v3 has no scheduled dates, so no scheduled messages post.
 
 ## Part 1. Save the scripts in the workbook
 1. Open the file in Excel (browser).
@@ -386,19 +390,28 @@ function main(workbook: ExcelScript.Workbook): string[] {
 }
 ```
 
-### Part 1b. ImportFromV4 (run once by hand when moving from v4; not part of the flow)
-Same steps as above (New Script, paste, name it ImportFromV4, Save), then Run. Paste the six v4 tabs into the V4 tabs first (values only, at A1, headers included).
+### Part 1b. ImportFromV3 (run once by hand when moving from v3; not part of the flow)
+Same steps as above (New Script, paste, name it ImportFromV3, Save), then Run. Paste the five v3 tabs into the V3 tabs first (values only, at A1, headers included).
 
 ```ts
 function main(workbook: ExcelScript.Workbook): string[] {
   type Cell = string | number | boolean;
   type Row = Cell[];
+  const OFFSET_HOURS: number = -5; // Eastern Standard Time (same as StampAndNotify)
+  const today: number = Math.floor((Date.now() + OFFSET_HOURS * 3600000) / 86400000 + 25569);
   const out: string[] = [];
   const upper = (x: Cell): string => String(x).trim().toUpperCase();
   const blank = (x: Cell): boolean => String(x).trim() === "";
-  const num = (x: Cell): number => typeof x === "number" ? x : (parseFloat(String(x)) || 0);
+  // A date cell as an Excel day number (0 when it is not a date)
+  const serial = (x: Cell): number => {
+    if (typeof x === "number") { return x; }
+    const s: string = String(x).trim();
+    if (s === "") { return 0; }
+    const d: number = Date.parse(s);
+    return isNaN(d) ? 0 : Math.round(d / 86400000 + 25569);
+  };
 
-  // Reads a V4 tab pasted at A1. Returns the header row first (found in the first 10 rows), or [] if nothing was pasted.
+  // Reads a V3 tab pasted at A1. Returns the header row first (found in the first 10 rows), or [] if nothing was pasted.
   const readSheet = (name: string, firstHead: string): Row[] => {
     const ws: ExcelScript.Worksheet = workbook.getWorksheet(name);
     if (!ws) { return []; }
@@ -438,141 +451,51 @@ function main(workbook: ExcelScript.Workbook): string[] {
     return records.length;
   };
 
-  // ---- PIT TRACKER (typed columns, plus the two the flow fills) ----
-  const TRACKER_INPUTS: string[] = ["BADGE", "NAME", "TEAM", "TRAINING FOR", "SCH", "HIRE TYPE", "PIT PHASE", "PIT STATUS",
-    "HIRE DATE", "BEGINNING TRAINER", "MIDDLE TRAINER", "COMP STATUS", "RT1 SCHEDULED", "RT1 DATE", "RT2 SCHEDULED",
-    "RT2 DATE", "SIGN OFF DATE", "ENDING TRAINER", "MOVED TO PIT", "STATUS DATE", "HOURS MISSED", "HOURS MADE UP",
-    "SO END RIDER", "SO CENTER RIDER", "SO FORKLIFT (REACH TRUCK)", "SO DOCK TRUCK", "SO CHERRY PICKER", "SO SIT DOWN LIFT",
-    "NOTES"];
-  const t: ExcelScript.Table = workbook.getTable("PITTrackerTable");
-  const tHeads: string[] = tableHeads(t);
-  const have: Set<string> = new Set<string>(t.getRangeBetweenHeaderAndTotal().getValues()
-    .map((x: Row) => String(x[tHeads.indexOf("BADGE")]).trim()).filter((s: string) => s !== ""));
-  const v4t: Row[] = readSheet("V4 TRACKER", "BADGE");
-  const tRecs: Map<string, Cell>[] = [];
-  const cross: string[] = [];
-  if (v4t.length > 0) {
-    const h4: string[] = v4t[0].map((h: Cell) => upper(h));
-    v4t.slice(1).forEach((row: Row) => {
-      const b: string = String(row[0]).trim();
-      if (b === "" || have.has(b)) { return; }
-      const rec: Map<string, Cell> = new Map<string, Cell>();
-      TRACKER_INPUTS.forEach((h: string) => { const i: number = h4.indexOf(h); if (i >= 0) { rec.set(h, row[i]); } });
-      // v5: CROSSTRAIN is a HIRE TYPE, not a TEAM
-      if (upper(rec.has("TEAM") ? rec.get("TEAM") as Cell : "") === "CROSSTRAIN") {
-        const oldHire: string = String(rec.has("HIRE TYPE") ? rec.get("HIRE TYPE") : "").trim();
-        const notes: string = String(rec.has("NOTES") ? rec.get("NOTES") : "").trim();
-        rec.set("HIRE TYPE", "CROSSTRAIN");
-        rec.set("TEAM", "");
-        rec.set("NOTES", (notes !== "" ? notes + " | " : "") + "v4 TEAM was CROSSTRAIN" +
-          (oldHire !== "" ? ", HIRE TYPE was " + oldHire : "") + ". Pick the real TEAM.");
-        cross.push(b);
-      }
-      tRecs.push(rec);
-      have.add(b);
-    });
-  }
-  out.push("PIT TRACKER: " + writeRows("PITTrackerTable", "BADGE", tRecs) + " trainees copied");
-  if (cross.length > 0) {
-    out.push("CROSSTRAIN moved to HIRE TYPE for badges " + cross.join(", ") + ". Pick their TEAM.");
-  }
+  // v3 had separate FORKLIFT and REACH TRUCK; v5 has one machine (the forklift is the reach truck here).
+  const V3_PIT: Map<string, string> = new Map<string, string>([
+    ["END_RIDER_PALLET_JACK", "End_Rider_Pallet_Jack"], ["CENTER_RIDER_PALLET_JACK", "Center_Rider_Pallet_Jack"],
+    ["FORKLIFT", "Forklift_Reach_Truck"], ["REACH_TRUCK", "Forklift_Reach_Truck"], ["DOCK_TRUCK", "Dock_Truck"],
+    ["SIT_DOWN_LIFT", "Sit_Down_Lift"], ["CHERRY_PICKER", "Cherry_Picker"]]);
+  const pitType = (x: Cell): string => {
+    const u: string = upper(x).replace(/ +/g, "_");
+    return V3_PIT.has(u) ? V3_PIT.get(u) as string : String(x).trim();
+  };
+  // ReqTable header -> PIT TYPE, same as StampAndNotify (FZ teams use the freezer forms)
+  const PIT_TYPE: Map<string, string> = new Map<string, string>([
+    ["END RIDER", "End_Rider_Pallet_Jack"], ["CENTER RIDER", "Center_Rider_Pallet_Jack"],
+    ["FORKLIFT (REACH TRUCK)", "Forklift_Reach_Truck"], ["DOCK TRUCK", "Dock_Truck"], ["CHERRY PICKER", "Cherry_Picker"],
+    ["SIT DOWN LIFT", "Sit_Down_Lift"]]);
+  const FZ_TYPE: Map<string, string> = new Map<string, string>([
+    ["END RIDER", "FZ_Pallet_Jack"], ["FORKLIFT (REACH TRUCK)", "FZ_Forklift"]]);
+  const FLRT: string = "FORKLIFT (REACH TRUCK)";
 
-  // ---- CORRECTIONS LOG (v4 already had one row per machine) ----
-  const LOG_INPUTS: string[] = ["BADGE", "ROAD TEST #", "PIT TYPE", "CATEGORY", "START TIME", "END TIME", "IDLE MIN",
-    "COAST CERTIFIED", "ISSUE 1", "ISSUE 2", "ISSUE 3", "ISSUE 4", "NOTES"];
-  const cl: ExcelScript.Table = workbook.getTable("CorrectionsLog");
-  const lh: string[] = tableHeads(cl);
-  const logKey = (b: Cell, n: Cell, p: Cell): string => String(b).trim() + "|" + String(n).trim() + "|" + upper(p);
-  const logHave: Set<string> = new Set<string>(cl.getRangeBetweenHeaderAndTotal().getValues()
-    .filter((x: Row) => !blank(x[lh.indexOf("BADGE")]))
-    .map((x: Row) => logKey(x[lh.indexOf("BADGE")], x[lh.indexOf("ROAD TEST #")], x[lh.indexOf("PIT TYPE")])));
-  const v4l: Row[] = readSheet("V4 LOG", "BADGE");
-  const lRecs: Map<string, Cell>[] = [];
-  let skipped: number = 0;
-  let stamped: number = 0;
-  if (v4l.length > 0) {
-    const h4: string[] = v4l[0].map((h: Cell) => upper(h));
-    const g = (row: Row, h: string): Cell => { const i: number = h4.indexOf(h); return i < 0 ? "" : row[i]; };
-    v4l.slice(1).forEach((row: Row) => {
-      if (blank(g(row, "BADGE"))) { return; }
-      if (logHave.has(logKey(g(row, "BADGE"), g(row, "ROAD TEST #"), g(row, "PIT TYPE")))) { skipped++; return; }
-      const rec: Map<string, Cell> = new Map<string, Cell>();
-      LOG_INPUTS.forEach((h: string) => { if (h4.indexOf(h) >= 0) { rec.set(h, g(row, h)); } });
-      // already failed in v4: mark it so the v5 flow does not post an old fail to Teams
-      if (num(g(row, "AUTO FAIL")) > 0 || num(g(row, "CORRECTIONS")) >= 4) {
-        rec.set("FAIL POSTED", "Imported from v4"); stamped++;
-      }
-      lRecs.push(rec);
-    });
-  }
-  out.push("CORRECTIONS LOG: " + writeRows("CorrectionsLog", "BADGE", lRecs) + " rows copied (" + stamped +
-    " old fails marked, " + skipped + " skipped as already in v5)");
-
-  // ---- INCIDENTS (only into an empty INCIDENTS tab) ----
-  const INC_INPUTS: string[] = ["DATE", "BADGE", "TYPE", "LOCATION", "EQUIPMENT", "CHARGED TO OVERRIDE", "PAPERWORK DONE",
-    "TRAINEE STATEMENT", "TRAINER STATEMENT", "TRAINEE: TAUGHT CHECKLIST CORRECTLY?", "TRAINER: TAUGHT CHECKLIST CORRECTLY?",
-    "ACTION TAKEN", "NOTES"];
-  const inc: ExcelScript.Table = workbook.getTable("IncidentsLog");
-  const ih: string[] = tableHeads(inc);
-  const incUsed: boolean = inc.getRangeBetweenHeaderAndTotal().getValues().some((x: Row) => !blank(x[ih.indexOf("BADGE")]));
-  const v4i: Row[] = readSheet("V4 INCIDENTS", "INC ID");
-  const iRecs: Map<string, Cell>[] = [];
-  if (v4i.length > 0 && incUsed) {
-    out.push("INCIDENTS: skipped (the v5 INCIDENTS tab already has rows)");
-  } else if (v4i.length > 0) {
-    const h4: string[] = v4i[0].map((h: Cell) => upper(h));
-    v4i.slice(1).forEach((row: Row) => {
-      if (blank(row[h4.indexOf("BADGE")])) { return; }
-      const rec: Map<string, Cell> = new Map<string, Cell>();
-      INC_INPUTS.forEach((h: string) => { const i: number = h4.indexOf(h); if (i >= 0) { rec.set(h, row[i]); } });
-      iRecs.push(rec);
-    });
-  }
-  out.push("INCIDENTS: " + writeRows("IncidentsLog", "BADGE", iRecs) + " incidents copied");
-
-  // ---- TRAINER AUDIT (only into an empty TRAINER AUDIT tab; averages are formulas) ----
-  const au: ExcelScript.Table = workbook.getTable("TrainerAudit");
-  const ah: string[] = tableHeads(au);
-  const audUsed: boolean = au.getRangeBetweenHeaderAndTotal().getValues().some((x: Row) => !blank(x[ah.indexOf("TRAINER")]));
-  const v4a: Row[] = readSheet("V4 AUDIT", "AUDIT #");
-  const aRecs: Map<string, Cell>[] = [];
-  if (v4a.length > 0 && audUsed) {
-    out.push("TRAINER AUDIT: skipped (the v5 TRAINER AUDIT tab already has rows)");
-  } else if (v4a.length > 0) {
-    const h4: string[] = v4a[0].map((h: Cell) => upper(h));
-    const keep: string[] = ah.filter((h: string) => h !== "AUDIT #" && !h.endsWith(" AVG") && h4.indexOf(h) >= 0);
-    v4a.slice(1).forEach((row: Row) => {
-      if (blank(row[h4.indexOf("TRAINER")])) { return; }
-      const rec: Map<string, Cell> = new Map<string, Cell>();
-      keep.forEach((h: string) => rec.set(h, row[h4.indexOf(h)]));
-      aRecs.push(rec);
-    });
-  }
-  out.push("TRAINER AUDIT: " + writeRows("TrainerAudit", "TRAINER", aRecs) + " audits copied");
-
-  // ---- LIST: trainer names, added phases / teams / TRAINING FOR, ReqTable X marks ----
-  const v4list: Row[] = readSheet("V4 LIST", "PIT PHASE");
+  // ---- LIST first (trainer names, added phases / teams, ReqTable X marks), so the rest uses your ReqTable ----
+  const v3list: Row[] = readSheet("V3 LIST", "PIT PHASE");
   const L: ExcelScript.Worksheet = workbook.getWorksheet("LIST");
-  if (v4list.length > 0 && L) {
-    const col4 = (j: number, n: number): string[] => v4list.slice(1, n + 1)
+  const req: ExcelScript.Table = workbook.getTable("ReqTable");
+  const rh: string[] = tableHeads(req);
+  const rb: ExcelScript.Range = req.getRangeBetweenHeaderAndTotal();
+  const rv: Row[] = rb.getValues();
+  if (v3list.length > 0 && L) {
+    const col3 = (j: number, n: number): string[] => v3list.slice(1, n + 1)
       .map((x: Row) => j < x.length ? String(x[j]).trim() : "");
     // trainers (B2:B30), only while v5 still has the template names
     const tr5: Row[] = L.getRange("B2:B30").getValues();
     const isTemplate: boolean = tr5.every((x: Row) => blank(x[0]) || /^(TRAINER \d+|BACKUP)$/.test(upper(x[0])));
-    const tr4: string[] = col4(1, 29);
-    if (isTemplate && tr4.some((s: string) => s !== "")) {
+    const tr3: string[] = col3(1, 29);
+    if (isTemplate && tr3.some((s: string) => s !== "")) {
       const block: Row[] = [];
-      for (let i = 0; i < 29; i++) { block.push([i < tr4.length ? tr4[i] : ""]); }
+      for (let i = 0; i < 29; i++) { block.push([i < tr3.length ? tr3[i] : ""]); }
       L.getRange("B2:B30").setValues(block);
       out.push("LIST: trainer names copied");
     }
-    // added PIT PHASE (A), TEAM (C) and TRAINING FOR (AH) entries; CROSSTRAIN is a HIRE TYPE now
+    // added PIT PHASE (A) and TEAM (C) entries; CROSSTRAIN is a HIRE TYPE now
     const appendMissing = (addr: string, j: number, label: string): void => {
       const rg: ExcelScript.Range = L.getRange(addr);
       const cur: Row[] = rg.getValues();
       const now5: string[] = cur.map((x: Row) => upper(x[0]));
       let added: number = 0;
-      col4(j, cur.length).forEach((s: string) => {
+      col3(j, 60).forEach((s: string) => {
         if (s === "" || upper(s) === "CROSSTRAIN" || now5.indexOf(upper(s)) >= 0) { return; }
         const e: number = now5.indexOf("");
         if (e < 0) { out.push("LIST " + label + ": no room for " + s); return; }
@@ -582,62 +505,227 @@ function main(workbook: ExcelScript.Workbook): string[] {
     };
     appendMissing("A2:A40", 0, "PIT PHASE");
     appendMissing("C2:C41", 2, "TEAM");
-    appendMissing("AH2:AH41", 33, "TRAINING FOR");
-    // ReqTable (v4 LIST Q:W): copy each row's X marks, add rows for teams v5 does not have
-    const req: ExcelScript.Table = workbook.getTable("ReqTable");
-    const rh: string[] = tableHeads(req);
-    const rb: ExcelScript.Range = req.getRangeBetweenHeaderAndTotal();
-    const rv: Row[] = rb.getValues();
-    const h4: string[] = v4list[0].map((x: Cell) => upper(x));
-    const q4: number = 16; // column Q
-    let marks: number = 0;
-    v4list.slice(1).forEach((row: Row) => {
-      const team: string = q4 < row.length ? upper(row[q4]) : "";
-      if (team === "" || team === "CROSSTRAIN") { return; }
-      let r: number = rv.findIndex((x: Row) => upper(x[0]) === team);
-      if (r < 0) { r = rv.findIndex((x: Row) => blank(x[0])); }
-      if (r < 0) { out.push("ReqTable: no room for " + team); return; }
-      const next: Row = rh.map((h: string, j: number) => {
-        if (j === 0) { return String(row[q4]).trim(); }
-        const k: number = h4.indexOf(h, q4 + 1);
-        return k >= 0 && k <= q4 + rh.length ? (upper(row[k]) === "X" ? "X" : "") : rv[r][j];
+    // ReqTable (v3 LIST Q:X: TEAM, END RIDER, CENTER RIDER, FORKLIFT, DOCK TRUCK, REACH TRUCK, CHERRY PICKER, SIT DOWN LIFT)
+    const h3: string[] = v3list[0].map((x: Cell) => upper(x));
+    const q3: number = 16; // column Q
+    if (h3[q3] !== "TEAM") {
+      out.push("ReqTable: not copied (v3 LIST column Q is not TEAM)");
+    } else {
+      const at = (h: string): number => { const k: number = h3.indexOf(h, q3 + 1); return k > q3 && k <= q3 + 7 ? k : -1; };
+      const changed: string[] = [];
+      v3list.slice(1).forEach((row: Row) => {
+        const team: string = q3 < row.length ? upper(row[q3]) : "";
+        if (team === "" || team === "CROSSTRAIN") { return; }
+        const x = (h: string): boolean => { const k: number = at(h); return k >= 0 && k < row.length && upper(row[k]) === "X"; };
+        let r: number = rv.findIndex((y: Row) => upper(y[0]) === team);
+        if (r < 0) { r = rv.findIndex((y: Row) => blank(y[0])); }
+        if (r < 0) { out.push("ReqTable: no room for " + team); return; }
+        const next: Row = rh.map((h: string, j: number): Cell => {
+          if (j === 0) { return String(row[q3]).trim(); }
+          if (h === FLRT) { return x("FORKLIFT") || x("REACH TRUCK") ? "X" : ""; }
+          return at(h) >= 0 ? (x(h) ? "X" : "") : rv[r][j];
+        });
+        if (next.some((y: Cell, j: number) => upper(y) !== upper(rv[r][j]))) {
+          rb.getRow(r).setValues([next]);
+          rv[r] = next;
+          changed.push(team);
+        }
       });
-      rb.getRow(r).setValues([next]);
-      rv[r] = next;
-      marks++;
+      out.push("ReqTable: " + (changed.length > 0 ? changed.length + " rows changed to match v3 (" + changed.join(", ") + ")" :
+        "already matches v3"));
+    }
+  }
+  // Required machines (PIT TYPEs) for a team or TRAINING FOR, the same way StampAndNotify finds them
+  const machinesFor = (key: string, fz: boolean): string[] => {
+    const res: string[] = [];
+    if (key === "") { return res; }
+    const row: Row | undefined = rv.find((x: Row) => upper(x[rh.indexOf("TEAM")]) === key);
+    if (row === undefined) { return res; }
+    rh.forEach((h: string, j: number) => {
+      const p: string | undefined = fz && FZ_TYPE.has(h) ? FZ_TYPE.get(h) : PIT_TYPE.get(h);
+      if (p !== undefined && upper(row[j]) === "X") { res.push(p); }
     });
-    out.push("ReqTable: " + marks + " rows copied from v4");
+    return res;
+  };
+
+  // ---- PIT TRACKER ----
+  // Typed columns plus the two the flow fills. MIDDLE TRAINER is not in v3: it stays blank.
+  const TRACKER_INPUTS: string[] = ["BADGE", "NAME", "TEAM", "TRAINING FOR", "SCH", "HIRE TYPE", "PIT PHASE", "PIT STATUS",
+    "HIRE DATE", "BEGINNING TRAINER", "COMP STATUS", "RT1 DATE", "RT2 DATE", "SIGN OFF DATE", "ENDING TRAINER",
+    "MOVED TO PIT", "STATUS DATE", "HOURS MISSED", "HOURS MADE UP", "SO END RIDER", "SO CENTER RIDER", "SO DOCK TRUCK",
+    "SO CHERRY PICKER", "SO SIT DOWN LIFT", "NOTES"];
+  const SO_MERGED: string = "SO FORKLIFT (REACH TRUCK)";
+  const mergeSO = (a: Cell, b: Cell): Cell => {
+    if (typeof a === "number" && typeof b === "number") { return Math.max(a, b); }
+    return blank(a) ? b : a;
+  };
+  const t: ExcelScript.Table = workbook.getTable("PITTrackerTable");
+  const tHeads: string[] = tableHeads(t);
+  const teamOf: Map<string, string> = new Map<string, string>(); // badge -> requirement key ("FZ|" prefix = freezer)
+  const keyFor = (team: string, tf: string, hire: string): string => {
+    const key: string = tf !== "" ? tf : (hire === "CROSSTRAIN" ? "" : team);
+    return (key.startsWith("FZ") || team.startsWith("FZ") ? "FZ|" : "|") + key;
+  };
+  const have: Set<string> = new Set<string>();
+  t.getRangeBetweenHeaderAndTotal().getValues().forEach((x: Row) => {
+    const b: string = String(x[tHeads.indexOf("BADGE")]).trim();
+    if (b === "") { return; }
+    have.add(b);
+    teamOf.set(b, keyFor(upper(x[tHeads.indexOf("TEAM")]), upper(x[tHeads.indexOf("TRAINING FOR")]),
+      upper(x[tHeads.indexOf("HIRE TYPE")])));
+  });
+  const v3t: Row[] = readSheet("V3 TRACKER", "BADGE");
+  const tRecs: Map<string, Cell>[] = [];
+  const cross: string[] = [];
+  let moved: number = 0;
+  if (v3t.length > 0) {
+    const h3: string[] = v3t[0].map((h: Cell) => upper(h));
+    v3t.slice(1).forEach((row: Row) => {
+      const b: string = String(row[0]).trim();
+      if (b === "" || have.has(b)) { return; }
+      const rec: Map<string, Cell> = new Map<string, Cell>();
+      const get = (h: string): Cell => rec.has(h) ? rec.get(h) as Cell : "";
+      TRACKER_INPUTS.forEach((h: string) => { const i: number = h3.indexOf(h); if (i >= 0) { rec.set(h, row[i]); } });
+      const fl: number = h3.indexOf("SO FORKLIFT");
+      const rt: number = h3.indexOf("SO REACH TRUCK");
+      const so: Cell = mergeSO(fl >= 0 ? row[fl] : "", rt >= 0 ? row[rt] : "");
+      if (!blank(so)) { rec.set(SO_MERGED, so); }
+      // MOVED TO PIT = HIRE DATE + 1 day when blank (once that day has arrived; the flow does later ones)
+      const hire: number = serial(get("HIRE DATE"));
+      if (blank(get("MOVED TO PIT")) && hire > 0 && Math.floor(hire) + 1 <= today) {
+        rec.set("MOVED TO PIT", Math.floor(hire) + 1); moved++;
+      }
+      // v5: CROSSTRAIN is a HIRE TYPE, not a TEAM
+      if (upper(get("TEAM")) === "CROSSTRAIN") {
+        const oldHire: string = String(get("HIRE TYPE")).trim();
+        const notes: string = String(get("NOTES")).trim();
+        rec.set("HIRE TYPE", "CROSSTRAIN");
+        rec.set("TEAM", "");
+        rec.set("NOTES", (notes !== "" ? notes + " | " : "") + "v3 TEAM was CROSSTRAIN" +
+          (oldHire !== "" ? ", HIRE TYPE was " + oldHire : "") + ". Pick the real TEAM and TRAINING FOR.");
+        cross.push(b);
+      }
+      teamOf.set(b, keyFor(upper(get("TEAM")), upper(get("TRAINING FOR")), upper(get("HIRE TYPE"))));
+      tRecs.push(rec);
+      have.add(b);
+    });
+  }
+  out.push("PIT TRACKER: " + writeRows("PITTrackerTable", "BADGE", tRecs) + " trainees copied (" + moved +
+    " MOVED TO PIT filled from HIRE DATE + 1)");
+  if (cross.length > 0) {
+    out.push("CROSSTRAIN moved to HIRE TYPE for badges " + cross.join(", ") + ". Pick their TEAM and TRAINING FOR.");
   }
 
-  // ---- Road Test Corrections List: lines added in v4 go under the same machine in v5 ----
-  const v4rt: Row[] = readSheet("V4 RT LIST", "CATEGORY");
+  // ---- CORRECTIONS LOG: v3 had one row per badge with RT1 / RT2 groups for ALL machines together ----
+  // Each v3 road test with something recorded becomes ONE v5 row on the machine v3 named (its PIT TYPE), or the
+  // first required machine when v3 left PIT TYPE blank. Corrections are never split or invented per machine.
+  const cl: ExcelScript.Table = workbook.getTable("CorrectionsLog");
+  const lh: string[] = tableHeads(cl);
+  const logHave: Set<string> = new Set<string>(cl.getRangeBetweenHeaderAndTotal().getValues()
+    .filter((x: Row) => !blank(x[lh.indexOf("BADGE")]))
+    .map((x: Row) => String(x[lh.indexOf("BADGE")]).trim() + "|" + String(x[lh.indexOf("ROAD TEST #")]).trim()));
+  const v3l: Row[] = readSheet("V3 LOG", "BADGE");
+  const lRecs: Map<string, Cell>[] = [];
+  const noPit: string[] = [];
+  let skipped: number = 0;
+  let stamped: number = 0;
+  if (v3l.length > 0) {
+    const h3: string[] = v3l[0].map((h: Cell) => upper(h));
+    v3l.slice(1).forEach((row: Row) => {
+      const b: string = String(row[0]).trim();
+      if (b === "") { return; }
+      let pit1: string = "";
+      [1, 2].forEach((n: number) => {
+        const get = (h: string): Cell => { const i: number = h3.indexOf("RT" + n + " " + h); return i < 0 ? "" : row[i]; };
+        const issues: Cell[] = [get("ISSUE 1"), get("ISSUE 2"), get("ISSUE 3"), get("ISSUE 4")];
+        // nothing recorded (a PIT TYPE alone is not a result): the v5 flow makes the per-machine rows instead
+        if (blank(get("CATEGORY")) && issues.every((x: Cell) => blank(x))) { return; }
+        if (logHave.has(b + "|" + n)) { skipped++; return; }
+        let pit: string = pitType(get("PIT TYPE"));
+        let note: string = "imported from v3 (overall result)";
+        if (pit !== "" && pit.toUpperCase() !== upper(get("PIT TYPE"))) { note += ", v3 PIT TYPE " + String(get("PIT TYPE")).trim(); }
+        if (pit === "") {
+          const k: string = teamOf.has(b) ? teamOf.get(b) as string : "|";
+          const m: string[] = n === 2 && pit1 !== "" ? [pit1] : machinesFor(k.slice(k.indexOf("|") + 1), k.startsWith("FZ|"));
+          if (m.length > 0) { pit = m[0]; note += ", v3 had no PIT TYPE: put on the first required machine"; } else {
+            noPit.push(b + " RT" + n);
+          }
+        }
+        if (n === 1) { pit1 = pit; }
+        const rec: Map<string, Cell> = new Map<string, Cell>();
+        rec.set("BADGE", row[0]); rec.set("ROAD TEST #", n); rec.set("PIT TYPE", pit); rec.set("CATEGORY", get("CATEGORY"));
+        issues.forEach((x: Cell, i: number) => rec.set("ISSUE " + (i + 1), x));
+        rec.set("NOTES", note);
+        // already failed in v3 (any auto fail, or 4 corrections): mark it so the v5 flow does not post an old fail to Teams
+        const count: number = issues.filter((x: Cell) => !blank(x)).length;
+        if (count >= 4 || issues.some((x: Cell) => upper(x).indexOf("AUTO FAIL") >= 0)) {
+          rec.set("FAIL POSTED", "Imported from v3"); stamped++;
+        }
+        lRecs.push(rec);
+        logHave.add(b + "|" + n);
+      });
+    });
+  }
+  out.push("CORRECTIONS LOG: " + writeRows("CorrectionsLog", "BADGE", lRecs) + " road tests copied (" + stamped +
+    " old fails marked, " + skipped + " skipped as already in v5)");
+  if (noPit.length > 0) {
+    out.push("CORRECTIONS LOG: no PIT TYPE for " + noPit.join(", ") + ". Pick the machine on those rows.");
+  }
+
+  // ---- INCIDENTS (only into an empty INCIDENTS tab) ----
+  const INC_INPUTS: string[] = ["DATE", "BADGE", "TYPE", "LOCATION", "EQUIPMENT", "PAPERWORK DONE", "TRAINEE STATEMENT",
+    "TRAINER STATEMENT", "TRAINEE: TAUGHT CHECKLIST CORRECTLY?", "TRAINER: TAUGHT CHECKLIST CORRECTLY?", "ACTION TAKEN", "NOTES"];
+  const inc: ExcelScript.Table = workbook.getTable("IncidentsLog");
+  const ih: string[] = tableHeads(inc);
+  const incUsed: boolean = inc.getRangeBetweenHeaderAndTotal().getValues().some((x: Row) => !blank(x[ih.indexOf("BADGE")]));
+  const v3i: Row[] = readSheet("V3 INCIDENTS", "INC ID");
+  const iRecs: Map<string, Cell>[] = [];
+  if (v3i.length > 0 && incUsed) {
+    out.push("INCIDENTS: skipped (the v5 INCIDENTS tab already has rows)");
+  } else if (v3i.length > 0) {
+    const h3: string[] = v3i[0].map((h: Cell) => upper(h));
+    v3i.slice(1).forEach((row: Row) => {
+      if (blank(row[h3.indexOf("BADGE")])) { return; }
+      const rec: Map<string, Cell> = new Map<string, Cell>();
+      INC_INPUTS.forEach((h: string) => { const i: number = h3.indexOf(h); if (i >= 0) { rec.set(h, row[i]); } });
+      if (rec.has("EQUIPMENT")) {
+        const e: string = upper(rec.get("EQUIPMENT") as Cell);
+        if (e === "FORKLIFT" || e === "REACH TRUCK") { rec.set("EQUIPMENT", FLRT); }
+      }
+      iRecs.push(rec);
+    });
+  }
+  out.push("INCIDENTS: " + writeRows("IncidentsLog", "BADGE", iRecs) + " incidents copied");
+
+  // ---- Road Test Corrections List: your v3 lines go under the same machine in v5 (Forklift and Reach_Truck together) ----
+  const v3rt: Row[] = readSheet("V3 RT LIST", "CATEGORY");
   const R: ExcelScript.Worksheet = workbook.getWorksheet("Road Test Corrections List");
-  if (v4rt.length > 0 && R) {
+  if (v3rt.length > 0 && R) {
     const area: ExcelScript.Range = R.getRange("A1:K80");
     const cur: Row[] = area.getValues();
     const h5: string[] = cur[0].map((x: Cell) => upper(x));
-    const h4: string[] = v4rt[0].map((x: Cell) => upper(x));
+    const h3: string[] = v3rt[0].map((x: Cell) => upper(pitType(x)));
     let added: number = 0;
-    h4.forEach((h: string, j: number) => {
+    h3.forEach((h: string, j: number) => {
       const k: number = h5.indexOf(h);
-      if (j < 3 || k < 3 || h === "") { return; }
-      const have5: string[] = cur.slice(1).map((x: Row) => String(x[k]).trim());
-      v4rt.slice(1, 80).forEach((row: Row) => {
+      if (j < 1 || k < 1 || h === "") { return; }
+      const have5: string[] = cur.slice(1).map((x: Row) => upper(x[k]));
+      v3rt.slice(1, 80).forEach((row: Row) => {
         const s: string = j < row.length ? String(row[j]).trim() : "";
-        if (s === "" || have5.indexOf(s) >= 0) { return; }
+        if (s === "" || have5.indexOf(upper(s)) >= 0) { return; }
         const e: number = have5.indexOf("");
         if (e < 0) { out.push("Road Test Corrections List " + h + ": full, not added: " + s); return; }
-        area.getCell(e + 1, k).setValue(s); have5[e] = s; added++;
+        area.getCell(e + 1, k).setValue(s); have5[e] = upper(s); cur[e + 1][k] = s; added++;
       });
     });
-    out.push("Road Test Corrections List: " + added + " of your own lines added");
+    out.push("Road Test Corrections List: " + added + " of your v3 lines added");
   }
   return out;
 }
 ```
 
 ## Part 2. The flow
-Shortest way: open the v4 flow and change the File in the Run script step to PIT_TRACKER_v5.xlsx. The steps stay the same, because the script returns every message (scheduled, fail, sign-off) and Apply to each posts each one.
+Shortest way: open the v3 flow (PIT Tracker - Stamp and Notify), change the File in the Run script step to PIT_TRACKER_v5.xlsx (Script: StampAndNotify, the v5 one from Part 1a), and rename it PIT Tracker v5 - Stamp and Notify. The other steps stay the same, because the script returns every message (scheduled, fail, sign-off) and Apply to each posts each one.
 
 New flow instead (3 steps):
 1. Go to make.powerautomate.com (sign in with your work account).
@@ -659,7 +747,7 @@ New flow instead (3 steps):
 
 Optional, different chats per message type: inside Apply to each, add Control > Condition: Current item "starts with" ROAD TEST. Yes branch: post to the road test chat. No branch: post to the sign-off chat.
 
-Only one flow may run against the tracker. Turn the v4 flow off (or repoint it as above).
+Only one flow may run against the tracker. Turn the v3 flow off (or repoint it as above).
 
 ## Part 3. Test it end to end
 1. PIT TRACKER test row: badge 99999, name TEST, TEAM FULL CASE FL, SCH A, HIRE TYPE New Hire, PIT PHASE "Campus South PIT - Center Rider", PIT STATUS ON SCHEDULE, HIRE DATE = yesterday, BEGINNING, MIDDLE and ENDING TRAINER filled, COMP STATUS ACTIVE.
@@ -677,7 +765,7 @@ Only one flow may run against the tracker. Turn the v4 flow off (or repoint it a
 13. Clean up: clear the test rows' typed cells (select, press Delete), MOVED TO PIT and STATUS DATE, the log rows (BADGE, ROAD TEST #, PIT TYPE, CATEGORY, times, issues, FAIL POSTED) and the incident. For the hidden RT1 SCHED POSTED / RT2 SCHED POSTED columns: select the columns around them, right-click > Unhide, clear the test row's cells, hide them again. Do not delete table rows.
 
 ## Good to know
-- Only one flow should run against the tracker. Turn off the v4 flow when you switch, or both will post messages.
+- Only one flow should run against the tracker. Turn off the v3 flow when you switch, or both will post messages.
 - Daylight time: change OFFSET_HOURS to -4 in March and back to -5 in November (one number at the top of the script).
 - Always add trainees, log rows and incidents inside the tables (the next empty row). Capacity: 1,000 trainees, 4,000 Corrections Log rows, 2,000 incidents, 500 trainer audits. When the Corrections Log fills, the flow adds rows itself.
 - Team changed after the road test 1 rows were made: the flow will not add or remove rows. Add a row by hand (BADGE, ROAD TEST #, PIT TYPE) or clear the extra one's cells.

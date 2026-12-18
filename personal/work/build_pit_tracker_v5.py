@@ -3,7 +3,8 @@
 v5 (12/18/2026): per-machine road test results (corrections never add across machines), freezer road test
 correction lists (FZ_Pallet_Jack, FZ_Forklift), RT1 / RT2 SCHEDULED + Teams messages for scheduled and failed
 road tests, whole-row colors (COMPLETED grey, TERMINATED red italic, JOB CHANGED purple, ON HOLD gold),
-COMP STATUS JOB CHANGED, CROSSTRAIN moved from TEAM to HIRE TYPE, shorter COMPLETED message, ImportFromV4.
+COMP STATUS JOB CHANGED, CROSSTRAIN moved from TEAM to HIRE TYPE, shorter COMPLETED message.
+Moving in: ImportFromV3 (12/18): Tim's live data is in v3 (v4 was never used), so v5 imports straight from v3.
 
 Usage: python3 build_pit_tracker_v5.py OUT.xlsx [--test]
 --test adds fake trainees / log rows / incidents / audits and writes spill formulas with fixed ranges
@@ -316,12 +317,14 @@ SAFETY_COL = dedupe(GEN_AUTOFAIL + [TIME_AF] + [x for k in CORR for x in CORR[k]
 COACH_COL = dedupe([x for x in ROUTE if x.startswith("Coaching")] + [x for k in CORR for x in CORR[k] if x.startswith("Coaching")])
 
 # ---------------- workbook ----------------
+# one-time import tabs: v5 tab <- the v3 tab Tim pastes into it (v3 has no TRAINER AUDIT; its other tabs are formulas)
+V3_TABS = [("V3 TRACKER", "PIT TRACKER"), ("V3 LOG", "CORRECTIONS LOG"), ("V3 INCIDENTS", "INCIDENTS"),
+           ("V3 LIST", "LIST"), ("V3 RT LIST", "Road Test Corrections List")]
 wb = Workbook()
 names = ["HOW TO USE (DAILY)", "PIT TRACKER", "CORRECTIONS LOG", "INCIDENTS", "TRAINER AUDIT", "DAILY SUMMARY",
          "DASHBOARD", "TRAINER ANALYTICS", "COMPLETED", "TERMINATED", "JOB CHANGED", "ON LEAVE",
-         "Road Test Corrections List", "LIST", "SETUP", "V4 TRACKER", "V4 LOG", "V4 INCIDENTS", "V4 AUDIT", "V4 LIST",
-         "V4 RT LIST"]
-IMPORT_TABS = names[-6:]
+         "Road Test Corrections List", "LIST", "SETUP"] + [t for t, _ in V3_TABS]
+IMPORT_TABS = [t for t, _ in V3_TABS]
 wb.active.title = names[0]
 for n in names[1:]:
     wb.create_sheet(n)
@@ -1164,12 +1167,11 @@ for nm in spill:
             "ON LEAVE": "Live list: everyone with PIT STATUS = ON LEAVE right now."}[nm]
     W[f"{CL(len(VIS)+2)}1"] = note
 
-# ---------------- V4 import tabs ----------------
-for nm, what in [("V4 TRACKER", "PIT TRACKER"), ("V4 LOG", "CORRECTIONS LOG"), ("V4 INCIDENTS", "INCIDENTS"),
-                 ("V4 AUDIT", "TRAINER AUDIT"), ("V4 LIST", "LIST"), ("V4 RT LIST", "Road Test Corrections List")]:
+# ---------------- V3 import tabs ----------------
+for nm, what in V3_TABS:
     W = S[nm]
-    W["A1"] = (f"One time only, when moving from v4: paste the v4 {what} tab here at A1 (select all, values only, headers "
-               "included; this note gets pasted over), then run the ImportFromV4 script. See SETUP, section F.")
+    W["A1"] = (f"One time only, when moving from v3: paste the v3 {what} tab here at A1 (select all, values only, headers "
+               "included; this note gets pasted over), then run the ImportFromV3 script. See SETUP, section F.")
     W["A1"].font = Font(italic=True, color="595959")
     W.sheet_properties.tabColor = "BFBFBF"
 
@@ -1322,7 +1324,13 @@ U.column_dimensions["A"].width = 125
 _md = open(os.path.join(HERE, "pit-power-automate-walkthrough-v5.md")).read()
 SCRIPTS = re.findall(r"```ts\n(.*?)```", _md, re.S)
 SCRIPT, IMPORT = SCRIPTS[0].rstrip("\n"), SCRIPTS[1].rstrip("\n")
-assert "CorrectionsLog" in SCRIPT and "RT1 SCHEDULED" in SCRIPT and "FAIL POSTED" in SCRIPT and "V4 TRACKER" in IMPORT
+assert "CorrectionsLog" in SCRIPT and "RT1 SCHEDULED" in SCRIPT and "FAIL POSTED" in SCRIPT
+assert "V4" not in IMPORT and "imported from v3 (overall result)" in IMPORT and "Imported from v3" in IMPORT
+for nm, _ in V3_TABS:
+    assert f'"{nm}"' in IMPORT, nm
+for h in ["BADGE", "TEAM", "HIRE TYPE", "HIRE DATE", "MOVED TO PIT", "STATUS DATE", "NOTES", "SO FORKLIFT (REACH TRUCK)"]:
+    assert f'"{h}"' in IMPORT and h in TH, h
+assert '"MIDDLE TRAINER"' not in IMPORT   # v3 has none: stays blank
 for h in ["RT1 SCHEDULED", "RT2 SCHEDULED", "RT1 SCHED POSTED", "RT2 SCHED POSTED", "HOURS MISSED", "TRAINED HOURS",
           "WEEK", "HIRE TYPE", "STATUS DATE", "MOVED TO PIT", "RT1 DATE", "RT2 DATE"]:
     assert f'"{h}"' in SCRIPT and h in TH, h
@@ -1335,12 +1343,12 @@ mono = Font(name="Consolas", size=10)
 grey = PatternFill("solid", fgColor="F2F2F2")
 lines = [
     ("PIT TRACKER v5: SETUP (one time; no trainee data in this file)", TFONT),
-    ("Daily use is on the HOW TO USE (DAILY) tab. This tab is for setting the file up and for moving from v4.", None),
+    ("Daily use is on the HOW TO USE (DAILY) tab. This tab is for setting the file up and for moving from v3 (your live file; v4 was never used).", None),
     ("", None),
     ("A. FIRST TIME", BOLD),
-    ("1. Upload this file to OneDrive/SharePoint (same place as v4) and open it in Excel (browser). Keep v4 as it is until you switch.", None),
-    ("2. Moving from v4: section F below, BEFORE the v5 flow is turned on. It brings over trainees, logs, incidents, audits,", None),
-    ("   trainer names, your ReqTable X marks and any correction lines you added.", None),
+    ("1. Upload this file to OneDrive/SharePoint (same place as v3) and open it in Excel (browser). Keep v3 as it is until you switch.", None),
+    ("2. Moving from v3: section F below, BEFORE the v5 flow is turned on. It brings over trainees, road tests, incidents,", None),
+    ("   trainer names, your ReqTable X marks and your Road Test Corrections List lines.", None),
     ("3. Road Test Corrections List: FZ_Pallet_Jack and FZ_Forklift are the freezer forms (12/18). Add your own lines in the", None),
     ("   empty cells under each machine (keep the 'Label:' at the start).", None),
     ("", None),
@@ -1349,7 +1357,7 @@ lines = [
     ("2. Select the grey StampAndNotify cells below (first line 'function main(' to the last '}'), Ctrl+C, paste into the editor.", None),
     ("3. Rename it StampAndNotify, Save, click Run once: it should finish with no error.", None),
     ("   OFFSET_HOURS = -5 (Eastern Standard). Change to -4 from mid-March to early November.", None),
-    ("4. Same for ImportFromV4 (only needed once, for section F).", None),
+    ("4. Same for ImportFromV3 (only needed once, for section F).", None),
     ("", None),
 ]
 r = 1
@@ -1380,7 +1388,8 @@ block(SCRIPT)
 put("")
 flow = [
     ("C. THE FLOW (Power Automate part 2)", BOLD),
-    ("Easiest: open the v4 flow and change the File in the Run script step to PIT_TRACKER_v5.xlsx. Nothing else changes:", None),
+    ("Easiest: open the v3 flow (PIT Tracker - Stamp and Notify) and change the File in the Run script step to PIT_TRACKER_v5.xlsx", None),
+    ("(Script: StampAndNotify, the v5 one from B). Nothing else changes:", None),
     ("the script returns every message (scheduled, fail, sign-off) and the Apply to each posts each one.", None),
     ("New flow instead:", None),
     ("1. make.powerautomate.com (work account) > Create > Scheduled cloud flow.", None),
@@ -1390,7 +1399,7 @@ flow = [
     ("3. New step: Control > Apply to each. Select an output: dynamic content > result (from Run script).", None),
     ("4. Inside Apply to each: Microsoft Teams > Post message in a chat or channel. Post as: Flow bot. Post in: your channel or chat.", None),
     ("   Message: dynamic content > Current item.", None),
-    ("5. Save. Then Test > Manually > Test. Only one flow may run: turn the v4 flow off (or repoint it, above).", None),
+    ("5. Save. Then Test > Manually > Test. Only one flow may run: turn the v3 flow off (or repoint it, above).", None),
     ("", None),
     ("D. TEST IT END TO END", BOLD),
     ("1. PIT TRACKER test row: badge 99999, name TEST, TEAM FULL CASE FL, SCH A, HIRE TYPE New Hire, PIT PHASE 'Campus South PIT - Center Rider',", None),
@@ -1432,25 +1441,28 @@ flow = [
     ("- 5-YEAR RESET (once a year): INCIDENTS > filter RETENTION = 'Past 5 yrs - OK to clear' > archive if wanted > clear typed cells.", None),
     ("- If the flow fails: open it > Run history > the failed run shows the step and the error.", None),
     ("", None),
-    ("F. MOVING FROM v4 (one time, BEFORE the v5 flow is turned on)", BOLD),
-    ("1. Turn OFF the v4 flow first, so nothing changes in v4 while you copy.", None),
-    ("2. For each v4 tab below: click the corner box above row 1 (select all), Ctrl+C; in v5 click A1 of the grey tab, Ctrl+Shift+V (values only).", None),
-    ("   v4 PIT TRACKER > V4 TRACKER.  CORRECTIONS LOG > V4 LOG.  INCIDENTS > V4 INCIDENTS.  TRAINER AUDIT > V4 AUDIT.", None),
-    ("   LIST > V4 LIST.  Road Test Corrections List > V4 RT LIST.", None),
-    ("3. Run the ImportFromV4 script (below). It copies by column name and returns a summary. Running it twice does not duplicate anything.", None),
-    ("   - Trainees: every typed column, MOVED TO PIT and STATUS DATE. TEAM = CROSSTRAIN becomes HIRE TYPE = CROSSTRAIN; TEAM is left", None),
-    ("     blank for you to pick (the old hire type is kept in NOTES). The summary lists those badges.", None),
-    ("   - Corrections Log: every row (one per machine). Rows that had already failed get FAIL POSTED = 'Imported from v4' so no old", None),
-    ("     fail messages post.", None),
-    ("   - Incidents and Trainer Audit: copied only into empty v5 tabs. LIST: trainer names, ReqTable X marks, any added phases / teams.", None),
-    ("   - Road Test Corrections List: lines you added in v4 are added under the same machine in v5.", None),
-    ("4. Check the tabs. Fill TEAM for the CROSSTRAIN badges. Then clear the six V4 tabs (select all, Delete).", None),
+    ("F. MOVING FROM v3 (one time, BEFORE the v5 flow is turned on). Your live data is in v3; v4 was never used.", BOLD),
+    ("1. Turn OFF the v3 flow (PIT Tracker - Stamp and Notify) first, so nothing changes in v3 while you copy.", None),
+    ("2. For each v3 tab below: click the corner box above row 1 (select all), Ctrl+C; in v5 click A1 of the grey tab, Ctrl+Shift+V (values only).", None),
+    ("   " + ".  ".join(f"v3 {what} > {nm}" for nm, what in V3_TABS) + ".", None),
+    ("   The other v3 tabs are formulas or text (nothing to copy). v3 has no TRAINER AUDIT.", None),
+    ("3. Run the ImportFromV3 script (below). It copies by column name and returns a summary. Running it twice does not duplicate anything.", None),
+    ("   - Trainees: every typed column, MOVED TO PIT and STATUS DATE. SO FORKLIFT / SO REACH TRUCK > SO FORKLIFT (REACH TRUCK) (later date).", None),
+    ("     MIDDLE TRAINER stays blank. Blank MOVED TO PIT = HIRE DATE + 1. TEAM = CROSSTRAIN becomes HIRE TYPE = CROSSTRAIN; TEAM is", None),
+    ("     left blank for you to pick (the old hire type is kept in NOTES). The summary lists those badges.", None),
+    ("   - Corrections Log: v3 had one row per badge for all machines. Each v3 road test (RT1, RT2) with a category or issue becomes ONE v5", None),
+    ("     row on the machine v3 named (or the first required machine), NOTES 'imported from v3 (overall result)'. Corrections are not", None),
+    ("     split across machines; other machines show 'Not tested' until you add their rows. Old fails get FAIL POSTED = 'Imported from v3'.", None),
+    ("   - Incidents: copied only into an empty v5 tab. LIST: trainer names, added phases / teams, ReqTable X marks (FORKLIFT or REACH TRUCK", None),
+    ("     = FORKLIFT (REACH TRUCK)). Road Test Corrections List: your v3 lines go under the same machine in v5.", None),
+    ("4. Check the tabs. Fill TEAM / TRAINING FOR for the CROSSTRAIN badges, and MIDDLE TRAINER / HOURS MISSED where needed.", None),
+    ("   Then clear the five V3 tabs (select all, Delete).", None),
     ("5. Build or repoint the flow (section C) to PIT_TRACKER_v5.xlsx and turn it on.", None),
     ("", None),
 ]
 for t, fnt in flow:
     put(t, fnt)
-put("IMPORTFROMV4 SCRIPT (run once by hand; not part of the flow)", BOLD)
+put("IMPORTFROMV3 SCRIPT (run once by hand; not part of the flow)", BOLD)
 block(IMPORT)
 
 # SETUP legend
