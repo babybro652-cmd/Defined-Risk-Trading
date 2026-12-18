@@ -55,7 +55,7 @@ $44,000, app order (Over first).
 
 - 12/17 6:05 PM: Tim locked Purdy rush 18.5 REVERSED (bigger amount on Under). Expected OVER $27,300 / UNDER $16,700; actual likely OVER $16,700 / UNDER $27,300.
 
-## Graded 12/18 (SF 21 @ LAC 31, ESPN box)
+## Graded 12/18 (SF 31 @ LAC 21, ESPN box)
 Model picks 4-6:
 - Purdy rush O18.5: 15, LOSS (Tim reversed by mistake = his side WON)
 - Herbert pass U220.5: 291, LOSS
@@ -67,7 +67,7 @@ Model picks 4-6:
 - Q. Johnston rec U37.5: 62, LOSS
 - McConkey rec U64.5: 33, WIN
 - K. Black rush U32.5: 31, WIN
-Lesson: SF -10 script was wrong (LAC won by 10); Unders on LAC passing game all lost. Game-script-driven picks were correlated.
+Lesson (corrected 12/18): SF did win by 10 as expected, but LAC still threw 291 (garbage-time volume while trailing) and McCaffrey got his yards as a receiver (113 rec, 39 rush). Trailing teams' pass Unders and RB rush Overs are risky even when the script is right.
 
 ## Entry status 12/18
 Balance $27,300 after 4 of 20 picks (AJ Barner, Jordan Mason U50.5 won $110,000 of $200k, Drake London O56.5 won $44,000 of $110k, Purdy U18.5 won $27,300 of $44k). 16 picks left, ends in 49 days. One pick at a time ("Add next pick").
