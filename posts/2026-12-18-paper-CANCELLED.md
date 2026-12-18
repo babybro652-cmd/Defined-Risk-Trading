@@ -1,3 +1,5 @@
+# CANCELLED by Tim 12/18. Do not post, do not include in any recap.
+
 # Trade post Fri 12/18 (ES SHORT 1, PAPER, -$387.50). DRAFT, NOT SCHEDULED: needs Tim's go.
 
 **Friday recap 12/18: include this trade (Tim: all trades go in the Friday recap).** Week of 12/14 so far: 12/17 eval shorts net +$575 (posts/2026-12-17-trade.md); 12/18 paper short -$387.50 (this file). Keep paper and eval results labeled separately in the recap; don't add them into one account total.
