@@ -89,3 +89,14 @@ Real: Bijan first TD +470, anytime -135, 2+ TD +500.
 SEA@PHI: every first TD / anytime / 2+ TD price SHORT (Charbonnet first TD +340 vs take +519; 2+ TD +450 vs +471, close).
 Only SEA@PHI TAKE: JSN o6.5 receptions -140. Sunday/MNF first TD at take-at now: Kyren +900 (take +759), Woody Marks +700 (+695),
 RJ Harvey +1200 (+1186), Dobbins +1700 (+1434), Daniels +1300 (+1218), Emmett Johnson +2000 (+1340); confirm on the Sunday inactives run.
+
+# CHI@BUF inactives rerun (Sat 12/19/2026, 6:52 PM ET)
+
+Inactives posted. CHI out: D'Andre Swift (RB1), Colston Loveland (TE1), Salvon Ahmed (RB), Keenum, Bagent, Lewis, McFadden, Phillips III,
+Turner, Booker, van den Berg, Elliott. BUF out: Skyler Bell (WR), Keleki Latu (TE), Kyle Allen (QB3), Rousseau, Jackson, Sanders, Bowry, Kilgore.
+Vacancy shift: Swift -> Monangai. Hand check: Roschon Johnson (depth RB4, dropped; likely RB2 now) and Qadir Ismail (TE4 on ESPN depth, likely TE2).
+
+First TD: Cook 14.5% fair +589 take +727 (FD +360 SHORT); Monangai 12.8% +678 take +834 (FD +1100 TAKE, FD still had Swift +700 posted:
+price likely stale, bet early); Odunze 8.3% +1105 take +1347 (FD +1300 SHORT, close); Allen 7.7% take +1464 (FD +550 SHORT).
+Either Cook or Monangai: take +339 (not on free feed). 2+ TD: Cook 24.0% take +400 (FD +220 SHORT); Monangai 12.2% take +885 (FD +800 SHORT).
+2+ TD 2-leg Jacobs + Cook: 6.01%, fair +1564, take +1897, FD est +1180 SHORT. SEA@PHI dropped from combos (in progress).
