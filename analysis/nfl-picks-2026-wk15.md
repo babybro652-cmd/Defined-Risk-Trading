@@ -72,3 +72,20 @@ Everything else SHORT, incl. Jacobs first TD +330 (take +492), Taylor +360 (+510
 ## Combos (one Gambly parlay link each, all legs full_support; every FD combo price is SHORT of take-at)
 `analysis/nfl/out/ftd_combo_links_wk15.csv`. Lead 2-leg: Jacobs + Taylor first TD 3.99% (fair +2407, take +2908, FD about +1878).
 2+ TD lead: Jacobs + Javonte 6.10% (fair +1539, take +1866, FD about +1704).
+
+# Saturday PM final (Sat 12/19/2026, 3:25 PM ET run; replaces the SEA@PHI inactives rerun)
+
+Runs: `build_tracker.py --week 15 --slate 15 --injuries-only`, `first_td_week.py --week 15`, `make_ftd_cards.py`, `make_ftd_combos.py`,
+`make_either_cards.py`, `ftd_combo_links.py`, `nfl_track.py plan --week 15`, `log_prices.py --sport nfl` 12/19, 12/20, 12/21, `rec_shortlist.py`.
+
+SEA@PHI inactives posted (3:33 PM check). Charbonnet ACTIVE. SEA out: DeMarcus Lawrence, Hart, Mullens (QB3), Reed, Lucas, Okada, Oluwatimi,
+Lundt, Pritchett, Eastern. PHI out: Lane Johnson (OT), Jones, Goedert, Woolen, Ringo, Trotter, Cornelius, Darius Cooper, Cole Payton (QB).
+No skill-player surprise: Goedert / Cooper were already Out. Model unchanged for SEA@PHI. CHI@BUF and Sunday lists not posted yet.
+
+New price bug fixed: `log_prices.Board.select` matched Brian Robinson's lines to Bijan (same game, same "B. Robinson" key):
+Bijan showed first TD +2700 / anytime +650. Now keeps the full-name match when two players share a key in one game.
+Real: Bijan first TD +470, anytime -135, 2+ TD +500.
+
+SEA@PHI: every first TD / anytime / 2+ TD price SHORT (Charbonnet first TD +340 vs take +519; 2+ TD +450 vs +471, close).
+Only SEA@PHI TAKE: JSN o6.5 receptions -140. Sunday/MNF first TD at take-at now: Kyren +900 (take +759), Woody Marks +700 (+695),
+RJ Harvey +1200 (+1186), Dobbins +1700 (+1434), Daniels +1300 (+1218), Emmett Johnson +2000 (+1340); confirm on the Sunday inactives run.

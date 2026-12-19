@@ -108,6 +108,12 @@ class Board:
         out = [l for l in self.lines if l['bet_type'] == bt and l['date'] == date and l['key'] == k
                and l['side_index'] == side]
         out = game_filter(out, game)
+        # 12/19 PM fix: same initial + last name in ONE game (Bijan vs Brian Robinson, ATL@WAS) -> keep the full-name match
+        if len({l['person_id'] for l in out}) > 1:
+            full = [l for l in out if U.name_key(l['name']) == k and
+                    re.sub(r'[^a-z]', '', l['name'].lower().replace(' jr', '').replace(' sr', '').replace(' iii', '').replace(' ii', ''))
+                    == re.sub(r'[^a-z]', '', player.lower().replace(' jr', '').replace(' sr', '').replace(' iii', '').replace(' ii', ''))]
+            out = full if full else []
         if points is not None:
             out = [l for l in out if l['points'] is not None and abs(float(l['points']) - points) < 1e-6]
         return out

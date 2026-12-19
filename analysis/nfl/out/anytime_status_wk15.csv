@@ -35,7 +35,7 @@ CIN,Tanner Hudson,TE,depth chart TE6 (top 3 only); roster: reserve list (R01)
 CLE,,,VACANCY CLE: RB out (Quinshon Judkins); next up Raheim Sanders
 CLE,Isaiah Bond,WR,depth chart WR6 (top 5 only)
 CLE,Jaleel McLaughlin,RB,not on CLE depth chart at RB; roster: now on LAC
-CLE,Michael Burton,RB,depth chart RB4 (top 3 only); roster: reserve list (R01)
+CLE,Michael Burton,RB,depth chart RB5 (top 3 only); roster: reserve list (R01)
 CLE,Quinshon Judkins,RB,injury report: Out
 DAL,Camden Brown,WR,depth chart WR6 (top 5 only)
 DAL,Hunter Luepke,RB,depth chart RB4 (top 3 only)
@@ -48,6 +48,7 @@ DAL,Tyler Goodson,RB,roster: reserve list (R01)
 DEN,Adam Prentice,RB,depth chart RB4 (top 3 only)
 DEN,Cody Schrader,RB,not on DEN depth chart at RB; roster: practice squad (P01)
 DEN,Lil'Jordan Humphrey,WR,not on DEN depth chart at WR; roster: practice squad (P07)
+DET,DeAndre Carter,WR,injury report: Out
 DET,Isiah Pacheco,RB,injury report: Out
 DET,Jackson Meeks,WR,not on DET depth chart at WR; roster: practice squad (P01)
 DET,Jacob Saylors,RB,depth chart RB4 (top 3 only)
@@ -74,8 +75,7 @@ IND,Davon Booth,RB,not on IND depth chart at RB; roster: practice squad (P01)
 IND,Drew Ogletree,TE,injury report: Out
 IND,Mo Alie-Cox,TE,depth chart TE6 (top 3 only); roster: reserve list (R01)
 IND,Nick Westbrook-Ikhine,WR,not on IND depth chart at WR; roster: practice squad (P07)
-IND,Pharaoh Brown,TE,depth chart TE4 (top 3 only)
-IND,Will Mallory,TE,injury report: Out
+IND,Will Mallory,TE,injury report: IR; depth chart TE8 (top 3 only)
 JAX,Ameer Abdullah,RB,depth chart RB4 (top 3 only)
 JAX,CJ Williams,WR,depth chart WR6 (top 5 only)
 JAX,Chris Rodriguez Jr.,RB,depth chart RB5 (top 3 only)
@@ -99,9 +99,9 @@ LAR,Puka Nacua,WR,injury report: IR; depth chart WR8 (top 5 only); roster: reser
 LAR,Terrance Ferguson,TE,depth chart TE6 (top 3 only); roster: reserve list (R01)
 LV,Connor Heyward,RB,depth chart RB4 (top 3 only)
 LV,Deven Thompkins,WR,not on LV depth chart at WR; roster: practice squad (P07)
-MIA,Carlos Washington Jr.,RB,not on MIA depth chart at RB; roster: practice squad (P01)
-MIA,DJ Herman,RB,depth chart RB5 (top 3 only)
-MIA,De'Von Achane,RB,depth chart RB4 (top 3 only); roster: reserve list (R01)
+MIA,Carlos Washington Jr.,RB,depth chart RB4 (top 3 only); roster: practice squad (P01)
+MIA,DJ Herman,RB,depth chart RB6 (top 3 only)
+MIA,De'Von Achane,RB,depth chart RB5 (top 3 only); roster: reserve list (R01)
 MIA,Malik Washington,WR,depth chart WR6 (top 5 only); roster: reserve list (R01)
 MIA,Ryan Miller,WR,not on MIA depth chart at WR; roster: practice squad (P06); roster: now on NE
 MIA,Seydou Traore,TE,depth chart TE4 (top 3 only); roster: reserve list (R01)
@@ -116,10 +116,10 @@ NE,Reggie Gilliam,RB,depth chart RB6 (top 3 only)
 NE,TreVeyon Henderson,RB,injury report: IR; depth chart RB4 (top 3 only)
 NO,Barion Brown,WR,injury report: Out
 NO,Bryce Lance,WR,depth chart WR6 (top 5 only)
-NO,CJ Donaldson,RB,depth chart RB4 (top 3 only); roster: reserve list (R01)
+NO,CJ Donaldson,RB,depth chart RB5 (top 3 only); roster: reserve list (R01)
 NO,Kevin Austin Jr.,WR,not on NO depth chart at WR; roster: practice squad (P01)
 NO,Treyton Welch,TE,not on NO depth chart at TE; roster: practice squad (P01)
-NO,Zamir White,RB,not on NO depth chart at RB; roster: practice squad (P07)
+NO,Zamir White,RB,depth chart RB4 (top 3 only); roster: practice squad (P07)
 NYG,,,VACANCY NYG: WR out (Darnell Mooney); next up Xavier Gipson
 NYG,Braxton Berrios,WR,depth chart WR7 (top 5 only); roster: reserve list (R01)
 NYG,Charlie Jones,WR,not on NYG depth chart at WR; roster: practice squad (P02)
@@ -135,16 +135,16 @@ NYJ,Arian Smith,WR,depth chart WR7 (top 5 only); roster: reserve list (R01)
 NYJ,Jelani Woods,TE,depth chart TE5 (top 3 only)
 NYJ,Sterling Shepard,WR,not on NYJ depth chart at WR; roster: practice squad (P07)
 PHI,,,VACANCY PHI: WR out (Darius Cooper); next up Elijah Moore
-PHI,AJ Dillon,RB,not on PHI depth chart at RB; roster: practice squad (P07)
-PHI,Carson Steele,RB,not on PHI depth chart at RB; roster: practice squad (P06)
-PHI,Dallas Goedert,TE,injury report: Out
-PHI,Dameon Pierce,RB,not on PHI depth chart at RB; roster: practice squad (P07); roster: now on CHI
-PHI,Darius Cooper,WR,injury report: Out
-PHI,Dontayvion Wicks,WR,depth chart WR7 (top 5 only); roster: reserve list (R01)
-PHI,Elijah Mitchell,RB,not on PHI depth chart at RB; roster: cut
+PHI,AJ Dillon,RB,not on PHI depth chart at RB
+PHI,Carson Steele,RB,not on game-day roster; not on PHI depth chart at RB; roster: practice squad (P06)
+PHI,Dallas Goedert,TE,injury report: Out; inactive (game-day list)
+PHI,Dameon Pierce,RB,not on game-day roster; not on PHI depth chart at RB; roster: practice squad (P07); roster: now on CHI
+PHI,Darius Cooper,WR,injury report: Out; inactive (game-day list)
+PHI,Dontayvion Wicks,WR,not on game-day roster; depth chart WR7 (top 5 only); roster: reserve list (R01)
+PHI,Elijah Mitchell,RB,not on game-day roster; not on PHI depth chart at RB; roster: cut
 PHI,Grant Calcaterra,TE,depth chart TE5 (top 3 only)
-PHI,Hollywood Brown,WR,not on PHI depth chart at WR
-PHI,Jaydon Blue,RB,not on PHI depth chart at RB; roster: practice squad (P01); roster: now on NO
+PHI,Hollywood Brown,WR,not on game-day roster; not on PHI depth chart at WR
+PHI,Jaydon Blue,RB,not on game-day roster; not on PHI depth chart at RB; roster: practice squad (P01); roster: now on NO
 PHI,Johnny Mundt,TE,depth chart TE4 (top 3 only)
 PIT,Ben Skowronek,WR,depth chart WR7 (top 5 only); roster: reserve list (R01)
 PIT,Brandon Johnson,WR,not on PIT depth chart at WR; roster: practice squad (P06)
@@ -152,9 +152,9 @@ PIT,Brandon Smith,WR,not on PIT depth chart at WR; roster: practice squad (P01)
 PIT,Riley Nowakowski,RB,depth chart RB6 (top 3 only)
 PIT,Travis Homer,RB,injury report: IR; depth chart RB5 (top 3 only); roster: reserve list (R01)
 SEA,Brady Russell,RB,depth chart RB6 (top 3 only)
-SEA,Elijah Arroyo,TE,depth chart TE4 (top 3 only); roster: reserve list (R01)
-SEA,George Holani,RB,depth chart RB4 (top 3 only); roster: reserve list (R01)
-SEA,Jadarian Price,RB,injury report: IR; depth chart RB5 (top 3 only); roster: reserve list (R01)
+SEA,Elijah Arroyo,TE,not on game-day roster; depth chart TE4 (top 3 only); roster: reserve list (R01)
+SEA,George Holani,RB,not on game-day roster; depth chart RB4 (top 3 only); roster: reserve list (R01)
+SEA,Jadarian Price,RB,injury report: IR; not on game-day roster; depth chart RB5 (top 3 only); roster: reserve list (R01)
 SF,Brandin Cooks,WR,injury report: Out (inactive); inactive (game-day list); depth chart WR6 (top 5 only)
 SF,Jacob Cowing,WR,injury report: Out (inactive); inactive (game-day list); depth chart WR7 (top 5 only)
 SF,KhaDarel Hodge,WR,not on SF depth chart at WR
