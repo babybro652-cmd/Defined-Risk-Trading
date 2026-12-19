@@ -76,3 +76,5 @@ return no views (a sync gap, not zero).
 | 2026-12-16 | 5:00 PM | facebook | 8680020 (sub e1eda212-6a7e-4cba-b087-f4b1f2e96419) | Rendered day-job reel, cream palette (lunch break, phones off the floor, night review) | music | sugar_and_coffee | | |
 | 2026-12-17 | 8:11 PM | facebook | 8764650 (sub 72af7ee7-ce3c-4409-9638-f859cd670c71) | Thu lifestyle reel, rendered moving drawn chart, moss palette (discipline and consistency: 14 months to one strategy, same short list every day) | music | this_pain_is_soft | | |
 | 2026-12-18 | 12:30 PM | instagram | 8781257 (sub c3516c16-ed40-4768-9189-9c06df6b02be) | Rendered education reel, cream palette (3 questions for a weekly review, from Tim's rules) | music | waiting_tttt | | |
+| 2026-12-19 | 12:30 PM | instagram | 8839255 (sub 4a2d7a63-d92d-40a9-a08e-ea8217d8dbe1) | Rendered education reel, cream palette (a 4 pt stop is 16 ticks, ES tick math) | music | old_key | | |
+| 2026-12-19 | 5:00 PM | facebook | 8839258 (sub f25230d1-a42c-4dc4-9ab6-9859df48c7a5) | Rendered process reel, cream palette (5 pre-trade checks from Tim's rules) | music | sugar_and_coffee | | |
