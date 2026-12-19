@@ -45,3 +45,11 @@ date,sport,model,game,market,pick,line,rank,inputs,model_p,fair,take_at,book_pri
 2026-11-21,NCAAF,cfb_td,Memphis @ Navy,Anytime TD,"Jackson Gutierrez anytime TD, 12:00 PM ET (Navy QB, 14 TD in last 6, scored in 5; 30 carries last week; total 67.5; skip if shorter than -300)",,,,,,,,,Pick,W,,,backfill:tracker
 2026-11-21,NCAAF,cfb_td,UTSA @ UAB,Anytime TD,"A'Marion Peterson anytime TD, 8:00 PM ET (UTSA goal-line RB, 12 TD in last 6, scored in 5; 4 TD last week; best at plus money)",,,,,,,,,Pick,W,,,backfill:tracker
 2026-11-21,NCAAF,cfb_td,Western Kentucky @ Liberty,Anytime TD,"Kam Davis anytime TD, 1:00 PM ET (Liberty RB, TD in all of last 6, 8 TD, 20 carries last game; Lib -17.5; skip if shorter than -300)",,,,,,,,,Pick,L,,,backfill:tracker
+2026-12-12,NCAAF,cfb_spread,Navy @ Army,Spread,Army +2.5,2.5,,fpi=ARMY 54.4%; fair_line=ARMY -1.8; gap=4.3,0.6000,-150,-125,-102,1.00,Pick,W,27-24,0.98,live
+2026-12-12,NCAAF,cfb_td,Navy @ Army,Anytime TD,Cale Hellums anytime TD,,,TD 9 of 11; 36.5 total,0.5800,-138,-115,,,Pick,L,0 TD,,live
+2026-12-12,NCAAF,cfb_td,Navy @ Army,Anytime TD,Jackson Gutierrez anytime TD,,,rush TD 8 of 9; 36.5 total,0.6500,-186,-155,,,Pick,L,0 TD,,live
+2026-12-19,NCAAF,cfb_td,Iowa @ Tennessee,Anytime TD,DeSean Bishop anytime TD,,,13 TD; DNP 11/29; 0 TD last 2; TENN implied 20,0.5500,-122,-102,-165,,Pick,,,,live
+2026-12-19,NCAAF,cfb_td,Iowa @ Tennessee,Anytime TD,Hank Brown anytime TD,,,rush TD 4 straight; IOWA implied 16.5,0.3500,+186,+223,240,,Pick,,,,live
+2026-12-19,NCAAF,cfb_td,Texas Tech @ Miami,Anytime TD,J'Koby Williams anytime TD,,,TD 11 of 13; TTU implied 27.5,0.6000,-150,-125,-130,,Pick,,,,live
+2026-12-19,NCAAF,cfb_td,Texas Tech @ Miami,Anytime TD,Javian Mallory anytime TD,,,"TD 7 of 13; MIA implied 35; carries 4,4 last 2",0.4200,+138,+166,200,0.50,Pick,,,,live
+2026-12-19,NCAAF,cfb_td,Texas Tech @ Miami,Anytime TD,Mark Fletcher Jr. anytime TD,,,"15 TD, 9 of 13; MIA implied 35",0.6600,-194,-162,-230,,Pick,,,,live
