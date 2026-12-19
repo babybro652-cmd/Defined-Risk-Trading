@@ -1,0 +1,418 @@
+{
+ "combos_fb_2026-12-19": [
+  {
+   "section": "2-leg",
+   "legs": [
+    {
+     "label": "Austin Reaves",
+     "game": "LAL@DEN",
+     "p": 0.1574
+    },
+    {
+     "label": "Norman Powell",
+     "game": "CHI@DAL",
+     "p": 0.1557
+    }
+   ],
+   "p": 0.024507180000000003,
+   "fair": "+3980",
+   "take": "+4797"
+  },
+  {
+   "section": "2-leg",
+   "legs": [
+    {
+     "label": "Collin Sexton",
+     "game": "LAL@DEN",
+     "p": 0.1343
+    },
+    {
+     "label": "Norman Powell",
+     "game": "CHI@DAL",
+     "p": 0.1557
+    }
+   ],
+   "p": 0.02091051,
+   "fair": "+4682",
+   "take": "+5639"
+  },
+  {
+   "section": "2-leg",
+   "legs": [
+    {
+     "label": "Austin Reaves",
+     "game": "LAL@DEN",
+     "p": 0.1574
+    },
+    {
+     "label": "Nic Claxton",
+     "game": "CHI@DAL",
+     "p": 0.123
+    }
+   ],
+   "p": 0.0193602,
+   "fair": "+5065",
+   "take": "+6098"
+  },
+  {
+   "section": "2-leg",
+   "legs": [
+    {
+     "label": "Collin Sexton",
+     "game": "LAL@DEN",
+     "p": 0.1343
+    },
+    {
+     "label": "Nic Claxton",
+     "game": "CHI@DAL",
+     "p": 0.123
+    }
+   ],
+   "p": 0.0165189,
+   "fair": "+5954",
+   "take": "+7164"
+  },
+  {
+   "section": "3-leg",
+   "legs": [
+    {
+     "label": "Austin Reaves",
+     "game": "LAL@DEN",
+     "p": 0.1574
+    },
+    {
+     "label": "Norman Powell",
+     "game": "CHI@DAL",
+     "p": 0.1557
+    },
+    {
+     "label": "Wendell Carter Jr.",
+     "game": "ORL@ATL",
+     "p": 0.1316
+    }
+   ],
+   "p": 0.0032251448880000005,
+   "fair": "+30906",
+   "take": "+37108"
+  },
+  {
+   "section": "3-leg",
+   "legs": [
+    {
+     "label": "Austin Reaves",
+     "game": "LAL@DEN",
+     "p": 0.1574
+    },
+    {
+     "label": "Norman Powell",
+     "game": "CHI@DAL",
+     "p": 0.1557
+    },
+    {
+     "label": "Goga Bitadze",
+     "game": "ORL@ATL",
+     "p": 0.1263
+    }
+   ],
+   "p": 0.0030952568340000004,
+   "fair": "+32207",
+   "take": "+38669"
+  },
+  {
+   "section": "3-leg",
+   "legs": [
+    {
+     "label": "Collin Sexton",
+     "game": "LAL@DEN",
+     "p": 0.1343
+    },
+    {
+     "label": "Norman Powell",
+     "game": "CHI@DAL",
+     "p": 0.1557
+    },
+    {
+     "label": "Wendell Carter Jr.",
+     "game": "ORL@ATL",
+     "p": 0.1316
+    }
+   ],
+   "p": 0.002751823116,
+   "fair": "+36240",
+   "take": "+43507"
+  },
+  {
+   "section": "3-leg",
+   "legs": [
+    {
+     "label": "Austin Reaves",
+     "game": "LAL@DEN",
+     "p": 0.1574
+    },
+    {
+     "label": "Nic Claxton",
+     "game": "CHI@DAL",
+     "p": 0.123
+    },
+    {
+     "label": "Wendell Carter Jr.",
+     "game": "ORL@ATL",
+     "p": 0.1316
+    }
+   ],
+   "p": 0.00254780232,
+   "fair": "+39150",
+   "take": "+46999"
+  },
+  {
+   "section": "4-leg",
+   "legs": [
+    {
+     "label": "Austin Reaves",
+     "game": "LAL@DEN",
+     "p": 0.1574
+    },
+    {
+     "label": "Norman Powell",
+     "game": "CHI@DAL",
+     "p": 0.1557
+    },
+    {
+     "label": "Wendell Carter Jr.",
+     "game": "ORL@ATL",
+     "p": 0.1316
+    },
+    {
+     "label": "Donovan Clingan",
+     "game": "POR@CHA",
+     "p": 0.1344
+    }
+   ],
+   "p": 0.00043345947294720004,
+   "fair": "+230602",
+   "take": "+276742"
+  },
+  {
+   "section": "4-leg",
+   "legs": [
+    {
+     "label": "Austin Reaves",
+     "game": "LAL@DEN",
+     "p": 0.1574
+    },
+    {
+     "label": "Norman Powell",
+     "game": "CHI@DAL",
+     "p": 0.1557
+    },
+    {
+     "label": "Wendell Carter Jr.",
+     "game": "ORL@ATL",
+     "p": 0.1316
+    },
+    {
+     "label": "Deni Avdija",
+     "game": "POR@CHA",
+     "p": 0.1298
+    }
+   ],
+   "p": 0.0004186238064624001,
+   "fair": "+238778",
+   "take": "+286554"
+  },
+  {
+   "section": "4-leg",
+   "legs": [
+    {
+     "label": "Austin Reaves",
+     "game": "LAL@DEN",
+     "p": 0.1574
+    },
+    {
+     "label": "Norman Powell",
+     "game": "CHI@DAL",
+     "p": 0.1557
+    },
+    {
+     "label": "Goga Bitadze",
+     "game": "ORL@ATL",
+     "p": 0.1263
+    },
+    {
+     "label": "Donovan Clingan",
+     "game": "POR@CHA",
+     "p": 0.1344
+    }
+   ],
+   "p": 0.0004160025184896,
+   "fair": "+240283",
+   "take": "+288360"
+  },
+  {
+   "section": "4-leg",
+   "legs": [
+    {
+     "label": "Collin Sexton",
+     "game": "LAL@DEN",
+     "p": 0.1343
+    },
+    {
+     "label": "Norman Powell",
+     "game": "CHI@DAL",
+     "p": 0.1557
+    },
+    {
+     "label": "Wendell Carter Jr.",
+     "game": "ORL@ATL",
+     "p": 0.1316
+    },
+    {
+     "label": "Donovan Clingan",
+     "game": "POR@CHA",
+     "p": 0.1344
+    }
+   ],
+   "p": 0.00036984502679039997,
+   "fair": "+270284",
+   "take": "+324360"
+  },
+  {
+   "section": "4-leg",
+   "legs": [
+    {
+     "label": "Austin Reaves",
+     "game": "LAL@DEN",
+     "p": 0.1574
+    },
+    {
+     "label": "Nic Claxton",
+     "game": "CHI@DAL",
+     "p": 0.123
+    },
+    {
+     "label": "Wendell Carter Jr.",
+     "game": "ORL@ATL",
+     "p": 0.1316
+    },
+    {
+     "label": "Donovan Clingan",
+     "game": "POR@CHA",
+     "p": 0.1344
+    }
+   ],
+   "p": 0.000342424631808,
+   "fair": "+291935",
+   "take": "+350342"
+  }
+ ],
+ "combos_method_2026-12-19": [
+  {
+   "section": "2-leg",
+   "legs": [
+    {
+     "label": "Nikola Jokic - Other",
+     "game": "LAL@DEN",
+     "p": 0.07290262564961231
+    },
+    {
+     "label": "Norman Powell - Three Point FG",
+     "game": "CHI@DAL",
+     "p": 0.06629073503557795
+    }
+   ],
+   "p": 0.004832768640336378,
+   "fair": "+20592",
+   "take": "+24730"
+  },
+  {
+   "section": "2-leg",
+   "legs": [
+    {
+     "label": "Nikola Jokic - Other",
+     "game": "LAL@DEN",
+     "p": 0.07290262564961231
+    },
+    {
+     "label": "Grayson Allen - Three Point FG",
+     "game": "POR@CHA",
+     "p": 0.06443139704435594
+    }
+   ],
+   "p": 0.004697218018806217,
+   "fair": "+21189",
+   "take": "+25447"
+  },
+  {
+   "section": "2-leg",
+   "legs": [
+    {
+     "label": "Nikola Jokic - Other",
+     "game": "LAL@DEN",
+     "p": 0.07290262564961231
+    },
+    {
+     "label": "Deni Avdija - Layup",
+     "game": "POR@CHA",
+     "p": 0.060370561488175496
+    }
+   ],
+   "p": 0.00440117244442936,
+   "fair": "+22621",
+   "take": "+27165"
+  },
+  {
+   "section": "2-leg",
+   "legs": [
+    {
+     "label": "Nikola Jokic - Other",
+     "game": "LAL@DEN",
+     "p": 0.07290262564961231
+    },
+    {
+     "label": "Cooper Flagg - Other",
+     "game": "CHI@DAL",
+     "p": 0.05986799257891515
+    }
+   ],
+   "p": 0.004364533851374418,
+   "fair": "+22812",
+   "take": "+27394"
+  },
+  {
+   "section": "2-leg",
+   "legs": [
+    {
+     "label": "Norman Powell - Three Point FG",
+     "game": "CHI@DAL",
+     "p": 0.06629073503557795
+    },
+    {
+     "label": "Grayson Allen - Three Point FG",
+     "game": "POR@CHA",
+     "p": 0.06443139704435594
+    }
+   ],
+   "p": 0.004271204669439519,
+   "fair": "+23313",
+   "take": "+27995"
+  },
+  {
+   "section": "2-leg",
+   "legs": [
+    {
+     "label": "Austin Reaves - Three Point FG",
+     "game": "LAL@DEN",
+     "p": 0.05229084538616105
+    },
+    {
+     "label": "Norman Powell - Three Point FG",
+     "game": "CHI@DAL",
+     "p": 0.06629073503557795
+    }
+   ],
+   "p": 0.0034663985762803757,
+   "fair": "+28748",
+   "take": "+34518"
+  }
+ ]
+}

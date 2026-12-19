@@ -1,0 +1,272 @@
+{
+ "1": {
+  "section": "2-leg",
+  "legs": [
+   "Austin Reaves",
+   "Norman Powell"
+  ],
+  "p": 0.024507180000000003,
+  "fair": "+3980",
+  "take": "+4797",
+  "fd": [
+   "+460",
+   "+750"
+  ],
+  "est": "+4660",
+  "vs": "SHORT",
+  "status": "full_support",
+  "link": "https://www.gambly.com/deeplink/odds/2/29913224018,29914468156/_,_?utm_campaign=timwilliams"
+ },
+ "2": {
+  "section": "2-leg",
+  "legs": [
+   "Collin Sexton",
+   "Norman Powell"
+  ],
+  "p": 0.02091051,
+  "fair": "+4682",
+  "take": "+5639",
+  "fd": [
+   "-",
+   "+750"
+  ],
+  "est": null,
+  "vs": "",
+  "status": "no FD line: Collin Sexton",
+  "link": ""
+ },
+ "3": {
+  "section": "2-leg",
+  "legs": [
+   "Austin Reaves",
+   "Nic Claxton"
+  ],
+  "p": 0.0193602,
+  "fair": "+5065",
+  "take": "+6098",
+  "fd": [
+   "+460",
+   "+700"
+  ],
+  "est": "+4380",
+  "vs": "SHORT",
+  "status": "full_support",
+  "link": "https://www.gambly.com/deeplink/odds/2/29913224018,30008949342/_,_?utm_campaign=timwilliams"
+ },
+ "4": {
+  "section": "2-leg",
+  "legs": [
+   "Collin Sexton",
+   "Nic Claxton"
+  ],
+  "p": 0.0165189,
+  "fair": "+5954",
+  "take": "+7164",
+  "fd": [
+   "-",
+   "+700"
+  ],
+  "est": null,
+  "vs": "",
+  "status": "no FD line: Collin Sexton",
+  "link": ""
+ },
+ "5": {
+  "section": "3-leg",
+  "legs": [
+   "Austin Reaves",
+   "Norman Powell",
+   "Wendell Carter Jr."
+  ],
+  "p": 0.0032251448880000005,
+  "fair": "+30906",
+  "take": "+37108",
+  "fd": [
+   "+460",
+   "+750",
+   "+650"
+  ],
+  "est": "+35600",
+  "vs": "SHORT",
+  "status": "full_support",
+  "link": "https://www.gambly.com/deeplink/odds/2/29913224018,29914468156,29914110433/_,_,_?utm_campaign=timwilliams"
+ },
+ "6": {
+  "section": "3-leg",
+  "legs": [
+   "Austin Reaves",
+   "Norman Powell",
+   "Goga Bitadze"
+  ],
+  "p": 0.0030952568340000004,
+  "fair": "+32207",
+  "take": "+38669",
+  "fd": [
+   "+460",
+   "+750",
+   "+750"
+  ],
+  "est": "+40360",
+  "vs": "TAKE (check slip)",
+  "status": "full_support",
+  "link": "https://www.gambly.com/deeplink/odds/2/29913224018,29914468156,29914110442/_,_,_?utm_campaign=timwilliams"
+ },
+ "7": {
+  "section": "3-leg",
+  "legs": [
+   "Collin Sexton",
+   "Norman Powell",
+   "Wendell Carter Jr."
+  ],
+  "p": 0.002751823116,
+  "fair": "+36240",
+  "take": "+43507",
+  "fd": [
+   "-",
+   "+750",
+   "+650"
+  ],
+  "est": null,
+  "vs": "",
+  "status": "no FD line: Collin Sexton",
+  "link": ""
+ },
+ "8": {
+  "section": "3-leg",
+  "legs": [
+   "Austin Reaves",
+   "Nic Claxton",
+   "Wendell Carter Jr."
+  ],
+  "p": 0.00254780232,
+  "fair": "+39150",
+  "take": "+46999",
+  "fd": [
+   "+460",
+   "+700",
+   "+650"
+  ],
+  "est": "+33500",
+  "vs": "SHORT",
+  "status": "full_support",
+  "link": "https://www.gambly.com/deeplink/odds/2/29913224018,30008949342,29914110433/_,_,_?utm_campaign=timwilliams"
+ },
+ "9": {
+  "section": "4-leg",
+  "legs": [
+   "Austin Reaves",
+   "Norman Powell",
+   "Wendell Carter Jr.",
+   "Donovan Clingan"
+  ],
+  "p": 0.00043345947294720004,
+  "fair": "+230602",
+  "take": "+276742",
+  "fd": [
+   "+460",
+   "+750",
+   "+650",
+   "+550"
+  ],
+  "est": "+231950",
+  "vs": "SHORT",
+  "status": "full_support",
+  "link": "https://www.gambly.com/deeplink/odds/2/29913224018,29914468156,29914110433,29915074713/_,_,_,_?utm_campaign=timwilliams"
+ },
+ "10": {
+  "section": "4-leg",
+  "legs": [
+   "Austin Reaves",
+   "Norman Powell",
+   "Wendell Carter Jr.",
+   "Deni Avdija"
+  ],
+  "p": 0.0004186238064624001,
+  "fair": "+238778",
+  "take": "+286554",
+  "fd": [
+   "+460",
+   "+750",
+   "+650",
+   "+500"
+  ],
+  "est": "+214100",
+  "vs": "SHORT",
+  "status": "full_support",
+  "link": "https://www.gambly.com/deeplink/odds/2/29913224018,29914468156,29914110433,29915074710/_,_,_,_?utm_campaign=timwilliams"
+ },
+ "11": {
+  "section": "4-leg",
+  "legs": [
+   "Austin Reaves",
+   "Norman Powell",
+   "Goga Bitadze",
+   "Donovan Clingan"
+  ],
+  "p": 0.0004160025184896,
+  "fair": "+240283",
+  "take": "+288360",
+  "fd": [
+   "+460",
+   "+750",
+   "+750",
+   "+550"
+  ],
+  "est": "+262890",
+  "vs": "SHORT",
+  "status": "full_support",
+  "link": "https://www.gambly.com/deeplink/odds/2/29913224018,29914468156,29914110442,29915074713/_,_,_,_?utm_campaign=timwilliams"
+ },
+ "12": {
+  "section": "4-leg",
+  "legs": [
+   "Collin Sexton",
+   "Norman Powell",
+   "Wendell Carter Jr.",
+   "Donovan Clingan"
+  ],
+  "p": 0.00036984502679039997,
+  "fair": "+270284",
+  "take": "+324360",
+  "fd": [
+   "-",
+   "+750",
+   "+650",
+   "+550"
+  ],
+  "est": null,
+  "vs": "",
+  "status": "no FD line: Collin Sexton",
+  "link": ""
+ },
+ "13": {
+  "section": "4-leg",
+  "legs": [
+   "Austin Reaves",
+   "Nic Claxton",
+   "Wendell Carter Jr.",
+   "Donovan Clingan"
+  ],
+  "p": 0.000342424631808,
+  "fair": "+291935",
+  "take": "+350342",
+  "fd": [
+   "+460",
+   "+700",
+   "+650",
+   "+550"
+  ],
+  "est": "+218300",
+  "vs": "SHORT",
+  "status": "full_support",
+  "link": "https://www.gambly.com/deeplink/odds/2/29913224018,30008949342,29914110433,29915074713/_,_,_,_?utm_campaign=timwilliams"
+ },
+ "cross": {
+  "p": 0.00045926063205119997,
+  "fair": "+217641",
+  "take": "+261190",
+  "est": "+167690",
+  "status": "full_support",
+  "link": "https://www.gambly.com/deeplink/odds/2/29286659480,29914468156,29913224018,29914110433/_,_,_,_?utm_campaign=timwilliams"
+ }
+}

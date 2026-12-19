@@ -1,0 +1,74 @@
+{
+ "POR": {
+  "five": [
+   "Ja Morant",
+   "Jayson Kent",
+   "Toumani Camara",
+   "Deni Avdija",
+   "Donovan Clingan"
+  ]
+ },
+ "CHA": {
+  "five": [
+   "Coby White",
+   "Grayson Allen",
+   "Brandon Miller",
+   "Naz Reid",
+   "Moussa Diabate"
+  ]
+ },
+ "ORL": {
+  "five": [
+   "Jalen Suggs",
+   "Desmond Bane",
+   "Tristan da Silva",
+   "Wendell Carter Jr.",
+   "Goga Bitadze"
+  ]
+ },
+ "ATL": {
+  "five": [
+   "Kingston Flemings",
+   "Nickeil Alexander-Walker",
+   "Dyson Daniels",
+   "Luguentz Dort",
+   "Onyeka Okongwu"
+  ]
+ },
+ "CHI": {
+  "five": [
+   "Josh Giddey",
+   "Norman Powell",
+   "Isaac Okoro",
+   "Matas Buzelis",
+   "Nic Claxton"
+  ]
+ },
+ "DAL": {
+  "five": [
+   "Cooper Flagg",
+   "Caleb Martin",
+   "Zaccharie Risacher",
+   "Santi Aldama",
+   "Daniel Gafford"
+  ]
+ },
+ "LAL": {
+  "five": [
+   "Collin Sexton",
+   "Austin Reaves",
+   "Matisse Thybulle",
+   "Jake LaRavia",
+   "Walker Kessler"
+  ]
+ },
+ "DEN": {
+  "five": [
+   "Jamal Murray",
+   "Christian Braun",
+   "Cameron Johnson",
+   "Derrick Jones Jr.",
+   "Nikola Jokic"
+  ]
+ }
+}
