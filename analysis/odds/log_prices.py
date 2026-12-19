@@ -66,6 +66,22 @@ MC_FIELDS = ['checked_at', 'date', 'sport', 'log', 'model', 'game', 'pick', 'mar
              'flag', 'bet_link', 'note']
 
 
+def game_filter(lines, game):
+    """12/19 fix: name_key (last name + first initial) collides across games on one date (Javonte vs Jameson
+    Williams, Kyren vs another K. Williams, Chase Brown). Keep only lines whose event name has both team
+    abbreviations as whole words. If none match and the name hits more than one event, return nothing."""
+    if not lines or not game:
+        return lines
+    toks = [t for t in re.split(r'[@/ ]+|\bat\b|\bvs\.?\b', game.upper()) if t]
+    def ok(l):
+        words = set(re.findall(r'[A-Z]+', (l.get('event') or '').upper()))
+        return all(t in words for t in toks)
+    hit = [l for l in lines if ok(l)]
+    if hit:
+        return hit
+    return lines if len({l['event_id'] for l in lines}) == 1 else []
+
+
 # ---------------------------------------------------------------- board
 class Board:
     def __init__(self, league, keys, dry=False):
@@ -86,19 +102,20 @@ class Board:
             l['key'] = U.name_key(l['name'])
             l['bookname'] = self.src.get(l['book'], str(l['book']))
 
-    def select(self, mkt, date, player, points=None, side=0):
+    def select(self, mkt, date, player, points=None, side=0, game=None):
         bt = BT[mkt]
         k = U.name_key(player)
         out = [l for l in self.lines if l['bet_type'] == bt and l['date'] == date and l['key'] == k
                and l['side_index'] == side]
+        out = game_filter(out, game)
         if points is not None:
             out = [l for l in out if l['points'] is not None and abs(float(l['points']) - points) < 1e-6]
         return out
 
-    def market_p(self, mkt, date, player, points=None):
+    def market_p(self, mkt, date, player, points=None, game=None):
         """Consensus no-vig chance (FanDuel excluded) -> (p, n_books, method)."""
         bt = BT[mkt]
-        mine = self.select(mkt, date, player, points, 0)
+        mine = self.select(mkt, date, player, points, 0, game)
         if not mine:
             return None, 0, ''
         ev = mine[0]['event_id']
@@ -119,7 +136,7 @@ class Board:
                 tot = sum(U.implied(x) for x in v.values())
                 ps.append(U.implied(v[pid]) / tot * NWAY[mkt])
             return (sum(ps) / len(ps), len(ps), 'n-way') if ps else (None, 0, '')
-        unders = self.select(mkt, date, player, points, 1)
+        unders = self.select(mkt, date, player, points, 1, game)
         ov = {l['book']: l['price'] for l in mine}
         un = {l['book']: l['price'] for l in unders}
         ps = [U.no_vig([ov[b], un[b]])[0] for b in ov if b in un and b != self.fd
@@ -139,7 +156,7 @@ def rd(path):
 
 def clean_name(s):
     s = re.sub(r'\(.*?\)', '', s or '')
-    s = re.sub(r'\b(OUT|Q|D|GTD)\b', '', s)
+    s = re.sub(r"(?<![\w'])(OUT|Q|D|GTD)(?![\w'])", '', s)   # 12/19: keep the D in D'Andre
     s = re.sub(r'\s+[A-Z]{2,4}$', '', s.strip())   # trailing team abbr ("Bucky Irving TB")
     return ' '.join(s.split())
 
@@ -243,7 +260,7 @@ def check(board, p, date):
     if not p['mkt'] or not p['player']:
         row['flag'] = 'NO MARKET'
         return row, None
-    lines = board.select(p['mkt'], date, p['player'], p['points'], 0)
+    lines = board.select(p['mkt'], date, p['player'], p['points'], 0, p.get('game'))
     if not lines:
         row['flag'] = 'NO MARKET'
         row['note'] = 'no line found (name, date or market not posted)'
@@ -260,7 +277,7 @@ def check(board, p, date):
     b = U.best_price(books)
     if b:
         row['best_price'], row['best_book'] = U.fmt(b['price']), b['bookname']
-    mp, n, meth = board.market_p(p['mkt'], date, p['player'], p['points'])
+    mp, n, meth = board.market_p(p['mkt'], date, p['player'], p['points'], p.get('game'))
     if mp:
         row['mkt_p'], row['mkt_fair'], row['n_books'] = f'{mp:.4f}', U.american(mp), n
         row['note'] = meth

@@ -14,3 +14,61 @@ Either top pairs: Jacobs or Golden 33% (take +260), Taylor or Pollard 33% (+265)
 Combos lead: Jacobs + Charbonnet 3.96% (take +2929). Charts: out/charts/ftd_cards_wk15_p1-p4.png, ftd_combos_wk15.png, td2_combos_wk15.png.
 QB flags: Richardson (IND), Rudolph (PIT), Dalton (ATL), Beck (ARI), Mendoza (LV), DeVito (NE, Maye out); Mahomes and Lawrence Q.
 Either-player phone cards (bets.md 12/13 TO BUILD) still not built; old wide either chart used.
+
+# Saturday final (Sat 12/19/2026, 10:48 AM ET run)
+
+Runs: `build_tracker.py --week 15 --slate 15` (TNF SF 31-21 LAC in), `first_td_week.py --week 15`, `make_ftd_cards.py`, `make_ftd_combos.py`,
+`make_either_cards.py`, `nfl_track.py plan --week 15`, `log_prices.py --sport nfl` for 12/19, 12/20, 12/21, `rec_shortlist.py --week 15 --min-avg 3.5` (new).
+Sheet tabs updated: Injuries, Week Shortlist, Notes. Game-day inactives not posted yet for any game: Sunday 11:30 AM run decides Sunday bets;
+SEA@PHI and CHI@BUF inactives post about 3:30 PM and 6:50 PM.
+
+## Price bug fixed (the odd Javonte / Kyren prices)
+`log_prices.py` matched players by last name + first initial across every game on the date, so Javonte Williams took Jameson Williams' (DET)
+lines, Kyren Williams took another K. Williams' lines, Chase Brown took another C. Brown's. Now filtered by game (`game_filter`), and
+`clean_name` no longer strips the D from D'Andre (Swift showed NO MARKET). Real FanDuel: Javonte first TD +460 (not +1600), anytime -175,
+2+ TD +340 (not +2500); Kyren first TD +900, anytime +100, 2+ TD +700; Chase Brown first TD +410. 62 nfl_track book_price cells corrected to the
+Saturday price (rows dated 12/19 to 12/21, none placed).
+
+## Drop / changes since Thursday
+- DROP Bucky Irving (Out, ankle/personal). Sean Tucker starts: first TD 16.7% (fair +500, take +620), anytime 44.9% small stake.
+- Quinshon Judkins Out: Sanders / Sampson split, both Skip.
+- Trevor Lawrence Out, Quinn Ewers starts JAX: Tuten down to 42.9% anytime (small stake, was 48.9% Play), first TD 10.0%. JAX@HOU total 42.5 -> 40.5.
+- Gibbs, Jacobs, Kyren, Javonte, Pollard, Tuten, Christian Watson, Zay Flowers, Mahomes: no designation (cleared). Gibbs first TD 12.0% -> 17.5%.
+- Still Q: Charbonnet (SEA, Sat; reported expected to play, check 3:30 PM inactives), Hockenson, Ferguson, Stevenson, Ollie Gordon, Perine, Turpin.
+  Waller Doubtful. Goedert, Darius Cooper (PHI), Loveland (CHI), Latu (BUF), Marlin Klein (HOU) Out. ARI QB Kedon Slovis.
+- PHI QB is Joe Milton (started Weeks 11-14); SEA -11.5, PHI implied about 14.
+
+## Line moves (FanDuel now vs model input)
+SEA@PHI total 38.5 -> 39.5; CHI@BUF BUF -3 -> -3.5, total 56.5 -> 55.5; MIA@GB GB -13.5 -> -14.5; JAX@HOU HOU -3 -> -3.5, total 42.5 -> 40.5 (Ewers);
+IND@TEN total 48.5 -> 47.5; NYJ@ARI total 43.5 -> 42.5; DEN@LV DEN -7 -> -6.5, total 45.5 -> 44.5. None big enough to move a pick.
+
+## Saturday games: every TD price is SHORT of take-at
+| Pick | Ours | Fair / take | FD | |
+|---|---|---|---|---|
+| Charbonnet (Q) first TD | 19.4% | +416 / +519 | +350 | SHORT |
+| JSN first TD | 12.9% | +677 / +833 | +350 | SHORT |
+| Charbonnet anytime | 57.4% | -135 / -112 | -135 | SHORT (at fair) |
+| Charbonnet 2+ TD | 21.0% | +375 / +470 | +460 | SHORT (close) |
+| Barkley anytime | 30.1% | +233 / +279 | +200 | SHORT |
+| Cook first TD | 14.2% | +602 / +742 | +360 | SHORT |
+| Swift first TD | 12.0% | +736 / +903 | +700 | SHORT |
+| Cook anytime | 60.7% | -154 / -129 | -240 | SHORT |
+| Swift anytime | 51.4% | -106 / +113 | -130 | SHORT |
+| Cook 2+ TD | 24.0% | +317 / +400 | +230 | SHORT |
+| Swift 2+ TD | 16.3% | +513 / +636 | +470 | SHORT |
+Either pairs (not on the free feed, check the app): Charbonnet or JSN 32.2% (fair +210, take +272); Cook or Swift 26.2% (+282, +358).
+Only Saturday TAKE: JSN over 6.5 receptions -140 (9/13 over, est 71%, fair -241; PHI #5 softest vs WR catches).
+
+## Receptions shortlist (new `rec_shortlist.py`; est = 2026 over-rate at the FD line, shrunk, 70/30 with last 5; a lean, not a fitted model)
+Sat: JSN o6.5 -140 TAKE; DeVonta Smith o5.5 +124 SHORT (4/8); Burden o4.5 -132 SHORT. Sun TAKE: Gibbs o3.5 -114 (10/12, MIN #30),
+McMillan o4.5 -172 (9/13), Olave o5.5 +108 (9/13), Likely o4.5 -102 (9/13), Fannin o4.5 -130, Bowers o5.5 -114 (6/9), Higgins o4.5 -130,
+Egbuka o4.5 +118, Rice o3.5 +120 (Mon). Full list `analysis/nfl/out/rec_shortlist_wk15.csv`.
+
+## Sunday / Monday candidates at take-at now (confirm on the Sunday 11:30 AM inactives run)
+Kyren Williams first TD +900 (ours 14.0%, take +759) and 2+ TD +700 (take +659): market DISAGREE (books price him well below us; he practiced fully,
+Corum share risk). Woody Marks first TD +700 (take +695) and anytime +165 (49.0%, take +125; cold 2/12). RJ Harvey first TD +1200 (take +1186).
+Everything else SHORT, incl. Jacobs first TD +330 (take +492), Taylor +360 (+510), Gibbs +390 (+585), Walker +290 (+555).
+
+## Combos (one Gambly parlay link each, all legs full_support; every FD combo price is SHORT of take-at)
+`analysis/nfl/out/ftd_combo_links_wk15.csv`. Lead 2-leg: Jacobs + Taylor first TD 3.99% (fair +2407, take +2908, FD about +1878).
+2+ TD lead: Jacobs + Javonte 6.10% (fair +1539, take +1866, FD about +1704).

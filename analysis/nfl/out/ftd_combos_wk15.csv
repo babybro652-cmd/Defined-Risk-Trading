@@ -1,21 +1,21 @@
 Type,Legs,Combo,Games,Hit,Fair,Take at,Stake
-First TD,2,Josh Jacobs GB (Q) + Zach Charbonnet SEA,MIA@GB / SEA@PHI,3.93%,+2447,+2956,0.10
-First TD,2,Jonathan Taylor IND + Bucky Irving TB (Q),IND@TEN / NO@TB,3.59%,+2688,+3245,0.10
-First TD,2,Christian McCaffrey SF + Kenneth Walker III KC,SF@LAC / NE@KC,3.40%,+2837,+3425,0.10
-First TD,2,Jaxon Smith-Njigba SEA + Tony Pollard TEN (Q),SEA@PHI / IND@TEN,1.80%,+5447,+6557,0.10
-First TD,2,Matthew Golden GB + Omarion Hampton LAC,MIA@GB / SF@LAC,1.18%,+8406,+10107,0.10
-First TD,2,Emeka Egbuka TB + Travis Kelce KC,NO@TB / NE@KC,0.75%,+13237,+15905,0.10
-First TD,3,Josh Jacobs GB (Q) + Zach Charbonnet SEA + Jonathan Taylor IND,MIA@GB / SEA@PHI / IND@TEN,0.75%,+13230,+15896,0.10
-First TD,3,Bucky Irving TB (Q) + Christian McCaffrey SF + Kenneth Walker III KC,NO@TB / SF@LAC / NE@KC,0.64%,+15544,+18673,0.10
-First TD,3,Matthew Golden GB + Jaxon Smith-Njigba SEA + Tony Pollard TEN (Q),MIA@GB / SEA@PHI / IND@TEN,0.23%,+43837,+52624,0.10
-First TD,3,Emeka Egbuka TB + Omarion Hampton LAC + Travis Kelce KC,NO@TB / SF@LAC / NE@KC,0.07%,+143135,+171783,0.10
-First TD,4,Josh Jacobs GB (Q) + Zach Charbonnet SEA + Jonathan Taylor IND + Bucky Irving TB (Q),MIA@GB / SEA@PHI / IND@TEN / NO@TB,0.14%,+70900,+85100,0.10
-First TD,4,Josh Jacobs GB (Q) + Zach Charbonnet SEA + Jonathan Taylor IND + Christian McCaffrey SF,MIA@GB / SEA@PHI / IND@TEN / SF@LAC,0.14%,+71583,+85919,0.10
-First TD,4,Jaxon Smith-Njigba SEA + Tony Pollard TEN (Q) + Christian McCaffrey SF + Kenneth Walker III KC,SEA@PHI / IND@TEN / SF@LAC / NE@KC,0.06%,+162835,+195422,0.10
-First TD,4,Matthew Golden GB + Emeka Egbuka TB + Omarion Hampton LAC + Travis Kelce KC,MIA@GB / NO@TB / SF@LAC / NE@KC,0.01%,+1134377,+1361272,0.10
-2+ TDs,2,Christian McCaffrey 2+ TDs + Josh Jacobs 2+ TDs (Q),SF@LAC / MIA@GB,9.12%,+996,+1215,0.10
-2+ TDs,2,Christian McCaffrey 2+ TDs + Javonte Williams 2+ TDs,SF@LAC / DAL@LA,9.09%,+1000,+1221,0.10
-2+ TDs,2,Josh Jacobs 2+ TDs (Q) + Javonte Williams 2+ TDs,MIA@GB / DAL@LA,6.06%,+1551,+1882,0.10
-2+ TDs,2,Christian McCaffrey 2+ TDs + Kyren Williams 2+ TDs (Q),SF@LAC / DAL@LA,5.83%,+1615,+1958,0.10
-2+ TDs,2,Omarion Hampton 2+ TDs + Javonte Williams 2+ TDs,SF@LAC / DAL@LA,3.44%,+2809,+3391,0.10
-2+ TDs,2,Christian Watson 2+ TDs (Q) + Kyren Williams 2+ TDs (Q),MIA@GB / DAL@LA,1.09%,+9045,+10874,0.10
+First TD,2,Josh Jacobs GB + Jonathan Taylor IND,MIA@GB / IND@TEN,3.99%,+2407,+2908,0.10
+First TD,2,Zach Charbonnet SEA (Q) + Kenneth Walker III KC,SEA@PHI / NE@KC,3.55%,+2719,+3283,0.10
+First TD,2,Jahmyr Gibbs DET + Sean Tucker TB,DET@MIN / NO@TB,2.92%,+3323,+4007,0.10
+First TD,2,Tony Pollard TEN + Jaxon Smith-Njigba SEA,IND@TEN / SEA@PHI,1.80%,+5447,+6557,0.10
+First TD,2,Matthew Golden GB + Aaron Jones MIN,MIA@GB / DET@MIN,1.33%,+7394,+8893,0.10
+First TD,2,Travis Kelce KC + Emeka Egbuka TB,NE@KC / NO@TB,0.82%,+12050,+14480,0.10
+First TD,3,Josh Jacobs GB + Jonathan Taylor IND + Zach Charbonnet SEA (Q),MIA@GB / IND@TEN / SEA@PHI,0.77%,+12838,+15426,0.10
+First TD,3,Kenneth Walker III KC + Jahmyr Gibbs DET + Sean Tucker TB,NE@KC / DET@MIN / NO@TB,0.53%,+18595,+22334,0.10
+First TD,3,Matthew Golden GB + Tony Pollard TEN + Jaxon Smith-Njigba SEA,MIA@GB / IND@TEN / SEA@PHI,0.23%,+43837,+52624,0.10
+First TD,3,Travis Kelce KC + Aaron Jones MIN + Emeka Egbuka TB,NE@KC / DET@MIN / NO@TB,0.09%,+114859,+137851,0.10
+First TD,4,Josh Jacobs GB + Jonathan Taylor IND + Zach Charbonnet SEA (Q) + Kenneth Walker III KC,MIA@GB / IND@TEN / SEA@PHI / NE@KC,0.14%,+70567,+84700,0.10
+First TD,4,Josh Jacobs GB + Jonathan Taylor IND + Zach Charbonnet SEA (Q) + Jahmyr Gibbs DET,MIA@GB / IND@TEN / SEA@PHI / DET@MIN,0.14%,+73739,+88506,0.10
+First TD,4,Tony Pollard TEN + Jaxon Smith-Njigba SEA + Jahmyr Gibbs DET + Sean Tucker TB,IND@TEN / SEA@PHI / DET@MIN / NO@TB,0.05%,+189771,+227745,0.10
+First TD,4,Matthew Golden GB + Travis Kelce KC + Aaron Jones MIN + Emeka Egbuka TB,MIA@GB / NE@KC / DET@MIN / NO@TB,0.01%,+910420,+1092524,0.10
+2+ TDs,2,Josh Jacobs 2+ TDs + Javonte Williams 2+ TDs,MIA@GB / DAL@LA,6.10%,+1539,+1866,0.10
+2+ TDs,2,Josh Jacobs 2+ TDs + James Cook III 2+ TDs,MIA@GB / CHI@BUF,5.96%,+1577,+1913,0.10
+2+ TDs,2,Javonte Williams 2+ TDs + James Cook III 2+ TDs,DAL@LA / CHI@BUF,5.89%,+1597,+1936,0.10
+2+ TDs,2,Josh Jacobs 2+ TDs + D'Andre Swift 2+ TDs,MIA@GB / CHI@BUF,4.06%,+2364,+2857,0.10
+2+ TDs,2,Kyren Williams 2+ TDs + James Cook III 2+ TDs,DAL@LA / CHI@BUF,3.78%,+2544,+3073,0.10
+2+ TDs,2,Christian Watson 2+ TDs + D'Andre Swift 2+ TDs,MIA@GB / CHI@BUF,1.15%,+8622,+10366,0.10

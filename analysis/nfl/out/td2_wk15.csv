@@ -1,33 +1,31 @@
 Game,Player,Team,Pos,Anytime TD chance,2+ TD chance,Fair,Take at,Status
-SF@LAC,Christian McCaffrey,SF,RB,72.5%,37.0%,+170,+224,
-SF@LAC,Omarion Hampton,LAC,RB,48.0%,14.0%,+614,+757,
-SEA@PHI,Zach Charbonnet,SEA,RB,56.9%,20.6%,+385,+482,
-SEA@PHI,Jaxon Smith-Njigba,SEA,WR,38.5%,7.7%,+1192,+1450,
+SEA@PHI,Zach Charbonnet,SEA,RB,57.4%,21.0%,+375,+470,Questionable
+SEA@PHI,Jaxon Smith-Njigba,SEA,WR,38.9%,7.9%,+1163,+1415,
 CHI@BUF,James Cook III,BUF,RB,60.7%,24.0%,+317,+400,
-CHI@BUF,D'Andre Swift,CHI,RB,51.3%,16.3%,+515,+638,
+CHI@BUF,D'Andre Swift,CHI,RB,51.4%,16.3%,+512,+635,
 CIN@CAR,Chuba Hubbard,CAR,RB,49.6%,15.1%,+564,+696,
-CIN@CAR,Chase Brown,CIN,RB,41.5%,10.1%,+887,+1084,
-MIA@GB,Josh Jacobs,GB,RB,61.4%,24.7%,+306,+387,Questionable
-MIA@GB,Christian Watson,GB,WR,36.6%,6.9%,+1341,+1630,Questionable
-JAX@HOU,Woody Marks,HOU,RB,50.0%,15.3%,+552,+682,
-JAX@HOU,Bhayshul Tuten,JAX,RB,48.9%,14.6%,+585,+722,Questionable
+CIN@CAR,Chase Brown,CIN,RB,41.6%,10.2%,+881,+1078,
+MIA@GB,Josh Jacobs,GB,RB,61.6%,24.8%,+302,+383,
+MIA@GB,Christian Watson,GB,WR,36.8%,7.0%,+1325,+1609,
+JAX@HOU,Woody Marks,HOU,RB,49.0%,14.7%,+582,+719,
+JAX@HOU,Bhayshul Tuten,JAX,RB,42.9%,10.9%,+817,+1001,
 CLE@NYG,Cam Skattebo,NYG,RB,43.0%,11.0%,+812,+995,
-CLE@NYG,Quinshon Judkins,CLE,RB,33.9%,6.5%,+1430,+1736,Questionable
-BAL@PIT,Derrick Henry,BAL,RB,52.0%,16.8%,+496,+616,
+CLE@NYG,Isaiah Likely,NYG,TE,32.6%,5.4%,+1749,+2119,
+BAL@PIT,Derrick Henry,BAL,RB,51.9%,16.7%,+499,+619,
 BAL@PIT,Jaylen Warren,PIT,RB,30.1%,5.1%,+1873,+2268,
-NO@TB,Bucky Irving,TB,RB,51.1%,16.1%,+520,+645,Questionable
-NO@TB,Sean Tucker,TB,RB,33.9%,6.5%,+1430,+1736,
-IND@TEN,Jonathan Taylor,IND,RB,54.9%,19.0%,+427,+532,
-IND@TEN,Tony Pollard,TEN,RB,37.8%,8.3%,+1110,+1352,Questionable
-ATL@WAS,Jacory Croskey-Merritt,WAS,RB,39.8%,9.2%,+981,+1197,
+NO@TB,Sean Tucker,TB,RB,44.9%,12.1%,+729,+895,
+NO@TB,Travis Etienne Jr.,NO,RB,28.2%,4.4%,+2166,+2619,
+IND@TEN,Jonathan Taylor,IND,RB,54.8%,18.9%,+429,+535,
+IND@TEN,Tony Pollard,TEN,RB,37.8%,8.3%,+1110,+1352,
+ATL@WAS,Jacory Croskey-Merritt,WAS,RB,39.9%,9.3%,+975,+1190,
 ATL@WAS,Bijan Robinson,ATL,RB,39.2%,8.9%,+1018,+1241,
 NYJ@ARI,Breece Hall,NYJ,RB,38.5%,8.6%,+1062,+1295,
-NYJ@ARI,Braelon Allen,NYJ,RB,34.7%,6.9%,+1355,+1647,
+NYJ@ARI,Braelon Allen,NYJ,RB,34.8%,6.9%,+1346,+1636,
 DAL@LA,Javonte Williams,DAL,RB,61.3%,24.6%,+307,+389,
-DAL@LA,Kyren Williams,LA,RB,50.6%,15.8%,+534,+661,Questionable
+DAL@LA,Kyren Williams,LA,RB,50.6%,15.8%,+534,+661,
 DEN@LV,Jonah Coleman,DEN,RB,55.1%,19.1%,+422,+527,
-DEN@LV,RJ Harvey,DEN,RB,39.1%,8.9%,+1024,+1249,
-DET@MIN,Jahmyr Gibbs,DET,RB,56.0%,19.9%,+403,+504,Questionable
-DET@MIN,Aaron Jones Sr.,MIN,RB,37.3%,8.0%,+1145,+1394,
-NE@KC,Kenneth Walker III,KC,RB,52.5%,17.1%,+483,+600,
-NE@KC,Rashee Rice,KC,WR,34.8%,6.2%,+1507,+1829,
+DEN@LV,RJ Harvey,DEN,RB,39.2%,8.9%,+1018,+1241,
+DET@MIN,Jahmyr Gibbs,DET,RB,58.4%,21.9%,+356,+448,
+DET@MIN,Aaron Jones Sr.,MIN,RB,37.4%,8.1%,+1138,+1386,
+NE@KC,Kenneth Walker III,KC,RB,52.4%,17.1%,+486,+603,
+NE@KC,Rashee Rice,KC,WR,34.6%,6.1%,+1527,+1853,
