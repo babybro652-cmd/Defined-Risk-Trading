@@ -54,3 +54,5 @@ Calm confidence, mentor energy with blunt honesty. Short sentences, clean struct
 - Lead with the result or the concept, not a confession. Day-job proof posts and education posts perform best
 
 - Skool link: https://www.skool.com/defined-risk-trading-6797/about (Tim, 11/6)
+
+- Where Tim started learning (Tim 12/19): the YouTube channel @MK-University (options trading, not futures). Mention only in DMs or when Tim's story calls for it; never imply endorsement.
