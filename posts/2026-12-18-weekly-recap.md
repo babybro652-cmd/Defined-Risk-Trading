@@ -39,3 +39,10 @@ Trending-audio draft flow not used this week; offered for the DRT TikTok.
 | Instagram reel 68887 | Fri 12/18 8:15 PM | 0714f6dd-da4d-4536-bbe3-31362a847e8c | 8811459 | scheduled |
 | TikTok personal 59764 | Fri 12/18 8:45 PM | 7afa684d-06dc-48c5-9891-79f0a60c0291 | 8811466 | scheduled (public, isAiGenerated true) |
 All use the music version (aeroplane) and the approved captions in captions.json, unchanged. Confirmed with blotato_list_schedules.
+
+## Re-scheduled as a normal post (Tim approved Sat 12/19: post, not a draft)
+| Platform | Time (ET) | Submission id | Schedule id | Status |
+|---|---|---|---|---|
+| TikTok DRT 58063 | Sat 12/19 8:00 PM (2026-12-20T01:00Z) | d0c666d8-011b-4ef9-b24d-f61ee721e6fc | 8844238 | scheduled. PUBLIC_TO_EVERYONE, isAiGenerated true, isDraft false |
+8 PM slot was empty in blotato_list_schedules. Caption = captions.json "tiktok", unchanged. Confirmed with blotato_get_schedule.
+Blotato re-hosted the media as .../e4780e2b-15a6-4011-a3a1-e51358d8f18d.mp4; md5 8d98d67a... matches the local music version.
