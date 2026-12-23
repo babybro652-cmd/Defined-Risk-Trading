@@ -1,0 +1,157 @@
+Games graded: 87 (12 slates: 11-12, 11-14, 11-15, 11-17, 11-18, 12-10, 12-11, 12-13, 12-16, 12-17, 12-18, 12-19)
+
+| Method | #1 hit | top 2 hit | #1 expected (normalized) | top 2 expected |
+|---|---|---|---|---|
+| Composite (adj, Gemini) | 12/87 (14%) | 24/87 (28%) | 23.1% | 39.4% |
+| Composite (printed 1st score) | 11/87 (13%) | 17/87 (20%) | 22.3% | 38.0% |
+| Composite, no matchup term | 14/87 (16%) | 23/87 (26%) | 21.3% | 37.6% |
+| Sheet 1st Bsk alone | 10/87 (11%) | 19/87 (22%) | n/a | n/a |
+| Sheet 1st Gm alone | 14/87 (16%) | 18/87 (21%) | 23.6% | 40.5% |
+| Our model | 16/87 (18%) | 26/87 (30%) | 16.6% | 29.8% |
+
+Composite minus ours, top 2 hit rate: -2.3% (95% bootstrap -11.5% to +8.0%)
+Composite minus ours, #1 hit rate: -4.6% (95% bootstrap -12.6% to +3.4%)
+Top 2 games only the composite hit: 8; only ours hit: 10
+Same #1 player as our model: 22/87 games
+  when they agree, #1 hit 8/22; when they differ, ours 8/65 vs composite 4/65
+Tiebreak test (our top 3 re-ordered by the composite): #1 18/87, top 2 25/87 (ours as ranked: #1 16/87, top 2 26/87)
+Composite normalized: mean log of the scorer's chance -2.60 (unlisted scorer floored at 1%)
+
+Calibration (predicted vs actual, every listed player / our top 3 rows):
+
+| Method | bucket | n | predicted | actual |
+|---|---|---|---|---|
+| Composite raw (as Gemini prints) | 0-5% | 203 | 2.7% | 7.9% |
+| Composite raw (as Gemini prints) | 5-10% | 308 | 7.5% | 7.1% |
+| Composite raw (as Gemini prints) | 10-15% | 203 | 12.3% | 10.8% |
+| Composite raw (as Gemini prints) | 15-20% | 92 | 17.1% | 6.5% |
+| Composite raw (as Gemini prints) | 20-25% | 39 | 22.3% | 12.8% |
+| Composite raw (as Gemini prints) | 25-30% | 18 | 27.5% | 33.3% |
+| Composite normalized | 0-5% | 197 | 2.7% | 7.1% |
+| Composite normalized | 5-10% | 308 | 7.7% | 8.1% |
+| Composite normalized | 10-15% | 209 | 12.4% | 9.1% |
+| Composite normalized | 15-20% | 90 | 17.3% | 7.8% |
+| Composite normalized | 20-25% | 38 | 22.1% | 15.8% |
+| Composite normalized | 25-30% | 16 | 27.0% | 18.8% |
+| Composite normalized | 30-35% | 9 | 31.9% | 44.4% |
+| Sheet 1st Gm (printed) | 0-5% | 176 | 1.3% | 7.4% |
+| Sheet 1st Gm (printed) | 5-10% | 291 | 7.0% | 7.6% |
+| Sheet 1st Gm (printed) | 10-15% | 227 | 12.0% | 9.7% |
+| Sheet 1st Gm (printed) | 15-20% | 89 | 16.5% | 9.0% |
+| Sheet 1st Gm (printed) | 20-25% | 37 | 21.9% | 16.2% |
+| Sheet 1st Gm (printed) | 25-30% | 32 | 26.5% | 15.6% |
+| Sheet 1st Gm (printed) | 30-35% | 9 | 30.7% | 22.2% |
+| Sheet 1st Gm (printed) | 40%+ | 5 | 61.4% | 0.0% |
+| Our model (top 3 rows) | 10-15% | 195 | 12.5% | 13.3% |
+| Our model (top 3 rows) | 15-20% | 47 | 16.3% | 8.5% |
+| Our model (top 3 rows) | 20-25% | 14 | 21.7% | 28.6% |
+
+FanDuel prices logged: 97 of our top-3 rows (33 games). Hits 16, FD implied 13.9, ours expected 13.2, $1 flat P&L +14.90.
+Composite #1 with a logged FD price: 16 games, 6 hits, $1 flat P&L +23.60 (17 priced games where the composite #1 was outside our top 3, so no price).
+
+Per game (composite top 2 | our top 2 | first points):
+
+- 11-12 CHA @ PHX: C Devin Booker 16%, Jalen Green 16% [Y] | O Naz Reid 12%, Devin Booker 12% [-] | Jalen Green
+- 11-12 DAL @ MIN: C Rudy Gobert 23%, LaMelo Ball 16% [-] | O LaMelo Ball 13%, Jonathan Kuminga 13% [Y] | Jonathan Kuminga
+- 11-12 DET @ WSH: C AJ Dybantsa 20%, Anthony Davis 19% [-] | O Anthony Davis 18%, Alex Sarr 12% [-] | Daniss Jenkins
+- 11-12 TOR @ PHI: C Joel Embiid 19%, RJ Barrett 13% [-] | O RJ Barrett 14%, Collin Murray-Boyles 14% [-] | Jakob Poeltl
+- 11-14 BKN @ MEM: C Cameron Boozer 20%, Jaylen Wells 15% [-] | O Zach Edey 15%, Cedric Coward 12% [-] | Julius Randle
+- 11-14 CHI @ MIN: C LaMelo Ball 20%, Rudy Gobert 19% [Y] | O Jonathan Kuminga 15%, LaMelo Ball 14% [Y] | LaMelo Ball
+- 11-14 DAL @ CLE: C Jarrett Allen 33%, Evan Mobley 17% [-] | O Thomas Bryant 16%, Meleek Thomas 13% [Y] | Meleek Thomas
+- 11-14 DEN @ NO: C Jamal Murray 22%, Aaron Gordon 14% [-] | O Nikola Jokic 22%, Jamal Murray 15% [-] | Jeremiah Fears
+- 11-14 DET @ MIA: C Giannis Antetokounmpo 24%, Bam Adebayo 19% [-] | O Bam Adebayo 21%, Giannis Antetokounmpo 15% [-] | Ausar Thompson
+- 11-15 ATL @ MIL: C Jaime Jaquez Jr. 18%, CJ McCollum 15% [-] | O Onyeka Okongwu 14%, Jalen Johnson 11% [-] | Kyle Kuzma
+- 11-15 CHA @ LAC: C Derrick Jones Jr. 15%, Rui Hachimura 15% [-] | O Brook Lopez 15%, Darius Garland 14% [Y] | Darius Garland
+- 11-15 DAL @ BOS: C Neemias Queta 23%, Paul George 13% [Y] | O Jayson Tatum 15%, Cooper Flagg 14% [-] | Paul George
+- 11-15 HOU @ WSH: C Alperen Sengun 21%, Alex Sarr 13% [-] | O Anthony Davis 18%, Alperen Sengun 16% [-] | Amen Thompson
+- 11-15 IND @ PHI: C Ivica Zubac 20%, Andrew Nembhard 17% [-] | O Jaylen Brown 14%, Ivica Zubac 12% [-] | Tyrese Maxey
+- 11-15 LAL @ PHX: C Luka Doncic 31%, Jalen Green 14% [Y] | O Luka Doncic 25%, Walker Kessler 15% [Y] | Luka Doncic
+- 11-15 NY @ TOR: C Jalen Brunson 15%, RJ Barrett 13% [-] | O RJ Barrett 14%, Collin Murray-Boyles 13% [-] | Scottie Barnes
+- 11-15 OKC @ SAC: C Aday Mara 21%, Isaiah Hartenstein 13% [-] | O Domantas Sabonis 15%, Isaiah Hartenstein 12% [-] | Ajay Mitchell
+- 11-15 SA @ UTAH: C Victor Wembanyama 30%, De'Aaron Fox 16% [Y] | O Victor Wembanyama 28%, Stephon Castle 12% [Y] | Victor Wembanyama
+- 11-17 CHA @ LAL: C Grayson Allen 19%, Brandon Miller 18% [-] | O Luka Doncic 20%, Naz Reid 13% [-] | Kevon Looney
+- 11-17 DET @ SA: C Victor Wembanyama 28%, Devin Vassell 18% [Y] | O Victor Wembanyama 24%, De'Aaron Fox 12% [-] | Devin Vassell
+- 11-17 NY @ TOR: C Jalen Brunson 20%, Karl-Anthony Towns 15% [-] | O Jalen Brunson 14%, Karl-Anthony Towns 14% [-] | Mikal Bridges
+- 11-17 POR @ MIN: C LaMelo Ball 17%, Rudy Gobert 15% [-] | O Donovan Clingan 12%, LaMelo Ball 12% [-] | Jaden McDaniels
+- 11-17 UTAH @ LAC: C Mo Bamba 33%, Brook Lopez 13% [-] | O Darius Garland 15%, Brook Lopez 15% [-] | Josh Green
+- 11-18 ATL @ OKC: C Isaiah Hartenstein 15%, Ajay Mitchell 12% [-] | O Onyeka Okongwu 12%, Isaiah Hartenstein 12% [-] | Aday Mara
+- 11-18 BOS @ DEN: C Nikola Jokic 15%, Jamal Murray 15% [-] | O Nikola Jokic 20%, Jamal Murray 13% [-] | Jayson Tatum
+- 11-18 CHI @ BKN: C Michael Porter Jr. 20%, Day'Ron Sharpe 14% [-] | O Michael Porter Jr. 15%, Day'Ron Sharpe 14% [-] | Nolan Traore
+- 11-18 DET @ NO: C John Collins 14%, Daniss Jenkins 14% [-] | O John Collins 16%, Cade Cunningham 13% [-] | Kevin Huerter
+- 11-18 GS @ DAL: C Al Horford 30%, Brandin Podziemski 13% [Y] | O Cooper Flagg 14%, Yaxel Lendeborg 13% [-] | Brandin Podziemski
+- 11-18 HOU @ IND: C Ivica Zubac 18%, Alperen Sengun 15% [-] | O Alperen Sengun 15%, Ivica Zubac 14% [-] | Quenton Jackson
+- 11-18 MEM @ CLE: C Tyrese Proctor 26%, Donovan Mitchell 13% [-] | O Jarrett Allen 19%, Donovan Mitchell 13% [-] | Cameron Boozer
+- 11-18 MIL @ MIA: C Giannis Antetokounmpo 24%, Bam Adebayo 19% [-] | O Bam Adebayo 21%, Giannis Antetokounmpo 16% [-] | Klay Thompson
+- 11-18 PHI @ ORL: C Joel Embiid 16%, Franz Wagner 15% [-] | O Wendell Carter Jr. 16%, Franz Wagner 14% [-] | LeBron James
+- 11-18 PHX @ SAC: C Domantas Sabonis 15%, Jalen Green 14% [-] | O Domantas Sabonis 16%, Devin Booker 11% [-] | Dillon Brooks
+- 11-18 UTAH @ LAL: C Luka Doncic 30%, Austin Reaves 16% [Y] | O Luka Doncic 25%, Walker Kessler 15% [Y] | Luka Doncic
+- 11-18 WSH @ TOR: C Collin Murray-Boyles 20%, Alex Sarr 15% [-] | O Anthony Davis 15%, RJ Barrett 13% [Y] | Anthony Davis
+- 12-10 CHI @ ORL: C Franz Wagner 26%, Desmond Bane 24% [Y] | O Wendell Carter Jr. 16%, Desmond Bane 14% [Y] | Desmond Bane
+- 12-10 CLE @ MIA: C Giannis Antetokounmpo 21%, Evan Mobley 17% [-] | O Bam Adebayo 19%, Jarrett Allen 14% [Y] | Bam Adebayo
+- 12-10 DEN @ GS: C Nikola Jokic 22%, Cameron Johnson 18% [Y] | O Nikola Jokic 20%, Jamal Murray 15% [Y] | Nikola Jokic
+- 12-10 DET @ PHI: C Dominick Barlow 26%, LeBron James 17% [Y] | O Joel Embiid 14%, Tyrese Maxey 13% [-] | Dominick Barlow
+- 12-10 HOU @ LAC: C Darius Garland 27%, Kevin Durant 14% [Y] | O Alperen Sengun 14%, Brook Lopez 13% [-] | Kevin Durant
+- 12-10 IND @ WSH: C Alex Sarr 20%, Ivica Zubac 19% [-] | O Anthony Davis 18%, Ivica Zubac 14% [-] | Trae Young
+- 12-10 MIN @ SAC: C Jaden McDaniels 21%, Jonathan Kuminga 16% [-] | O Jaden McDaniels 14%, Domantas Sabonis 13% [-] | De'Andre Hunter
+- 12-10 NO @ BKN: C Mikel Brown Jr. 20%, Julius Randle 16% [-] | O Day'Ron Sharpe 16%, Julius Randle 14% [-] | Yves Missi
+- 12-10 NY @ CHA: C Moussa Diabate 18%, Coby White 15% [-] | O Karl-Anthony Towns 17%, Jalen Brunson 15% [-] | Landry Shamet
+- 12-10 OKC @ PHX: C Devin Booker 23%, Miles Bridges 18% [-] | O Devin Booker 14%, Dillon Brooks 13% [Y] | Dillon Brooks
+- 12-10 POR @ DAL: C Deni Avdija 18%, Ja Morant 13% [-] | O Donovan Clingan 14%, Deni Avdija 14% [Y] | Donovan Clingan
+- 12-10 TOR @ MIL: C Scottie Barnes 26%, RJ Barrett 17% [-] | O Scottie Barnes 18%, RJ Barrett 12% [-] | Allen Graves
+- 12-10 UTAH @ LAL: C Lauri Markkanen 27%, Austin Reaves 21% [-] | O Austin Reaves 15%, Walker Kessler 13% [-] | Ace Bailey
+- 12-11 SA @ BOS: C Victor Wembanyama 41%, De'Aaron Fox 14% [-] | O Victor Wembanyama 24%, De'Aaron Fox 12% [-] | Devin Vassell
+- 12-13 BOS @ BKN: C Paul George 24%, Jayson Tatum 19% [-] | O Jayson Tatum 17%, Derrick White 11% [-] | Ron Harper Jr.
+- 12-13 DET @ IND: C Pascal Siakam 24%, Ivica Zubac 17% [Y] | O Ivica Zubac 15%, John Collins 13% [Y] | Ivica Zubac
+- 12-13 HOU @ CHI: C Buddy Hield 23%, Amen Thompson 20% [-] | O Alperen Sengun 16%, Jalen Smith 14% [-] | Isaac Okoro
+- 12-13 LAC @ SA: C Julian Champagnie 28%, Victor Wembanyama 22% [-] | O Brook Lopez 13%, Luke Kornet 12% [-] | Derrick Jones Jr.
+- 12-13 NO @ SAC: C Zion Williamson 20%, Michael Porter Jr. 13% [-] | O Domantas Sabonis 18%, Michael Porter Jr. 12% [-] | De'Andre Hunter
+- 12-13 TOR @ OKC: C Scottie Barnes 26%, RJ Barrett 17% [-] | O Scottie Barnes 16%, Aday Mara 15% [-] | Ja'Kobe Walter
+- 12-16 CLE @ ORL: C Goga Bitadze 20%, Donovan Mitchell 19% [-] | O Jarrett Allen 13%, Wendell Carter Jr. 12% [-] | Evan Mobley
+- 12-16 DAL @ BKN: C Day'Ron Sharpe 20%, Cooper Flagg 15% [Y] | O Cooper Flagg 15%, Day'Ron Sharpe 13% [Y] | Cooper Flagg
+- 12-16 GS @ IND: C Ivica Zubac 29%, Pascal Siakam 16% [-] | O Ivica Zubac 17%, Andrew Nembhard 12% [-] | Brandin Podziemski
+- 12-16 LAC @ CHA: C Rui Hachimura 17%, Coby White 15% [-] | O Brook Lopez 13%, Brandon Ingram 12% [-] | Grayson Allen
+- 12-16 LAL @ MIN: C Luka Doncic 23%, LaMelo Ball 13% [Y] | O Luka Doncic 20%, Austin Reaves 13% [Y] | Luka Doncic
+- 12-16 MIA @ MEM: C Giannis Antetokounmpo 23%, Bam Adebayo 18% [-] | O Bam Adebayo 22%, Giannis Antetokounmpo 14% [-] | Jaylen Wells
+- 12-16 MIL @ HOU: C Tyler Herro 24%, Kevin Durant 21% [Y] | O Alperen Sengun 16%, Kevin Durant 13% [Y] | Kevin Durant
+- 12-16 NY @ NO: C Jalen Brunson 21%, OG Anunoby 15% [Y] | O Karl-Anthony Towns 18%, Jalen Brunson 16% [-] | OG Anunoby
+- 12-16 PHX @ DET: C Miles Bridges 28%, Dillon Brooks 14% [-] | O Devin Booker 13%, Dillon Brooks 12% [-] | Duncan Robinson
+- 12-16 SA @ TOR: C Victor Wembanyama 33%, Julian Champagnie 14% [Y] | O Victor Wembanyama 22%, Scottie Barnes 14% [Y] | Victor Wembanyama
+- 12-16 SAC @ OKC: C Ajay Mitchell 21%, Domantas Sabonis 20% [-] | O Domantas Sabonis 17%, Shai Gilgeous-Alexander 13% [-] | Aday Mara
+- 12-16 UTAH @ CHI: C Lauri Markkanen 20%, Ace Bailey 20% [Y] | O Jaren Jackson Jr. 13%, Ace Bailey 13% [-] | Lauri Markkanen
+- 12-16 WSH @ BOS: C Payton Pritchard 37%, Paul George 14% [-] | O Anthony Davis 17%, Paul George 13% [-] | Neemias Queta
+- 12-17 ATL @ DEN: C Dyson Daniels 25%, Nikola Jokic 23% [Y] | O Nikola Jokic 18%, Jamal Murray 13% [Y] | Nikola Jokic
+- 12-17 DAL @ PHI: C Jaylen Brown 20%, Tyrese Maxey 17% [-] | O Cooper Flagg 14%, Jaylen Brown 12% [Y] | Cooper Flagg
+- 12-17 POR @ IND: C Pascal Siakam 15%, Jayson Kent 15% [-] | O Ivica Zubac 15%, Donovan Clingan 13% [-] | Ja Morant
+- 12-18 CHI @ SA: C Julian Champagnie 31%, Victor Wembanyama 17% [-] | O Victor Wembanyama 26%, Devin Vassell 12% [-] | Josh Giddey
+- 12-18 CLE @ DET: C Evan Mobley 35%, Jarrett Allen 20% [-] | O Jalen Duren 14%, Jarrett Allen 14% [-] | Sam Merrill
+- 12-18 GS @ TOR: C Collin Murray-Boyles 22%, Brandin Podziemski 15% [-] | O Stephen Curry 13%, Jakob Poeltl 12% [Y] | Jakob Poeltl
+- 12-18 HOU @ MEM: C Zach Edey 22%, Cedric Coward 17% [-] | O Alperen Sengun 15%, Zach Edey 14% [Y] | Alperen Sengun
+- 12-18 LAC @ MIA: C Kobe Sanders 24%, Bam Adebayo 18% [-] | O Bam Adebayo 21%, Giannis Antetokounmpo 13% [-] | Brandon Ingram
+- 12-18 LAL @ MIN: C Luka Doncic 26%, Austin Reaves 13% [Y] | O Luka Doncic 21%, Austin Reaves 13% [Y] | Austin Reaves
+- 12-18 NY @ WSH: C Anthony Davis 18%, Jalen Brunson 15% [-] | O Karl-Anthony Towns 17%, Jalen Brunson 16% [-] | Kyshawn George
+- 12-18 OKC @ CHA: C Aday Mara 34%, Isaiah Hartenstein 15% [-] | O Aday Mara 15%, Shai Gilgeous-Alexander 12% [-] | Ajay Mitchell
+- 12-18 ORL @ BKN: C Goga Bitadze 22%, Mikel Brown Jr. 18% [Y] | O Goga Bitadze 13%, Desmond Bane 12% [Y] | Goga Bitadze
+- 12-18 PHX @ MIL: C Caris LeVert 26%, Miles Bridges 20% [-] | O Devin Booker 14%, Brayden Burries 12% [-] | Kel'el Ware
+- 12-18 SAC @ NO: C Zion Williamson 21%, De'Andre Hunter 16% [-] | O Domantas Sabonis 19%, Jeremiah Fears 11% [-] | Jalen Green
+- 12-18 UTAH @ BOS: C Lauri Markkanen 31%, Ace Bailey 16% [Y] | O Lauri Markkanen 14%, Ace Bailey 14% [Y] | Lauri Markkanen
+- 12-19 CHI @ DAL: C Cooper Flagg 27%, Jalen Smith 18% [Y] | O Norman Powell 16%, Cooper Flagg 15% [Y] | Cooper Flagg
+- 12-19 LAL @ DEN: C Luka Doncic 21%, Matisse Thybulle 17% [-] | O Austin Reaves 16%, Nikola Jokic 15% [-] | Christian Braun
+- 12-19 ORL @ ATL: C Goga Bitadze 26%, Desmond Bane 17% [-] | O Wendell Carter Jr. 13%, Goga Bitadze 13% [-] | Kingston Flemings
+- 12-19 POR @ CHA: C Deni Avdija 17%, Coby White 15% [-] | O Donovan Clingan 13%, Deni Avdija 13% [-] | Ja Morant
+
+## Pending slate 2026-12-23
+CHA @ ORL: Coby White 23.0% (raw 20.6%), Desmond Bane 17.7% (raw 11.5%)
+CHI @ MIA: Klay Thompson 21.5% (raw 17.5%), Giannis Antetokounmpo 16.5% (raw 13.4%)
+CLE @ WSH: Evan Mobley 21.5% (raw 21.2%), Jarrett Allen 19.0% (raw 18.7%)
+DAL @ SAC: Domantas Sabonis 25.0% (raw 19.2%), Cooper Flagg 16.1% (raw 11.1%)
+DEN @ LAL: Luka Doncic 17.2% (raw 22.8%), Matisse Thybulle 16.0% (raw 21.3%)
+DET @ ATL: Dyson Daniels 21.9% (raw 17.7%), Isaiah Joe 15.1% (raw 13.7%)
+GS @ LAC: Kobe Sanders 17.6% (raw 13.1%), Darius Garland 14.1% (raw 10.5%)
+HOU @ PHI: Kevin Durant 25.6% (raw 20.0%), Tyrese Maxey 17.5% (raw 17.0%)
+IND @ PHX: Ryan Dunn 21.0% (raw 17.0%), Devin Booker 20.8% (raw 16.7%)
+MIN @ MIL: Tyler Herro 17.3% (raw 16.1%), Jonathan Kuminga 15.8% (raw 14.6%)
+OKC @ NO: Jalen Green 17.9% (raw 14.6%), Zion Williamson 15.1% (raw 12.4%)
+POR @ BOS: Jrue Holiday 26.3% (raw 31.0%), Jayson Tatum 16.0% (raw 25.8%)
+SA @ BKN: Victor Wembanyama 28.5% (raw 27.4%), Julian Champagnie 24.2% (raw 23.3%)
+TOR @ MEM: Zach Edey 28.1% (raw 22.2%), Cedric Coward 16.0% (raw 12.7%)
+UTAH @ NY: Lauri Markkanen 35.1% (raw 28.7%), Jaren Jackson Jr. 14.0% (raw 11.5%)
