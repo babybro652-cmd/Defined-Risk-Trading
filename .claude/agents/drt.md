@@ -112,6 +112,16 @@ FVG/IFVG test (11/18, analysis/indicators/fvg-ifvg-tag-2026-11-18.md, script fvg
   4 pt losers flip to winners; same FVG answer. 2 stops at 6 pts = $610 a day on 1 ES vs $410 at 4.
 Blockers before building: (1) DONE 11/18: CRT-Divergence-SR source saved to pine/crt-divergence-sr.pine (from Tim's Drive doc);
 (2) tracking is down since 11/13; fix it and collect about 100 more NY Div trades to confirm.
+**STATUS 12/23: DRT One v1 BUILT** (`pine/drt-one-es.pine`, phone copy `.txt`; tracker `integrations/drt-one-tracker/`,
+new sheet "DRT One Tracker" that Tim creates and deploys; payload `"source":"drt-one"`, `"version":"drt-one-v1"`).
+Spec (Tim 12/23): CRT Pro LONGS + Div labels (bull/bear) only, bar close, bar opens >= 10:00 ET, no entries after 15:30,
+flat 16:00; CRT longs skip 12:00-13:59 by default (tested windows); stop 3.5-4 from entry (default 4), target 8, one at a
+time, max 2/day, daily stop 2 losses or -$410. Div wins a same-bar tie (other logged in "also"). VMap profile ported
+verbatim, DISPLAY AND LOGGING ONLY (Tim: "show it like it's been doing, not in entry/exit logic yet, but tested"). Each
+ENTRY logs POC dist/side/at POC/room ahead, entry zone, shelf pos, thin, signal zone, Asia POC dist, VMap long A/B
+(bar + bars ago), VB pivot vol/held, Vol hold + bubble recency, FVG/IFVG; closes log MFE/MAE and a 1R touch (tracking only).
+Syntax passed an offline Pine parser (pynescript); TradingView compile not yet confirmed. Old alerts stay on through January.
+Review late January (execution-plan-2026-12-23.md Phase 3) on the DRT One Tracker tag tables.
 
 ## YouTube Shorts: footage only, 3-5 a week (Tim, 11/17; replaces the daily AI-voice Short of 10/30)
 The daily 6:12 PM AI-voice Short is STOPPED (median 18 views, 0 subs). Shorts on YouTube `48727` now

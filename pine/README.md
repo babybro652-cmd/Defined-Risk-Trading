@@ -2,13 +2,32 @@
 
 | File | What | Status |
 |---|---|---|
+| `drt-one-es.pine` | **DRT One ES v1**, the ONE combined indicator (CRT longs + Div labels, NY 10-3:30, 4 pt stop / 8 pt target, max 2 a day, VMap profile display-only + tags). Phone copy `drt-one-es.txt`. Tracker `integrations/drt-one-tracker/` | built 12/23, Tim installs |
 | `crt-pro-es.pine` | CRT Pro ES, Tim's primary indicator, logs to the CRT Trade Tracker | live |
 | `crt-pro-vmap-es.pine` | CRT Pro VMap test version | test |
 | `crt-setups.pine` | CRT Setups (tracker dormant since 9/28) | test |
 | `volume-bubbles-es.pine` | Volume Bubbles ES (below), with FVG / IFVG boxes since 11/18 | new 11/18, testing before lock-in |
 | `archive/` | old versions | |
 
-The Divergence indicator (CRT-Divergence-SR.pine) lives only in Tim's TradingView, not in this repo.
+The Divergence indicator source is saved as `crt-divergence-sr.pine` (from Tim's Drive doc, 11/18).
+
+## DRT One ES (`drt-one-es.pine`), v1 12/23
+
+Install: TradingView > Pine Editor > Open > New indicator > paste (Raw view, or `drt-one-es.txt` on the phone) >
+Save as "DRT One ES" > Add to chart (ES1! 1m). Then ONE alert: "DRT One ES" > "Any alert() function call" > Once
+per bar close > Webhook URL = the DRT One Tracker `/exec` URL. Keep the old alerts on through January. Full
+steps, events and columns: `integrations/drt-one-tracker/README.md`.
+
+- Entries: CRT long (CRT Pro rules, lookback 3), Bull Div (long), Bear Div (short). No CRT shorts. Bar close only.
+- Window: bar opens 10:00 ET or later, no entries after 15:30, flat 16:00. CRT longs skip 12:00-13:59 by default.
+- Risk: stop 3.5-4 pts from entry (default 4), target 8, one at a time, max 2 a day, daily stop 2 losses or -$410.
+- Volume Map: same code, defaults and colors as CRT Pro VMap (NY fixed profile defaults ON, as on Tim's VMap).
+  Display and logging only in v1.
+- Tags in each ENTRY payload: POC distance / side / at POC / room ahead, entry zone, shelf position, thin, signal
+  zone, Asia POC distance, VMap long (A/B) on the bar and bars since, Volume Bubbles pivot volume, Vol hold and
+  bubble recency, FVG / IFVG.
+- Not ported (display): CRT Pro's reference lines / zone box and filter table, the Div S/R levels, CRT range boxes,
+  bias %, Div BUY/SELL confluence, Volume Bubbles' circles, HVN boxes and FVG boxes (their logic still runs for the tags).
 
 ## Volume Bubbles ES (`volume-bubbles-es.pine`)
 

@@ -1,0 +1,1244 @@
+// ══════════════════════════════════════════════════════════════════════════════
+// DRT One ES v1 | Indicator | Pine Script v6
+// ══════════════════════════════════════════════════════════════════════════════
+// Tim's ONE combined indicator (End goal, Tim 11/18; spec Tim 12/23).
+// Built from: pine/crt-pro-es.pine (CRT long signal), pine/crt-divergence-sr.pine
+// (Div labels), pine/crt-pro-vmap-es.pine (Volume Map, display and tags only)
+// and pine/volume-bubbles-es.pine (Vol / Vol hold / FVG / IFVG tags only).
+//
+// Entries (the ONLY things that open a trade):
+//   CRT_LONG = a CRT Pro BUY (same rules as CRT Pro: reference candle, sweep
+//              below it and close back above, green candle, EMA trend filter).
+//              No CRT shorts.
+//   DIV_BULL = a "Bull Div" label (RSI divergence at a pivot low), long.
+//   DIV_BEAR = a "Bear Div" label (RSI divergence at a pivot high), short.
+//   All on the bar CLOSE where the signal is final (the Div label bar is 5
+//   bars after the pivot). Nothing repaints: entries and exits are only
+//   processed on confirmed bars.
+//
+// Risk built in:
+//   NY only: first entry on a bar that opens 10:00 ET or later, no new entries
+//   after 15:30 ET, flat at 16:00 ET. Hard stop 3.5-4 pts from ENTRY (default
+//   4), target 8 pts, one position at a time, max 2 trades a day, daily stop
+//   at 2 losses or -$410 (1 ES, $5 round trip). A 1R touch is logged for
+//   testing only; the stop never moves.
+//
+// Volume Map: ported from CRT Pro VMap and drawn the same way (developing map
+// from 19:00 ET, POC, shelves, thin zones, Asia map, labels, table). It does
+// NOT change entries or exits in v1. Its context (POC distance, shelf, thin,
+// room to POC, Asia POC), a "VMap long signal" tag and the Volume Bubbles /
+// FVG tags are logged with every entry so they can be tested later.
+//
+// Trade log: one JSON alert() per ENTRY, TP (1R touch / TARGET), STOP and
+// EXIT (end of day), "source":"drt-one", "version":"drt-one-v1", times ET.
+// Tracker: integrations/drt-one-tracker (Code.gs + README).
+//
+// INSTALL (Tim, about 15 minutes at the desk):
+//   1. TradingView > Pine Editor > Open > New indicator. Select all, paste this
+//      file, Save as "DRT One ES", Add to chart (ES1!, 1m; 2m also works).
+//   2. Check the settings, THEN make the alert (alerts keep the settings they
+//      were made with): Create Alert > Condition "DRT One ES" > "Any alert()
+//      function call" > Once per bar close > Expiration open-ended (or the
+//      longest offered) > Webhook URL = the DRT One Tracker /exec URL.
+//      Make exactly ONE such alert.
+//   3. Keep the old indicators' alerts on through January.
+// ══════════════════════════════════════════════════════════════════════════════
+
+//@version=6
+indicator("DRT One ES", shorttitle="DRT One", overlay=true, max_lines_count=500, max_labels_count=500, max_boxes_count=500)
+
+ET = "America/New_York"
+
+// ─── INPUTS ───────────────────────────────────────────────────────────────────
+
+grpEnt = "1. Entries"
+useCrtLong = input.bool(true, "CRT long signals (CRT_LONG)", group=grpEnt)
+useDivBull = input.bool(true, "Bull Div labels (DIV_BULL, long)", group=grpEnt)
+useDivBear = input.bool(true, "Bear Div labels (DIV_BEAR, short)", group=grpEnt)
+winStart = input.int(1000, "First entry: bar opens at or after (HHMM ET)", minval=0, maxval=2359, group=grpEnt)
+cutoff = input.int(1530, "No new entries after (HHMM ET)", minval=0, maxval=2359, group=grpEnt)
+flatAt = input.int(1600, "Flat at (HHMM ET)", minval=0, maxval=2359, group=grpEnt)
+crtSkipLunch = input.bool(true, "CRT longs: skip 12:00-13:59 ET", group=grpEnt, tooltip="CRT Pro's tested signals only came 10-12 and 2-4 PM. On = same windows as the test. Div labels are not affected.")
+
+grpRisk = "2. Risk (built in)"
+stopPts = input.float(4.0, "Hard stop (pts from entry)", minval=3.5, maxval=4.0, step=0.25, group=grpRisk, tooltip="Tim's rule: 3.5-4 pts from ENTRY. The stop never moves.")
+targetPts = input.float(8.0, "Target (pts from entry)", minval=4.0, maxval=20.0, step=0.25, group=grpRisk)
+maxTrades = input.int(2, "Max trades a day", minval=1, maxval=5, group=grpRisk)
+maxLosses = input.int(2, "Daily stop: losing trades", minval=1, maxval=5, group=grpRisk)
+dailyMaxLoss = input.float(410, "Daily stop: day loss ($)", minval=50, maxval=900, step=5, group=grpRisk, tooltip="Stops new entries for the day once the day's closed P&L is at or below minus this. Default 410 = two 4 pt losses on 1 ES with $5 round trip. Capped at 900 to stay inside the $1,000 max.")
+contracts = input.int(1, "Contracts (for the $ math)", minval=1, maxval=10, group=grpRisk)
+pointValue = input.float(50, "$ per point per contract", minval=1, group=grpRisk, tooltip="ES = 50.")
+commission = input.float(5, "Round-trip cost per contract ($)", minval=0, step=0.5, group=grpRisk)
+showLvls = input.bool(true, "Show Entry, SL and Target lines", group=grpRisk)
+entryLvlColor = input.color(color.new(color.white, 20), "Entry Line Color", group=grpRisk)
+slLvlColor = input.color(color.new(#FF1744, 0), "SL Line Color", group=grpRisk)
+tpLvlColor = input.color(color.new(#00E676, 0), "Target Line Color", group=grpRisk)
+showStatus = input.bool(true, "Show DRT One status table (bottom right)", group=grpRisk)
+
+grpCrt = "3. CRT long signal (same rules as CRT Pro)"
+lookback = input.int(3, "Lookback Bars", minval=1, maxval=20, group=grpCrt, tooltip="How many bars back to look for the reference candle (CRT Pro default 3)")
+minRangeATR = input.float(0.75, "Min Range (x ATR)", step=0.05, group=grpCrt, tooltip="Reference candle must be at least this multiple of ATR in range")
+atrLen = input.int(14, "ATR Length", group=grpCrt)
+useEMA = input.bool(true, "Trend Filter (EMA)", group=grpCrt)
+emaLen = input.int(20, "EMA Length", minval=5, maxval=500, group=grpCrt)
+useVol = input.bool(false, "Volume Confirmation", group=grpCrt)
+volLen = input.int(20, "Volume MA Length", group=grpCrt)
+volMult = input.float(1.5, "Volume Multiplier", step=0.05, group=grpCrt)
+showEMA = input.bool(false, "Show EMA", group=grpCrt)
+showCrtRaw = input.bool(true, "Mark every CRT long signal (small gray)", group=grpCrt, tooltip="Every CRT long signal, including ones not taken (outside the window, in a trade, day done).")
+
+grpDiv = "4. Div labels (same rules as CRT + Divergence)"
+rsiLen = input.int(14, "RSI Length", minval=2, group=grpDiv)
+divPivotLen = input.int(5, "Divergence Pivot Length", minval=2, maxval=30, group=grpDiv, tooltip="The label prints this many bars after the pivot. Entry = close of that bar.")
+divMaxBars = input.int(60, "Max Bars Between Pivots", minval=5, group=grpDiv)
+showDivLabels = input.bool(true, "Show Divergence Labels", group=grpDiv)
+bullColor = input.color(color.new(color.teal, 0), "Bullish", group=grpDiv)
+bearColor = input.color(color.new(color.red, 0), "Bearish", group=grpDiv)
+
+// Volume Map inputs: same names, defaults and colors as CRT Pro VMap. The one
+// change: "Fixed mode: NY profile" defaults ON to match Tim's live VMap
+// settings (11/18). It does not change the Developing map.
+grpVm = "5. Volume Map (display + logging only)"
+vmMode = input.string("Developing", "Map mode", options=["Developing", "London fixed"], group=grpVm, tooltip="Developing: one profile from the start below that keeps adding every bar through 15:59 ET; POC, shelves and thin zones update each bar. London fixed: the London profile (03:00-09:29 ET), frozen at 09:30 ET.")
+vmDevStart = input.string("Asia open 19:00 ET", "Developing start", options=["Asia open 19:00 ET", "London open 03:00 ET"], group=grpVm, tooltip="Asia: builds from 19:00 ET the evening before through 15:59 ET, so one map covers Asia, London and NY.")
+vmLondon = input.bool(true, "Fixed mode: London profile (03:00-09:29 ET)", group=grpVm)
+vmNY = input.bool(true, "Fixed mode: NY profile (09:30-15:59 ET)", group=grpVm, tooltip="Drawn at 16:00 ET and kept to 16:00 the next trading day, unless the next London map replaces it first.")
+vmSrc = input.string("1m intrabars", "Profile Source", options=["1m intrabars", "Chart bars"], group=grpVm, tooltip="1m intrabars is the most accurate. Bars older than TradingView's intrabar limit fall back to chart bars automatically.")
+vmRow = input.float(1.0, "Row Size (pts)", minval=0.25, step=0.25, group=grpVm)
+vmShelfPct = input.float(60, "Shelf = rows at or above this % of POC volume", minval=1, maxval=100, group=grpVm)
+vmThinPct = input.float(25, "Thin = rows at or below this % of POC volume", minval=0, maxval=99, group=grpVm)
+vmMinZone = input.float(2.0, "Ignore zones smaller than (pts)", minval=0, step=0.25, group=grpVm)
+vmTol = input.float(0.5, "At POC / shelf edge tolerance (pts)", minval=0, step=0.25, group=grpVm)
+vmMaxZones = input.int(15, "Max boxes drawn per zone type", minval=1, maxval=40, group=grpVm)
+vmMaxRows = input.int(800, "Max profile rows", minval=50, maxval=3000, group=grpVm, tooltip="Safety cap. If the range needs more rows than this, that map pauses (raise Row Size).")
+showPoc = input.bool(true, "Show POC line", group=grpVm)
+showShelf = input.bool(true, "Show shelves", group=grpVm)
+showThin = input.bool(true, "Show thin zones", group=grpVm)
+showVmText = input.bool(true, "Show map labels", group=grpVm)
+showVmTable = input.bool(true, "Show Volume Map table", group=grpVm)
+showPocPath = input.bool(false, "Show POC path", group=grpVm, tooltip="Step line of the map's POC bar by bar, to see it migrate during the day.")
+vmGold = input.color(color.new(#FFC107, 0), "POC / Shelf Color", group=grpVm)
+vmGray = input.color(color.new(#9E9E9E, 0), "Thin Color", group=grpVm)
+
+grpAsia = "6. Asia Map (separate, display only)"
+vmAsia = input.bool(true, "Show the Asia map (19:00-02:59 ET)", group=grpAsia, tooltip="Its own fixed profile, drawn at 03:00 ET and kept to 16:00 ET: dashed Asia POC plus outlined Asia shelves.")
+showAsiaShelf = input.bool(true, "Show Asia shelves", group=grpAsia)
+asiaColor = input.color(color.new(#B39DDB, 0), "Asia Color", group=grpAsia)
+
+grpVt = "7. VMap long tag (logged only, never trades)"
+vmcLookback = input.int(2, "VMap CRT lookback (Tim's VMap setting)", minval=1, maxval=20, group=grpVt)
+vmcStart = input.int(1000, "VMap session start (HHMM ET)", minval=0, maxval=2359, group=grpVt)
+vmcEnd = input.int(1600, "VMap session end (HHMM ET)", minval=0, maxval=2359, group=grpVt)
+aThinPoc = input.bool(true, "A: sweep wick through a thin zone or the POC qualifies", group=grpVt)
+aShelf = input.bool(true, "A: wick past a shelf edge, close back at the shelf qualifies", group=grpVt)
+aSkipMid = input.bool(true, "A: skip entries in the middle of a shelf", group=grpVt)
+aMidPct = input.float(50, "Middle of shelf = central % of its height", minval=0, maxval=100, step=5, group=grpVt, tooltip="Also used for the shelf_pos tag (middle vs inside).")
+aRoomOn = input.bool(true, "A: skip when the POC is too close ahead", group=grpVt)
+aRoom = input.float(3.5, "A: min room to the POC ahead (pts)", minval=0, step=0.25, group=grpVt)
+bTouch = input.float(1.0, "B: POC touch distance (pts)", minval=0, step=0.25, group=grpVt)
+bUseTime = input.bool(true, "B: only inside the VMap session", group=grpVt)
+tagLook = input.int(30, "Recent = within this many bars", minval=1, maxval=200, group=grpVt, tooltip="For the vmap_long, vb_hold and vb_bubble 'bars ago' tags.")
+
+grpVb = "8. Volume Bubbles / FVG tags (logged only)"
+vbNyOnly = input.bool(true, "Bubbles and pivot tags: NY session only", group=grpVb)
+vbSess = input.session("0930-1600", "NY session (ET)", group=grpVb)
+vbVolLen = input.int(60, "Recent bars for z-score", minval=30, maxval=300, group=grpVb)
+vbZMin = input.float(4.0, "Bubble: min z-score", minval=1.0, step=0.25, group=grpVb)
+vbTodMult = input.float(2.0, "Bubble: min x normal volume for this minute", minval=1.0, step=0.25, group=grpVb)
+vbTodDays = input.int(5, "Days in time-of-day average", minval=2, maxval=20, group=grpVb)
+vbRowPts = input.float(1.0, "HVN profile row size (pts)", minval=0.25, step=0.25, group=grpVb)
+vbHvnPct = input.int(60, "HVN threshold (% of POC row)", minval=30, maxval=100, group=grpVb)
+vbNearPts = input.float(1.5, "Near HVN (pts)", minval=0.0, step=0.25, group=grpVb)
+vbMinProfBars = input.int(30, "Min bars before HVN counts", minval=5, maxval=500, group=grpVb)
+vbCloseLocMin = input.float(0.6, "Vol hold: close location (0-1)", minval=0.5, maxval=1.0, step=0.05, group=grpVb)
+vbWickMin = input.float(0.3, "Vol hold: min wick (share of bar)", minval=0.0, maxval=0.9, step=0.05, group=grpVb)
+vbHoldBars = input.int(3, "Vol hold: hold for bars", minval=1, maxval=20, group=grpVb)
+vbMaxRangeAtr = input.float(2.5, "Vol hold: max bar range (x ATR 14)", minval=0.5, step=0.25, group=grpVb)
+vbPivSpan = input.int(1, "Pivot vol: bars either side of pivot", minval=0, maxval=3, group=grpVb)
+vbPivZ = input.float(2.0, "Pivot vol: min z-score", minval=0.5, step=0.25, group=grpVb)
+vbPivTod = input.float(1.5, "Pivot vol: min x normal volume", minval=1.0, step=0.25, group=grpVb)
+minGapPts = input.float(0.25, "FVG: min gap (pts)", minval=0.25, step=0.25, group=grpVb)
+fvgLook = input.int(10, "FVG: just formed (bars)", minval=1, maxval=50, group=grpVb)
+ifvgNear = input.float(1.5, "IFVG: near price (pts)", minval=0.0, step=0.25, group=grpVb)
+fvgAge = input.int(240, "Forget FVGs after (bars)", minval=20, maxval=2000, group=grpVb)
+ifvgAge = input.int(720, "Forget IFVGs after (bars)", minval=20, maxval=2000, group=grpVb)
+
+grpLog = "9. Trade Log (webhook)"
+logOn = input.bool(true, "Send trade log alerts", group=grpLog, tooltip="One JSON alert() per entry, TP, stop and exit. Create ONE TradingView alert on 'Any alert() function call' with the DRT One Tracker /exec URL as the webhook. Alerts keep the settings they were created with.")
+logKey = input.string("", "Webhook Key", group=grpLog, tooltip="Optional. Must match SECRET in the tracker's Apps Script if you set one there.")
+
+// ─── TIME ─────────────────────────────────────────────────────────────────────
+
+openHM = hour(time, ET) * 100 + minute(time, ET)
+closeHM = hour(time_close, ET) * 100 + minute(time_close, ET)
+dayKey = str.format_time(time, "yyyy-MM-dd", ET)
+newDay = dayKey != dayKey[1]
+
+// ─── CRT LONG SIGNAL (same as CRT Pro, longs only) ────────────────────────────
+
+atrC = ta.atr(atrLen)
+emaVal = ta.ema(close, emaLen)
+volMA = ta.sma(volume, volLen)
+
+refH = high[lookback]
+refL = low[lookback]
+isQualRef = (refH - refL) >= atrC[lookback] * minRangeATR
+
+bullCandle = close > open
+bearCandle = close < open
+
+emaSlope = emaVal - emaVal[2]
+inUptrend = close > emaVal or emaSlope > 0
+inDowntrend = close < emaVal or emaSlope < 0
+volOK = volume > (volMA * volMult)
+
+crtLongRaw = isQualRef and (low < refL) and (close > refL) and bullCandle and
+     (not useEMA or inUptrend) and
+     (not useVol or volOK)
+
+plot(showEMA ? emaVal : na, "EMA", color=color.new(color.yellow, 0), linewidth=2)
+plotshape(showCrtRaw and crtLongRaw, "CRT long (raw)", shape.triangleup, location.belowbar, color.new(color.gray, 20), size=size.tiny)
+
+// ─── VMAP'S OWN CRT COPY (only for the vmap_long tag) ─────────────────────────
+// Same rules as CRT Pro VMap with Tim's VMap settings (lookback 2, 10:00-16:00).
+// inLong / inShort = VMap's CRT bias for its Setup B.
+
+vRefH = high[vmcLookback]
+vRefL = low[vmcLookback]
+vQual = (vRefH - vRefL) >= atrC[vmcLookback] * minRangeATR
+vInSess = openHM >= vmcStart and openHM < vmcEnd
+vBullSig = vQual and (low < vRefL) and (close > vRefL) and bullCandle and
+     (not useEMA or inUptrend) and (not useVol or volOK) and vInSess
+vBearSig = vQual and (high > vRefH) and (close < vRefH) and bearCandle and
+     (not useEMA or inDowntrend) and (not useVol or volOK) and vInSess
+
+var bool vInLong = false
+var bool vInShort = false
+if vBullSig
+    vInLong := true
+    vInShort := false
+if vBearSig
+    vInShort := true
+    vInLong := false
+vExitLong = vInLong and (vBearSig or (close < emaVal and bearCandle))
+vExitShort = vInShort and (vBullSig or (close > emaVal and bullCandle))
+if vExitLong
+    vInLong := false
+if vExitShort
+    vInShort := false
+
+// ─── DIV LABELS (same as CRT + Divergence) ────────────────────────────────────
+
+rsi = ta.rsi(close, rsiLen)
+
+var float lastPLPrice = na
+var int lastPLBar = na
+var float lastPLRSI = na
+var float lastPHPrice = na
+var int lastPHBar = na
+var float lastPHRSI = na
+
+bullDivPulse = false
+bearDivPulse = false
+
+pivLowPrice = ta.pivotlow(divPivotLen, divPivotLen)
+pivHighPrice = ta.pivothigh(divPivotLen, divPivotLen)
+
+if not na(pivLowPrice)
+    pivotBar = bar_index - divPivotLen
+    pivotRSI = rsi[divPivotLen]
+    if not na(lastPLPrice) and (pivotBar - lastPLBar) <= divMaxBars
+        if pivLowPrice < lastPLPrice and pivotRSI > lastPLRSI
+            bullDivPulse := true
+    lastPLPrice := pivLowPrice
+    lastPLBar := pivotBar
+    lastPLRSI := pivotRSI
+
+if not na(pivHighPrice)
+    pivotBarH = bar_index - divPivotLen
+    pivotRSIH = rsi[divPivotLen]
+    if not na(lastPHPrice) and (pivotBarH - lastPHBar) <= divMaxBars
+        if pivHighPrice > lastPHPrice and pivotRSIH < lastPHRSI
+            bearDivPulse := true
+    lastPHPrice := pivHighPrice
+    lastPHBar := pivotBarH
+    lastPHRSI := pivotRSIH
+
+if showDivLabels and bullDivPulse
+    label.new(x=bar_index - divPivotLen, y=low[divPivotLen], style=label.style_label_up, color=color.new(bullColor, 40), textcolor=color.white, text="Bull Div", size=size.tiny)
+    line.new(x1=bar_index - divPivotLen - 2, y1=low[divPivotLen], x2=bar_index - divPivotLen + 2, y2=low[divPivotLen], color=bullColor, width=1, style=line.style_dashed, extend=extend.none)
+
+if showDivLabels and bearDivPulse
+    label.new(x=bar_index - divPivotLen, y=high[divPivotLen], style=label.style_label_down, color=color.new(bearColor, 40), textcolor=color.white, text="Bear Div", size=size.tiny)
+    line.new(x1=bar_index - divPivotLen - 2, y1=high[divPivotLen], x2=bar_index - divPivotLen + 2, y2=high[divPivotLen], color=bearColor, width=1, style=line.style_dashed, extend=extend.none)
+
+// ─── VOLUME MAP (ported verbatim from pine/crt-pro-vmap-es.pine) ──────────────
+// Only change: the Bias row uses VMap's own CRT copy (vInLong / vInShort).
+// Profile rows are vmRow points tall. Each 1m bar's volume is spread evenly
+// across the rows its high-low covers. The rows become:
+//   POC   = the row with the most volume (price = row middle)
+//   Shelf = run of rows with volume >= vmShelfPct % of the POC row
+//   Thin  = run of rows with volume <= vmThinPct % of the POC row
+// Runs shorter than vmMinZone points are dropped.
+// Developing mode recomputes these on every bar from the profile so far (no
+// look-ahead: each bar uses the map as it stood at its own close). London
+// fixed mode computes them once at 09:30 ET. Only one set of main-map
+// drawings and one Asia set exist at a time; old ones are deleted first.
+
+VM_TZ = "America/New_York"
+vmLtfTf = timeframe.in_seconds() <= 60 ? timeframe.period : "1"
+[ltfH, ltfL, ltfV, ltfT] = request.security_lower_tf(syminfo.tickerid, vmLtfTf, [high, low, volume, time])
+
+vmSessOf(int t) =>
+    hm = hour(t, "America/New_York") * 100 + minute(t, "America/New_York")
+    hm >= 1900 or hm < 300 ? "Asia" : hm < 930 ? "London" : hm < 1600 ? "NY" : ""
+
+vmDev = vmMode == "Developing"
+devFromAsia = vmDevStart == "Asia open 19:00 ET"
+
+// Developing window: 19:00 (or 03:00) ET through 15:59 ET.
+vmDevOf(int t) =>
+    hm = hour(t, "America/New_York") * 100 + minute(t, "America/New_York")
+    inDev = devFromAsia ? (hm >= 1900 or hm < 1600) : (hm >= 300 and hm < 1600)
+    inDev ? "Dev" : ""
+
+// Sessions feeding the fixed map and the session high/low targets.
+vmSessOn(string s) =>
+    s == "London" ? vmLondon : s == "NY" ? vmNY : false
+
+// Adds one bar's volume to the profile map (row index -> volume). Returns rows touched.
+vmAdd(map<int, float> m, float h, float l, float v, float rs) =>
+    int rows = 0
+    if not na(v) and v > 0 and not na(h) and not na(l) and h >= l
+        lo = math.floor(l / rs + 1e-9)
+        hi = math.max(lo, math.ceil(h / rs - 1e-9) - 1)
+        if hi - lo < 2000
+            per = v / (hi - lo + 1)
+            for k = lo to hi
+                m.put(k, nz(m.get(k)) + per)
+            rows := hi - lo + 1
+    rows
+
+// 16:00 ET on the same day as t, or the next weekday if t is already past it.
+vmEndOf(int t) =>
+    int e = timestamp(VM_TZ, year(t, VM_TZ), month(t, VM_TZ), dayofmonth(t, VM_TZ), 16, 0)
+    if e <= t
+        n1 = e + 86400000
+        e := timestamp(VM_TZ, year(n1, VM_TZ), month(n1, VM_TZ), dayofmonth(n1, VM_TZ), 16, 0)
+    dw = dayofweek(e, VM_TZ)
+    if dw == dayofweek.saturday or dw == dayofweek.sunday
+        n2 = e + (dw == dayofweek.saturday ? 2 : 1) * 86400000
+        e := timestamp(VM_TZ, year(n2, VM_TZ), month(n2, VM_TZ), dayofmonth(n2, VM_TZ), 16, 0)
+    e
+
+vmFmt(float p) =>
+    str.tostring(p, "#,##0.##")
+
+// Main map state (drives the setups) and the separate Asia map.
+var map<int, float> vmProf = map.new<int, float>()
+var map<int, float> vmFin = map.new<int, float>()
+var map<int, float> devProf = map.new<int, float>()
+var map<int, float> asiaProf = map.new<int, float>()
+var string vmAcc = ""
+var float vmAccHi = na
+var float vmAccLo = na
+var int vmAccKMin = na
+var int vmAccKMax = na
+var string devAcc = ""
+var int devStart = na
+var int devKMin = na
+var int devKMax = na
+var string asiaAcc = ""
+var int asiaKMin = na
+var int asiaKMax = na
+var string vmSess = ""
+var float vmPoc = na
+var float vmHigh = na
+var float vmLow = na
+var float vmSessHi = na
+var float vmSessLo = na
+var int vmStart = na
+var int vmEnd = na
+var int lvlEnd = na
+var float asiaPoc = na
+var int asiaEnd = na
+var zTop = array.new<float>()
+var zBot = array.new<float>()
+var zType = array.new<string>()
+var aTop = array.new<float>()
+var aBot = array.new<float>()
+var aType = array.new<string>()
+var vmBoxes = array.new<box>()
+var vmLines = array.new<line>()
+var vmLabels = array.new<label>()
+var asiaBoxes = array.new<box>()
+var asiaLines = array.new<line>()
+var asiaLabels = array.new<label>()
+
+// Rebuilds a zone list (tops / bots / types) from a profile map whose row keys
+// run kMin..kMax. Returns [POC, profile low, profile high]; all na (and no
+// zones) when the map is empty or wider than vmMaxRows.
+vmBuild(map<int, float> m, int kMin, int kMax, array<float> tops, array<float> bots, array<string> types) =>
+    tops.clear()
+    bots.clear()
+    types.clear()
+    float poc = na
+    float pLo = na
+    float pHi = na
+    int nRows = na(kMin) or na(kMax) ? 0 : kMax - kMin + 1
+    if m.size() > 0 and nRows > 0 and nRows <= vmMaxRows
+        vols = array.new<float>(nRows, 0.0)
+        for [k, kv] in m
+            if k >= kMin and k <= kMax
+                vols.set(k - kMin, kv)
+        pocVol = vols.max()
+        pocIdx = vols.indexof(pocVol)
+        poc := math.round_to_mintick((kMin + pocIdx + 0.5) * vmRow)
+        pLo := kMin * vmRow
+        pHi := (kMax + 1) * vmRow
+        string runType = ""
+        int runStart = 0
+        for i = 0 to nRows
+            string rt = ""
+            if i < nRows
+                rv = vols.get(i)
+                rt := rv >= pocVol * vmShelfPct / 100 ? "shelf" : rv <= pocVol * vmThinPct / 100 ? "thin" : ""
+            if rt != runType
+                if runType != "" and (i - runStart) * vmRow >= vmMinZone - 1e-9
+                    bots.push(math.round_to_mintick((kMin + runStart) * vmRow))
+                    tops.push(math.round_to_mintick((kMin + i) * vmRow))
+                    types.push(runType)
+                runType := rt
+                runStart := i
+    [poc, pLo, pHi]
+
+// Deletes a map's old drawings and draws its zones from x1 to x2 (bar times).
+// isAsia = dashed POC "Asia POC" and outlined shelves only, in the Asia color.
+vmDraw(int x1, int x2, float poc, array<float> tops, array<float> bots, array<string> types, array<box> bxs, array<line> lns, array<label> lbs, bool isAsia) =>
+    for b in bxs
+        box.delete(b)
+    for ln in lns
+        line.delete(ln)
+    for lb in lbs
+        label.delete(lb)
+    bxs.clear()
+    lns.clear()
+    lbs.clear()
+    int nShelf = 0
+    int nThin = 0
+    if not na(poc)
+        for [i, zt] in types
+            isShelf = zt == "shelf"
+            okShelf = isAsia ? showAsiaShelf : showShelf
+            drawIt = isShelf ? (okShelf and nShelf < vmMaxZones) : (not isAsia and showThin and nThin < vmMaxZones)
+            if drawIt
+                zc = isAsia ? asiaColor : isShelf ? vmGold : vmGray
+                zb = bots.get(i)
+                ztp = tops.get(i)
+                txt = showVmText ? (isAsia ? "Asia shelf " : isShelf ? "Shelf " : "Thin ") + vmFmt(zb) + "-" + vmFmt(ztp) : ""
+                bxs.push(box.new(x1, ztp, x2, zb, xloc=xloc.bar_time, border_color=color.new(zc, isAsia ? 40 : 60), border_style=isAsia ? line.style_dashed : line.style_solid, bgcolor=color.new(zc, isAsia ? 94 : isShelf ? 82 : 85), text=txt, text_color=zc, text_size=size.small, text_halign=isAsia ? text.align_left : text.align_right, text_valign=text.align_center))
+                if isShelf
+                    nShelf += 1
+                else
+                    nThin += 1
+        if isAsia or showPoc
+            pc = isAsia ? asiaColor : vmGold
+            lns.push(line.new(x1, poc, x2, poc, xloc=xloc.bar_time, color=pc, width=isAsia ? 1 : 2, style=isAsia ? line.style_dashed : line.style_solid))
+            if showVmText
+                lbs.push(label.new(x2, poc, (isAsia ? "Asia POC " : "POC ") + vmFmt(poc), xloc=xloc.bar_time, style=label.style_label_right, color=color.new(color.black, 100), textcolor=pc, size=size.small))
+    nShelf + nThin
+
+bool vmNew = false
+string finSess = ""
+int finTime = na
+float finHi = na
+float finLo = na
+int finKMin = na
+int finKMax = na
+bool devAdded = false
+bool asiaDone = false
+int asiaDoneT = na
+
+// Feed this chart bar's 1m bars (or the chart bar itself) into the profiles.
+// Each bar only adds its own volume to the rows it touched (incremental).
+//   vmProf  : the fixed session (London, or NY if on). Its end sets the session
+//             high/low targets and, in "London fixed" mode, the map.
+//   devProf : the developing profile ("Developing" mode).
+//   asiaProf: the separate Asia map.
+useLtf = vmSrc == "1m intrabars" and ltfV.size() > 0
+nPts = useLtf ? ltfV.size() : 1
+for i = 0 to nPts - 1
+    int t = time
+    float h = high
+    float l = low
+    float v = volume
+    if useLtf
+        t := ltfT.get(i)
+        h := ltfH.get(i)
+        l := ltfL.get(i)
+        v := ltfV.get(i)
+    okBar = not na(h) and not na(l)
+    kLo = okBar ? math.floor(l / vmRow + 1e-9) : 0
+    kHi = okBar ? math.max(kLo, math.ceil(h / vmRow - 1e-9) - 1) : 0
+    s = vmSessOf(t)
+    // Fixed session profile
+    if s != vmAcc
+        if not na(vmAccHi)
+            finSess := vmAcc
+            finTime := t
+            finHi := vmAccHi
+            finLo := vmAccLo
+            finKMin := vmAccKMin
+            finKMax := vmAccKMax
+            vmFin.clear()
+            vmFin.put_all(vmProf)
+            vmNew := true
+        vmProf.clear()
+        vmAccHi := na
+        vmAccLo := na
+        vmAccKMin := na
+        vmAccKMax := na
+        vmAcc := s
+    if vmSessOn(s) and okBar
+        if not vmDev and vmAdd(vmProf, h, l, v, vmRow) > 0
+            vmAccKMin := na(vmAccKMin) ? kLo : math.min(vmAccKMin, kLo)
+            vmAccKMax := na(vmAccKMax) ? kHi : math.max(vmAccKMax, kHi)
+        vmAccHi := na(vmAccHi) ? h : math.max(vmAccHi, h)
+        vmAccLo := na(vmAccLo) ? l : math.min(vmAccLo, l)
+    // Developing profile
+    if vmDev
+        sd = vmDevOf(t)
+        if sd != devAcc
+            if sd == "Dev"
+                devProf.clear()
+                devKMin := na
+                devKMax := na
+                devStart := t
+            devAcc := sd
+        if sd == "Dev" and okBar and vmAdd(devProf, h, l, v, vmRow) > 0
+            devKMin := na(devKMin) ? kLo : math.min(devKMin, kLo)
+            devKMax := na(devKMax) ? kHi : math.max(devKMax, kHi)
+            devAdded := true
+    // Asia map
+    if vmAsia
+        sa = s == "Asia" ? "Asia" : ""
+        if sa != asiaAcc
+            if sa == "Asia"
+                asiaProf.clear()
+                asiaKMin := na
+                asiaKMax := na
+            else if asiaProf.size() > 0
+                asiaDone := true
+                asiaDoneT := t
+            asiaAcc := sa
+        if sa == "Asia" and okBar and vmAdd(asiaProf, h, l, v, vmRow) > 0
+            asiaKMin := na(asiaKMin) ? kLo : math.min(asiaKMin, kLo)
+            asiaKMax := na(asiaKMax) ? kHi : math.max(asiaKMax, kHi)
+
+// A finished fixed session: new session high/low targets; in fixed mode, a
+// new map (from vmFin, the copy taken when the session ended).
+if vmNew
+    vmSessHi := finHi
+    vmSessLo := finLo
+    lvlEnd := vmEndOf(finTime)
+    if not vmDev and vmFin.size() > 0
+        [fPoc, fLo, fHi] = vmBuild(vmFin, finKMin, finKMax, zTop, zBot, zType)
+        vmPoc := fPoc
+        vmLow := fLo
+        vmHigh := fHi
+        vmSess := finSess
+        vmStart := finTime
+        vmEnd := lvlEnd
+        vmDraw(vmStart, vmEnd, vmPoc, zTop, zBot, zType, vmBoxes, vmLines, vmLabels, false)
+
+// Developing mode: recompute POC / shelves / thin from the developing profile
+// on every bar that added volume, so each bar sees the map exactly as it
+// stood at its own close (historical and live match).
+devLive = vmDev and devAcc == "Dev" and devProf.size() > 0
+if devLive and devAdded
+    [dPoc, dLo, dHi] = vmBuild(devProf, devKMin, devKMax, zTop, zBot, zType)
+    vmPoc := dPoc
+    vmLow := dLo
+    vmHigh := dHi
+    vmSess := devFromAsia ? "Developing (Asia+)" : "Developing (London+)"
+    vmStart := devStart
+    vmEnd := vmEndOf(devStart)
+// Drawings: redrawn on the live bar, plus each day's final map when it ends
+// (one drawing set at a time, so the drawing limits are never reached).
+devEnded = vmDev and devAcc != "Dev" and devAcc[1] == "Dev"
+if (devLive and barstate.islast) or devEnded
+    vmDraw(vmStart, vmEnd, vmPoc, zTop, zBot, zType, vmBoxes, vmLines, vmLabels, false)
+
+// Asia map: built once when Asia ends (03:00 ET), shown until 16:00 ET.
+if asiaDone
+    [aPoc, aLo, aHi] = vmBuild(asiaProf, asiaKMin, asiaKMax, aTop, aBot, aType)
+    asiaPoc := aPoc
+    asiaEnd := vmEndOf(asiaDoneT)
+    vmDraw(asiaDoneT, asiaEnd, asiaPoc, aTop, aBot, aType, asiaBoxes, asiaLines, asiaLabels, true)
+asiaActive = vmAsia and not na(asiaEnd) and time < asiaEnd and not na(asiaPoc)
+
+// Fixed: live from the session end to 16:00 ET. Developing: while it builds.
+vmActive = (vmDev ? devLive : not na(vmEnd) and time < vmEnd) and not na(vmPoc)
+lvlActive = not na(lvlEnd) and time < lvlEnd
+
+plot(showPocPath and vmActive ? vmPoc : na, "POC Path", color=vmGold, linewidth=1, style=plot.style_stepline)
+
+// Session high / low sweeps since the fixed session ended (Setup B bias
+// fallback and the "untaken" final target).
+var int sweepBias = 0
+var bool hiTaken = false
+var bool loTaken = false
+var bool bArmL = false
+var bool bArmS = false
+if vmNew
+    sweepBias := 0
+    hiTaken := false
+    loTaken := false
+if (vmNew and not vmDev) or (devLive and devAcc[1] != "Dev")
+    bArmL := false
+    bArmS := false
+if lvlActive
+    sweptHi = high > vmSessHi
+    sweptLo = low < vmSessLo
+    if sweptHi
+        hiTaken := true
+    if sweptLo
+        loTaken := true
+    if sweptLo and not sweptHi
+        sweepBias := 1
+    else if sweptHi and not sweptLo
+        sweepBias := -1
+
+// CRT bias: CRT Pro's active long/short state; if neither, the side of the
+// latest session sweep (session low swept -> longs only, high swept -> shorts).
+crtBias = vInLong ? 1 : vInShort ? -1 : sweepBias
+biasText = vInLong ? "Long (CRT)" : vInShort ? "Short (CRT)" : sweepBias == 1 ? "Long (low swept)" : sweepBias == -1 ? "Short (high swept)" : "None"
+
+// Zone a price sits in: poc, shelf, thin or none.
+vmZoneAt(float p) =>
+    string r = "none"
+    if vmActive
+        if math.abs(p - vmPoc) <= vmTol
+            r := "poc"
+        else
+            for [i, zt] in zType
+                if p >= zBot.get(i) and p <= zTop.get(i)
+                    if zt == "shelf"
+                        r := "shelf"
+                    else if r == "none"
+                        r := "thin"
+    r
+
+// True when the price range lo..hi trades through a zone of type tp ("poc" = contains the POC).
+vmTouches(float lo, float hi, string tp) =>
+    bool hit = false
+    if vmActive
+        if tp == "poc"
+            hit := vmPoc >= lo and vmPoc <= hi
+        else
+            for [i, zt] in zType
+                if zt == tp and zBot.get(i) < hi and zTop.get(i) > lo
+                    hit := true
+    hit
+
+vmSweepZone(float lo, float hi) =>
+    vmTouches(lo, hi, "poc") ? "poc" : vmTouches(lo, hi, "thin") ? "thin" : vmTouches(lo, hi, "shelf") ? "shelf" : "none"
+
+// Long: the wick went under a shelf's bottom and the bar closed back at or above it. Short mirrors.
+vmShelfReclaim(bool isLong) =>
+    bool ok = false
+    if vmActive
+        for [i, zt] in zType
+            if zt == "shelf"
+                if isLong and low < zBot.get(i) and close >= zBot.get(i)
+                    ok := true
+                if not isLong and high > zTop.get(i) and close <= zTop.get(i)
+                    ok := true
+    ok
+
+// True when p is in the central aMidPct % of a shelf (chop).
+vmMidShelf(float p) =>
+    bool mid = false
+    if vmActive
+        for [i, zt] in zType
+            if zt == "shelf"
+                zb = zBot.get(i)
+                ztp = zTop.get(i)
+                pad = (ztp - zb) * (100 - aMidPct) / 200
+                if p > zb + pad and p < ztp - pad
+                    mid := true
+    mid
+
+vmStatus(float p) =>
+    string r = ""
+    if not vmActive
+        r := "No active map"
+    else if p > vmHigh or p < vmLow
+        r := "Outside map"
+    else if math.abs(p - vmPoc) <= vmTol
+        r := "At POC"
+    else
+        for [i, zt] in zType
+            if zt == "shelf" and r == ""
+                zb = zBot.get(i)
+                ztp = zTop.get(i)
+                if math.abs(p - ztp) <= vmTol
+                    r := "Shelf top edge"
+                else if math.abs(p - zb) <= vmTol
+                    r := "Shelf bottom edge"
+                else if p > zb and p < ztp
+                    r := "In shelf"
+        if r == ""
+            for [j, zt2] in zType
+                if zt2 == "thin" and r == "" and p >= zBot.get(j) and p <= zTop.get(j)
+                    r := p > vmPoc ? "In thin above" : "In thin below"
+        if r == ""
+            r := p > vmPoc ? "Above POC" : "Below POC"
+    r
+
+// Nearest zone (or the POC) fully above / below p, with its distance.
+vmNext(float p, bool above) =>
+    string best = "None"
+    float bestD = na
+    if vmActive
+        dPoc = above ? vmPoc - p : p - vmPoc
+        if dPoc > vmTol
+            best := "POC " + vmFmt(vmPoc)
+            bestD := dPoc
+        for [i, zt] in zType
+            d = above ? zBot.get(i) - p : p - zTop.get(i)
+            if d > 0 and (na(bestD) or d < bestD)
+                bestD := d
+                best := (zt == "shelf" ? "Shelf " : "Thin ") + vmFmt(zBot.get(i)) + "-" + vmFmt(zTop.get(i))
+    na(bestD) ? best : best + " (" + (above ? "+" : "-") + str.tostring(bestD, "0.##") + ")"
+
+var table vmTable = table.new(position.top_right, 2, 8, bgcolor=color.new(color.black, 60), border_color=color.new(color.gray, 40), border_width=1, frame_color=color.gray, frame_width=1)
+
+if barstate.islast and showVmTable
+    hdrBg = color.new(#7A5C00, 30)
+    table.cell(vmTable, 0, 0, "VOLUME MAP", text_color=vmGold, text_size=size.small, bgcolor=hdrBg)
+    table.cell(vmTable, 1, 0, vmActive ? vmSess : "No active map", text_color=vmGold, text_size=size.small, bgcolor=hdrBg)
+    table.cell(vmTable, 0, 1, "Price", text_color=color.white, text_size=size.tiny)
+    table.cell(vmTable, 1, 1, vmFmt(close), text_color=color.white, text_size=size.tiny)
+    table.cell(vmTable, 0, 2, "Zone", text_color=color.white, text_size=size.tiny)
+    table.cell(vmTable, 1, 2, vmStatus(close), text_color=vmGold, text_size=size.tiny)
+    pocDist = close - vmPoc
+    pocTxt = vmActive ? vmFmt(vmPoc) + " (" + (pocDist >= 0 ? "+" : "") + str.tostring(pocDist, "0.00") + ")" : "-"
+    table.cell(vmTable, 0, 3, "POC", text_color=color.white, text_size=size.tiny)
+    table.cell(vmTable, 1, 3, pocTxt, text_color=vmGold, text_size=size.tiny)
+    table.cell(vmTable, 0, 4, "Next above", text_color=color.white, text_size=size.tiny)
+    table.cell(vmTable, 1, 4, vmNext(close, true), text_color=color.white, text_size=size.tiny)
+    table.cell(vmTable, 0, 5, "Next below", text_color=color.white, text_size=size.tiny)
+    table.cell(vmTable, 1, 5, vmNext(close, false), text_color=color.white, text_size=size.tiny)
+    table.cell(vmTable, 0, 6, "Bias", text_color=color.white, text_size=size.tiny)
+    table.cell(vmTable, 1, 6, biasText, text_color=crtBias == 1 ? color.lime : crtBias == -1 ? color.red : color.gray, text_size=size.tiny)
+    asiaDist = close - asiaPoc
+    asiaTxt = asiaActive ? vmFmt(asiaPoc) + " (" + (asiaDist >= 0 ? "+" : "") + str.tostring(asiaDist, "0.00") + ")" : "-"
+    table.cell(vmTable, 0, 7, "Asia POC", text_color=color.white, text_size=size.tiny)
+    table.cell(vmTable, 1, 7, asiaTxt, text_color=asiaColor, text_size=size.tiny)
+
+// ─── VMAP LONG TAG (VMap Setup A / B long conditions, logged only) ────────────
+// Same conditions as CRT Pro VMap's Setup A and Setup B, on this bar, whether
+// or not VMap itself would be flat to take it. Never opens a DRT One trade.
+
+aAgreeL = (aThinPoc and (vmTouches(low, vRefL, "thin") or vmTouches(low, vRefL, "poc"))) or (aShelf and vmShelfReclaim(true))
+midNow = aSkipMid and vmMidShelf(close)
+roomL = not aRoomOn or not (vmPoc - close >= 0 and vmPoc - close < aRoom)
+vmLongA = vmActive and vBullSig and aAgreeL and not midNow and roomL
+
+touchL = vmActive and math.abs(low - vmPoc) <= bTouch
+touchS = vmActive and math.abs(high - vmPoc) <= bTouch
+bTimeOK = not bUseTime or vInSess
+vmLongB = bArmL and touchL and close > vmPoc + bTouch and bullCandle and crtBias == 1 and bTimeOK
+vmShortB = bArmS and touchS and close < vmPoc - bTouch and bearCandle and crtBias == -1 and bTimeOK
+
+if vmActive
+    if vmLongB or close < vmPoc - bTouch
+        bArmL := false
+    if vmShortB or close > vmPoc + bTouch
+        bArmS := false
+    if low > vmPoc + bTouch
+        bArmL := true
+    if high < vmPoc - bTouch
+        bArmS := true
+
+vmLongNow = vmLongA or vmLongB
+var int vmLongLastBar = na
+if vmLongNow
+    vmLongLastBar := bar_index
+
+// Price position inside the shelves: top_edge / bottom_edge (within the
+// tolerance), middle (central aMidPct %), inside, or none.
+vmShelfPos(float p) =>
+    string r = "none"
+    if vmActive
+        for [i, zt] in zType
+            if zt == "shelf" and r == "none"
+                zb = zBot.get(i)
+                ztp = zTop.get(i)
+                if math.abs(p - ztp) <= vmTol
+                    r := "top_edge"
+                else if math.abs(p - zb) <= vmTol
+                    r := "bottom_edge"
+                else if p > zb and p < ztp
+                    pad = (ztp - zb) * (100 - aMidPct) / 200
+                    r := p > zb + pad and p < ztp - pad ? "middle" : "inside"
+    r
+
+vmInThin(float p) =>
+    bool r = false
+    if vmActive
+        for [i, zt] in zType
+            if zt == "thin" and p >= zBot.get(i) and p <= zTop.get(i)
+                r := true
+    r
+
+// ─── VOLUME BUBBLES TAGS (same rules as Volume Bubbles ES, nothing drawn) ─────
+// Session (6 PM ET) HVN profile only. Bubbles, Vol hold and pivot volume are
+// tracked for the tags; FVG / IFVG lists for the fvg / ifvg tags.
+
+vbInNy = not na(time(timeframe.period, vbSess, ET))
+vbShowHere = not vbNyOnly or vbInNy
+
+float vbVol = nz(volume)
+var array<float> vbRecent = array.new<float>()
+float vbZ = na
+if vbRecent.size() >= 30
+    float med = vbRecent.median()
+    array<float> dev = array.new<float>()
+    for x in vbRecent
+        dev.push(math.abs(x - med))
+    float mad = dev.median() * 1.4826
+    vbZ := mad > 0 ? (vbVol - med) / mad : na
+vbRecent.push(vbVol)
+if vbRecent.size() > vbVolLen
+    vbRecent.shift()
+
+var map<int, float> vbTodAvg = map.new<int, float>()
+var map<int, int> vbTodCnt = map.new<int, int>()
+int vbTodKey = hour(time, ET) * 60 + minute(time, ET)
+float vbTodPrev = vbTodAvg.get(vbTodKey)
+int vbTodN = nz(vbTodCnt.get(vbTodKey))
+float vbRvol = not na(vbTodPrev) and vbTodPrev > 0 and vbTodN >= 2 ? vbVol / vbTodPrev : na
+float vbAlpha = 2.0 / (vbTodDays + 1)
+vbTodAvg.put(vbTodKey, na(vbTodPrev) ? vbVol : vbTodPrev + vbAlpha * (vbVol - vbTodPrev))
+vbTodCnt.put(vbTodKey, vbTodN + 1)
+
+// History buffers for the pivot-volume loop below (indexed by a loop variable)
+max_bars_back(vbVol, 50)
+max_bars_back(vbZ, 50)
+max_bars_back(vbRvol, 50)
+
+bool vbBig = not na(vbZ) and vbZ >= vbZMin and not na(vbRvol) and vbRvol >= vbTodMult
+
+float vbRng = high - low
+float vbLowWick = math.min(open, close) - low
+float vbUpWick = high - math.max(open, close)
+float vbCloseLoc = vbRng > 0 ? (close - low) / vbRng : 0.5
+float vbAtr = ta.atr(14)
+
+var map<int, float> vbProf = map.new<int, float>()
+var int vbProfBars = 0
+bool vbDayChange = timeframe.change("1D")
+if vbDayChange
+    vbProf.clear()
+    vbProfBars := 0
+
+vbAddSpread(map<int, float> m, float lo, float hi, float v, float rs) =>
+    int r0 = int(math.floor(lo / rs))
+    int r1 = int(math.floor(hi / rs))
+    int nr = r1 - r0 + 1
+    if nr > 0 and nr <= 400 and v > 0
+        float per = v / nr
+        for r = r0 to r1
+            m.put(r, nz(m.get(r)) + per)
+    true
+
+// HVN threshold from the profile BEFORE this bar is added
+float vbPocVol = vbProf.size() > 0 ? vbProf.values().max() : 0.0
+float vbHvnThr = vbPocVol * vbHvnPct / 100.0
+bool vbProfReady = vbProfBars >= vbMinProfBars and vbPocVol > 0
+
+vbNearHvn(float p) =>
+    bool hit = false
+    if vbProfReady
+        int r0 = int(math.floor((p - vbNearPts) / vbRowPts))
+        int r1 = int(math.floor((p + vbNearPts) / vbRowPts))
+        for r = r0 to r1
+            if nz(vbProf.get(r)) >= vbHvnThr
+                hit := true
+                break
+    hit
+
+bool vbNearLow = vbNearHvn(low)
+bool vbNearHigh = vbNearHvn(high)
+
+vbAddSpread(vbProf, low, high, vbVol, vbRowPts)
+vbProfBars += 1
+
+// FVG / IFVG (state updated on each closed bar). dir 1 = bull, -1 = bear.
+// For an IFVG, dir is its NEW role (a bear FVG closed above becomes dir 1).
+type Gap
+    int dir
+    float top
+    float bot
+    int left
+    int k3
+    bool filled = false
+    int invBar = na
+
+var array<Gap> fvgList = array.new<Gap>()
+var array<Gap> ifvgList = array.new<Gap>()
+var int lastBullFvg = na
+var int lastBearFvg = na
+
+if barstate.isconfirmed
+    if ifvgList.size() > 0
+        for i = ifvgList.size() - 1 to 0
+            Gap g = ifvgList.get(i)
+            bool broken = g.dir == 1 ? close < g.bot : close > g.top
+            if broken or bar_index - g.invBar > ifvgAge
+                ifvgList.remove(i)
+    if fvgList.size() > 0
+        for i = fvgList.size() - 1 to 0
+            Gap g = fvgList.get(i)
+            bool inverted = g.dir == 1 ? close < g.bot : close > g.top
+            if inverted
+                g.dir := -g.dir
+                g.invBar := bar_index
+                ifvgList.push(g)
+                fvgList.remove(i)
+            else
+                if not g.filled and (g.dir == 1 ? low <= g.bot : high >= g.top)
+                    g.filled := true
+                if bar_index - g.k3 > fvgAge
+                    fvgList.remove(i)
+    bool contig = bar_index >= 2 and (time - time[2]) <= 2 * timeframe.in_seconds() * 1000
+    if contig and low - high[2] >= minGapPts - 0.000001
+        fvgList.push(Gap.new(1, low, high[2], bar_index - 2, bar_index))
+        lastBullFvg := bar_index
+    else if contig and low[2] - high >= minGapPts - 0.000001
+        fvgList.push(Gap.new(-1, low[2], high, bar_index - 2, bar_index))
+        lastBearFvg := bar_index
+    if fvgList.size() > 200
+        fvgList.shift()
+    if ifvgList.size() > 100
+        ifvgList.shift()
+
+fvgTags(int side, float pr) =>
+    bool fv = false
+    bool ifv = false
+    int lastB = side == 1 ? lastBullFvg : lastBearFvg
+    if not na(lastB) and bar_index - lastB <= fvgLook
+        fv := true
+    for g in fvgList
+        if g.dir == side and not g.filled and pr >= g.bot - syminfo.mintick and pr <= g.top + syminfo.mintick
+            fv := true
+    for g in ifvgList
+        if g.dir == side
+            float d = pr >= g.bot and pr <= g.top ? 0.0 : math.min(math.abs(pr - g.bot), math.abs(pr - g.top))
+            if d <= ifvgNear
+                ifv := true
+    [fv, ifv]
+
+[fvgBull, ifvgBull] = fvgTags(1, close)
+[fvgBear, ifvgBear] = fvgTags(-1, close)
+
+// Bubbles and Vol hold
+bool vbBubble = vbBig and vbShowHere and barstate.isconfirmed
+bool vbOkRange = na(vbAtr) or vbRng <= vbMaxRangeAtr * vbAtr
+bool vbBullCand = vbBubble and vbOkRange and vbNearLow and vbCloseLoc >= vbCloseLocMin and vbRng > 0 and vbLowWick >= vbWickMin * vbRng
+bool vbBearCand = vbBubble and vbOkRange and vbNearHigh and vbCloseLoc <= 1 - vbCloseLocMin and vbRng > 0 and vbUpWick >= vbWickMin * vbRng
+float vbLowAfter = ta.lowest(low, vbHoldBars)
+float vbHighAfter = ta.highest(high, vbHoldBars)
+bool vbBullHeld = vbBullCand[vbHoldBars] and vbLowAfter >= low[vbHoldBars]
+bool vbBearHeld = vbBearCand[vbHoldBars] and vbHighAfter <= high[vbHoldBars]
+
+var int vbLastBubble = na
+var int vbLastHoldBull = na
+var int vbLastHoldBear = na
+if vbBubble
+    vbLastBubble := bar_index
+if vbBullHeld
+    vbLastHoldBull := bar_index
+if vbBearHeld
+    vbLastHoldBear := bar_index
+
+// Pivot volume (pivot length = the Div pivot length, as in Volume Bubbles ES)
+float vbPl = ta.pivotlow(low, divPivotLen, divPivotLen)
+float vbPh = ta.pivothigh(high, divPivotLen, divPivotLen)
+
+vbPivotVol() =>
+    float bestV = -1.0
+    float bestZ = na
+    float bestRv = na
+    for k = divPivotLen - vbPivSpan to divPivotLen + vbPivSpan
+        if vbVol[k] > bestV
+            bestV := vbVol[k]
+            bestZ := vbZ[k]
+            bestRv := vbRvol[k]
+    [bestV, bestZ, bestRv]
+
+[vbPVol, vbPz, vbPRv] = vbPivotVol()
+bool vbPivShow = not vbNyOnly or vbInNy[divPivotLen]
+float vbPivCloseLoc = vbCloseLoc[divPivotLen]
+bool vbStrongVol = not na(vbPz) and vbPz >= vbPivZ and not na(vbPRv) and vbPRv >= vbPivTod
+
+// ─── JSON HELPERS ─────────────────────────────────────────────────────────────
+
+jS(string k, string v) =>
+    ',"' + k + '":"' + v + '"'
+
+jN(string k, float v) =>
+    ',"' + k + '":' + (na(v) ? "null" : str.tostring(v, "#.##"))
+
+jI(string k, int v) =>
+    ',"' + k + '":' + (na(v) ? "null" : str.tostring(v))
+
+jB(string k, bool v) =>
+    ',"' + k + '":' + (v ? "true" : "false")
+
+etStamp(int t) =>
+    str.format_time(t, "yyyy-MM-dd HH:mm", ET)
+
+sendLog(string ev, string body) =>
+    if logOn
+        keyPart = logKey == "" ? "" : jS("key", logKey)
+        alert('{"source":"drt-one","version":"drt-one-v1"' + jS("symbol", syminfo.ticker) + jS("tf", timeframe.period) + keyPart + jS("event", ev) + body + '}', alert.freq_once_per_bar_close)
+
+recentBars(int lastBar) =>
+    int r = na
+    if not na(lastBar) and bar_index - lastBar <= tagLook
+        r := bar_index - lastBar
+    r
+
+// ─── TRADE ENGINE ─────────────────────────────────────────────────────────────
+// One position at a time. Entry = close of the signal bar.
+//   SL = entry -/+ stopPts. Target = entry +/- targetPts. 1R = entry +/- stopPts
+//   (logged once, tracking only; the stop never moves).
+// From the bar after entry, on confirmed bars only, in this order:
+//   0. Session gap (early close, holiday) -> exit at the last bar's close (EOD)
+//   1. SL touched   -> STOP at SL (if SL and target touch on the same bar,
+//                      the SL counts first: the conservative read)
+//   2. 1R touched   -> TP event, level 1R (tracking only)
+//   3. Target       -> TP event, level TARGET, exit at the target
+//   4. Close time at or after flatAt -> EXIT at close (EOD)
+// MFE / MAE are bar-based: on a stop bar the high (long) is not counted.
+
+var string pSide = ""
+var string pSetup = ""
+var string pId = ""
+var float pEntry = na
+var float pStop = na
+var float pTarget = na
+var float pOneR = na
+var int pEntryBar = na
+var int pTradeNo = 0
+var bool pOneRHit = false
+var float pMfe = 0.0
+var float pMae = 0.0
+var int dayTrades = 0
+var int dayLosses = 0
+var int dayWins = 0
+var float dayPnl = 0.0
+var bool dayStopped = false
+var lvlLines = array.new<line>()
+var lvlLabels = array.new<label>()
+
+addLevel(float price, color col, string style, string name) =>
+    if showLvls
+        array.push(lvlLines, line.new(bar_index, price, bar_index + 1, price, color=col, width=1, style=style))
+        array.push(lvlLabels, label.new(bar_index + 1, price, name + " " + str.tostring(price, format.mintick), style=label.style_label_left, color=color.new(col, 75), textcolor=col, size=size.small))
+
+confirmed = barstate.isconfirmed
+string exEvent = ""
+string exReason = ""
+float exPx = na
+int exTime = na
+
+if confirmed and pSide != "" and bar_index > pEntryBar
+    isL = pSide == "LONG"
+    gapped = (time - time_close[1]) > 30 * 60 * 1000
+    if gapped
+        exEvent := "EXIT"
+        exReason := "EOD"
+        exPx := close[1]
+        exTime := time_close[1]
+    else
+        slHit = isL ? low <= pStop : high >= pStop
+        tgHit = isL ? high >= pTarget : low <= pTarget
+        pMae := math.min(stopPts, math.max(pMae, isL ? pEntry - low : high - pEntry))
+        if not slHit
+            pMfe := math.min(targetPts, math.max(pMfe, isL ? high - pEntry : pEntry - low))
+        exTime := time_close
+        if slHit
+            exEvent := "STOP"
+            exReason := "STOP"
+            exPx := pStop
+        else
+            if not pOneRHit and (isL ? high >= pOneR : low <= pOneR)
+                pOneRHit := true
+                sendLog("TP", jS("id", pId) + jS("setup", pSetup) + jS("side", pSide) + jS("time", etStamp(time_close)) + jS("level", "1R") + jN("price", pOneR))
+            if tgHit
+                exEvent := "TP"
+                exReason := "TARGET"
+                exPx := pTarget
+            else if closeHM >= flatAt
+                exEvent := "EXIT"
+                exReason := "EOD"
+                exPx := close
+
+if exEvent != ""
+    pnlPts = pSide == "LONG" ? exPx - pEntry : pEntry - exPx
+    pnlUsd = pnlPts * pointValue * contracts - commission * contracts
+    dayPnl += pnlUsd
+    if pnlPts < 0
+        dayLosses += 1
+    else if pnlPts > 0
+        dayWins += 1
+    dayStopped := dayLosses >= maxLosses or dayPnl <= -dailyMaxLoss
+    string cj = jS("id", pId) + jS("setup", pSetup) + jS("side", pSide) + jS("time", etStamp(exTime))
+    if exEvent == "TP"
+        cj += jS("level", "TARGET") + jN("price", exPx)
+    cj += jN("exit", exPx) + jS("reason", exReason) + jN("pnl_pts", pnlPts) + jN("r", pnlPts / stopPts) + jN("pnl_usd", pnlUsd)
+    cj += jN("mfe_pts", pMfe) + jN("mae_pts", pMae) + jB("hit_1r", pOneRHit) + jI("bars_held", bar_index - pEntryBar)
+    cj += jI("day_trades", dayTrades) + jN("day_pnl_usd", dayPnl) + jB("day_stopped", dayStopped)
+    sendLog(exEvent, cj)
+    if showLvls
+        tagY = exReason == "STOP" ? pStop : exPx
+        tagCol = exReason == "STOP" ? slLvlColor : exReason == "TARGET" ? tpLvlColor : color.gray
+        isUp = (pSide == "LONG") == (exReason == "STOP")
+        label.new(bar_index, tagY, exReason, style=isUp ? label.style_label_up : label.style_label_down, color=tagCol, textcolor=exReason == "TARGET" ? color.black : color.white, size=size.tiny)
+    pSide := ""
+
+// Keep the open trade's lines running to the current bar; they stop where the trade closed.
+if array.size(lvlLines) > 0 and (pSide != "" or exEvent != "")
+    xEnd = pSide != "" ? bar_index + 1 : bar_index
+    for ln in lvlLines
+        line.set_x2(ln, xEnd)
+    for lb in lvlLabels
+        label.set_x(lb, xEnd)
+
+// New day (ET date): reset the day counters (after any exit on this bar).
+if newDay
+    dayTrades := 0
+    dayLosses := 0
+    dayWins := 0
+    dayPnl := 0.0
+    dayStopped := false
+
+// Signals and the entry window
+divLongSig = useDivBull and bullDivPulse
+divShortSig = useDivBear and bearDivPulse
+crtLunch = crtSkipLunch and openHM >= 1200 and openHM < 1400
+crtLongSig = useCrtLong and crtLongRaw and not crtLunch
+inWindow = openHM >= winStart and closeHM <= cutoff and openHM < flatAt
+dayDone = dayStopped or dayTrades >= maxTrades
+newSetup = divLongSig ? "DIV_BULL" : divShortSig ? "DIV_BEAR" : crtLongSig ? "CRT_LONG" : ""
+canEnter = confirmed and pSide == "" and inWindow and not dayDone and newSetup != ""
+
+bool entDivBull = false
+bool entDivBear = false
+bool entCrt = false
+
+if canEnter
+    isL = newSetup != "DIV_BEAR"
+    dir = isL ? 1.0 : -1.0
+    dayBefore = dayPnl
+    pSide := isL ? "LONG" : "SHORT"
+    pSetup := newSetup
+    pEntry := close
+    pStop := math.round_to_mintick(close - dir * stopPts)
+    pTarget := math.round_to_mintick(close + dir * targetPts)
+    pOneR := math.round_to_mintick(close + dir * stopPts)
+    pEntryBar := bar_index
+    pOneRHit := false
+    pMfe := 0.0
+    pMae := 0.0
+    dayTrades += 1
+    pTradeNo := dayTrades
+    pId := "D1-" + str.format_time(time_close, "yyyyMMdd-HHmm", ET) + "-" + newSetup
+    entDivBull := newSetup == "DIV_BULL"
+    entDivBear := newSetup == "DIV_BEAR"
+    entCrt := newSetup == "CRT_LONG"
+    // Other signals on the same bar (not taken)
+    string also = ""
+    if divLongSig and newSetup != "DIV_BULL"
+        also += "DIV_BULL "
+    if divShortSig and newSetup != "DIV_BEAR"
+        also += "DIV_BEAR "
+    if crtLongSig and newSetup != "CRT_LONG"
+        also += "CRT_LONG "
+    // Signal level: the Div pivot, or the CRT sweep wick (with the reference candle)
+    float sigPx = entCrt ? low : entDivBull ? low[divPivotLen] : high[divPivotLen]
+    string sigT = entCrt ? etStamp(time) : etStamp(time[divPivotLen])
+    // Volume Map context at the entry
+    float pocD = vmActive ? close - vmPoc : na
+    bool atPoc = vmActive and math.abs(close - vmPoc) <= vmTol
+    string pocSide = not vmActive ? "none" : atPoc ? "at" : close > vmPoc ? "above" : "below"
+    float pocAhead = vmActive ? dir * (vmPoc - close) : na
+    string sigZone = entCrt ? vmSweepZone(low, refL) : vmZoneAt(sigPx)
+    float asiaD = asiaActive ? close - asiaPoc : na
+    // Volume Bubbles context: pivot volume at the pivot confirmed on this bar
+    // (the Div pivot for Div entries), Vol hold / bubble recency, FVG / IFVG
+    float pivPx = isL ? vbPl : vbPh
+    string pivVol = "none"
+    bool pivHeld = false
+    if not na(pivPx) and vbPivShow
+        pivVol := vbStrongVol ? "strong" : "weak"
+        pivHeld := isL ? (vbPivCloseLoc >= 0.5 and close > vbPl) : (vbPivCloseLoc <= 0.5 and close < vbPh)
+    float pivZ = pivVol == "none" ? na : vbPz
+    bool fvgNow = isL ? fvgBull : fvgBear
+    bool ifvgNow = isL ? ifvgBull : ifvgBear
+    // Lines
+    array.clear(lvlLines)
+    array.clear(lvlLabels)
+    addLevel(pEntry, entryLvlColor, line.style_solid, "Entry")
+    addLevel(pStop, slLvlColor, line.style_solid, "SL")
+    addLevel(pTarget, tpLvlColor, line.style_dashed, "Target")
+    // ENTRY payload
+    string ej = jS("id", pId) + jS("setup", newSetup) + jS("side", pSide) + jS("time", etStamp(time_close))
+    ej += jN("entry", pEntry) + jN("sl", pStop) + jN("tp", pTarget) + jN("tp_1r", pOneR) + jN("risk_pts", stopPts) + jN("target_pts", targetPts)
+    ej += jI("contracts", contracts) + jI("trade_no", pTradeNo) + jN("day_pnl_before", dayBefore) + jS("also", str.trim(also))
+    ej += jN("signal_price", sigPx) + jS("signal_time", sigT) + jN("ref_high", entCrt ? refH : na) + jN("ref_low", entCrt ? refL : na) + jN("rsi", rsi)
+    ej += jB("map_active", vmActive) + jS("map_session", vmActive ? vmSess : "none") + jN("poc", vmActive ? vmPoc : na) + jN("poc_dist_pts", pocD)
+    ej += jB("at_poc", atPoc) + jS("poc_side", pocSide) + jN("poc_ahead_pts", pocAhead) + jS("entry_zone", vmZoneAt(close))
+    ej += jS("zone_status", vmStatus(close)) + jS("shelf_pos", vmShelfPos(close)) + jB("in_thin", vmInThin(close)) + jS("signal_zone", sigZone)
+    ej += jN("asia_poc", asiaActive ? asiaPoc : na) + jN("asia_poc_dist_pts", asiaD)
+    ej += jB("vmap_long", vmLongNow) + jS("vmap_long_setup", vmLongA ? "A" : vmLongB ? "B" : "") + jI("vmap_long_bars_ago", recentBars(vmLongLastBar))
+    ej += jS("vb_pivot_vol", pivVol) + jN("vb_pivot_z", pivZ) + jB("vb_pivot_held", pivHeld)
+    ej += jI("vb_hold_bars_ago", recentBars(isL ? vbLastHoldBull : vbLastHoldBear)) + jI("vb_bubble_bars_ago", recentBars(vbLastBubble))
+    ej += jB("fvg", fvgNow) + jB("ifvg", ifvgNow)
+    sendLog("ENTRY", ej)
+
+// ─── ENTRY LABELS ─────────────────────────────────────────────────────────────
+
+plotshape(entDivBull, "DIV BUY", shape.labelup, location.belowbar, bullColor, text="DIV BUY", textcolor=color.white, size=size.normal)
+plotshape(entDivBear, "DIV SELL", shape.labeldown, location.abovebar, bearColor, text="DIV SELL", textcolor=color.white, size=size.normal)
+plotshape(entCrt, "CRT BUY", shape.labelup, location.belowbar, color.new(#00E676, 0), text="CRT BUY", textcolor=color.white, size=size.normal)
+
+// ─── DRT ONE STATUS TABLE (bottom right; the Volume Map table is top right) ───
+
+var table oneTable = table.new(position.bottom_right, 2, 5, bgcolor=color.new(color.black, 60), border_color=color.new(color.gray, 40), border_width=1, frame_color=color.gray, frame_width=1)
+
+if barstate.islast and showStatus
+    hdr = color.new(color.blue, 40)
+    stTxt = dayStopped ? "Daily stop hit" : dayTrades >= maxTrades ? "Done: max trades" : inWindow ? "Ready" : "Outside window"
+    stCol = dayStopped ? color.red : dayTrades >= maxTrades ? color.orange : inWindow ? color.lime : color.gray
+    table.cell(oneTable, 0, 0, "DRT ONE v1", text_color=color.white, text_size=size.small, bgcolor=hdr)
+    table.cell(oneTable, 1, 0, stTxt, text_color=stCol, text_size=size.small, bgcolor=hdr)
+    table.cell(oneTable, 0, 1, "Trades today", text_color=color.white, text_size=size.tiny)
+    table.cell(oneTable, 1, 1, str.tostring(dayTrades) + " / " + str.tostring(maxTrades), text_color=color.white, text_size=size.tiny)
+    table.cell(oneTable, 0, 2, "Day P&L", text_color=color.white, text_size=size.tiny)
+    table.cell(oneTable, 1, 2, "$" + str.tostring(dayPnl, "#,##0") + " (stop -$" + str.tostring(dailyMaxLoss, "#,##0") + ")", text_color=dayPnl >= 0 ? color.lime : color.red, text_size=size.tiny)
+    posTxt = pSide == "" ? "Flat" : pSetup + " " + str.tostring(pEntry, format.mintick)
+    table.cell(oneTable, 0, 3, "Position", text_color=color.white, text_size=size.tiny)
+    table.cell(oneTable, 1, 3, posTxt, text_color=pSide == "LONG" ? color.lime : pSide == "SHORT" ? color.red : color.gray, text_size=size.tiny)
+    riskTxt = pSide == "" ? str.tostring(stopPts) + " stop / " + str.tostring(targetPts) + " target" : "SL " + str.tostring(pStop, format.mintick) + " / TP " + str.tostring(pTarget, format.mintick)
+    table.cell(oneTable, 0, 4, "Risk", text_color=color.white, text_size=size.tiny)
+    table.cell(oneTable, 1, 4, riskTxt, text_color=color.white, text_size=size.tiny)
+
+// ─── ALERTS (optional; the tracker uses the single "Any alert() function call") ─
+
+alertcondition(entDivBull or entDivBear or entCrt, "DRT One Entry", "DRT One: new entry")
+alertcondition(exEvent != "", "DRT One Exit", "DRT One: trade closed")
