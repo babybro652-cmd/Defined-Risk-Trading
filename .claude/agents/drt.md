@@ -119,7 +119,7 @@ flat 16:00; CRT longs skip 12:00-13:59 by default (tested windows); stop 3.5-4 f
 time, max 2/day, daily stop 2 losses or -$410. Div wins a same-bar tie (other logged in "also"). VMap profile ported
 verbatim, DISPLAY AND LOGGING ONLY (Tim: "show it like it's been doing, not in entry/exit logic yet, but tested"). Each
 ENTRY logs POC dist/side/at POC/room ahead, entry zone, shelf pos, thin, signal zone, Asia POC dist, VMap long A/B
-(bar + bars ago), VB pivot vol/held, Vol hold + bubble recency, FVG/IFVG; closes log MFE/MAE and a 1R touch (tracking only). Also logs profile high/low/start, Asia high/low, shelf + thin zone in/above/below (lo/hi) and shelves_all / thin_all ("lo-hi;lo-hi", cap 20).
+(bar + bars ago), VB pivot vol/held, Vol hold + bubble recency, FVG/IFVG; closes log MFE/MAE and a 1R touch (tracking only). Also logs profile high/low/start, Asia high/low, shelf + thin zone in/above/below (lo/hi) and shelves_all / thin_all ("lo-hi;lo-hi", cap 20). Weekly levels (Tim 12/23): previous week high/low (red/green dashed) and 2 weeks ago (red/green dotted) from 1h bars via request.security "60", week = Sun 14:00 ET to Sun 14:00 ET (roll shows at the Sun 18:00 reopen), logged as pw_high/pw_low/w2_high/w2_low + entry-minus-level distances.
 Syntax passed an offline Pine parser (pynescript); TradingView compile not yet confirmed. Old alerts stay on through January.
 Review late January (execution-plan-2026-12-23.md Phase 3) on the DRT One Tracker tag tables.
 

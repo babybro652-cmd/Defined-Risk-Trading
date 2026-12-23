@@ -15,7 +15,8 @@
  *          day_pnl_before, also, signal_price, signal_time, ref_high, ref_low,
  *          rsi, plus the Volume Map / VMap / Volume Bubbles tags and the profile
  *          levels (profile high/low, shelf and thin zones in/above/below,
- *          shelves_all / thin_all as "lo-hi;lo-hi"; see FIELDS)
+ *          shelves_all / thin_all as "lo-hi;lo-hi"), and the previous-week /
+ *          2-weeks-ago high and low with entry-minus-level distances; see FIELDS
  *   TP     level "1R" (tracking only, trade stays open) or "TARGET" (closes)
  *   STOP   closes at the stop
  *   EXIT   reason "EOD" (flat at 16:00 or a session gap)
@@ -62,6 +63,9 @@ var FIELDS = [
   ["Thin Above Low", "thin_above_low"], ["Thin Above High", "thin_above_high"],
   ["Thin Below Low", "thin_below_low"], ["Thin Below High", "thin_below_high"],
   ["All Shelves (lo-hi)", "shelves_all"], ["All Thin (lo-hi)", "thin_all"],
+  ["PW High", "pw_high"], ["PW Low", "pw_low"], ["2W High", "w2_high"], ["2W Low", "w2_low"],
+  ["PW High Dist (pts)", "pw_high_dist"], ["PW Low Dist (pts)", "pw_low_dist"],
+  ["2W High Dist (pts)", "w2_high_dist"], ["2W Low Dist (pts)", "w2_low_dist"],
   ["VMap Long (bar)", "vmap_long"], ["VMap Long Setup", "vmap_long_setup"], ["VMap Long Bars Ago", "vmap_long_bars_ago"],
   ["VMap Long Recent", "=vmap_recent"],
   ["VB Pivot Vol", "vb_pivot_vol"], ["VB Pivot z", "vb_pivot_z"], ["VB Pivot Held", "vb_pivot_held"],
@@ -359,7 +363,9 @@ function addTestTrade() {
     shelf_in_low: 6999, shelf_in_high: 7006, shelf_above_low: 7015, shelf_above_high: 7019,
     shelf_below_low: 6988, shelf_below_high: 6992, thin_in_low: null, thin_in_high: null,
     thin_above_low: 7008, thin_above_high: 7012, thin_below_low: 6993, thin_below_high: 6997,
-    shelves_all: "6988-6992;6999-7006;7015-7019", thin_all: "6975-6980;6993-6997;7008-7012"
+    shelves_all: "6988-6992;6999-7006;7015-7019", thin_all: "6975-6980;6993-6997;7008-7012",
+    pw_high: 7050.5, pw_low: 6890.25, w2_high: 7012, w2_low: 6850.75,
+    pw_high_dist: -50.5, pw_low_dist: 109.75, w2_high_dist: -12, w2_low_dist: 149.25
   });
   recordEntry(ss, entry, JSON.stringify(entry));
   record1R(ss, Object.assign({}, base, { event: "TP", level: "1R", time: "2026-12-28 10:47", price: 7004 }));

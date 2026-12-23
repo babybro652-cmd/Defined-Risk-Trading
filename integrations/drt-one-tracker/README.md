@@ -15,6 +15,11 @@ touched; keep them running through January so DRT One can be checked against the
   touch (4 pts) is logged for testing only.
 - **Volume Map:** drawn exactly like CRT Pro VMap (developing map from 19:00 ET, POC, shelves, thin zones,
   Asia map, labels, table). **Display and logging only.** It does not change entries or exits.
+- **Weekly high / low lines** (display + logging only): built from 1 hour bars, so they match on every
+  timeframe. Previous week high = red dashed, low = green dashed; 2 weeks ago high = red dotted, low = green
+  dotted, with small price labels at the right edge. A week runs Sunday 14:00 ET to Sunday 14:00 ET (settings
+  group 10). Globex is closed at 14:00 Sunday, so the new lines appear on the first bar after (18:00). Old
+  weeks' lines stay on the chart (last 4 weeks by default).
 - If two signals print on the same bar, Div goes first; the other one is logged in **Also Signal**.
 
 ## Events (one JSON alert each, on bar close, times ET)
@@ -45,6 +50,8 @@ Every payload has `"source":"drt-one"` and `"version":"drt-one-v1"`.
   every current zone as `lo-hi;lo-hi` (low to high). Cap: 20 zones per list (setting "Log: max zones per
   list", group 7). Levels sit on the 1 pt row grid, so no rounding is needed. Lists keep the full ENTRY alert
   around 2.5k characters; if TradingView ever cuts an alert short (Log shows `NOT JSON`), lower the cap.
+- **Weekly levels (added 12/23):** PW High / Low (previous week), 2W High / Low (2 weeks ago) and each one's
+  distance from entry (entry minus level, pts; negative = entry below the level).
 - **VMap tag:** VMap Long (bar) = VMap's Setup A or B long condition on the entry bar, its setup letter, bars
   since the last one (within 30 bars) and **VMap Long Recent** yes/no.
 - **Volume Bubbles tags:** VB Pivot Vol (strong / weak / none, at the pivot confirmed on the entry bar; for

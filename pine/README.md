@@ -26,6 +26,8 @@ steps, events and columns: `integrations/drt-one-tracker/README.md`.
 - Tags in each ENTRY payload: POC distance / side / at POC / room ahead, entry zone, shelf position, thin, signal
   zone, Asia POC distance, VMap long (A/B) on the bar and bars since, Volume Bubbles pivot volume, Vol hold and
   bubble recency, FVG / IFVG.
+- Weekly high / low (12/23): previous week (red / green dashed) and 2 weeks ago (red / green dotted) from 1h bars,
+  week = Sunday 14:00 ET to Sunday 14:00 ET, logged as pw_high / pw_low / w2_high / w2_low plus distances.
 - Not ported (display): CRT Pro's reference lines / zone box and filter table, the Div S/R levels, CRT range boxes,
   bias %, Div BUY/SELL confluence, Volume Bubbles' circles, HVN boxes and FVG boxes (their logic still runs for the tags).
 

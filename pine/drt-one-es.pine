@@ -164,6 +164,21 @@ ifvgNear = input.float(1.5, "IFVG: near price (pts)", minval=0.0, step=0.25, gro
 fvgAge = input.int(240, "Forget FVGs after (bars)", minval=20, maxval=2000, group=grpVb)
 ifvgAge = input.int(720, "Forget IFVGs after (bars)", minval=20, maxval=2000, group=grpVb)
 
+grpWk = "10. Weekly high / low (from the 1 hour chart)"
+showWk = input.bool(true, "Show previous-week and 2-weeks-ago high / low", group=grpWk)
+wkRollDow = input.int(1, "Week rolls on day (1 = Sunday ... 7 = Saturday)", minval=1, maxval=7, group=grpWk, tooltip="Tim: the week rolls Sunday 14:00 ET. Globex is closed then, so the new levels show from the first bar after (Sunday 18:00 ET).")
+wkRollHM = input.int(1400, "Week rolls at (HHMM ET)", minval=0, maxval=2359, group=grpWk)
+wkKeep = input.int(4, "Keep old weeks' lines on the chart (weeks)", minval=1, maxval=20, group=grpWk, tooltip="Each week's lines stay where they were. 4 lines a week.")
+wkLabels = input.bool(true, "Price labels at the right edge", group=grpWk)
+pwHiCol = input.color(color.new(#FF1744, 0), "Previous week HIGH", group=grpWk, inline="pwh")
+pwHiSty = input.string("Dashed", "", options=["Dashed", "Dotted", "Solid"], group=grpWk, inline="pwh")
+pwLoCol = input.color(color.new(#00E676, 0), "Previous week LOW", group=grpWk, inline="pwl")
+pwLoSty = input.string("Dashed", "", options=["Dashed", "Dotted", "Solid"], group=grpWk, inline="pwl")
+w2HiCol = input.color(color.new(#FF1744, 0), "2 weeks ago HIGH", group=grpWk, inline="w2h")
+w2HiSty = input.string("Dotted", "", options=["Dashed", "Dotted", "Solid"], group=grpWk, inline="w2h")
+w2LoCol = input.color(color.new(#00E676, 0), "2 weeks ago LOW", group=grpWk, inline="w2l")
+w2LoSty = input.string("Dotted", "", options=["Dashed", "Dotted", "Solid"], group=grpWk, inline="w2l")
+
 grpLog = "9. Trade Log (webhook)"
 logOn = input.bool(true, "Send trade log alerts", group=grpLog, tooltip="One JSON alert() per entry, TP, stop and exit. Create ONE TradingView alert on 'Any alert() function call' with the DRT One Tracker /exec URL as the webhook. Alerts keep the settings they were created with.")
 logKey = input.string("", "Webhook Key", group=grpLog, tooltip="Optional. Must match SECRET in the tracker's Apps Script if you set one there.")
@@ -1027,6 +1042,97 @@ bool vbPivShow = not vbNyOnly or vbInNy[divPivotLen]
 float vbPivCloseLoc = vbCloseLoc[divPivotLen]
 bool vbStrongVol = not na(vbPz) and vbPz >= vbPivZ and not na(vbPRv) and vbPRv >= vbPivTod
 
+// ─── WEEKLY HIGH / LOW (1 hour chart, display + logging only) ─────────────────
+// Computed on 60 minute bars, so the levels are the same on every chart
+// timeframe. A week runs from the roll (default Sunday 14:00 ET) to the next
+// roll. At each roll the week that just ended becomes "previous week" and the
+// old previous week becomes "2 weeks ago". The first partial week on the
+// chart is skipped (na). The returned levels only use FINISHED weeks and the
+// roll is decided by the bar's time alone, so lookahead_on cannot leak future
+// prices here and the levels do not repaint: they change once, on the first
+// 1h bar at or after the roll (Sunday 18:00 ET when Globex reopens).
+
+wkCalc() =>
+    rP = (wkRollDow - 1) * 10000 + wkRollHM
+    ph = (dayofweek(time, ET) - 1) * 10000 + hour(time, ET) * 100 + minute(time, ET)
+    prevPh = ph[1]
+    prevT = time[1]
+    var float curH = na
+    var float curL = na
+    var int curStart = na
+    var bool curFull = false
+    var float pH = na
+    var float pL = na
+    var float p2H = na
+    var float p2L = na
+    rolled = not na(curH) and ph >= rP and (prevPh < rP or prevPh > ph or time - prevT >= 7 * 86400000)
+    if rolled
+        p2H := pH
+        p2L := pL
+        pH := curFull ? curH : na
+        pL := curFull ? curL : na
+        curH := high
+        curL := low
+        curStart := time
+        curFull := true
+    else
+        curH := na(curH) ? high : math.max(curH, high)
+        curL := na(curL) ? low : math.min(curL, low)
+        if na(curStart)
+            curStart := time
+    [pH, pL, p2H, p2L, curStart]
+
+[pwHigh, pwLow, w2High, w2Low, wkStart] = request.security(syminfo.tickerid, "60", wkCalc(), lookahead=barmerge.lookahead_on)
+
+wkStyle(string s) =>
+    s == "Dotted" ? line.style_dotted : s == "Solid" ? line.style_solid : line.style_dashed
+
+var array<line> wkLines = array.new<line>()
+var line wlPH = na
+var line wlPL = na
+var line wl2H = na
+var line wl2L = na
+var label wbPH = na
+var label wbPL = na
+var label wb2H = na
+var label wb2L = na
+
+wkNew(float y, color c, string sty) =>
+    line ln = na
+    if not na(y)
+        ln := line.new(wkStart, y, time, y, xloc=xloc.bar_time, color=c, width=1, style=wkStyle(sty), extend=extend.right)
+    ln
+
+if showWk and not na(wkStart) and wkStart != wkStart[1]
+    // Freeze last week's lines where that week ended, then draw this week's.
+    for ln in array.from(wlPH, wlPL, wl2H, wl2L)
+        if not na(ln)
+            line.set_extend(ln, extend.none)
+            line.set_x2(ln, time[1])
+    wlPH := wkNew(pwHigh, pwHiCol, pwHiSty)
+    wlPL := wkNew(pwLow, pwLoCol, pwLoSty)
+    wl2H := wkNew(w2High, w2HiCol, w2HiSty)
+    wl2L := wkNew(w2Low, w2LoCol, w2LoSty)
+    for ln in array.from(wlPH, wlPL, wl2H, wl2L)
+        if not na(ln)
+            wkLines.push(ln)
+    while wkLines.size() > 4 * wkKeep
+        line.delete(wkLines.shift())
+
+if showWk and wkLabels and barstate.islast
+    label.delete(wbPH)
+    label.delete(wbPL)
+    label.delete(wb2H)
+    label.delete(wb2L)
+    if not na(pwHigh)
+        wbPH := label.new(bar_index + 3, pwHigh, "PW High " + str.tostring(pwHigh, format.mintick), style=label.style_label_left, color=color.new(color.black, 100), textcolor=pwHiCol, size=size.small)
+    if not na(pwLow)
+        wbPL := label.new(bar_index + 3, pwLow, "PW Low " + str.tostring(pwLow, format.mintick), style=label.style_label_left, color=color.new(color.black, 100), textcolor=pwLoCol, size=size.small)
+    if not na(w2High)
+        wb2H := label.new(bar_index + 3, w2High, "2W High " + str.tostring(w2High, format.mintick), style=label.style_label_left, color=color.new(color.black, 100), textcolor=w2HiCol, size=size.small)
+    if not na(w2Low)
+        wb2L := label.new(bar_index + 3, w2Low, "2W Low " + str.tostring(w2Low, format.mintick), style=label.style_label_left, color=color.new(color.black, 100), textcolor=w2LoCol, size=size.small)
+
 // ─── JSON HELPERS ─────────────────────────────────────────────────────────────
 
 jS(string k, string v) =>
@@ -1258,6 +1364,9 @@ if canEnter
     ej += jN("thin_in_low", thInLo) + jN("thin_in_high", thInHi) + jN("thin_above_low", thAbLo) + jN("thin_above_high", thAbHi)
     ej += jN("thin_below_low", thBeLo) + jN("thin_below_high", thBeHi)
     ej += jS("shelves_all", vmZoneList("shelf")) + jS("thin_all", vmZoneList("thin"))
+    // Weekly levels (entry minus level, pts)
+    ej += jN("pw_high", pwHigh) + jN("pw_low", pwLow) + jN("w2_high", w2High) + jN("w2_low", w2Low)
+    ej += jN("pw_high_dist", close - pwHigh) + jN("pw_low_dist", close - pwLow) + jN("w2_high_dist", close - w2High) + jN("w2_low_dist", close - w2Low)
     ej += jB("vmap_long", vmLongNow) + jS("vmap_long_setup", vmLongA ? "A" : vmLongB ? "B" : "") + jI("vmap_long_bars_ago", recentBars(vmLongLastBar))
     ej += jS("vb_pivot_vol", pivVol) + jN("vb_pivot_z", pivZ) + jB("vb_pivot_held", pivHeld)
     ej += jI("vb_hold_bars_ago", recentBars(isL ? vbLastHoldBull : vbLastHoldBear)) + jI("vb_bubble_bars_ago", recentBars(vbLastBubble))
