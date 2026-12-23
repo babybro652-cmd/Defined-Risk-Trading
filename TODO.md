@@ -8,6 +8,8 @@ Newest decisions win; move finished items to Done with the date.
 
 ### This week (time-sensitive)
 - [ ] Explainer videos: ON HOLD (Tim 11/18). Tweak the volume-profile pilot with Tim this weekend (posts/media/explainers/volume-profile/volume-profile-voice.mp4) before anything posts. Don't schedule any explainer until he OKs it.
+- [ ] Elevate X Futures (Jay, support@) affiliate offer: Tim replied 12/23 asking for payout proof, agreement, rules. Waiting on Jay.
+- [ ] INDICATORS (plan 12/23: analysis/indicators/execution-plan-2026-12-23.md): skip all CRT Pro SHORTS now; longs + Div labels only. Thu 12/24 Jarvis checks alerts logged (re-create if not). Jarvis builds DRT One v1 by Sun 12/27; Tim installs it + 1 alert + tracker (15 min). VMap keeps logging; switch off in late Jan if VMap longs aren't positive. Column H retired for good (bar scoring replaces it).
 - [ ] END GOAL: one combined DRT indicator (best of CRT Pro, Div, Setups, Volume Bubbles). Div source saved 11/18 (pine/crt-divergence-sr.pine); alerts rebuilt 11/18 (CRT Pro, Div, Vol Bubbles). Needs first: tracking confirmed logging, ~100 more NY Div trades. Plan in .claude/agents/drt.md.
 - [ ] Indicator alerts: they had expired (logging stopped 11/19-11/20); Tim reset all alerts 11/23 to expire Wed 12/23/2026. Reminder set Mon 12/21 7:07 PM to renew. Older note: Fix indicator tracking (all trackers stopped 11/13). Drive folder "DRT Indicator Tracking (fix later)" https://drive.google.com/drive/folders/1ng3nQSXxSkII0SWvIQvqP75GHGL8pnOJ has every Pine + Apps Script file and a START HERE checklist. Copy CRT-Divergence-SR.pine from TradingView into it (not in repo). Decide: fix or retire CRT Setups Tracker.
 - [ ] Moved to Thu 11/19 (Money Plan updated): Verizon $282.99, Workspace $8.40. Also 11/19, no column/amount yet: PayPal card. Canva Pro PAID 11/19 ($15, Mastercard 2460; email 11/20 brief). Bison Green: Tim dropping it from the plan (11/16). Verizon: promise-to-pay $282.99 PAID 11/25 (Mastercard 2460, confirmation email). OneMain late Nov 1 payment $143.83 paid Thu 11/19 (Money Plan 11/17). 11/19 shows +$63.62 before those three.
@@ -44,7 +46,6 @@ Newest decisions win; move finished items to Done with the date.
 - [ ] Record Christina's video reply (script: posts/2026-11-07-christina-reply-script.md).
 - [ ] Post the paper-trade Skool recap (Tim posts).
 - [ ] Tracker logging: CRT Pro + Div alerts rebuilt 11/18 with 2FA on; Vol Bubbles tracker built, Tim to deploy (steps: integrations/volume-bubbles-tracker/README.md, also in the ALERTS doc in Drive).
-- [ ] Fill column H on Forward Test Log rows #139 and #140 (#140 → 7734; #139 → lowest low after 20:31 ET before the rally).
 - [ ] Check Lucid order history for the real September reset total (~$1,700 est).
 - [ ] Move off prop-firm resets to your own MES account (plan 10/1): paper trade first, catch up bills, then NinjaTrader Free, 1 MES, 4-pt stop (~$22). Don't fund until ready ($35 fee after 30 days idle).
 - [ ] Record Modules 4 and 5 (daily 8:13 PM reminder until Tim says done; course/module_4_liquidity_volume_v4.pptx, course/module_5_workflow_risk_v4.pptx; scripts course/scripts-m4-m5-v4.md). Decide the 3 items at the top of the scripts first.
