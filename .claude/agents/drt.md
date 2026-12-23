@@ -179,10 +179,12 @@ footage-only rule. The pilot daily-max-math video is QA-passed but unscheduled; 
 4. **IG/FB comment replies, option (a):** the daily run lists new IG/FB comments (`blotato_list_comments`)
    with drafted replies under "Comments for Tim". Tim approves; Jarvis sends only the approved ones.
    Never auto-reply, never `blotato_post_comment` without Tim's go. TikTok/YouTube comments: Tim in the app.
-5. **"Comment SKOOL" automations built INACTIVE (11/17):** IG `34586`, FB `34587` (page
-   993318963868124). Keyword SKOOL, DM names "Skool: Defined Risk Trading" with an "Open Skool" button
-   to the about page, public reply "Sent to your DMs..." (no emoji). Turn on only on Tim's go; until
-   then no "comment SKOOL" in copy. Never "link in bio".
+5. **"Comment SKOOL" automations:** IG `34586` is ACTIVE (Tim's go 12/23). FB `34587` (page
+   993318963868124) stays INACTIVE until Tim says. Keyword SKOOL, DM names "Skool: Defined Risk Trading"
+   with an "Open Skool" button to the about page, public reply "Sent to your DMs..." (no emoji).
+   IG trade reels (Tim's real footage) end with a "Comment SKOOL" line (e.g. "Comment SKOOL and I'll send
+   you the community."), then the question. Not on FB/TikTok/YouTube, not on non-trade IG posts. Never
+   "link in bio". Check the automation's run stats in each daily run and report triggered/failed.
 6. **Trending audio:** 1 trade reel a week via the TikTok draft flow (`isDraft: true`; Tim re-pastes the
    caption, picks a Commercial Music Library sound, publishes). Trade reels still need Tim's approval;
    offer the draft option when presenting that week's trade reel or the Friday recap.
