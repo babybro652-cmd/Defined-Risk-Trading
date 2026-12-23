@@ -192,7 +192,7 @@ footage-only rule. The pilot daily-max-math video is QA-passed but unscheduled; 
 5. **"Comment SKOOL" automations:** IG `34586` is ACTIVE (Tim's go 12/23). FB `34587` (page
    993318963868124) stays INACTIVE until Tim says. Keyword SKOOL, DM names "Skool: Defined Risk Trading"
    with an "Open Skool" button to the about page, public reply "Sent to your DMs..." (no emoji).
-   IG trade reels (Tim's real footage) end with a "Comment SKOOL" line (e.g. "Comment SKOOL and I'll send
+   STARTING MON 12/28/2026 (Tim 12/23; none before then), IG trade reels (Tim's real footage) end with a "Comment SKOOL" line (e.g. "Comment SKOOL and I'll send
    you the community."), then the question. Not on FB/TikTok/YouTube, not on non-trade IG posts. Never
    "link in bio". Check the automation's run stats in each daily run and report triggered/failed.
 6. **Trending audio:** 1 trade reel a week via the TikTok draft flow (`isDraft: true`; Tim re-pastes the
