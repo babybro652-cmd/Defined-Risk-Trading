@@ -13,7 +13,7 @@ Already running v5? Do not start over. Upgrade your live file in place with the 
 - PIT TRACKER: HOURS MISSED is now automatic (SUMIFS of ATTENDANCE by badge). HOURS MADE UP is gone (hours are not made up). HOURS BEHIND = HOURS MISSED. TRAINED HOURS = PIT HOURS minus HOURS BEHIND. New LAST ATTENDANCE (latest status and date), SO TRIPLE JACK and TTT CHECKLIST columns.
 - TRIPLE JACK: new machine, crosstrain only (no team needs it in ReqTable). Pick it in TRAINING FOR with HIRE TYPE CROSSTRAIN. Road test list Triple_Jack = the dry end rider pallet jack form (same corrections, auto fails, 25 min reference, retest rules). Freezer teams also get the dry Triple_Jack form (there is no freezer triple jack form).
 - TEAM TRAINER (teal): works like SUPERVISOR, picks a job in TRAINING FOR.
-- HIRE TYPE TRAIN THE TRAINER (orange): works like CROSSTRAIN (TEAM stays their real team, TRAINING FOR = what they will train on). TTT CHECKLIST tab with the 18 ADUSA steps; step 13 (safety cage and harness) is forklift only. COMPLETE shows when every needed step has a date; you still set COMP STATUS / PIT STATUS to COMPLETED yourself. The flow makes no road test rows for TRAIN THE TRAINER (they are already certified); set TTT_ROAD_TEST_ROWS = true in the script if you want them.
+- HIRE TYPE TRAIN THE TRAINER (orange): works like CROSSTRAIN (TEAM stays their real team, TRAINING FOR = what they will train on). TTT CHECKLIST tab with the 18 ADUSA steps; step 13 (safety cage and harness) is forklift only. COMPLETE shows when every needed step has a date; you still set COMP STATUS / PIT STATUS to COMPLETED yourself. Everyone takes a road test (Tim 12/23): the flow makes road test rows for TRAIN THE TRAINER too, from TRAINING FOR (TTT_ROAD_TEST_ROWS = true).
 - DASHBOARD: tardies, absences, hours missed (30 days and all time), attendance rows to check, Train the Trainer active and checklists complete (H3). TRAINER and TRIPLE JACK rows in the team, equipment and machine tables.
 
 ## Does the flow break when columns are added?
@@ -34,7 +34,7 @@ No. The flow has two steps: Run script, then post each message the script return
 What the upgrade does (and keeps):
 - Keeps every row on every tab. Nothing is deleted. It checks before adding, so running it twice changes nothing more.
 - Old typed HOURS MISSED totals (minus HOURS MADE UP) move to a hidden column HOURS MISSED BEFORE V6, so nobody's HOURS BEHIND changes. New missed time goes on ATTENDANCE. The summary lists those badges.
-- Old road tests that failed ONLY because of time (v5 rule) stay failed: the upgrade writes "Safety Absolute: Auto Fail - Exceeded the time limit (v5 rule, kept by the v6 upgrade)" in an empty ISSUE cell. The summary lists them. To turn one into a pass, clear that issue. (KEEP_OLD_TIME_FAILS = false at the top of the script skips this.)
+- Old road tests that failed ONLY because of time (v5 rule) flip to PASS under v6 (Tim 12/23, KEEP_OLD_TIME_FAILS = false). Rows where someone picked "Exceeded the time limit" by hand stay failed; clear that issue to pass them.
 - Removes "Exceeded the time limit" from the Road Test Corrections List, adds the Triple_Jack list (a copy of YOUR End_Rider_Pallet_Jack list, including lines you added).
 - LIST: PIT - Triple Jack phase, TRAINER team, TRAIN THE TRAINER hire type, Triple_Jack PIT type and time-limit row, TRIPLE JACK equipment and TRAINING FOR, ReqTable TRIPLE JACK column with TRAINER (no X) and TRIPLE JACK (X) rows, the leave setting and the attendance / TTT lists.
 - Rewrites the formulas that change (by column name): REQ KEY, REQ ROW, REQUIRED, SIGNED, MISSING, SIGN-OFF CHECK, PIT HOURS, HOURS MISSED, HOURS BEHIND and the new columns on PIT TRACKER; TIME LIMIT, MACHINE, OVER TIME, AUTO FAIL, MACHINE RESULT and ROW SUMMARY on the Corrections Log.
@@ -45,7 +45,7 @@ What the upgrade does (and keeps):
 1. MOVED TO PIT: stamps HIRE DATE + 1 day when HIRE DATE is filled and MOVED TO PIT is blank (same as v5).
 2. PIT STATUS: ON SCHEDULE turns IN PROGRESS when HOURS BEHIND (= HOURS MISSED from ATTENDANCE) reaches 8, and back to ON SCHEDULE if an attendance row is fixed and it drops under 8. It never touches NOT STARTED, ON HOLD, ON LEAVE, COMPLETED or NOT APPLICABLE.
 3. STATUS DATE: stamps date and time when COMP STATUS turns COMPLETED, TERMINATED or JOB CHANGED.
-4. CORRECTIONS LOG rows: road test 1 for every required machine (TRAINING FOR when filled, else TEAM; CROSSTRAIN and TRAIN THE TRAINER always use TRAINING FOR; TRIPLE JACK = Triple_Jack); road test 2 only for machines that failed. None for TRAIN THE TRAINER unless TTT_ROAD_TEST_ROWS = true. It never deletes a row.
+4. CORRECTIONS LOG rows: road test 1 for every required machine (TRAINING FOR when filled, else TEAM; CROSSTRAIN and TRAIN THE TRAINER always use TRAINING FOR; TRIPLE JACK = Triple_Jack); road test 2 only for machines that failed. TRAIN THE TRAINER gets rows too (TTT_ROAD_TEST_ROWS = true). It never deletes a row.
 5. INCIDENTS: fills DATE, LOCATION and EQUIPMENT if blank (PIT - Triple Jack phase = TRIPLE JACK).
 6. ATTENDANCE: fills a blank DATE with today. No Teams messages for attendance.
 7. Teams messages (each once): ROAD TEST SCHEDULED / RESCHEDULED, ROAD TEST FAIL (now with a Time line), PIT SIGN-OFF COMPLETE.
@@ -76,7 +76,7 @@ function main(workbook: ExcelScript.Workbook): string[] {
   const OFFSET_HOURS: number = -5; // Eastern Standard Time. Change to -4 from mid-March to early November.
   const BR: string = "<br>"; // line break in Teams. If Teams shows "<br>" as text, change to "\n".
   const BEHIND_LIMIT: number = 8; // hours behind that turn ON SCHEDULE into IN PROGRESS
-  const TTT_ROAD_TEST_ROWS: boolean = false; // true = also make road test rows for TRAIN THE TRAINER (like CROSSTRAIN)
+  const TTT_ROAD_TEST_ROWS: boolean = true; // true = also make road test rows for TRAIN THE TRAINER (like CROSSTRAIN)
   const XHIRE: string[] = ["CROSSTRAIN", "TRAIN THE TRAINER"]; // keep their real TEAM, use TRAINING FOR
   const now: number = (Date.now() + OFFSET_HOURS * 3600000) / 86400000 + 25569;
   const today: number = Math.floor(now);
@@ -392,7 +392,7 @@ function main(workbook: ExcelScript.Workbook): string[] {
   // PIT Tracker: upgrade a LIVE v5 workbook to v6 in place (12/23/2026). Run ONCE by hand (Automate > New script >
   // paste > Run), on the real file, after making a copy. Every row stays. Safe to run again: it checks before adding.
   // Columns are found by their header names, never by fixed letters.
-  const KEEP_OLD_TIME_FAILS: boolean = true; // true = road tests that failed ONLY for time under v5 stay failed (history)
+  const KEEP_OLD_TIME_FAILS: boolean = false; // true = road tests that failed ONLY for time under v5 stay failed (history)
   type Cell = string | number | boolean;
   type Row = Cell[];
   const out: string[] = [];

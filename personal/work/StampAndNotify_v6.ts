@@ -3,7 +3,7 @@ function main(workbook: ExcelScript.Workbook): string[] {
   const OFFSET_HOURS: number = -5; // Eastern Standard Time. Change to -4 from mid-March to early November.
   const BR: string = "<br>"; // line break in Teams. If Teams shows "<br>" as text, change to "\n".
   const BEHIND_LIMIT: number = 8; // hours behind that turn ON SCHEDULE into IN PROGRESS
-  const TTT_ROAD_TEST_ROWS: boolean = false; // true = also make road test rows for TRAIN THE TRAINER (like CROSSTRAIN)
+  const TTT_ROAD_TEST_ROWS: boolean = true; // true = also make road test rows for TRAIN THE TRAINER (like CROSSTRAIN)
   const XHIRE: string[] = ["CROSSTRAIN", "TRAIN THE TRAINER"]; // keep their real TEAM, use TRAINING FOR
   const now: number = (Date.now() + OFFSET_HOURS * 3600000) / 86400000 + 25569;
   const today: number = Math.floor(now);

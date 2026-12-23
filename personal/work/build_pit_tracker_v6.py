@@ -1654,7 +1654,7 @@ flow = [
     ("  HIRE TYPE CROSSTRAIN and TRAIN THE TRAINER always use TRAINING FOR. TRIPLE JACK has no team X: crosstrain only.", None),
     ("- Attendance: HOURS MISSED = SUMIFS of ATTENDANCE by badge. HOURS BEHIND = HOURS MISSED (no made-up hours).", None),
     ("  PIT HOURS = weekdays from the day after hire x 8, minus OFF / ON LEAVE weekdays (HOURS PAUSED). TRAINED HOURS = PIT HOURS - HOURS BEHIND.", None),
-    ("- TTT: the flow makes no road test rows for TRAIN THE TRAINER (they are already certified). Change TTT_ROAD_TEST_ROWS in the script to true if they need one.", None),
+    ("- TTT: everyone takes a road test (Tim 12/23); the flow makes road test rows for TRAIN THE TRAINER from TRAINING FOR.", None),
     ("- If the flow fails: open it > Run history > the failed run shows the step and the error.", None),
     ("", None),
     ("F. UPGRADE A LIVE v5 FILE TO v6 (one time, on your real file; nothing is rebuilt, every row stays)", BOLD),

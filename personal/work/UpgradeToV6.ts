@@ -2,7 +2,7 @@ function main(workbook: ExcelScript.Workbook): string[] {
   // PIT Tracker: upgrade a LIVE v5 workbook to v6 in place (12/23/2026). Run ONCE by hand (Automate > New script >
   // paste > Run), on the real file, after making a copy. Every row stays. Safe to run again: it checks before adding.
   // Columns are found by their header names, never by fixed letters.
-  const KEEP_OLD_TIME_FAILS: boolean = true; // true = road tests that failed ONLY for time under v5 stay failed (history)
+  const KEEP_OLD_TIME_FAILS: boolean = false; // true = road tests that failed ONLY for time under v5 stay failed (history)
   type Cell = string | number | boolean;
   type Row = Cell[];
   const out: string[] = [];
