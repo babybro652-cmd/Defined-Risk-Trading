@@ -217,11 +217,20 @@ def build(slate, log):
     save(os.path.join(DATA, 'rosters.json'), {str(k): v for k, v in roster.items()})
 
     # stats API
-    tsum = {s: {abbr_by_name.get(t['teamFullName'], t['teamFullName']): t for t in stats_api('team/summary', s)}
-            for s in (LAST, CUR)}
-    pptoi = {s: {t['playerId']: t['ppTimeOnIcePerGame'] for t in stats_api('skater/timeonice', s)} for s in (LAST, CUR)}
-    gsum = {s: {g['playerId']: g for g in stats_api('goalie/summary', s)} for s in (LAST, CUR)}
-    save(os.path.join(DATA, 'stats_api.json'), {'team': tsum, 'pptoi': pptoi, 'goalie': gsum})
+    try:
+        tsum = {s: {abbr_by_name.get(t['teamFullName'], t['teamFullName']): t for t in stats_api('team/summary', s)}
+                for s in (LAST, CUR)}
+        pptoi = {s: {t['playerId']: t['ppTimeOnIcePerGame'] for t in stats_api('skater/timeonice', s)} for s in (LAST, CUR)}
+        gsum = {s: {g['playerId']: g for g in stats_api('goalie/summary', s)} for s in (LAST, CUR)}
+        save(os.path.join(DATA, 'stats_api.json'), {'team': tsum, 'pptoi': pptoi, 'goalie': gsum})
+    except RuntimeError as e:
+        # 12/23/26: api.nhle.com/stats/rest started answering 400 "Unsupported request (SEASON)".
+        # Fall back to the last cached pull (GA/G, SA/G, PK%, PP TOI, goalie SV%) so the tab still builds.
+        log(f'stats API down ({e}); using cached data/stats_api.json')
+        c = json.load(open(os.path.join(DATA, 'stats_api.json')))
+        tsum = c['team']
+        pptoi = {s: {int(k): v for k, v in d.items()} for s, d in c['pptoi'].items()}
+        gsum = {s: {int(k): v for k, v in d.items()} for s, d in c['goalie'].items()}
 
     # injuries (ESPN)
     inj = {}

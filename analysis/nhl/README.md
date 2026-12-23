@@ -91,3 +91,9 @@ in `out/startool/star_bomb.txt` (`date|AWAY @ HOME|star,star|bomb,bomb`; last na
   goalie summary (SV%).
 - Daily Faceoff `dailyfaceoff.com/starting-goalies/<date>` (page JSON) for probable goalies.
 - ESPN `site.api.espn.com/apis/site/v2/sports/hockey/nhl/injuries`.
+
+## Stats API outage (12/23/26)
+
+`api.nhle.com/stats/rest` started answering 400 "Unsupported request (SEASON)" for every season query. The builder now
+falls back to the last cached `data/stats_api.json` (12/16 pull) for GA/G, SA/G, PK%, PP TOI and goalie SV%, and logs
+"stats API down". Game logs, rosters, goalies and injuries still refresh. Recheck the API on the next run.

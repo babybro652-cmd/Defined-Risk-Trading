@@ -70,13 +70,15 @@ Best player + method (fair price; bet only if the book pays more):
 - LAL @ DEN 9:00 ET: Walker Kessler vs Nikola Jokic; away wins tip 60%, away scores first 54%; raw tip 69% (before the 12/13 calibration)
 
 <!-- parlays:begin -->
-## Parlays 2026-12-19 (2-3 legs, $0.10 to $0.20)
+## Parlays 2026-12-26 (2-3 legs, $0.10 to $0.20)
 
 Only categories that beat their price season to date: NBA 3+ threes, NHL 3+ SOG, NFL receptions, soccer 1+ shot on target. No points overs, no first basket / first goal / anytime goal legs. Fair = product of the leg chances (no correlation boost). Take only at the minimum price or longer (fair with a 10% cushion). Legs from the same game are correlated and marked.
 
-### NBA
-- **2-leg #1:** Nickeil Alexander-Walker 3+ threes (60%, ORL @ ATL) + Brandon Miller 3+ threes (57%, POR @ CHA). Fair +191 (34%); take +220 or longer.
-- **2-leg #2:** Desmond Bane 3+ threes (58%, ORL @ ATL) + Brandon Miller 3+ threes (57%, POR @ CHA). Fair +203 (33%); take +233 or longer.
-- **2-leg #3:** Nickeil Alexander-Walker 3+ threes (60%, ORL @ ATL) + Desmond Bane 3+ threes (58%, ORL @ ATL). Fair +185 (35%); take +214 or longer; same game, correlated, fair price is optimistic.
+### NHL
+- **2-leg #1:** Alex DeBrincat 3+ SOG (71%, DET @ NSH) + David Pastrnak 3+ SOG (69%, NYI @ BOS). Fair +105 (49%); take +125 or longer.
+- **2-leg #2:** Alex DeBrincat 3+ SOG (71%, DET @ NSH) + Brady Tkachuk 3+ SOG (68%, TBL @ FLA). Fair +106 (49%); take +127 or longer.
+- **2-leg #3:** David Pastrnak 3+ SOG (69%, NYI @ BOS) + Brady Tkachuk 3+ SOG (68%, TBL @ FLA). Fair +112 (47%); take +134 or longer.
+- **3-leg #4:** Matt Boldy 3+ SOG (68%, WPG @ MIN) + Jack Hughes 3+ SOG (68%, NJD @ BUF) + Macklin Celebrini 3+ SOG (65%, VGK @ SJS). Fair +232 (30%); take +265 or longer.
+- **3-leg #5:** Matt Boldy 3+ SOG (68%, WPG @ MIN) + Jack Hughes 3+ SOG (68%, NJD @ BUF) + Zach Werenski 3+ SOG (64%, CBJ @ WSH). Fair +233 (30%); take +267 or longer.
 
 <!-- parlays:end -->
