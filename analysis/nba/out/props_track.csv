@@ -1069,9 +1069,9 @@ date,sport,model,game,market,pick,line,rank,inputs,model_p,fair,take_at,book_pri
 2026-12-23,NBA,nba_team_fb,CHA @ ORL,Team first basket,"#1: Grayson Allen team first basket (CHA), 7:00 PM ET (fair +305, take +386; FT counts)",,1,team_share=0.247; inj=-,0.2469,+305,+386,+410,,Pick,,,,live
 2026-12-23,NBA,nba_team_fb,CHA @ ORL,Team first basket,"#2: Brandon Miller team first basket (CHA), 7:00 PM ET (fair +381, take +477; FT counts)",,2,team_share=0.208; inj=-,0.2081,+381,+477,+260,,Pick,,,,live
 2026-12-23,NBA,nba_team_fb,CLE @ WSH,Team first basket,"#1: Anthony Davis team first basket (WSH), 7:00 PM ET (fair +195, take +255; FT counts)",,1,team_share=0.339; inj=Day-To-Day,0.3385,+195,+255,,,Pick,,,,live
-2026-12-23,NBA,nba_team_fb,CLE @ WSH,Team first basket,"#2: Alex Sarr team first basket (WSH), 7:00 PM ET (fair +427, take +532; FT counts)",,2,team_share=0.190; inj=-,0.1899,+427,+532,,,Pick,,,,live
-2026-12-23,NBA,nba_team_fb,CLE @ WSH,Team first basket,"#1: Evan Mobley team first basket (CLE), 7:00 PM ET (fair +279, take +355; FT counts)",,1,team_share=0.264; inj=-,0.2637,+279,+355,,,Pick,,,,live
-2026-12-23,NBA,nba_team_fb,CLE @ WSH,Team first basket,"#2: Jarrett Allen team first basket (CLE), 7:00 PM ET (fair +298, take +377; FT counts)",,2,team_share=0.252; inj=-,0.2515,+298,+377,,,Pick,,,,live
+2026-12-23,NBA,nba_team_fb,CLE @ WSH,Team first basket,"#2: Alex Sarr team first basket (WSH), 7:00 PM ET (fair +427, take +532; FT counts)",,2,team_share=0.190; inj=-,0.1899,+427,+532,+290,,Pick,,,,live
+2026-12-23,NBA,nba_team_fb,CLE @ WSH,Team first basket,"#1: Evan Mobley team first basket (CLE), 7:00 PM ET (fair +279, take +355; FT counts)",,1,team_share=0.264; inj=-,0.2637,+279,+355,+230,,Pick,,,,live
+2026-12-23,NBA,nba_team_fb,CLE @ WSH,Team first basket,"#2: Jarrett Allen team first basket (CLE), 7:00 PM ET (fair +298, take +377; FT counts)",,2,team_share=0.252; inj=-,0.2515,+298,+377,+280,,Pick,,,,live
 2026-12-23,NBA,nba_team_fb,POR @ BOS,Team first basket,"#1: Paul George team first basket (BOS), 7:30 PM ET (fair +251, take +321; FT counts)",,1,team_share=0.285; inj=-,0.2851,+251,+321,+290,,Pick,,,,live
 2026-12-23,NBA,nba_team_fb,POR @ BOS,Team first basket,"#2: Jayson Tatum team first basket (BOS), 7:30 PM ET (fair +334, take +421; FT counts)",,2,team_share=0.230; inj=-,0.2303,+334,+421,+170,,Pick,,,,live
 2026-12-23,NBA,nba_team_fb,POR @ BOS,Team first basket,"#1: Donovan Clingan team first basket (POR), 7:30 PM ET (fair +305, take +386; FT counts)",,1,team_share=0.247; inj=-,0.2470,+305,+386,+270,,Pick,,,,live

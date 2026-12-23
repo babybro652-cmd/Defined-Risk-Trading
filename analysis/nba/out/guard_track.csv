@@ -146,7 +146,7 @@ date,game,scope,team,player,pos,model_pct,fair,take_at,fd_price,first_scorer,res
 2026-12-23,CHI@MIA,team,MIA,Klay Thompson,G,19.3,+419,+523,+450,,
 2026-12-23,CLE@WSH,game,CLE,Donovan Mitchell,G,10.6,+842,+1030,+950,,
 2026-12-23,CLE@WSH,team,CLE,Donovan Mitchell,G,19.7,+407,+509,+480,,
-2026-12-23,CLE@WSH,team,WSH,Trae Young,G,11.6,+762,+934,,,
+2026-12-23,CLE@WSH,team,WSH,Trae Young,G,11.6,+762,+934,+350,,
 2026-12-23,DAL@SAC,game,SAC,Darius Acuff Jr.,G,7.9,+1163,+1415,+700,,
 2026-12-23,DAL@SAC,team,SAC,Darius Acuff Jr.,G,16.6,+501,+622,+290,,
 2026-12-23,DEN@LAL,game,LAL,Luka Doncic,G,21.4,+366,+460,+370,,

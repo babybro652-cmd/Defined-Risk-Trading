@@ -8,12 +8,12 @@ Tip winner scores first 66% (25-26).
 - **First basket: Alperen Sengun** (HOU @ PHI 7:30). Est 17% (fair +501; old model 13%; tip jumper x1.2 if his team wins the tip; chain model): HOU scores first 55%; first pts 20/72 and first shot 23/72 starts 25-26, 5/26 26-27, first 3 FGA 0.84 per start, FG 54%; PHI vs C x1.11
 - **First basket: Devin Booker** (PHX vs IND 9:00). Est 16% (fair +519; old model 13%; chain model): PHX scores first 52%; first pts 19/67 and first shot 12/67 starts 25-26, 8/29 26-27, first 3 FGA 0.79 per start, FG 45%; IND vs G x0.91
 - **First basket: Cooper Flagg** (DAL @ SAC 10:00). Est 16% (fair +536; old model 13%; chain model): DAL scores first 52%; first pts 17/70 and first shot 16/70 starts 25-26, 9/27 26-27, first 3 FGA 0.72 per start, FG 48%; SAC vs F x1.08; Kyrie Irving out (29% share spread to the rest)
-- **First basket: Anthony Davis** (WSH vs CLE 7:00). Est 16% (fair +540; old model 11%; tip jumper x1.2 if his team wins the tip; chain model): WSH scores first 46%; first pts 5/20 and first shot 7/20 starts 25-26, 9/26 26-27, first 3 FGA 0.89 per start, FG 52%; CLE vs F x1.01; Day-To-Day
 - **First basket: Nikola Jokic** (DEN @ LAL 10:00). Est 15% (fair +545; old model 14%; tip jumper x1.2 if his team wins the tip; chain model): DEN scores first 47%; first pts 20/66 and first shot 18/66 starts 25-26, 8/27 26-27, first 3 FGA 0.69 per start, FG 54%; LAL vs C x0.85
+- **First basket: Domantas Sabonis** (SAC vs DAL 10:00). Est 15% (fair +557; old model 13%; tip jumper x1.2 if his team wins the tip; chain model): SAC scores first 48%; first pts 4/15 and first shot 5/15 starts 25-26, 9/27 26-27, first 3 FGA 0.69 per start, FG 57%; DAL vs F x1.00
 - **Team first basket: Luka Doncic** (LAL vs DEN). Model share of LAL's first points 40% (old 37%); raw 25-26 22/65, first shot 33/65, FG 47%
 - **Team first basket: Victor Wembanyama** (SA @ BKN). Model share of SA's first points 40% (old 38%); raw 25-26 24/57, first shot 22/57, FG 52%; De'Aaron Fox out (26% share spread to the rest)
 - **Team first basket: Bam Adebayo** (MIA vs CHI). Model share of MIA's first points 39% (old 31%); raw 25-26 23/73, first shot 33/73, FG 48%
-- **Team first basket: Anthony Davis** (WSH vs CLE). Model share of WSH's first points 34% (old 24%); raw 25-26 5/20, first shot 7/20, FG 52%
+- **Team first basket: Nikola Jokic** (DEN @ LAL). Model share of DEN's first points 33% (old 29%); raw 25-26 20/66, first shot 18/66, FG 54%
 - **Over 2.5 threes: Luka Doncic** (LAL vs DEN). Over 2.5 in 79% of starts (blend); last 5 starts 25-26: 1 6 5 4 3; fair -372 is shorter than -300, so take over 3.5 instead (61%, fair -158)
 - **Over 2.5 threes: Stephen Curry** (GS @ LAC). Over 2.5 in 79% of starts (blend); last 5 starts 25-26: 4 2 4 4 3; fair -368 is shorter than -300, so take over 3.5 instead (64%, fair -178)
 - **Over 24.5 points: Shai Gilgeous-Alexander** (OKC @ NO). Over 24.5 in 84% of starts (blend); last 5 starts 25-26: 20 25 20 28 47; singles only, never in a parlay
@@ -31,9 +31,9 @@ Tip winner scores first 66% (25-26).
 - CHA @ ORL 7:00: tip ORL 62% (Ryan Kalkbrenner vs Wendell Carter Jr.); CHA scores first 45%
   - ORL: 1st-shot pick Desmond Bane 13% (fair +672; scores on ORL's first shot 12%); 2nd-chance pick Wendell Carter Jr. 13% (fair +665; after a miss 13%)
   - CHA: 1st-shot pick Grayson Allen 11% (fair +796; scores on CHA's first shot 12%); 2nd-chance pick Coby White 9% (fair +1037; after a miss 12%)
-- CLE @ WSH 7:00: tip CLE 54% (Jarrett Allen vs Anthony Davis); CLE scores first 54%
-  - CLE: 1st-shot pick Evan Mobley 14% (fair +604; scores on CLE's first shot 14%); 2nd-chance pick Jarrett Allen 14% (fair +638; after a miss 13%)
-  - WSH: 1st-shot pick Anthony Davis 16% (fair +540; scores on WSH's first shot 14%); 2nd-chance pick Alex Sarr 9% (fair +1042; after a miss 11%)
+- CLE @ WSH 7:00: tip CLE 59% (Jarrett Allen vs Alex Sarr); CLE scores first 57%
+  - CLE: 1st-shot pick Evan Mobley 15% (fair +568; scores on CLE's first shot 14%); 2nd-chance pick Jarrett Allen 14% (fair +598; after a miss 13%)
+  - WSH: 1st-shot pick AJ Dybantsa 10% (fair +876; scores on WSH's first shot 10%); 2nd-chance pick Alex Sarr 11% (fair +787; after a miss 14%)
 - POR @ BOS 7:30: tip POR 60% (Donovan Clingan vs Neemias Queta); POR scores first 52%
   - POR: 1st-shot pick Jrue Holiday 13% (fair +695; scores on POR's first shot 12%); 2nd-chance pick Donovan Clingan 13% (fair +676; after a miss 16%)
   - BOS: 1st-shot pick Paul George 14% (fair +633; scores on BOS's first shot 14%); 2nd-chance pick Neemias Queta 9% (fair +982; after a miss 14%)
@@ -78,7 +78,7 @@ Dunk/layup includes tip-ins and putbacks; 2pt jumper includes floaters and hooks
 
 - DET @ ATL 7:00: first points Dunk/layup 40% (+148), 2pt jumper 23% (+343), 3-pointer 22% (+347), Free throw 15% (+579); first basket Dunk/layup 47% (+112), 2pt jumper 26% (+286), 3-pointer 27% (+271)
 - CHA @ ORL 7:00: first points Dunk/layup 40% (+149), 2pt jumper 24% (+315), 3-pointer 28% (+252), Free throw 7% (+1279); first basket Dunk/layup 42% (+140), 2pt jumper 26% (+280), 3-pointer 32% (+213)
-- CLE @ WSH 7:00: first points Dunk/layup 30% (+229), 2pt jumper 30% (+238), 3-pointer 25% (+294), Free throw 15% (+583); first basket Dunk/layup 35% (+186), 2pt jumper 34% (+193), 3-pointer 31% (+223)
+- CLE @ WSH 7:00: first points Dunk/layup 30% (+228), 2pt jumper 30% (+237), 3-pointer 25% (+295), Free throw 15% (+588); first basket Dunk/layup 35% (+186), 2pt jumper 34% (+194), 3-pointer 31% (+222)
 - POR @ BOS 7:30: first points Dunk/layup 30% (+228), 2pt jumper 23% (+339), 3-pointer 34% (+196), Free throw 13% (+674); first basket Dunk/layup 33% (+200), 2pt jumper 26% (+285), 3-pointer 41% (+146)
 - SA @ BKN 7:30: first points Dunk/layup 38% (+161), 2pt jumper 22% (+363), 3-pointer 26% (+287), Free throw 14% (+604); first basket Dunk/layup 44% (+127), 2pt jumper 24% (+324), 3-pointer 32% (+209)
 - CHI @ MIA 7:30: first points Dunk/layup 37% (+171), 2pt jumper 18% (+457), 3-pointer 31% (+218), Free throw 14% (+630); first basket Dunk/layup 44% (+128), 2pt jumper 21% (+383), 3-pointer 36% (+182)
@@ -111,7 +111,7 @@ Best player + method (fair price; bet only if the book pays more):
 
 - DET @ ATL 7:00 ET: John Collins vs Onyeka Okongwu; away wins tip 47%, away scores first 50%; raw tip 45% (before the 12/13 calibration)
 - CHA @ ORL 7:00 ET: Ryan Kalkbrenner vs Wendell Carter Jr.; away wins tip 38%, away scores first 45%; raw tip 27% (before the 12/13 calibration)
-- CLE @ WSH 7:00 ET: Jarrett Allen vs Anthony Davis; away wins tip 54%, away scores first 54%; raw tip 58% (before the 12/13 calibration)
+- CLE @ WSH 7:00 ET: Jarrett Allen vs Alex Sarr; away wins tip 59%, away scores first 57%; raw tip 67% (before the 12/13 calibration)
 - POR @ BOS 7:30 ET: Donovan Clingan vs Neemias Queta; away wins tip 60%, away scores first 52%; raw tip 69% (before the 12/13 calibration)
 - SA @ BKN 7:30 ET: Victor Wembanyama vs Day'Ron Sharpe; away wins tip 74%, away scores first 60%; raw tip 89% (before the 12/13 calibration)
 - CHI @ MIA 7:30 ET: Nic Claxton vs Bam Adebayo; away wins tip 45%, away scores first 46%; raw tip 40% (before the 12/13 calibration)
