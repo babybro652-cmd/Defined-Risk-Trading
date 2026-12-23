@@ -39,6 +39,12 @@ Every payload has `"source":"drt-one"` and `"version":"drt-one-v1"`.
   Entry Zone (poc / shelf / thin / none), Zone Status (the VMap table's words), Shelf Pos (top_edge,
   bottom_edge, middle, inside, none), In Thin, Signal Zone (CRT: what the sweep wick traded through; Div: zone
   at the pivot), Asia POC and distance.
+- **Profile levels (added 12/23):** Profile High / Low and Profile Start (the main map's range and start at
+  entry), Asia High / Low. Shelf In / Above / Below (low and high of the shelf the entry is in, the nearest
+  shelf fully above and fully below; blank if none). Same three for Thin. **All Shelves** and **All Thin** list
+  every current zone as `lo-hi;lo-hi` (low to high). Cap: 20 zones per list (setting "Log: max zones per
+  list", group 7). Levels sit on the 1 pt row grid, so no rounding is needed. Lists keep the full ENTRY alert
+  around 2.5k characters; if TradingView ever cuts an alert short (Log shows `NOT JSON`), lower the cap.
 - **VMap tag:** VMap Long (bar) = VMap's Setup A or B long condition on the entry bar, its setup letter, bars
   since the last one (within 30 bars) and **VMap Long Recent** yes/no.
 - **Volume Bubbles tags:** VB Pivot Vol (strong / weak / none, at the pivot confirmed on the entry bar; for

@@ -137,6 +137,7 @@ aRoomOn = input.bool(true, "A: skip when the POC is too close ahead", group=grpV
 aRoom = input.float(3.5, "A: min room to the POC ahead (pts)", minval=0, step=0.25, group=grpVt)
 bTouch = input.float(1.0, "B: POC touch distance (pts)", minval=0, step=0.25, group=grpVt)
 bUseTime = input.bool(true, "B: only inside the VMap session", group=grpVt)
+zoneListCap = input.int(20, "Log: max zones per list (shelves_all / thin_all)", minval=1, maxval=40, group=grpVt)
 tagLook = input.int(30, "Recent = within this many bars", minval=1, maxval=200, group=grpVt, tooltip="For the vmap_long, vb_hold and vb_bubble 'bars ago' tags.")
 
 grpVb = "8. Volume Bubbles / FVG tags (logged only)"
@@ -361,6 +362,8 @@ var int vmStart = na
 var int vmEnd = na
 var int lvlEnd = na
 var float asiaPoc = na
+var float asiaLo = na
+var float asiaHi = na
 var int asiaEnd = na
 var zTop = array.new<float>()
 var zBot = array.new<float>()
@@ -573,6 +576,8 @@ if (devLive and barstate.islast) or devEnded
 if asiaDone
     [aPoc, aLo, aHi] = vmBuild(asiaProf, asiaKMin, asiaKMax, aTop, aBot, aType)
     asiaPoc := aPoc
+    asiaLo := aLo
+    asiaHi := aHi
     asiaEnd := vmEndOf(asiaDoneT)
     vmDraw(asiaDoneT, asiaEnd, asiaPoc, aTop, aBot, aType, asiaBoxes, asiaLines, asiaLabels, true)
 asiaActive = vmAsia and not na(asiaEnd) and time < asiaEnd and not na(asiaPoc)
@@ -784,6 +789,44 @@ vmShelfPos(float p) =>
                     pad = (ztp - zb) * (100 - aMidPct) / 200
                     r := p > zb + pad and p < ztp - pad ? "middle" : "inside"
     r
+
+// Zone levels for the log: the zone of type tp ("shelf" / "thin") that p is in,
+// and the nearest one fully above and fully below p. Returns
+// [inLo, inHi, abLo, abHi, beLo, beHi]; na where there is none.
+vmZoneLevels(float p, string tp) =>
+    float inLo = na
+    float inHi = na
+    float abLo = na
+    float abHi = na
+    float beLo = na
+    float beHi = na
+    if vmActive
+        for [i, zt] in zType
+            if zt == tp
+                zb = zBot.get(i)
+                ztp = zTop.get(i)
+                if p >= zb and p <= ztp
+                    inLo := zb
+                    inHi := ztp
+                else if zb > p and (na(abLo) or zb < abLo)
+                    abLo := zb
+                    abHi := ztp
+                else if ztp < p and (na(beHi) or ztp > beHi)
+                    beLo := zb
+                    beHi := ztp
+    [inLo, inHi, abLo, abHi, beLo, beHi]
+
+// All current zones of type tp as "lo-hi;lo-hi" (low to high in map order),
+// capped at zoneListCap zones to keep the alert small.
+vmZoneList(string tp) =>
+    string out = ""
+    int n = 0
+    if vmActive
+        for [i, zt] in zType
+            if zt == tp and n < zoneListCap
+                out += (n > 0 ? ";" : "") + str.tostring(zBot.get(i), "#.##") + "-" + str.tostring(zTop.get(i), "#.##")
+                n += 1
+    out
 
 vmInThin(float p) =>
     bool r = false
@@ -1205,6 +1248,16 @@ if canEnter
     ej += jB("at_poc", atPoc) + jS("poc_side", pocSide) + jN("poc_ahead_pts", pocAhead) + jS("entry_zone", vmZoneAt(close))
     ej += jS("zone_status", vmStatus(close)) + jS("shelf_pos", vmShelfPos(close)) + jB("in_thin", vmInThin(close)) + jS("signal_zone", sigZone)
     ej += jN("asia_poc", asiaActive ? asiaPoc : na) + jN("asia_poc_dist_pts", asiaD)
+    ej += jN("asia_high", asiaActive ? asiaHi : na) + jN("asia_low", asiaActive ? asiaLo : na)
+    // Profile range and every shelf / thin level, for later testing
+    [shInLo, shInHi, shAbLo, shAbHi, shBeLo, shBeHi] = vmZoneLevels(close, "shelf")
+    [thInLo, thInHi, thAbLo, thAbHi, thBeLo, thBeHi] = vmZoneLevels(close, "thin")
+    ej += jN("prof_high", vmActive ? vmHigh : na) + jN("prof_low", vmActive ? vmLow : na) + jS("prof_start", vmActive ? etStamp(vmStart) : "")
+    ej += jN("shelf_in_low", shInLo) + jN("shelf_in_high", shInHi) + jN("shelf_above_low", shAbLo) + jN("shelf_above_high", shAbHi)
+    ej += jN("shelf_below_low", shBeLo) + jN("shelf_below_high", shBeHi)
+    ej += jN("thin_in_low", thInLo) + jN("thin_in_high", thInHi) + jN("thin_above_low", thAbLo) + jN("thin_above_high", thAbHi)
+    ej += jN("thin_below_low", thBeLo) + jN("thin_below_high", thBeHi)
+    ej += jS("shelves_all", vmZoneList("shelf")) + jS("thin_all", vmZoneList("thin"))
     ej += jB("vmap_long", vmLongNow) + jS("vmap_long_setup", vmLongA ? "A" : vmLongB ? "B" : "") + jI("vmap_long_bars_ago", recentBars(vmLongLastBar))
     ej += jS("vb_pivot_vol", pivVol) + jN("vb_pivot_z", pivZ) + jB("vb_pivot_held", pivHeld)
     ej += jI("vb_hold_bars_ago", recentBars(isL ? vbLastHoldBull : vbLastHoldBear)) + jI("vb_bubble_bars_ago", recentBars(vbLastBubble))

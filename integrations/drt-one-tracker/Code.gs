@@ -13,7 +13,9 @@
  * tf, event, id, setup, side, time in ET "yyyy-MM-dd HH:mm"):
  *   ENTRY  entry, sl, tp, tp_1r, risk_pts, target_pts, contracts, trade_no,
  *          day_pnl_before, also, signal_price, signal_time, ref_high, ref_low,
- *          rsi, plus the Volume Map / VMap / Volume Bubbles tags (see FIELDS)
+ *          rsi, plus the Volume Map / VMap / Volume Bubbles tags and the profile
+ *          levels (profile high/low, shelf and thin zones in/above/below,
+ *          shelves_all / thin_all as "lo-hi;lo-hi"; see FIELDS)
  *   TP     level "1R" (tracking only, trade stays open) or "TARGET" (closes)
  *   STOP   closes at the stop
  *   EXIT   reason "EOD" (flat at 16:00 or a session gap)
@@ -51,6 +53,15 @@ var FIELDS = [
   ["At POC", "at_poc"], ["POC Side", "poc_side"], ["POC Ahead (pts)", "poc_ahead_pts"], ["Entry Zone", "entry_zone"],
   ["Zone Status", "zone_status"], ["Shelf Pos", "shelf_pos"], ["In Thin", "in_thin"], ["Signal Zone", "signal_zone"],
   ["Asia POC", "asia_poc"], ["Asia POC Dist (pts)", "asia_poc_dist_pts"],
+  ["Asia High", "asia_high"], ["Asia Low", "asia_low"],
+  ["Profile High", "prof_high"], ["Profile Low", "prof_low"], ["Profile Start (ET)", "prof_start"],
+  ["Shelf In Low", "shelf_in_low"], ["Shelf In High", "shelf_in_high"],
+  ["Shelf Above Low", "shelf_above_low"], ["Shelf Above High", "shelf_above_high"],
+  ["Shelf Below Low", "shelf_below_low"], ["Shelf Below High", "shelf_below_high"],
+  ["Thin In Low", "thin_in_low"], ["Thin In High", "thin_in_high"],
+  ["Thin Above Low", "thin_above_low"], ["Thin Above High", "thin_above_high"],
+  ["Thin Below Low", "thin_below_low"], ["Thin Below High", "thin_below_high"],
+  ["All Shelves (lo-hi)", "shelves_all"], ["All Thin (lo-hi)", "thin_all"],
   ["VMap Long (bar)", "vmap_long"], ["VMap Long Setup", "vmap_long_setup"], ["VMap Long Bars Ago", "vmap_long_bars_ago"],
   ["VMap Long Recent", "=vmap_recent"],
   ["VB Pivot Vol", "vb_pivot_vol"], ["VB Pivot z", "vb_pivot_z"], ["VB Pivot Held", "vb_pivot_held"],
@@ -241,7 +252,7 @@ function ensureTabs(ss) {
     sh.setFrozenRows(1);
     sh.setFrozenColumns(1);
     // Dates and times stay as text (already ET), so Sheets doesn't shift them
-    var textCols = ["Date", "Entry Time (ET)", "Signal Time (ET)", "1R Time (ET)", "Exit Time (ET)"];
+    var textCols = ["Date", "Entry Time (ET)", "Signal Time (ET)", "Profile Start (ET)", "All Shelves (lo-hi)", "All Thin (lo-hi)", "1R Time (ET)", "Exit Time (ET)"];
     textCols.forEach(function (h) { sh.getRange(1, col(h), sh.getMaxRows(), 1).setNumberFormat("@"); });
     sh.setColumnWidth(col("Entry JSON"), 300);
   }
@@ -343,7 +354,12 @@ function addTestTrade() {
     poc_ahead_pts: 3.5, entry_zone: "shelf", zone_status: "Shelf bottom edge", shelf_pos: "bottom_edge",
     in_thin: false, signal_zone: "thin", asia_poc: 6990.5, asia_poc_dist_pts: 9.5, vmap_long: false,
     vmap_long_setup: "", vmap_long_bars_ago: 12, vb_pivot_vol: "strong", vb_pivot_z: 3.1, vb_pivot_held: true,
-    vb_hold_bars_ago: null, vb_bubble_bars_ago: 4, fvg: true, ifvg: false
+    vb_hold_bars_ago: null, vb_bubble_bars_ago: 4, fvg: true, ifvg: false,
+    asia_high: 6996, asia_low: 6978, prof_high: 7031, prof_low: 6975, prof_start: "2026-12-27 19:00",
+    shelf_in_low: 6999, shelf_in_high: 7006, shelf_above_low: 7015, shelf_above_high: 7019,
+    shelf_below_low: 6988, shelf_below_high: 6992, thin_in_low: null, thin_in_high: null,
+    thin_above_low: 7008, thin_above_high: 7012, thin_below_low: 6993, thin_below_high: 6997,
+    shelves_all: "6988-6992;6999-7006;7015-7019", thin_all: "6975-6980;6993-6997;7008-7012"
   });
   recordEntry(ss, entry, JSON.stringify(entry));
   record1R(ss, Object.assign({}, base, { event: "TP", level: "1R", time: "2026-12-28 10:47", price: 7004 }));
