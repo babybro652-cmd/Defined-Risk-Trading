@@ -337,5 +337,8 @@ Every FB combo and method combo sent to Tim (2-, 3- and 4-leg) lists each leg's 
 ?utm_campaign=timwilliams) and its FanDuel price, so Tim taps the legs in order to build the parlay in FanDuel.
 Send combos early enough that no leg's game has tipped; flag any combo with a leg already started.
 
+## Always share every link (Tim 12/23)
+Post the Gambly link for EVERY pick and combo, TAKE or SHORT. Never hold a link back because the price is short; mark TAKE/SHORT next to it and let Tim decide.
+
 ## Parlay bet links (Tim 12/18)
 Every combo / parlay gets ONE Gambly link with all legs on the slip, not only per-leg straight links. Use `analysis/odds/unabated.py` `parlay_link([line_ids], points)` (GET data.unabated.com/deeplink?ids=a,b,c&points=_,_,_). Same book only (FanDuel 2). Only show it as a full parlay when status = full_support; otherwise say which legs failed. Tag ?utm_campaign=timwilliams. Keep per-leg prices beside it.
