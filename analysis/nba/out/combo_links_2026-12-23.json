@@ -1,0 +1,330 @@
+[
+ {
+  "section": "2-leg",
+  "legs": [
+   "Victor Wembanyama",
+   "Wendell Carter Jr."
+  ],
+  "games": [
+   "SA@BKN",
+   "CHA@ORL"
+  ],
+  "p": 0.03140508,
+  "fair": "+3084",
+  "take": "+3721",
+  "fd_legs": [
+   "+320",
+   "+700"
+  ],
+  "fd_product": "+3260",
+  "vs_take": "SHORT",
+  "link": "https://www.gambly.com/deeplink/odds/2/30513125599,30490375228/_,_?utm_campaign=timwilliams",
+  "status": "full_support"
+ },
+ {
+  "section": "2-leg",
+  "legs": [
+   "Victor Wembanyama",
+   "Desmond Bane"
+  ],
+  "games": [
+   "SA@BKN",
+   "CHA@ORL"
+  ],
+  "p": 0.03111696,
+  "fair": "+3114",
+  "take": "+3756",
+  "fd_legs": [
+   "+320",
+   "+500"
+  ],
+  "fd_product": "+2420",
+  "vs_take": "SHORT",
+  "link": "https://www.gambly.com/deeplink/odds/2/30513125599,30490375218/_,_?utm_campaign=timwilliams",
+  "status": "full_support"
+ },
+ {
+  "section": "2-leg",
+  "legs": [
+   "Devin Vassell",
+   "Wendell Carter Jr."
+  ],
+  "games": [
+   "SA@BKN",
+   "CHA@ORL"
+  ],
+  "p": 0.014845800000000001,
+  "fair": "+6636",
+  "take": "+7983",
+  "fd_legs": [
+   "+700",
+   "+700"
+  ],
+  "fd_product": "+6300",
+  "vs_take": "SHORT",
+  "link": "https://www.gambly.com/deeplink/odds/2/30513125605,30490375228/_,_?utm_campaign=timwilliams",
+  "status": "full_support"
+ },
+ {
+  "section": "2-leg",
+  "legs": [
+   "Devin Vassell",
+   "Desmond Bane"
+  ],
+  "games": [
+   "SA@BKN",
+   "CHA@ORL"
+  ],
+  "p": 0.0147096,
+  "fair": "+6698",
+  "take": "+8058",
+  "fd_legs": [
+   "+700",
+   "+500"
+  ],
+  "fd_product": "+4700",
+  "vs_take": "SHORT",
+  "link": "https://www.gambly.com/deeplink/odds/2/30513125605,30490375218/_,_?utm_campaign=timwilliams",
+  "status": "full_support"
+ },
+ {
+  "section": "3-leg",
+  "legs": [
+   "Victor Wembanyama",
+   "Wendell Carter Jr.",
+   "Donovan Clingan"
+  ],
+  "games": [
+   "SA@BKN",
+   "CHA@ORL",
+   "POR@BOS"
+  ],
+  "p": 0.004044974304,
+  "fair": "+24622",
+  "take": "+29566",
+  "fd_legs": [
+   "+320",
+   "+700",
+   "+600"
+  ],
+  "fd_product": "+23420",
+  "vs_take": "SHORT",
+  "link": "https://www.gambly.com/deeplink/odds/2/30513125599,30490375228,30493253905/_,_,_?utm_campaign=timwilliams",
+  "status": "full_support"
+ },
+ {
+  "section": "3-leg",
+  "legs": [
+   "Victor Wembanyama",
+   "Desmond Bane",
+   "Donovan Clingan"
+  ],
+  "games": [
+   "SA@BKN",
+   "CHA@ORL",
+   "POR@BOS"
+  ],
+  "p": 0.004007864448,
+  "fair": "+24851",
+  "take": "+29841",
+  "fd_legs": [
+   "+320",
+   "+500",
+   "+600"
+  ],
+  "fd_product": "+17540",
+  "vs_take": "SHORT",
+  "link": "https://www.gambly.com/deeplink/odds/2/30513125599,30490375218,30493253905/_,_,_?utm_campaign=timwilliams",
+  "status": "full_support"
+ },
+ {
+  "section": "3-leg",
+  "legs": [
+   "Victor Wembanyama",
+   "Wendell Carter Jr.",
+   "Jrue Holiday"
+  ],
+  "games": [
+   "SA@BKN",
+   "CHA@ORL",
+   "POR@BOS"
+  ],
+  "p": 0.0039507590640000005,
+  "fair": "+25212",
+  "take": "+30274",
+  "fd_legs": [
+   "+320",
+   "+700",
+   "n/a"
+  ],
+  "fd_product": null,
+  "vs_take": "n/a",
+  "link": "",
+  "status": "missing legs: Jrue Holiday"
+ },
+ {
+  "section": "3-leg",
+  "legs": [
+   "Devin Vassell",
+   "Wendell Carter Jr.",
+   "Donovan Clingan"
+  ],
+  "games": [
+   "SA@BKN",
+   "CHA@ORL",
+   "POR@BOS"
+  ],
+  "p": 0.00191213904,
+  "fair": "+52197",
+  "take": "+62657",
+  "fd_legs": [
+   "+700",
+   "+700",
+   "+600"
+  ],
+  "fd_product": "+44700",
+  "vs_take": "SHORT",
+  "link": "https://www.gambly.com/deeplink/odds/2/30513125605,30490375228,30493253905/_,_,_?utm_campaign=timwilliams",
+  "status": "full_support"
+ },
+ {
+  "section": "4-leg",
+  "legs": [
+   "Victor Wembanyama",
+   "Wendell Carter Jr.",
+   "Donovan Clingan",
+   "Brook Lopez"
+  ],
+  "games": [
+   "SA@BKN",
+   "CHA@ORL",
+   "POR@BOS",
+   "GS@LAC"
+  ],
+  "p": 0.0005185657057728,
+  "fair": "+192740",
+  "take": "+231308",
+  "fd_legs": [
+   "+320",
+   "+700",
+   "+600",
+   "+600"
+  ],
+  "fd_product": "+164540",
+  "vs_take": "SHORT",
+  "link": "https://www.gambly.com/deeplink/odds/2/30513125599,30490375228,30493253905,30558006842/_,_,_,_?utm_campaign=timwilliams",
+  "status": "full_support"
+ },
+ {
+  "section": "4-leg",
+  "legs": [
+   "Victor Wembanyama",
+   "Desmond Bane",
+   "Donovan Clingan",
+   "Brook Lopez"
+  ],
+  "games": [
+   "SA@BKN",
+   "CHA@ORL",
+   "POR@BOS",
+   "GS@LAC"
+  ],
+  "p": 0.0005138082222336,
+  "fair": "+194525",
+  "take": "+233450",
+  "fd_legs": [
+   "+320",
+   "+500",
+   "+600",
+   "+600"
+  ],
+  "fd_product": "+123380",
+  "vs_take": "SHORT",
+  "link": "https://www.gambly.com/deeplink/odds/2/30513125599,30490375218,30493253905,30558006842/_,_,_,_?utm_campaign=timwilliams",
+  "status": "full_support"
+ },
+ {
+  "section": "4-leg",
+  "legs": [
+   "Victor Wembanyama",
+   "Wendell Carter Jr.",
+   "Jrue Holiday",
+   "Brook Lopez"
+  ],
+  "games": [
+   "SA@BKN",
+   "CHA@ORL",
+   "POR@BOS",
+   "GS@LAC"
+  ],
+  "p": 0.0005064873120048,
+  "fair": "+197338",
+  "take": "+236826",
+  "fd_legs": [
+   "+320",
+   "+700",
+   "n/a",
+   "+600"
+  ],
+  "fd_product": null,
+  "vs_take": "n/a",
+  "link": "",
+  "status": "missing legs: Jrue Holiday"
+ },
+ {
+  "section": "4-leg",
+  "legs": [
+   "Victor Wembanyama",
+   "Wendell Carter Jr.",
+   "Donovan Clingan",
+   "Brandon Ingram"
+  ],
+  "games": [
+   "SA@BKN",
+   "CHA@ORL",
+   "POR@BOS",
+   "GS@LAC"
+  ],
+  "p": 0.000489441890784,
+  "fair": "+204214",
+  "take": "+245077",
+  "fd_legs": [
+   "+320",
+   "+700",
+   "+600",
+   "+500"
+  ],
+  "fd_product": "+141020",
+  "vs_take": "SHORT",
+  "link": "https://www.gambly.com/deeplink/odds/2/30513125599,30490375228,30493253905,30558006839/_,_,_,_?utm_campaign=timwilliams",
+  "status": "full_support"
+ },
+ {
+  "section": "4-leg",
+  "legs": [
+   "Devin Vassell",
+   "Wendell Carter Jr.",
+   "Donovan Clingan",
+   "Brook Lopez"
+  ],
+  "games": [
+   "SA@BKN",
+   "CHA@ORL",
+   "POR@BOS",
+   "GS@LAC"
+  ],
+  "p": 0.000245136224928,
+  "fair": "+407836",
+  "take": "+489424",
+  "fd_legs": [
+   "+700",
+   "+700",
+   "+600",
+   "+600"
+  ],
+  "fd_product": "+313500",
+  "vs_take": "SHORT",
+  "link": "https://www.gambly.com/deeplink/odds/2/30513125605,30490375228,30493253905,30558006842/_,_,_,_?utm_campaign=timwilliams",
+  "status": "full_support"
+ }
+]

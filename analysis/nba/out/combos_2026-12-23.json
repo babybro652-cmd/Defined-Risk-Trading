@@ -1,0 +1,418 @@
+{
+ "combos_fb_2026-12-23": [
+  {
+   "section": "2-leg",
+   "legs": [
+    {
+     "label": "Victor Wembanyama",
+     "game": "SA@BKN",
+     "p": 0.2401
+    },
+    {
+     "label": "Wendell Carter Jr.",
+     "game": "CHA@ORL",
+     "p": 0.1308
+    }
+   ],
+   "p": 0.03140508,
+   "fair": "+3084",
+   "take": "+3721"
+  },
+  {
+   "section": "2-leg",
+   "legs": [
+    {
+     "label": "Victor Wembanyama",
+     "game": "SA@BKN",
+     "p": 0.2401
+    },
+    {
+     "label": "Desmond Bane",
+     "game": "CHA@ORL",
+     "p": 0.1296
+    }
+   ],
+   "p": 0.03111696,
+   "fair": "+3114",
+   "take": "+3756"
+  },
+  {
+   "section": "2-leg",
+   "legs": [
+    {
+     "label": "Devin Vassell",
+     "game": "SA@BKN",
+     "p": 0.1135
+    },
+    {
+     "label": "Wendell Carter Jr.",
+     "game": "CHA@ORL",
+     "p": 0.1308
+    }
+   ],
+   "p": 0.014845800000000001,
+   "fair": "+6636",
+   "take": "+7983"
+  },
+  {
+   "section": "2-leg",
+   "legs": [
+    {
+     "label": "Devin Vassell",
+     "game": "SA@BKN",
+     "p": 0.1135
+    },
+    {
+     "label": "Desmond Bane",
+     "game": "CHA@ORL",
+     "p": 0.1296
+    }
+   ],
+   "p": 0.0147096,
+   "fair": "+6698",
+   "take": "+8058"
+  },
+  {
+   "section": "3-leg",
+   "legs": [
+    {
+     "label": "Victor Wembanyama",
+     "game": "SA@BKN",
+     "p": 0.2401
+    },
+    {
+     "label": "Wendell Carter Jr.",
+     "game": "CHA@ORL",
+     "p": 0.1308
+    },
+    {
+     "label": "Donovan Clingan",
+     "game": "POR@BOS",
+     "p": 0.1288
+    }
+   ],
+   "p": 0.004044974304,
+   "fair": "+24622",
+   "take": "+29566"
+  },
+  {
+   "section": "3-leg",
+   "legs": [
+    {
+     "label": "Victor Wembanyama",
+     "game": "SA@BKN",
+     "p": 0.2401
+    },
+    {
+     "label": "Desmond Bane",
+     "game": "CHA@ORL",
+     "p": 0.1296
+    },
+    {
+     "label": "Donovan Clingan",
+     "game": "POR@BOS",
+     "p": 0.1288
+    }
+   ],
+   "p": 0.004007864448,
+   "fair": "+24851",
+   "take": "+29841"
+  },
+  {
+   "section": "3-leg",
+   "legs": [
+    {
+     "label": "Victor Wembanyama",
+     "game": "SA@BKN",
+     "p": 0.2401
+    },
+    {
+     "label": "Wendell Carter Jr.",
+     "game": "CHA@ORL",
+     "p": 0.1308
+    },
+    {
+     "label": "Jrue Holiday",
+     "game": "POR@BOS",
+     "p": 0.1258
+    }
+   ],
+   "p": 0.0039507590640000005,
+   "fair": "+25212",
+   "take": "+30274"
+  },
+  {
+   "section": "3-leg",
+   "legs": [
+    {
+     "label": "Devin Vassell",
+     "game": "SA@BKN",
+     "p": 0.1135
+    },
+    {
+     "label": "Wendell Carter Jr.",
+     "game": "CHA@ORL",
+     "p": 0.1308
+    },
+    {
+     "label": "Donovan Clingan",
+     "game": "POR@BOS",
+     "p": 0.1288
+    }
+   ],
+   "p": 0.00191213904,
+   "fair": "+52197",
+   "take": "+62657"
+  },
+  {
+   "section": "4-leg",
+   "legs": [
+    {
+     "label": "Victor Wembanyama",
+     "game": "SA@BKN",
+     "p": 0.2401
+    },
+    {
+     "label": "Wendell Carter Jr.",
+     "game": "CHA@ORL",
+     "p": 0.1308
+    },
+    {
+     "label": "Donovan Clingan",
+     "game": "POR@BOS",
+     "p": 0.1288
+    },
+    {
+     "label": "Brook Lopez",
+     "game": "GS@LAC",
+     "p": 0.1282
+    }
+   ],
+   "p": 0.0005185657057728,
+   "fair": "+192740",
+   "take": "+231308"
+  },
+  {
+   "section": "4-leg",
+   "legs": [
+    {
+     "label": "Victor Wembanyama",
+     "game": "SA@BKN",
+     "p": 0.2401
+    },
+    {
+     "label": "Desmond Bane",
+     "game": "CHA@ORL",
+     "p": 0.1296
+    },
+    {
+     "label": "Donovan Clingan",
+     "game": "POR@BOS",
+     "p": 0.1288
+    },
+    {
+     "label": "Brook Lopez",
+     "game": "GS@LAC",
+     "p": 0.1282
+    }
+   ],
+   "p": 0.0005138082222336,
+   "fair": "+194525",
+   "take": "+233450"
+  },
+  {
+   "section": "4-leg",
+   "legs": [
+    {
+     "label": "Victor Wembanyama",
+     "game": "SA@BKN",
+     "p": 0.2401
+    },
+    {
+     "label": "Wendell Carter Jr.",
+     "game": "CHA@ORL",
+     "p": 0.1308
+    },
+    {
+     "label": "Jrue Holiday",
+     "game": "POR@BOS",
+     "p": 0.1258
+    },
+    {
+     "label": "Brook Lopez",
+     "game": "GS@LAC",
+     "p": 0.1282
+    }
+   ],
+   "p": 0.0005064873120048,
+   "fair": "+197338",
+   "take": "+236826"
+  },
+  {
+   "section": "4-leg",
+   "legs": [
+    {
+     "label": "Victor Wembanyama",
+     "game": "SA@BKN",
+     "p": 0.2401
+    },
+    {
+     "label": "Wendell Carter Jr.",
+     "game": "CHA@ORL",
+     "p": 0.1308
+    },
+    {
+     "label": "Donovan Clingan",
+     "game": "POR@BOS",
+     "p": 0.1288
+    },
+    {
+     "label": "Brandon Ingram",
+     "game": "GS@LAC",
+     "p": 0.121
+    }
+   ],
+   "p": 0.000489441890784,
+   "fair": "+204214",
+   "take": "+245077"
+  },
+  {
+   "section": "4-leg",
+   "legs": [
+    {
+     "label": "Devin Vassell",
+     "game": "SA@BKN",
+     "p": 0.1135
+    },
+    {
+     "label": "Wendell Carter Jr.",
+     "game": "CHA@ORL",
+     "p": 0.1308
+    },
+    {
+     "label": "Donovan Clingan",
+     "game": "POR@BOS",
+     "p": 0.1288
+    },
+    {
+     "label": "Brook Lopez",
+     "game": "GS@LAC",
+     "p": 0.1282
+    }
+   ],
+   "p": 0.000245136224928,
+   "fair": "+407836",
+   "take": "+489424"
+  }
+ ],
+ "combos_method_2026-12-23": [
+  {
+   "section": "2-leg",
+   "legs": [
+    {
+     "label": "Luka Doncic - Other",
+     "game": "DEN@LAL",
+     "p": 0.10826885832355035
+    },
+    {
+     "label": "Bam Adebayo - Other",
+     "game": "CHI@MIA",
+     "p": 0.10393423008173966
+    }
+   ],
+   "p": 0.011252840431687157,
+   "fair": "+8787",
+   "take": "+10564"
+  },
+  {
+   "section": "2-leg",
+   "legs": [
+    {
+     "label": "Luka Doncic - Other",
+     "game": "DEN@LAL",
+     "p": 0.10826885832355035
+    },
+    {
+     "label": "Devin Booker - Other",
+     "game": "IND@PHX",
+     "p": 0.0917421490305292
+    }
+   ],
+   "p": 0.009932817735684408,
+   "fair": "+9968",
+   "take": "+11981"
+  },
+  {
+   "section": "2-leg",
+   "legs": [
+    {
+     "label": "Bam Adebayo - Other",
+     "game": "CHI@MIA",
+     "p": 0.10393423008173966
+    },
+    {
+     "label": "Devin Booker - Other",
+     "game": "IND@PHX",
+     "p": 0.0917421490305292
+    }
+   ],
+   "p": 0.009535149625532272,
+   "fair": "+10388",
+   "take": "+12485"
+  },
+  {
+   "section": "2-leg",
+   "legs": [
+    {
+     "label": "Nikola Jokic - Other",
+     "game": "DEN@LAL",
+     "p": 0.07444068228875228
+    },
+    {
+     "label": "Bam Adebayo - Other",
+     "game": "CHI@MIA",
+     "p": 0.10393423008173966
+    }
+   ],
+   "p": 0.007736935000440862,
+   "fair": "+12825",
+   "take": "+15410"
+  },
+  {
+   "section": "2-leg",
+   "legs": [
+    {
+     "label": "Luka Doncic - Other",
+     "game": "DEN@LAL",
+     "p": 0.10826885832355035
+    },
+    {
+     "label": "Klay Thompson - Three Point FG",
+     "game": "CHI@MIA",
+     "p": 0.06696532100728582
+    }
+   ],
+   "p": 0.007250258852728899,
+   "fair": "+13693",
+   "take": "+16451"
+  },
+  {
+   "section": "2-leg",
+   "legs": [
+    {
+     "label": "Luka Doncic - Other",
+     "game": "DEN@LAL",
+     "p": 0.10826885832355035
+    },
+    {
+     "label": "Ivica Zubac - Other",
+     "game": "IND@PHX",
+     "p": 0.05385803621638286
+    }
+   ],
+   "p": 0.0058311480926962,
+   "fair": "+17049",
+   "take": "+20479"
+  }
+ ]
+}

@@ -1,0 +1,272 @@
+{
+ "DET": {
+  "five": [
+   "Daniss Jenkins",
+   "Isaiah Joe",
+   "Duncan Robinson",
+   "Ausar Thompson",
+   "John Collins"
+  ]
+ },
+ "ATL": {
+  "five": [
+   "Kingston Flemings",
+   "Nickeil Alexander-Walker",
+   "Dyson Daniels",
+   "Luguentz Dort",
+   "Onyeka Okongwu"
+  ]
+ },
+ "CHA": {
+  "five": [
+   "Coby White",
+   "Grayson Allen",
+   "Brandon Miller",
+   "Naz Reid",
+   "Ryan Kalkbrenner"
+  ]
+ },
+ "ORL": {
+  "five": [
+   "Jalen Suggs",
+   "Desmond Bane",
+   "Tristan da Silva",
+   "Wendell Carter Jr.",
+   "Nikola Vucevic"
+  ]
+ },
+ "CLE": {
+  "five": [
+   "James Harden",
+   "Donovan Mitchell",
+   "Sam Merrill",
+   "Evan Mobley",
+   "Jarrett Allen"
+  ]
+ },
+ "WSH": {
+  "five": [
+   "Trae Young",
+   "Kyshawn George",
+   "AJ Dybantsa",
+   "Anthony Davis",
+   "Alex Sarr"
+  ]
+ },
+ "POR": {
+  "five": [
+   "Jrue Holiday",
+   "Jayson Kent",
+   "Toumani Camara",
+   "Deni Avdija",
+   "Donovan Clingan"
+  ]
+ },
+ "BOS": {
+  "five": [
+   "Derrick White",
+   "Jordan Walsh",
+   "Jayson Tatum",
+   "Paul George",
+   "Neemias Queta"
+  ]
+ },
+ "CHI": {
+  "five": [
+   "Josh Giddey",
+   "Norman Powell",
+   "Isaac Okoro",
+   "Matas Buzelis",
+   "Nic Claxton"
+  ]
+ },
+ "MIA": {
+  "five": [
+   "Davion Mitchell",
+   "Klay Thompson",
+   "Pelle Larsson",
+   "Giannis Antetokounmpo",
+   "Bam Adebayo"
+  ]
+ },
+ "SA": {
+  "five": [
+   "Dylan Harper",
+   "Stephon Castle",
+   "Julian Champagnie",
+   "Devin Vassell",
+   "Victor Wembanyama"
+  ]
+ },
+ "BKN": {
+  "five": [
+   "Mikel Brown Jr.",
+   "Trey Murphy III",
+   "Danny Wolf",
+   "Julius Randle",
+   "Day'Ron Sharpe"
+  ]
+ },
+ "UTAH": {
+  "five": [
+   "Keyonte George",
+   "Ace Bailey",
+   "Lauri Markkanen",
+   "Jaren Jackson Jr.",
+   "Jusuf Nurkic"
+  ]
+ },
+ "NY": {
+  "five": [
+   "Jalen Brunson",
+   "Josh Hart",
+   "Mikal Bridges",
+   "OG Anunoby",
+   "Karl-Anthony Towns"
+  ]
+ },
+ "HOU": {
+  "five": [
+   "Fred VanVleet",
+   "Amen Thompson",
+   "Kevin Durant",
+   "Tari Eason",
+   "Alperen Sengun"
+  ]
+ },
+ "PHI": {
+  "five": [
+   "Tyrese Maxey",
+   "VJ Edgecombe",
+   "Jaylen Brown",
+   "Dean Wade",
+   "Adem Bona"
+  ]
+ },
+ "OKC": {
+  "five": [
+   "Shai Gilgeous-Alexander",
+   "Jared McCain",
+   "Bennett Stirtz",
+   "Kenrich Williams",
+   "Isaiah Hartenstein"
+  ]
+ },
+ "NO": {
+  "five": [
+   "Jeremiah Fears",
+   "Jalen Green",
+   "Michael Porter Jr.",
+   "Herbert Jones",
+   "Yves Missi"
+  ]
+ },
+ "MIN": {
+  "five": [
+   "LaMelo Ball",
+   "Ayo Dosunmu",
+   "Jonathan Kuminga",
+   "Jaden McDaniels",
+   "Rudy Gobert"
+  ]
+ },
+ "MIL": {
+  "five": [
+   "Ryan Rollins",
+   "Brayden Burries",
+   "AJ Green",
+   "Kyle Kuzma",
+   "Kel'el Ware"
+  ]
+ },
+ "TOR": {
+  "five": [
+   "Immanuel Quickley",
+   "Jamal Shead",
+   "RJ Barrett",
+   "Allen Graves",
+   "Jakob Poeltl"
+  ]
+ },
+ "MEM": {
+  "five": [
+   "Cam Spencer",
+   "Cedric Coward",
+   "Jaylen Wells",
+   "Cameron Boozer",
+   "Zach Edey"
+  ]
+ },
+ "IND": {
+  "five": [
+   "Andrew Nembhard",
+   "Aaron Nesmith",
+   "Jalen Slawson",
+   "Pascal Siakam",
+   "Ivica Zubac"
+  ]
+ },
+ "PHX": {
+  "five": [
+   "Dejounte Murray",
+   "Devin Booker",
+   "Ryan Dunn",
+   "Miles Bridges",
+   "Khaman Maluach"
+  ]
+ },
+ "DEN": {
+  "five": [
+   "Jamal Murray",
+   "Christian Braun",
+   "Cameron Johnson",
+   "Rui Hachimura",
+   "Nikola Jokic"
+  ]
+ },
+ "LAL": {
+  "five": [
+   "Luka Doncic",
+   "Austin Reaves",
+   "Matisse Thybulle",
+   "Jake LaRavia",
+   "Walker Kessler"
+  ]
+ },
+ "DAL": {
+  "five": [
+   "Cooper Flagg",
+   "Caleb Martin",
+   "Zaccharie Risacher",
+   "Morez Johnson Jr.",
+   "Daniel Gafford"
+  ]
+ },
+ "SAC": {
+  "five": [
+   "Darius Acuff Jr.",
+   "Zach LaVine",
+   "De'Andre Hunter",
+   "Precious Achiuwa",
+   "Domantas Sabonis"
+  ]
+ },
+ "GS": {
+  "five": [
+   "Stephen Curry",
+   "Brandin Podziemski",
+   "Gui Santos",
+   "Yaxel Lendeborg",
+   "Draymond Green"
+  ]
+ },
+ "LAC": {
+  "five": [
+   "Darius Garland",
+   "Brandon Ingram",
+   "Kobe Sanders",
+   "Aaron Gordon",
+   "Brook Lopez"
+  ]
+ }
+}
