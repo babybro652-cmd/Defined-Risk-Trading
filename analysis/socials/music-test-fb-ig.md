@@ -78,3 +78,7 @@ return no views (a sync gap, not zero).
 | 2026-12-18 | 12:30 PM | instagram | 8781257 (sub c3516c16-ed40-4768-9189-9c06df6b02be) | Rendered education reel, cream palette (3 questions for a weekly review, from Tim's rules) | music | waiting_tttt | | |
 | 2026-12-19 | 12:30 PM | instagram | 8839255 (sub 4a2d7a63-d92d-40a9-a08e-ea8217d8dbe1) | Rendered education reel, cream palette (a 4 pt stop is 16 ticks, ES tick math) | music | old_key | | |
 | 2026-12-19 | 5:00 PM | facebook | 8839258 (sub f25230d1-a42c-4dc4-9ab6-9859df48c7a5) | Rendered process reel, cream palette (5 pre-trade checks from Tim's rules) | music | sugar_and_coffee | | |
+| 2026-12-20 | 12:30 PM | instagram | published post 11180578 (12/20 run stalled; logged 12/23) | Rendered education reel, cream palette (ES weekly session clock) | music | see posts/media/2026-12-20-daily | | |
+| 2026-12-20 | 5:00 PM | facebook | published post 11191508 (12/20 run stalled; logged 12/23) | Rendered process reel, cream palette (a 0-trade day scored as a good day) | music | see posts/media/2026-12-20-daily | | |
+| 2026-12-23 | 12:30 PM | instagram | 9067812 (sub dc131b58-6888-4e85-8a91-ab801c519f1a) | Rendered education reel, slate palette (widening a stop mid-trade doubles the risk) | music | traveling_in_your_mind | | |
+| 2026-12-23 | 5:00 PM | facebook | 9067815 (sub 26034290-a139-49f4-9112-8192d7019cca) | Rendered mistake-lesson reel, slate palette (twice this month the loss was the trade outside the strategy) | music | im_glad_you_are_here | | |
