@@ -1,0 +1,89 @@
+[
+ {
+  "legs": [
+   "Luka Doncic LAL - Other",
+   "Bam Adebayo MIA - Other"
+  ],
+  "p": 0.01125237,
+  "fair": "+8787",
+  "take": "+10544"
+ },
+ {
+  "legs": [
+   "Victor Wembanyama SA - Dunk",
+   "Kevin Durant HOU - Other"
+  ],
+  "p": 0.00666516,
+  "fair": "+14903",
+  "take": "+17884"
+ },
+ {
+  "legs": [
+   "Victor Wembanyama SA - Dunk",
+   "Jakob Poeltl TOR - Layup"
+  ],
+  "p": 0.006255119999999999,
+  "fair": "+15887",
+  "take": "+19064"
+ },
+ {
+  "legs": [
+   "Alperen Sengun HOU - Other",
+   "Klay Thompson MIA - Three Point Field Goal"
+  ],
+  "p": 0.0049513,
+  "fair": "+20097",
+  "take": "+24116"
+ },
+ {
+  "legs": [
+   "Desmond Bane ORL - Three Point Field Goal",
+   "Brandon Ingram LAC - Other"
+  ],
+  "p": 0.0040830499999999995,
+  "fair": "+24391",
+  "take": "+29270"
+ },
+ {
+  "legs": [
+   "Luka Doncic LAL - Other",
+   "Bam Adebayo MIA - Other",
+   "Victor Wembanyama SA - Dunk"
+  ],
+  "p": 0.000904690548,
+  "fair": "+110435",
+  "take": "+132522"
+ },
+ {
+  "legs": [
+   "Luka Doncic LAL - Other",
+   "Kevin Durant HOU - Other",
+   "Jakob Poeltl TOR - Layup"
+  ],
+  "p": 0.0006984938459999999,
+  "fair": "+143065",
+  "take": "+171678"
+ },
+ {
+  "legs": [
+   "Luka Doncic LAL - Other",
+   "Bam Adebayo MIA - Other",
+   "Victor Wembanyama SA - Dunk",
+   "Kevin Durant HOU - Other"
+  ],
+  "p": 7.49988464292e-05,
+  "fair": "+1333254",
+  "take": "+1599905"
+ },
+ {
+  "legs": [
+   "Luka Doncic LAL - Other",
+   "Bam Adebayo MIA - Other",
+   "Victor Wembanyama SA - Dunk",
+   "Jakob Poeltl TOR - Layup"
+  ],
+  "p": 7.038492463439999e-05,
+  "fair": "+1420659",
+  "take": "+1704791"
+ }
+]

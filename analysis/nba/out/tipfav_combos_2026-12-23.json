@@ -1,0 +1,242 @@
+[
+ {
+  "section": "2-leg",
+  "legs": [
+   "Victor Wembanyama SA +320",
+   "Luka Doncic LAL +370"
+  ],
+  "games": [
+   "SA@BKN",
+   "DEN@LAL"
+  ],
+  "p": 0.051477,
+  "fair": "+1843",
+  "take": "+2211",
+  "fd_product": "+1874",
+  "vs_take": "SHORT",
+  "link": "https://www.gambly.com/deeplink/odds/2/30513125599,30491945229/_,_?utm_campaign=timwilliams",
+  "status": "full_support"
+ },
+ {
+  "section": "2-leg",
+  "legs": [
+   "Victor Wembanyama SA +320",
+   "Bam Adebayo MIA +500"
+  ],
+  "games": [
+   "SA@BKN",
+   "CHI@MIA"
+  ],
+  "p": 0.049749,
+  "fair": "+1910",
+  "take": "+2292",
+  "fd_product": "+2420",
+  "vs_take": "TAKE",
+  "link": "https://www.gambly.com/deeplink/odds/2/30513125599,30509635614/_,_?utm_campaign=timwilliams",
+  "status": "full_support"
+ },
+ {
+  "section": "2-leg",
+  "legs": [
+   "Luka Doncic LAL +370",
+   "Alperen Sengun HOU +500"
+  ],
+  "games": [
+   "DEN@LAL",
+   "HOU@PHI"
+  ],
+  "p": 0.035655,
+  "fair": "+2705",
+  "take": "+3246",
+  "fd_product": "+2720",
+  "vs_take": "SHORT",
+  "link": "https://www.gambly.com/deeplink/odds/2/30491945229,30487761697/_,_?utm_campaign=timwilliams",
+  "status": "full_support"
+ },
+ {
+  "section": "2-leg",
+  "legs": [
+   "Bam Adebayo MIA +500",
+   "Brook Lopez LAC +600"
+  ],
+  "games": [
+   "CHI@MIA",
+   "GS@LAC"
+  ],
+  "p": 0.026563,
+  "fair": "+3665",
+  "take": "+4398",
+  "fd_product": "+4100",
+  "vs_take": "SHORT",
+  "link": "https://www.gambly.com/deeplink/odds/2/30509635614,30558006842/_,_?utm_campaign=timwilliams",
+  "status": "full_support"
+ },
+ {
+  "section": "3-leg",
+  "legs": [
+   "Victor Wembanyama SA +320",
+   "Luka Doncic LAL +370",
+   "Bam Adebayo MIA +500"
+  ],
+  "games": [
+   "SA@BKN",
+   "DEN@LAL",
+   "CHI@MIA"
+  ],
+  "p": 0.010666,
+  "fair": "+9275",
+  "take": "+11131",
+  "fd_product": "+11744",
+  "vs_take": "TAKE",
+  "link": "https://www.gambly.com/deeplink/odds/2/30513125599,30491945229,30509635614/_,_,_?utm_campaign=timwilliams",
+  "status": "full_support"
+ },
+ {
+  "section": "3-leg",
+  "legs": [
+   "Victor Wembanyama SA +320",
+   "Alperen Sengun HOU +500",
+   "Wendell Carter Jr. ORL +700"
+  ],
+  "games": [
+   "SA@BKN",
+   "HOU@PHI",
+   "CHA@ORL"
+  ],
+  "p": 0.005223,
+  "fair": "+19047",
+  "take": "+22857",
+  "fd_product": "+20060",
+  "vs_take": "SHORT",
+  "link": "https://www.gambly.com/deeplink/odds/2/30513125599,30487761697,30490375228/_,_,_?utm_campaign=timwilliams",
+  "status": "full_support"
+ },
+ {
+  "section": "3-leg",
+  "legs": [
+   "Victor Wembanyama SA +320",
+   "RJ Barrett TOR +750",
+   "Donovan Clingan POR +600"
+  ],
+  "games": [
+   "SA@BKN",
+   "TOR@MEM",
+   "POR@BOS"
+  ],
+  "p": 0.00403,
+  "fair": "+24717",
+  "take": "+29660",
+  "fd_product": "+24890",
+  "vs_take": "SHORT",
+  "link": "https://www.gambly.com/deeplink/odds/2/30513125599,30549741605,30493253905/_,_,_?utm_campaign=timwilliams",
+  "status": "full_support"
+ },
+ {
+  "section": "3-leg",
+  "legs": [
+   "Bam Adebayo MIA +500",
+   "Brandon Ingram LAC +500",
+   "Desmond Bane ORL +500"
+  ],
+  "games": [
+   "CHI@MIA",
+   "GS@LAC",
+   "CHA@ORL"
+  ],
+  "p": 0.003249,
+  "fair": "+30677",
+  "take": "+36812",
+  "fd_product": "+21500",
+  "vs_take": "SHORT",
+  "link": "https://www.gambly.com/deeplink/odds/2/30509635614,30558006839,30490375218/_,_,_?utm_campaign=timwilliams",
+  "status": "full_support"
+ },
+ {
+  "section": "4-leg",
+  "legs": [
+   "Victor Wembanyama SA +320",
+   "Luka Doncic LAL +370",
+   "Bam Adebayo MIA +500",
+   "Alperen Sengun HOU +500"
+  ],
+  "games": [
+   "SA@BKN",
+   "DEN@LAL",
+   "CHI@MIA",
+   "HOU@PHI"
+  ],
+  "p": 0.001774,
+  "fair": "+56277",
+  "take": "+67532",
+  "fd_product": "+70964",
+  "vs_take": "TAKE",
+  "link": "https://www.gambly.com/deeplink/odds/2/30513125599,30491945229,30509635614,30487761697/_,_,_,_?utm_campaign=timwilliams",
+  "status": "full_support"
+ },
+ {
+  "section": "4-leg",
+  "legs": [
+   "Victor Wembanyama SA +320",
+   "Brook Lopez LAC +600",
+   "Wendell Carter Jr. ORL +700",
+   "Donovan Clingan POR +600"
+  ],
+  "games": [
+   "SA@BKN",
+   "GS@LAC",
+   "CHA@ORL",
+   "POR@BOS"
+  ],
+  "p": 0.000519,
+  "fair": "+192740",
+  "take": "+231288",
+  "fd_product": "+164540",
+  "vs_take": "SHORT",
+  "link": "https://www.gambly.com/deeplink/odds/2/30513125599,30558006842,30490375228,30493253905/_,_,_,_?utm_campaign=timwilliams",
+  "status": "full_support"
+ },
+ {
+  "section": "4-leg",
+  "legs": [
+   "Devin Vassell SA +700",
+   "Kevin Durant HOU +600",
+   "Lauri Markkanen UTAH +700",
+   "Austin Reaves LAL +550"
+  ],
+  "games": [
+   "SA@BKN",
+   "HOU@PHI",
+   "UTAH@NY",
+   "DEN@LAL"
+  ],
+  "p": 0.000217,
+  "fair": "+460961",
+  "take": "+553153",
+  "fd_product": "+291100",
+  "vs_take": "SHORT",
+  "link": "https://www.gambly.com/deeplink/odds/2/30513125605,30487761699,30511872717,30491945220/_,_,_,_?utm_campaign=timwilliams",
+  "status": "full_support"
+ },
+ {
+  "section": "4-leg",
+  "legs": [
+   "Giannis Antetokounmpo MIA +490",
+   "RJ Barrett TOR +750",
+   "Brandon Ingram LAC +500",
+   "Desmond Bane ORL +500"
+  ],
+  "games": [
+   "CHI@MIA",
+   "TOR@MEM",
+   "GS@LAC",
+   "CHA@ORL"
+  ],
+  "p": 0.000264,
+  "fair": "+378694",
+  "take": "+454432",
+  "fd_product": "+180440",
+  "vs_take": "SHORT",
+  "link": "https://www.gambly.com/deeplink/odds/2/30509635619,30549741605,30558006839,30490375218/_,_,_,_?utm_campaign=timwilliams",
+  "status": "full_support"
+ }
+]
