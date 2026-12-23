@@ -101,3 +101,7 @@ date,sport,model,game,market,pick,line,rank,inputs,model_p,fair,take_at,book_pri
 2026-12-19,NCAAB,cbb_spread,Rice @ Denver,Spread,Denver +1.5,1.5,,bpi_den=55.5; fair_line=DEN -1.5; gap=3.0; ev_at_-118=+12.2%; tip=3:00 PM ESPN+; take +1.5 only,0.6075,-155,-129,-118,0.25,Pick,W,DEN 83-81,0.85,live
 2026-12-19,NCAAB,cbb_spread,Syracuse vs Providence,Spread,Syracuse +4.5,4.5,,bpi_syr=49.5; fair_line=PROV -0.1; gap=4.4; ev_at_-110=+25.1%; tip=12:00 PM FOX; take +3 or more,0.6554,-190,-158,-110,0.5,Pick,W,SYR 80-60,0.91,live
 2026-12-19,NCAAB,cbb_spread,Xavier @ Marquette,Spread,Marquette -6.5,-6.5,,bpi_marq=85.0; fair_line=MARQ -11.4; gap=4.9; ev_at_-110=+28.3%; tip=6:30 PM NBCSN; take to -8.5,0.6720,-205,-171,-110,0.5,Pick,W,MARQ 75-53,0.91,live
+2026-12-23,NCAAB,cbb_ml,New Mexico vs Boise St,Moneyline,Boise St ML,136,,bpi_bois=50.3; ev_at_+136=+18.7%; tip=3:30 PM USA Net; take +119 or longer,0.5030,-101,+119,+136,0.25,Pick,,,,live
+2026-12-23,NCAAB,cbb_ml,St. John's @ Seton Hall,Moneyline,Seton Hall ML,260,,bpi_hall=36.0; ev_at_+260=+29.6%; tip=8:00 PM FS1; take +213 or longer,0.3600,+178,+213,+260,0.25,Pick,,,,live
+2026-12-23,NCAAB,cbb_spread,New Mexico vs Boise St,Spread,Boise St +3.5,3.5,,bpi_bois=50.3; fair_line=pick'em; gap=3.4; ev_at_-110=+18.6%; tip=3:30 PM USA Net; neutral CA; take +3.5 only,0.6207,-164,-136,-110,0.5,Pick,,,,live
+2026-12-23,NCAAB,cbb_spread,St. John's @ Seton Hall,Spread,Seton Hall +7.5,7.5,,bpi_hall=36.0; fair_line=SJU -3.9; gap=3.6; ev_at_-115=+17.5%; tip=8:00 PM FS1; take +7 or more,0.6283,-169,-141,-115,0.5,Pick,,,,live
