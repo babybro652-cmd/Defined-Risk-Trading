@@ -162,7 +162,7 @@ chats, so read the files below that the task touches before acting.
 When lineups confirm (about 30 min before tip), rerun first basket with the confirmed starters and report per game: the projected tip-winning team (jumper vs jumper, tip win %), then for each team (tip favorite first) its "1st-shot pick" and "2nd-chance pick" with fair price (two-slot format since 11/5, from the shortlist's two-slot section), plus the overall top pick if it is neither.
 
 ## Price check before placing (Tim, 11/5)
-Tim sends a screenshot of the FanDuel board before placing. (NFL since 12/24: "NFL price rule" above, BET unless -300 or shorter.) Other sports: mark each pick BET or SKIP: BET only if his price beats our fair (first basket/first goal/TD: at or longer than take-at = fair x1.2; props: longer than fair), never shorter than -300, anytime goal never under +150. Bet early (voids refund the stake); skip anything below fair instead of chasing later. Log the actual price in column F so we can track results vs closing lines.
+Tim sends a screenshot of the FanDuel board before placing. (NFL since 12/24: "NFL price rule" above, BET unless -300 or shorter.) Other sports (12/24, straights): BET unless -300 or shorter (see "Price rule, ALL SPORTS straights"); still show take-at, TAKE/SHORT and the value tag; anytime goal never under +150. Bet early (voids refund the stake); skip anything below fair instead of chasing later. Log the actual price in column F so we can track results vs closing lines.
 
 ## Tip tracking (Tim, 11/7)
 analysis/first_events/log.csv now has tip_jumpers, tip_winner, tip_winner_scored_first (NBA). first_events.py fills them nightly; --backfill-tips fills old rows from the game files. When grading, report: our tip favorite vs actual tip winner, whether the expected jumper actually jumped, and whether the tip winner scored first.
@@ -183,7 +183,15 @@ analysis/first_events/log.csv now has tip_jumpers, tip_winner, tip_winner_scored
   pick, TAKE or SHORT. Tim decides what to bet; suggested stake $0.10-$0.25 only on TAKE prices, inside the daily budget.
   If Tim places any, log them as placed and grade them like other bets.
 
-## NFL price rule (Tim approved 12/24, NFL ONLY for now)
+## Price rule, ALL SPORTS straights (Tim 12/24: "Yes but not on parlays")
+- STRAIGHT bets in every sport (NBA, CBB, NHL, NFL, CFB, UCL): BETTABLE at any FanDuel price EXCEPT -300 or shorter.
+  Take-at, TAKE/SHORT and the value tag (VALUE / FAIR / BELOW FAIR) stay on every line as information only.
+- PARLAYS / COMBOS are NOT covered by this rule: they keep their own rules (NBA combos as in "Combo variations", NFL
+  combos below, live parlays as in their section).
+- The NFL WR/TE TD rule stays (Tim 12/24 "No" to replacing it): WR/TE TDs only at +250 or longer, small stake.
+- Other sport-specific guards still apply (e.g. anytime goal never under +150, DD bets bigs only).
+
+## NFL price rule (Tim approved 12/24; extended to all sports' straights above)
 - Tim 12/24: "I know odds is a big factor but [we can't just] not bet cuz its not at our take-at. If the bet is -300 or
   less on FanDuel then lets not take it." This REPLACES the take-at gate for NFL bets.
 - A model pick (first TD, either pair, anytime TD, 2+ TD, first TD / 2+ TD combos) is BETTABLE at any FanDuel price

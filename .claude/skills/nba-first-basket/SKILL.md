@@ -18,7 +18,7 @@ If a rule here and bets.md ever disagree, bets.md wins; fix this file.
 2. **Play list rule (Tim 12/13, calibrated):** a game is on the play list only if the CALIBRATED tip favorite is
    **60%+ AND** the game's #1 pick has a **16%+** chance (fair +525 or shorter). No exception games. Header exactly
    `Play list (tip 60%+ calibrated):` (hotcold.py parses it). Never compare a tip % from before 12/13.
-3. **Take-at = fair x1.2** (decimal profit). Straights only at take-at or longer. Sizing: $20/day across all sports;
+3. **Take-at = fair x1.2** (decimal profit). Straights (Tim 12/24): bettable at any FanDuel price EXCEPT -300 or shorter; show take-at, TAKE/SHORT and the value tag as info. Combos keep their own rules. Sizing: $20/day across all sports;
    FB straights $0.50-1, longshots and combos $0.10-0.25 (bets.md "Daily budget"; balance in `analysis/bankroll.md`,
    ask Tim if unknown).
 4. **Share every Gambly link, TAKE or SHORT** (Tim 12/23). Mark TAKE/SHORT next to it, never hold one back. Every
@@ -89,7 +89,7 @@ Run in this order (D = today):
     projection and Higher-at / Lower-at cutoffs (bets.md "Underdog Streaks 2").
 11. Double-doubles: `python3 analysis/nba/dd_data.py --season 2026-27` then
     `python3 analysis/nba/dd_model.py picks --date D --log`. Bet-eligible only: bigs, confirmed starters, model 35%+,
-    spread under 10, take-at or longer; max 2 at $0.25. Quote the bet chance as the honest hit chance.
+    spread under 10, not -300 or shorter (12/24 price rule); max 2 at $0.25. Quote the bet chance as the honest hit chance.
 12. Log props / method / combos / team FB with `model_track.py add` (bets.md "Model tracking").
 13. Prices (tracking only, never changes a pick): `python3 analysis/odds/log_prices.py --sport nba --date D`
     (long timeout). Fills top3 fd_odds, props_track, guard_track, `analysis/odds/out/market_check.csv`, and bet links
@@ -114,7 +114,7 @@ Run in this order (D = today):
 5. Flag any leg of a parlay Tim placed whose player is out.
 6. Changed picks: mark the old entry "Dropped", stake 0, with a note; add the new one (files, or A:H if rows exist).
 7. Re-render changed charts, commit, push. Send Tim the final list with take-at, FanDuel price and links, final
-   combos, Streaks 2 and DD picks: "Final. Place these if FanDuel is at take-at or longer."
+   combos, Streaks 2 and DD picks: "Final. Place any of these unless FanDuel is -300 or shorter (TAKE = at take-at, best value)."
 
 ## HALFTIME (only games Tim bet in)
 
