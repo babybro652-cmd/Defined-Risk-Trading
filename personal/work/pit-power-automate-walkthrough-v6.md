@@ -388,6 +388,8 @@ function main(workbook: ExcelScript.Workbook): string[] {
 ### Part 1b. UpgradeToV6 (run ONCE by hand on your live v5 file; not part of the flow)
 
 ```ts
+interface RowFn { (r: number): string; }
+
 function main(workbook: ExcelScript.Workbook): string[] {
   // PIT Tracker: upgrade a LIVE v5 workbook to v6 in place (12/23/2026). Run ONCE by hand (Automate > New script >
   // paste > Run), on the real file, after making a copy. Every row stays. Safe to run again: it checks before adding.
@@ -822,7 +824,7 @@ function main(workbook: ExcelScript.Workbook): string[] {
     const st = (r: number): string => "UPPER(TRIM($F" + r + "))";
     const mins = (r: number): string => "ROUND(MOD($G" + r + ",1)*1440,0)";
     const leaveYes: string = "UPPER(TRIM(" + LEAVE + "))=\"YES\"";
-    const F: Map<string, (r: number) => string> = new Map<string, (r: number) => string>();
+    const F: Map<string, RowFn> = new Map<string, RowFn>();
     F.set("NAME", (r: number) => "=IF($B" + r + "=\"\",\"\",IFERROR(" + idx("NAME", r) + ",\"\"))");
     F.set("TEAM", (r: number) => "=IF($B" + r + "=\"\",\"\",IFERROR(" + idx("TEAM", r) + ",\"\"))");
     F.set("TRAINER", (r: number) => "=IF($B" + r + "=\"\",\"\",IFERROR(IF(" + idx("ENDING TRAINER", r) + "<>\"\"," +
@@ -932,7 +934,7 @@ function main(workbook: ExcelScript.Workbook): string[] {
     const s1: string = c(STEPS[0]); const s18: string = c(STEPS[17]); const s13: string = c(STEPS[12]);
     const m = (r: number): string => "MATCH($A" + r + "," + tr("BADGE") + ",0)";
     const pj = (r: number): string => "UPPER(TRIM($" + c("TRACK") + r + "))=\"PALLET JACK\"";
-    const F: Map<string, (r: number) => string> = new Map<string, (r: number) => string>();
+    const F: Map<string, RowFn> = new Map<string, RowFn>();
     ["NAME", "TEAM", "TRAINING FOR"].forEach((h: string) => {
       F.set(h, (r: number) => "=IF($A" + r + "=\"\",\"\",IFERROR(INDEX(" + tr(h) + "," + m(r) + ")&\"\",\"\"))");
     });
@@ -982,7 +984,7 @@ function main(workbook: ExcelScript.Workbook): string[] {
   const ENDED: string[] = ["COMPLETED", "TERMINATED", "JOB CHANGED"];
   const xhire = (r: number): string => "OR(TRIM(" + X("HIRE TYPE", r) + ")=\"CROSSTRAIN\",TRIM(" + X("HIRE TYPE", r) + ")=\"" + TTT + "\")";
   const rqr = (r: number): string => X("REQ ROW", r);
-  const tf = new Map<string, (r: number) => string>();
+  const tf = new Map<string, RowFn>();
   tf.set("REQ KEY", (r: number) => "=IF(" + X("BADGE", r) + "=\"\",\"\",IF(TRIM(" + X("TRAINING FOR", r) + ")<>\"\",TRIM(" +
     X("TRAINING FOR", r) + "),IF(" + xhire(r) + ",\"\",TRIM(" + X("TEAM", r) + "))))");
   tf.set("REQ ROW", (r: number) => {
@@ -1055,7 +1057,7 @@ function main(workbook: ExcelScript.Workbook): string[] {
         ". To pass one, clear that 'Exceeded the time limit (v5 rule...)' issue.");
     }
   }
-  const lf = new Map<string, (r: number) => string>();
+  const lf = new Map<string, RowFn>();
   lf.set("TIME LIMIT", (r: number) => "=IF(" + Y("PIT TYPE", r) + "=\"\",\"\",IFERROR(INDEX(" + tlMin + ",MATCH(" + Y("PIT TYPE", r) +
     "," + tlType + ",0)),\"\"))");
   lf.set("MACHINE", (r: number) => "=IF(" + Y("PIT TYPE", r) + "=\"\",\"\",IFERROR(INDEX(" + tlName + ",MATCH(" + Y("PIT TYPE", r) +
