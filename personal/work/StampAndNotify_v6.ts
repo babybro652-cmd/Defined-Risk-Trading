@@ -1,5 +1,5 @@
 function main(workbook: ExcelScript.Workbook): string[] {
-  // PIT Tracker StampAndNotify v6 (12/23/2026). Finds every column by its header name.
+  // PIT Tracker StampAndNotify v6 (12/24/2026). Finds every column by its header name. Reads big tables in pieces.
   const OFFSET_HOURS: number = -5; // Eastern Standard Time. Change to -4 from mid-March to early November.
   const BR: string = "<br>"; // line break in Teams. If Teams shows "<br>" as text, change to "\n".
   const BEHIND_LIMIT: number = 8; // hours behind that turn ON SCHEDULE into IN PROGRESS
@@ -14,6 +14,17 @@ function main(workbook: ExcelScript.Workbook): string[] {
   const ENDED: string[] = ["COMPLETED", "TERMINATED", "JOB CHANGED"]; // clock stops, no more road test rows
 
   const upper = (x: Cell): string => String(x).trim().toUpperCase();
+  // Excel Online refuses one reply over ~5 MB: read table bodies in pieces of at most 500 rows / 10,000 cells
+  const readBody = (rg: ExcelScript.Range): Row[] => {
+    const n: number = rg.getRowCount();
+    const nc: number = rg.getColumnCount();
+    const step: number = Math.max(10, Math.min(500, Math.floor(10000 / Math.max(1, nc))));
+    const res: Row[] = [];
+    for (let s = 0; s < n; s += step) {
+      rg.getCell(s, 0).getResizedRange(Math.min(step, n - s) - 1, nc - 1).getValues().forEach((x: Row) => res.push(x));
+    }
+    return res;
+  };
   const num = (x: Cell): number => typeof x === "number" ? x : (parseFloat(String(x)) || 0);
   const fmtDate = (x: Cell): string => {
     if (typeof x !== "number" || x === 0) { return String(x); }
@@ -47,7 +58,7 @@ function main(workbook: ExcelScript.Workbook): string[] {
     if (c(n) < 0) { throw new Error("Missing column on PIT TRACKER: " + n); }
   });
   const body: ExcelScript.Range = t.getRangeBetweenHeaderAndTotal();
-  const v: Row[] = body.getValues();
+  const v: Row[] = readBody(body);
   const txt = (row: Row, n: string): string => {
     const i: number = c(n); return i < 0 ? "" : String(row[i]).trim();
   };
@@ -138,7 +149,7 @@ function main(workbook: ExcelScript.Workbook): string[] {
       if (lc(n) < 0) { throw new Error("Missing column on CORRECTIONS LOG: " + n); }
     });
     const clBody: ExcelScript.Range = cl.getRangeBetweenHeaderAndTotal();
-    const clVals: Row[] = clBody.getValues();
+    const clVals: Row[] = readBody(clBody);
     const isFail = (x: Cell): boolean => upper(x) === "AUTO FAIL" || upper(x) === "FAIL - 4+ CORRECTIONS";
 
     // ROAD TEST FAIL messages: one per trainee and road test, listing each newly failed machine
@@ -205,13 +216,15 @@ function main(workbook: ExcelScript.Workbook): string[] {
       }
     });
     let fi: number = 0;
+    let total: number = clVals.length; // table rows (kept here, so no row count is read per new row)
     const addLogRow = (badge: Cell, test: number, pit: string): void => {
       let target: ExcelScript.Range = clBody;
       let r: number = 0;
       if (fi < free.length) { r = free[fi]; fi++; } else {
         cl.addRow();
         target = cl.getRangeBetweenHeaderAndTotal();
-        r = target.getRowCount() - 1;
+        r = total;
+        total++;
       }
       target.getCell(r, lc("BADGE")).setValue(badge);
       target.getCell(r, lc("ROAD TEST #")).setValue(test);
@@ -269,7 +282,7 @@ function main(workbook: ExcelScript.Workbook): string[] {
       if (ic(n) < 0) { throw new Error("Missing column on INCIDENTS: " + n); }
     });
     const ib: ExcelScript.Range = inc.getRangeBetweenHeaderAndTotal();
-    const iv: Row[] = ib.getValues();
+    const iv: Row[] = readBody(ib);
     iv.forEach((row: Row, r: number) => {
       const badge: string = String(row[ic("BADGE")]).trim();
       if (badge === "") { return; }
@@ -300,7 +313,7 @@ function main(workbook: ExcelScript.Workbook): string[] {
     const ad: number = ah.indexOf("DATE");
     if (ab >= 0 && ad >= 0) {
       const abody: ExcelScript.Range = att.getRangeBetweenHeaderAndTotal();
-      abody.getValues().forEach((row: Row, r: number) => {
+      readBody(abody).forEach((row: Row, r: number) => {
         if (String(row[ab]).trim() !== "" && String(row[ad]).trim() === "") {
           const cell: ExcelScript.Range = abody.getCell(r, ad);
           cell.setValue(today); cell.setNumberFormat("m/d/yyyy");

@@ -103,7 +103,7 @@ function main(workbook) {
     // Excel Online rejects one request over ~5 MB, so long formula columns go in chunks with a small read
     // between them (a read makes the script send what it has queued so far).
     const CHUNK = 150;
-    const flush = (ws) => { ws.getRange("A1").getValue(); };
+    const flush = (ws) => { ws.getRange("A1").getValues(); };
     // Writes f(sheet row) into column j of ws, rows r0 .. r0+n-1 (0-based row index r0)
     const writeFormulas = (ws, r0, j, n, f) => {
         for (let s = 0; s < n; s += CHUNK) {
@@ -506,8 +506,17 @@ function main(workbook) {
         });
     }
     // tracker references (final positions)
-    const tr = (h) => colRange(T, h);
-    const X = (h, r) => "$" + colLetter(T, h) + r;
+    // Positions are final from here, so column lookups are cached (each lookup is a read; doing one per row
+    // made the reply from Excel too big).
+    const memo = (fn) => {
+        const cache = new Map();
+        return (h) => { if (!cache.has(h)) {
+            cache.set(h, fn(h));
+        } return cache.get(h); };
+    };
+    const tr = memo((h) => colRange(T, h));
+    const tL = memo((h) => colLetter(T, h));
+    const X = (h, r) => "$" + tL(h) + r;
     const TRB = T.getRangeBetweenHeaderAndTotal();
     const trLast = TRB.getRowIndex() + TRB.getRowCount();
     // ================= 4. ATTENDANCE tab =================
@@ -585,7 +594,7 @@ function main(workbook) {
         addCF(ws, "J2:J" + last, "AND(ISNUMBER(J2),J2>0)", "gray", false, "bottom", false);
         out.push("ATTENDANCE tab added (2,000 rows)");
     }
-    const at = (h) => colRange(AT, h);
+    const at = memo((h) => colRange(AT, h));
     // ================= 5. TTT CHECKLIST tab =================
     const STEPS = [
         "1 CERTIFIED ON THE PIT(S) THEY WILL TRAIN ON (prerequisite)",
@@ -696,7 +705,7 @@ function main(workbook) {
         addCF(ws, cp + r0 + ":" + cp + r1, cp + r0 + "=\"Pick TRACK\"", "ltred", true, "bottom", false);
         out.push("TTT CHECKLIST tab added (18 steps, 200 rows)");
     }
-    const tt = (h) => colRange(TTb, h);
+    const tt = memo((h) => colRange(TTb, h));
     // ================= 6. PIT TRACKER formulas (rewritten every run; same result each time) =================
     const ENDED = ["COMPLETED", "TERMINATED", "JOB CHANGED"];
     const xhire = (r) => "OR(TRIM(" + X("HIRE TYPE", r) + ")=\"CROSSTRAIN\",TRIM(" + X("HIRE TYPE", r) + ")=\"" + TTT + "\")";
@@ -729,14 +738,19 @@ function main(workbook) {
             tt("COMPLETE") + "," + m + ")=\"COMPLETE\",\"COMPLETE\",INDEX(" + tt("COMPLETE") + "," + m + ")&\" (\"&INDEX(" +
             tt("PROGRESS") + "," + m + ")&\")\"),\"Add to TTT CHECKLIST\")))";
     });
-    tf.set("HOURS MISSED", (r) => "=IF(" + X("BADGE", r) + "=\"\",\"\",SUMIFS(" + at("HOURS MISSED") + "," + at("BADGE") +
-        "," + X("BADGE", r) + ")+N(" + X("HOURS MISSED BEFORE V6", r) + "))");
-    tf.set("HOURS BEHIND", (r) => "=IF(" + X("BADGE", r) + "=\"\",\"\",N(" + X("HOURS MISSED", r) + "))");
-    tf.set("PIT HOURS", (r) => {
+    // End of a trainee's clock: SIGN OFF DATE, else STATUS DATE once COMPLETED / TERMINATED / JOB CHANGED, else today.
+    // Attendance rows after that date are not counted (Tim 12/24: no attendance tracking after completion).
+    const endOf = (r) => {
         const cs = "TRIM(" + X("COMP STATUS", r) + ")";
         const ended = "OR(" + ENDED.map((e) => cs + "=\"" + e + "\"").join(",") + ")";
-        const endx = "IF(" + X("SIGN OFF DATE", r) + "<>\"\"," + X("SIGN OFF DATE", r) + ",IF(AND(" + ended + ",ISNUMBER(" +
+        return "IF(" + X("SIGN OFF DATE", r) + "<>\"\"," + X("SIGN OFF DATE", r) + ",IF(AND(" + ended + ",ISNUMBER(" +
             X("STATUS DATE", r) + ")),INT(" + X("STATUS DATE", r) + "),TODAY()))";
+    };
+    tf.set("HOURS MISSED", (r) => "=IF(" + X("BADGE", r) + "=\"\",\"\",SUMIFS(" + at("HOURS MISSED") + "," + at("BADGE") +
+        "," + X("BADGE", r) + "," + at("DATE") + ",\"<\"&(INT(" + endOf(r) + ")+1))+N(" + X("HOURS MISSED BEFORE V6", r) + "))");
+    tf.set("HOURS BEHIND", (r) => "=IF(" + X("BADGE", r) + "=\"\",\"\",N(" + X("HOURS MISSED", r) + "))");
+    tf.set("PIT HOURS", (r) => {
+        const endx = endOf(r);
         const hd = X("HIRE DATE", r);
         return "=IF(OR(" + X("BADGE", r) + "=\"\"," + hd + "=\"\"),\"\",MAX(0,MAX(0,NETWORKDAYS(" + hd + "+1," + endx + "))*8-SUMIFS(" +
             at("HOURS PAUSED") + "," + at("BADGE") + "," + X("BADGE", r) + "," + at("DATE") + ",\">=\"&(" + hd + "+1)," + at("DATE") +
@@ -752,7 +766,8 @@ function main(workbook) {
         "OFF / ON LEAVE, TRIPLE JACK, TRAIN THE TRAINER, LAST ATTENDANCE, TTT CHECKLIST)");
     // ================= 7. CORRECTIONS LOG: time is reference only =================
     const GS = G.getWorksheet();
-    const Y = (h, r) => "$" + colLetter(G, h) + r;
+    const gL = memo((h) => colLetter(G, h));
+    const Y = (h, r) => "$" + gL(h) + r;
     if (KEEP_OLD_TIME_FAILS) {
         const gb = G.getRangeBetweenHeaderAndTotal();
         const gv = gb.getValues();
@@ -902,7 +917,7 @@ function main(workbook) {
         }
         const mh = findRow(D, "PIT TYPE", "TESTS LOGGED");
         if (mh > 0) {
-            const lg = (h) => colRange(G, h);
+            const lg = memo((h) => colRange(G, h));
             const mrow = (r, cl) => {
                 const p = lg("PIT TYPE") + ",$A" + r;
                 const m = new Map([

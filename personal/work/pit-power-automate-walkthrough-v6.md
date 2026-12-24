@@ -1,8 +1,8 @@
-# PIT Tracker: Power Automate walkthrough (v6, 12/23/2026)
+# PIT Tracker: Power Automate walkthrough (v6, 12/24/2026)
 
 For PIT_TRACKER v6. Same setup as v5: one scheduled flow, every 15 minutes, one script (StampAndNotify), one Teams step. A training day is 8 hours (shift 6:00 AM to 2:30 PM).
 
-Already running v5? Do not start over. Upgrade your live file in place with the UpgradeToV6 script (Part 0). The clean PIT_TRACKER_v6.xlsx template is only for a fresh start.
+**Moving from v5 (12/24): do NOT run UpgradeToV6 anymore.** Excel Online kept stopping it. Instead you start from the clean PIT_TRACKER_v6.xlsx and pull your v5 data into it with the ImportFromV5 script, the same way we moved v3 to v5 (Part 0). Your live v5 file is not changed at all: it stays as your backup.
 
 ## What changed in v6
 - TIME LIMIT is reference only. Going over is no longer an auto fail and never adds a correction; pass or fail on time is the trainer's call. The "Exceeded the time limit" auto fail is gone from the correction lists. On the Corrections Log, OVER TIME now reads "OVER 2 min", "UNDER 3 min", "AT LIMIT" or "NO LIMIT". RT1 / RT2 BY MACHINE and ROADTEST SUMMARY show "Time: 27 min (limit 25, over 2 min)", and the Teams fail message adds the same Time line. The LIST time-limit table stays as a reference.
@@ -10,36 +10,48 @@ Already running v5? Do not start over. Upgrade your live file in place with the 
   - TARDY: arrived 6:01 to 8:00. Hours missed = arrival minus 6:00 (7:15 = 1.25).
   - ABSENT: arrived 8:01 or later, or did not come in = 8 hours. TARDY typed with a time after 8:00 counts as ABSENT (8) and FLAG says so.
   - OFF (scheduled day off) and ON LEAVE: 0 hours missed. The day is paused: a weekday OFF / ON LEAVE row takes 8 hours off PIT HOURS, so it does not count as a training day (Tim confirmed 12/23). LIST setting "Leave counts as missed hours?" = NO. Change it to YES and an ON LEAVE weekday counts as 8 hours missed instead of a pause.
-- PIT TRACKER: HOURS MISSED is now automatic (SUMIFS of ATTENDANCE by badge). HOURS MADE UP is gone (hours are not made up). HOURS BEHIND = HOURS MISSED. TRAINED HOURS = PIT HOURS minus HOURS BEHIND. New LAST ATTENDANCE (latest status and date), SO TRIPLE JACK and TTT CHECKLIST columns.
+  - Once a trainee is signed off (SIGN OFF DATE) or COMPLETED / TERMINATED / JOB CHANGED, attendance after that date is not counted (Tim 12/24). You can stop adding rows for them.
+- PIT TRACKER: HOURS MISSED is now automatic (ATTENDANCE by badge, plus the hours carried from v5 in the hidden HOURS MISSED BEFORE V6 column). HOURS MADE UP is gone (hours are not made up). HOURS BEHIND = HOURS MISSED. TRAINED HOURS = PIT HOURS minus HOURS BEHIND. New LAST ATTENDANCE (latest status and date), SO TRIPLE JACK and TTT CHECKLIST columns.
 - TRIPLE JACK: new machine, crosstrain only (no team needs it in ReqTable). Pick it in TRAINING FOR with HIRE TYPE CROSSTRAIN. Road test list Triple_Jack = the dry end rider pallet jack form (same corrections, auto fails, 25 min reference, retest rules). Freezer teams also get the dry Triple_Jack form (there is no freezer triple jack form).
 - TEAM TRAINER (teal): works like SUPERVISOR, picks a job in TRAINING FOR.
 - HIRE TYPE TRAIN THE TRAINER (orange): works like CROSSTRAIN (TEAM stays their real team, TRAINING FOR = what they will train on). TTT CHECKLIST tab with the 18 ADUSA steps; step 13 (safety cage and harness) is forklift only. COMPLETE shows when every needed step has a date; you still set COMP STATUS / PIT STATUS to COMPLETED yourself. Everyone takes a road test (Tim 12/23): the flow makes road test rows for TRAIN THE TRAINER too, from TRAINING FOR (TTT_ROAD_TEST_ROWS = true).
 - DASHBOARD: tardies, absences, hours missed (30 days and all time), attendance rows to check, Train the Trainer active and checklists complete (H3). TRAINER and TRIPLE JACK rows in the team, equipment and machine tables.
 
 ## Does the flow break when columns are added?
-No. The flow has two steps: Run script, then post each message the script returns. It never names a column. Both scripts find every column by its header name, so new columns anywhere are fine. What matters:
-- Keep the header names. Renaming a header the scripts use (BADGE, HOURS MISSED, OVER TIME, RESULT, FAIL POSTED, ...) makes the script stop with "Missing column ...".
-- The v6 StampAndNotify no longer needs HOURS MADE UP. The upgrade hides that column instead of deleting it, so the old v5 script still runs if the flow fires before you paste the new one (it would just keep the old time-limit wording).
-- After the upgrade, paste the v6 StampAndNotify. The old v5 one keeps running without errors, but it makes no Triple_Jack road test rows, makes road test rows for TRAIN THE TRAINER and does not fill blank ATTENDANCE dates.
+No. The flow has two steps: Run script, then post each message the script returns. It never names a column. StampAndNotify finds every column by its header name. Keep the header names: renaming one the script uses (BADGE, HOURS MISSED, OVER TIME, RESULT, FAIL POSTED, ...) makes it stop with "Missing column ...".
 
-## Part 0. Upgrade your live v5 file to v6 (one time, about 10 minutes)
-1. Power Automate (make.powerautomate.com) > My flows > PIT flow > Turn off.
-2. Back up: open the tracker in Excel (browser) > File > Save As > Save a Copy > name it PIT_TRACKER_v5_BACKUP. Close the copy. Keep working in the ORIGINAL file (the flow points at it).
-3. Original file: Automate tab > New Script. Delete the sample code. Paste the UpgradeToV6 script (Part 1b). Click the name at the top, rename it UpgradeToV6, Save.
-4. Click Run. Wait (a minute or two). It shows a list of what it did. Screenshot it for Tim.
-5. Automate tab > All scripts > StampAndNotify > select all the code > paste the v6 StampAndNotify (Part 1a) > Save > Run once (no error).
-6. Turn the flow back on.
-7. Quick check: ATTENDANCE and TTT CHECKLIST tabs are there; LIST has TRAINER, TRAIN THE TRAINER, TRIPLE JACK and the leave setting (NO); PIT TRACKER has SO TRIPLE JACK, LAST ATTENDANCE and TTT CHECKLIST; HOURS MADE UP is hidden.
+## Part 0. Move your data from v5 to v6 (one time, about 15 minutes, on a computer)
+Do this on a computer in Excel (browser). The copying is too fiddly on a phone; checking the result afterwards is fine on a phone.
 
-What the upgrade does (and keeps):
-- Keeps every row on every tab. Nothing is deleted. It checks before adding, so running it twice changes nothing more.
-- Old typed HOURS MISSED totals (minus HOURS MADE UP) move to a hidden column HOURS MISSED BEFORE V6, so nobody's HOURS BEHIND changes. New missed time goes on ATTENDANCE. The summary lists those badges.
-- Old road tests that failed ONLY because of time (v5 rule) flip to PASS under v6 (Tim 12/23, KEEP_OLD_TIME_FAILS = false). Rows where someone picked "Exceeded the time limit" by hand stay failed; clear that issue to pass them.
-- Removes "Exceeded the time limit" from the Road Test Corrections List, adds the Triple_Jack list (a copy of YOUR End_Rider_Pallet_Jack list, including lines you added).
-- LIST: PIT - Triple Jack phase, TRAINER team, TRAIN THE TRAINER hire type, Triple_Jack PIT type and time-limit row, TRIPLE JACK equipment and TRAINING FOR, ReqTable TRIPLE JACK column with TRAINER (no X) and TRIPLE JACK (X) rows, the leave setting and the attendance / TTT lists.
-- Rewrites the formulas that change (by column name): REQ KEY, REQ ROW, REQUIRED, SIGNED, MISSING, SIGN-OFF CHECK, PIT HOURS, HOURS MISSED, HOURS BEHIND and the new columns on PIT TRACKER; TIME LIMIT, MACHINE, OVER TIME, AUTO FAIL, MACHINE RESULT and ROW SUMMARY on the Corrections Log.
-- The four live-copy tabs (COMPLETED, TERMINATED, JOB CHANGED, ON LEAVE) get the same new columns so their headers line up.
-- Colors: TRAINER teal on the team colors, TRAIN THE TRAINER orange on HIRE TYPE, SO TRIPLE JACK / LAST ATTENDANCE / TTT CHECKLIST colors, OVER TIME orange (information only).
+1. **Turn the flow off.** make.powerautomate.com > My flows > PIT flow > Turn off. (Nothing should change in v5 while you copy.)
+2. **Upload the new file.** Put PIT_TRACKER_v6.xlsx (the 12/24 one) in the same OneDrive / SharePoint folder as v5 and open it in Excel (browser). It has 8 grey tabs at the end: V5 PIT TRACKER, V5 CORRECTIONS LOG, V5 INCIDENTS, V5 TRAINER AUDIT, V5 LIST, V5 RT LIST, V5 ATTENDANCE, V5 TTT CHECKLIST.
+3. **Copy each v5 tab as values.** Open v5 in a second browser tab. For each pair below: in v5 clear any filter first (Data > Clear, or the filter button > Clear filter), click the corner box above row 1 (selects everything), Ctrl+C. In v6 click cell A1 of the matching grey tab, then Ctrl+Shift+V (paste values only).
+   - PIT TRACKER > V5 PIT TRACKER
+   - CORRECTIONS LOG > V5 CORRECTIONS LOG
+   - INCIDENTS > V5 INCIDENTS
+   - TRAINER AUDIT > V5 TRAINER AUDIT
+   - LIST > V5 LIST
+   - Road Test Corrections List > V5 RT LIST
+   - ATTENDANCE > V5 ATTENDANCE (only if your v5 has an ATTENDANCE tab with rows: the old upgrade script made it)
+   - TTT CHECKLIST > V5 TTT CHECKLIST (same: only if it is there and has rows)
+
+   Skip the other v5 tabs (DAILY SUMMARY, DASHBOARD, TRAINER ANALYTICS, COMPLETED, TERMINATED, JOB CHANGED, ON LEAVE, SETUP, HOW TO USE, V3 tabs): they are formulas or text. Hidden columns come along by themselves; you do not need to unhide anything.
+4. **Run ImportFromV5.** In v6: Automate tab > New Script. Delete the sample code. Paste the ImportFromV5 script (Part 1b, or the grey cells on the SETUP tab, or the ImportFromV5.txt file). Click the name at the top, rename it ImportFromV5, Save, Run. It takes about a minute and shows a list of what it did. Screenshot it.
+5. **Check the summary.** Lines that start with CHECK need a look (for example a road test where someone picked "Exceeded the time limit" by hand: it is still an Auto Fail until you clear that issue). Then spot-check PIT TRACKER (same trainees, same rows), CORRECTIONS LOG, INCIDENTS, ATTENDANCE and LIST (your trainer names, teams and ReqTable X marks).
+6. **Delete the 8 grey V5 tabs** (right-click each tab > Delete). Ran it twice by mistake? That is fine: it writes the same data again, nothing doubles.
+7. **Update StampAndNotify.** Automate tab > All scripts > StampAndNotify > select all the code > paste the v6 StampAndNotify (Part 1a, or the SETUP tab, or StampAndNotify_v6.txt) > Save. Scripts live in your OneDrive, not in the file, so this is the same script the flow already uses.
+8. **Point the flow at v6.** Power Automate > PIT flow > Edit > Run script step > File: PIT_TRACKER_v6.xlsx (the new file), Script: StampAndNotify. Save. Test > Manually > Test once: it should finish green. Then Turn on.
+9. Keep the v5 file as it is (your backup). Do not run UpgradeToV6 on anything anymore.
+
+If ImportFromV5 stops with an error, nothing was written (it checks everything first). Do what the message says and run it again. The common ones: "has formulas" = that V5 tab was pasted with Ctrl+V: select all on it, Delete, paste again with Ctrl+Shift+V. "already has other data" = something was typed in v6 before the import: clear those rows (or start again from a fresh copy of PIT_TRACKER_v6.xlsx).
+
+What the import does:
+- Every row stays in its place: row 12 in v5 is row 12 in v6, so INC and AUD numbers stay the same. Only typed and flow-filled columns are copied (by header name); every formula column stays a v6 formula. v5 columns that v6 does not have are listed, not copied.
+- HOURS MISSED: the old typed totals (minus HOURS MADE UP) go into the hidden HOURS MISSED BEFORE V6 column, so nobody's HOURS BEHIND changes. If the old upgrade script already moved them (your v5 has HOURS MISSED BEFORE V6), that column is used instead, so nothing is counted twice. New missed time goes on ATTENDANCE.
+- Road tests: time is reference only now, so v5 fails that were ONLY for time turn into passes (Tim 12/23); the summary lists them. "Exceeded the time limit" picked by hand stays an Auto Fail (CHECK line). FAIL POSTED, MOVED TO PIT, STATUS DATE and the hidden RT1 / RT2 SCHED POSTED dates come along, so no old Teams messages repeat.
+- LIST: your trainer names, the phases / teams / TRAINING FOR / hire types you added, your ReqTable X marks, your time limits (reference) and the leave setting if v5 had it. v6 additions (TRAINER, TRIPLE JACK, TRAIN THE TRAINER, Triple_Jack) stay.
+- Road Test Corrections List: your v5 lines that v6 does not have are added under the same machine (End_Rider lines also go under Triple_Jack). The "Exceeded the time limit" line is left out.
+- ATTENDANCE and TTT CHECKLIST rows, if you pasted them.
 
 ## What the flow does each run
 1. MOVED TO PIT: stamps HIRE DATE + 1 day when HIRE DATE is filled and MOVED TO PIT is blank (same as v5).
@@ -66,13 +78,13 @@ Time: 27 min (limit 25, over 2 min)
 ```
 
 ## Part 1. The scripts
-Save each one: Automate tab > New Script (or open the existing one) > delete the code > paste > rename > Save > Run once.
+Save each one: Automate tab > New Script (or open the existing one) > delete the code > paste > rename > Save.
 
 ### Part 1a. StampAndNotify v6 (runs every 15 minutes from the flow)
 
 ```ts
 function main(workbook: ExcelScript.Workbook): string[] {
-  // PIT Tracker StampAndNotify v6 (12/23/2026). Finds every column by its header name.
+  // PIT Tracker StampAndNotify v6 (12/24/2026). Finds every column by its header name. Reads big tables in pieces.
   const OFFSET_HOURS: number = -5; // Eastern Standard Time. Change to -4 from mid-March to early November.
   const BR: string = "<br>"; // line break in Teams. If Teams shows "<br>" as text, change to "\n".
   const BEHIND_LIMIT: number = 8; // hours behind that turn ON SCHEDULE into IN PROGRESS
@@ -87,6 +99,17 @@ function main(workbook: ExcelScript.Workbook): string[] {
   const ENDED: string[] = ["COMPLETED", "TERMINATED", "JOB CHANGED"]; // clock stops, no more road test rows
 
   const upper = (x: Cell): string => String(x).trim().toUpperCase();
+  // Excel Online refuses one reply over ~5 MB: read table bodies in pieces of at most 500 rows / 10,000 cells
+  const readBody = (rg: ExcelScript.Range): Row[] => {
+    const n: number = rg.getRowCount();
+    const nc: number = rg.getColumnCount();
+    const step: number = Math.max(10, Math.min(500, Math.floor(10000 / Math.max(1, nc))));
+    const res: Row[] = [];
+    for (let s = 0; s < n; s += step) {
+      rg.getCell(s, 0).getResizedRange(Math.min(step, n - s) - 1, nc - 1).getValues().forEach((x: Row) => res.push(x));
+    }
+    return res;
+  };
   const num = (x: Cell): number => typeof x === "number" ? x : (parseFloat(String(x)) || 0);
   const fmtDate = (x: Cell): string => {
     if (typeof x !== "number" || x === 0) { return String(x); }
@@ -120,7 +143,7 @@ function main(workbook: ExcelScript.Workbook): string[] {
     if (c(n) < 0) { throw new Error("Missing column on PIT TRACKER: " + n); }
   });
   const body: ExcelScript.Range = t.getRangeBetweenHeaderAndTotal();
-  const v: Row[] = body.getValues();
+  const v: Row[] = readBody(body);
   const txt = (row: Row, n: string): string => {
     const i: number = c(n); return i < 0 ? "" : String(row[i]).trim();
   };
@@ -211,7 +234,7 @@ function main(workbook: ExcelScript.Workbook): string[] {
       if (lc(n) < 0) { throw new Error("Missing column on CORRECTIONS LOG: " + n); }
     });
     const clBody: ExcelScript.Range = cl.getRangeBetweenHeaderAndTotal();
-    const clVals: Row[] = clBody.getValues();
+    const clVals: Row[] = readBody(clBody);
     const isFail = (x: Cell): boolean => upper(x) === "AUTO FAIL" || upper(x) === "FAIL - 4+ CORRECTIONS";
 
     // ROAD TEST FAIL messages: one per trainee and road test, listing each newly failed machine
@@ -278,13 +301,15 @@ function main(workbook: ExcelScript.Workbook): string[] {
       }
     });
     let fi: number = 0;
+    let total: number = clVals.length; // table rows (kept here, so no row count is read per new row)
     const addLogRow = (badge: Cell, test: number, pit: string): void => {
       let target: ExcelScript.Range = clBody;
       let r: number = 0;
       if (fi < free.length) { r = free[fi]; fi++; } else {
         cl.addRow();
         target = cl.getRangeBetweenHeaderAndTotal();
-        r = target.getRowCount() - 1;
+        r = total;
+        total++;
       }
       target.getCell(r, lc("BADGE")).setValue(badge);
       target.getCell(r, lc("ROAD TEST #")).setValue(test);
@@ -342,7 +367,7 @@ function main(workbook: ExcelScript.Workbook): string[] {
       if (ic(n) < 0) { throw new Error("Missing column on INCIDENTS: " + n); }
     });
     const ib: ExcelScript.Range = inc.getRangeBetweenHeaderAndTotal();
-    const iv: Row[] = ib.getValues();
+    const iv: Row[] = readBody(ib);
     iv.forEach((row: Row, r: number) => {
       const badge: string = String(row[ic("BADGE")]).trim();
       if (badge === "") { return; }
@@ -373,7 +398,7 @@ function main(workbook: ExcelScript.Workbook): string[] {
     const ad: number = ah.indexOf("DATE");
     if (ab >= 0 && ad >= 0) {
       const abody: ExcelScript.Range = att.getRangeBetweenHeaderAndTotal();
-      abody.getValues().forEach((row: Row, r: number) => {
+      readBody(abody).forEach((row: Row, r: number) => {
         if (String(row[ab]).trim() !== "" && String(row[ad]).trim() === "") {
           const cell: ExcelScript.Range = abody.getCell(r, ad);
           cell.setValue(today); cell.setNumberFormat("m/d/yyyy");
@@ -385,981 +410,458 @@ function main(workbook: ExcelScript.Workbook): string[] {
 }
 ```
 
-### Part 1b. UpgradeToV6 (run ONCE by hand on your live v5 file; not part of the flow)
+### Part 1b. ImportFromV5 (run ONCE by hand in the new v6 file, after pasting the V5 tabs; not part of the flow)
 
 ```ts
-interface RowFn { (r: number): string; }
-interface StrFn { (h: string): string; }
+interface Bounds { r0: number; c0: number; nr: number; nc: number; }
+interface V5Data { tab: string; found: boolean; heads: string[]; rows: (string | number | boolean)[][]; note: string; }
+interface ColFix { (h: string, v5: V5Data): (string | number | boolean)[] | undefined; }
+interface Plan { label: string; ws: ExcelScript.Worksheet; r0: number; c0: number; n: number; cols: number[];
+  data: (string | number | boolean)[][]; }
 
 function main(workbook: ExcelScript.Workbook): string[] {
-  // PIT Tracker: upgrade a LIVE v5 workbook to v6 in place (12/23/2026). Run ONCE by hand (Automate > New script >
-  // paste > Run), on the real file, after making a copy. Every row stays. Safe to run again: it checks before adding.
-  // Columns are found by their header names, never by fixed letters.
-  const KEEP_OLD_TIME_FAILS: boolean = false; // true = road tests that failed ONLY for time under v5 stay failed (history)
+  // PIT Tracker: ImportFromV5 (12/24/2026). Run ONCE by hand in the NEW PIT_TRACKER_v6 file, after pasting your v5 tabs
+  // (values only, headers included) into the grey V5 tabs. Copies by header name into the v6 tables (typed and flow
+  // columns only; formula columns stay formulas). Rows keep their place (row 5 in v5 = row 5 in v6), so a second run
+  // writes the same data again and never adds rows. Your v5 file is not touched.
   type Cell = string | number | boolean;
   type Row = Cell[];
+  const READ_ROWS: number = 500;      // most rows per read (Excel Online reply limit ~5 MB)
+  const READ_CELLS: number = 10000;   // most cells per read
+  const WRITE_ROWS: number = 150;     // most rows per write (Excel Online request limit ~5 MB)
+  const WRITE_CHARS: number = 1500000; // most text per write
+  const TIME_AF: string = "SAFETY ABSOLUTE: AUTO FAIL - EXCEEDED THE TIME LIMIT";
+  const OLD_TIME_MARK: string = "SAFETY ABSOLUTE: AUTO FAIL - EXCEEDED THE TIME LIMIT (V5 RULE, KEPT BY THE V6 UPGRADE)";
   const out: string[] = [];
+  const warn: string[] = [];
+  let errorsDropped: number = 0;
+
   const upper = (x: Cell): string => String(x).trim().toUpperCase();
   const blank = (x: Cell): boolean => String(x).trim() === "";
   const num = (x: Cell): number => typeof x === "number" ? x : (parseFloat(String(x)) || 0);
-  const letter = (i: number): string => { // 0-based column index -> letters
-    let s: string = ""; let n: number = i + 1;
-    while (n > 0) { const m: number = (n - 1) % 26; s = String.fromCharCode(65 + m) + s; n = Math.floor((n - 1) / 26); }
+  const short = (xs: string[]): string => xs.length <= 15 ? xs.join(", ") : xs.slice(0, 15).join(", ") + " and " + (xs.length - 15) + " more";
+  const flush = (ws: ExcelScript.Worksheet): void => { ws.getRange("A1").getValues(); }; // a read sends the queued writes
+  const colNum = (s: string): number => { let n: number = 0; for (let i = 0; i < s.length; i++) { n = n * 26 + s.charCodeAt(i) - 64; } return n - 1; };
+  // Range position from its address (one read instead of four)
+  const bounds = (rg: ExcelScript.Range): Bounds => {
+    const a: string = rg.getAddress();
+    const ref: string = a.slice(a.lastIndexOf("!") + 1).replace(/\$/g, "");
+    const p: string[] = ref.split(":");
+    const m1: RegExpExecArray | null = /^([A-Z]+)(\d+)$/.exec(p[0]);
+    const m2: RegExpExecArray | null = /^([A-Z]+)(\d+)$/.exec(p.length > 1 ? p[1] : p[0]);
+    if (m1 === null || m2 === null) { throw new Error("Unexpected address " + a); }
+    const r0: number = parseInt(m1[2]) - 1; const c0: number = colNum(m1[1]);
+    return { r0: r0, c0: c0, nr: parseInt(m2[2]) - r0, nc: colNum(m2[1]) - c0 + 1 };
+  };
+  // A pasted value, made safe to write back: error texts dropped, text that Excel would turn into a number, date or
+  // formula keeps its text (leading apostrophe, like typing it).
+  const clean = (x: Cell): Cell => {
+    if (typeof x !== "string") { return x; }
+    const s: string = x;
+    if (s.trim() === "") { return ""; }
+    if (/^#(N\/A|REF!|VALUE!|DIV\/0!|NAME\?|NUM!|NULL!|SPILL!|CALC!|GETTING_DATA|BUSY!)/.test(s.trim())) { errorsDropped++; return ""; }
+    if (/^[=+\-@']/.test(s) || /^[\d\s.,:\/$%()]+(\s*[AP]M)?$/i.test(s) || /^(TRUE|FALSE)$/i.test(s.trim())) { return "'" + s; }
     return s;
   };
-  const q = (sheet: string): string => "'" + sheet.replace(/'/g, "''") + "'!";
-  const heads = (tb: ExcelScript.Table): string[] => tb.getHeaderRowRange().getValues()[0].map((h: Cell) => upper(h));
-  const TTT: string = "TRAIN THE TRAINER";
-  const TIME_AF: string = "SAFETY ABSOLUTE: AUTO FAIL - EXCEEDED THE TIME LIMIT";
-  const OLD_TIME_MARK: string = "Safety Absolute: Auto Fail - Exceeded the time limit (v5 rule, kept by the v6 upgrade)";
-  const GREEN: string = "#00B050"; const DKGREEN: string = "#375623"; const GREY: string = "#808080";
-  const PAL: Map<string, string[]> = new Map<string, string[]>([
-    ["green", ["#C6EFCE", "#006100"]], ["yellow", ["#FFEB9C", "#9C5700"]], ["red", ["#FFC7CE", "#9C0006"]],
-    ["orange", ["#FCD5B4", "#974706"]], ["purple", ["#E4DFEC", "#5B2C6F"]], ["gray", ["#EDEDED", "#595959"]],
-    ["ltred", ["#FFE5E5", "#9C0006"]], ["trainer", ["#7FD1C7", "#004D45"]], ["ttt", ["#F9B872", "#7A3B00"]]]);
-
-  const mustTable = (name: string): ExcelScript.Table => {
-    const t: ExcelScript.Table = workbook.getTable(name);
-    if (!t) { throw new Error("Table " + name + " not found. Is this the PIT Tracker v5 file?"); }
-    return t;
-  };
-  const mustSheet = (name: string): ExcelScript.Worksheet => {
-    const w: ExcelScript.Worksheet = workbook.getWorksheet(name);
-    if (!w) { throw new Error("Tab " + name + " not found. Is this the PIT Tracker v5 file?"); }
-    return w;
-  };
-  const T: ExcelScript.Table = mustTable("PITTrackerTable");
-  const G: ExcelScript.Table = mustTable("CorrectionsLog");
-  const INC: ExcelScript.Table = mustTable("IncidentsLog");
-  const RQ: ExcelScript.Table = mustTable("ReqTable");
-  const LIST: ExcelScript.Worksheet = mustSheet("LIST");
-  const RTL: ExcelScript.Worksheet = mustSheet("Road Test Corrections List");
-  const TS: ExcelScript.Worksheet = T.getWorksheet();
-  const TSN: string = TS.getName();
-  ["BADGE", "NAME", "TEAM", "TRAINING FOR", "HIRE TYPE", "PIT PHASE", "PIT STATUS", "HIRE DATE", "BEGINNING TRAINER",
-    "MIDDLE TRAINER", "ENDING TRAINER", "COMP STATUS", "SIGN OFF DATE", "STATUS DATE", "PIT HOURS", "HOURS MISSED",
-    "HOURS BEHIND", "SO SIT DOWN LIFT", "REQUIRED", "SIGNED", "MISSING", "SIGN-OFF CHECK", "REQ KEY", "REQ ROW", "NOTES",
-    "OPEN SAFETY RETESTS", "OPEN COACHING RETESTS"].forEach((h: string) => {
-    if (heads(T).indexOf(h) < 0) { throw new Error("PIT TRACKER has no column " + h + ". Nothing was changed."); }
-  });
-  ["BADGE", "PIT TYPE", "MINUTES", "TIME LIMIT", "OVER TIME", "ISSUE 1", "ISSUE 4", "CORRECTIONS", "AUTO FAIL", "RESULT",
-    "FAILED", "TESTED", "MACHINE", "MACHINE RESULT", "ROW SUMMARY", "CATEGORY"].forEach((h: string) => {
-    if (heads(G).indexOf(h) < 0) { throw new Error("CORRECTIONS LOG has no column " + h + ". Nothing was changed."); }
-  });
-
-  heads(RQ).slice(1).forEach((h: string) => {
-    if (h !== "TRIPLE JACK" && heads(T).indexOf("SO " + h) < 0) {
-      throw new Error("ReqTable machine " + h + " has no SO " + h + " column on PIT TRACKER. Nothing was changed.");
+  // Reads rows [r, r + n) of columns [0, nc) of ws in small pieces
+  const readRows = (ws: ExcelScript.Worksheet, r: number, n: number, c: number, nc: number): Row[] => {
+    const res: Row[] = [];
+    const step: number = Math.max(10, Math.min(READ_ROWS, Math.floor(READ_CELLS / Math.max(1, nc))));
+    for (let s = 0; s < n; s += step) {
+      const k: number = Math.min(step, n - s);
+      ws.getRangeByIndexes(r + s, c, k, nc).getValues().forEach((x: Row) => res.push(x));
     }
-  });
-
-  // ---------- helpers ----------
-  // Absolute A1 range of a table column body, e.g. 'PIT TRACKER'!$AH$2:$AH$1001
-  const colRange = (tb: ExcelScript.Table, h: string): string => {
-    const i: number = heads(tb).indexOf(h);
-    if (i < 0) { throw new Error(tb.getName() + " has no column " + h); }
-    const b: ExcelScript.Range = tb.getRangeBetweenHeaderAndTotal();
-    const L: string = letter(b.getColumnIndex() + i);
-    return q(tb.getWorksheet().getName()) + "$" + L + "$" + (b.getRowIndex() + 1) + ":$" + L + "$" + (b.getRowIndex() + b.getRowCount());
+    return res;
   };
-  const colLetter = (tb: ExcelScript.Table, h: string): string => {
-    const i: number = heads(tb).indexOf(h);
-    if (i < 0) { throw new Error(tb.getName() + " has no column " + h); }
-    return letter(tb.getRangeBetweenHeaderAndTotal().getColumnIndex() + i);
-  };
-  const bodyCol = (tb: ExcelScript.Table, h: string): ExcelScript.Range =>
-    tb.getRangeBetweenHeaderAndTotal().getColumn(heads(tb).indexOf(h));
-  const headCell = (tb: ExcelScript.Table, h: string): ExcelScript.Range =>
-    tb.getHeaderRowRange().getCell(0, heads(tb).indexOf(h));
-  const styleHead = (rg: ExcelScript.Range, fill: string): void => {
-    rg.getFormat().getFill().setColor(fill);
-    rg.getFormat().getFont().setColor("#FFFFFF"); rg.getFormat().getFont().setBold(true);
-    rg.getFormat().setWrapText(true);
-    rg.getFormat().setHorizontalAlignment(ExcelScript.HorizontalAlignment.center);
-    rg.getFormat().setVerticalAlignment(ExcelScript.VerticalAlignment.center);
-  };
-  // Excel Online rejects one request over ~5 MB, so long formula columns go in chunks with a small read
-  // between them (a read makes the script send what it has queued so far).
-  const CHUNK: number = 150;
-  const flush = (ws: ExcelScript.Worksheet): void => { ws.getRange("A1").getValues(); };
-  // Writes f(sheet row) into column j of ws, rows r0 .. r0+n-1 (0-based row index r0)
-  const writeFormulas = (ws: ExcelScript.Worksheet, r0: number, j: number, n: number, f: (r: number) => string): void => {
-    for (let s = 0; s < n; s += CHUNK) {
-      const k: number = Math.min(CHUNK, n - s);
-      const block: string[][] = [];
-      for (let i = 0; i < k; i++) { block.push([f(r0 + s + i + 1)]); }
-      ws.getRangeByIndexes(r0 + s, j, k, 1).setFormulas(block);
+  // Writes rows of values at (r0, c0) in pieces of at most WRITE_ROWS rows / WRITE_CHARS characters
+  const writeRows = (ws: ExcelScript.Worksheet, r0: number, c0: number, vals: Row[]): void => {
+    let s: number = 0;
+    while (s < vals.length) {
+      let k: number = 0; let chars: number = 0;
+      while (s + k < vals.length && k < WRITE_ROWS) {
+        const len: number = vals[s + k].reduce((t: number, x: Cell) => t + String(x).length + 8, 0);
+        if (k > 0 && chars + len > WRITE_CHARS) { break; }
+        chars += len; k++;
+      }
+      ws.getRangeByIndexes(r0 + s, c0, k, vals[0].length).setValues(vals.slice(s, s + k));
       flush(ws);
+      s += k;
     }
   };
-  // Writes one formula per body row: f(sheet row number)
-  const fillFormulas = (tb: ExcelScript.Table, h: string, f: (r: number) => string): void => {
-    const col: ExcelScript.Range = bodyCol(tb, h);
-    writeFormulas(tb.getWorksheet(), col.getRowIndex(), col.getColumnIndex(), col.getRowCount(), f);
-  };
-  // Conditional format. place: "top", "bottom", or a text found in an existing rule's formula on that sheet
-  // (the new rule takes that rule's priority, i.e. it sits right above it).
-  const addCF = (ws: ExcelScript.Worksheet, addr: string, formula: string, color: string, bold: boolean, place: string,
-    after: boolean): void => {
-    try {
-      let pri: number = -1;
-      if (place !== "bottom" && place !== "top") {
-        ws.getRange().getConditionalFormats().forEach((cf: ExcelScript.ConditionalFormat) => {
-          if (pri >= 0 || cf.getType() !== ExcelScript.ConditionalFormatType.custom) { return; }
-          if (cf.getCustom().getRule().getFormula().indexOf(place) >= 0) { pri = cf.getPriority() + (after ? 1 : 0); }
-        });
-      }
-      const pal: string[] = PAL.get(color) as string[];
-      const cf: ExcelScript.ConditionalFormat = ws.getRange(addr).addConditionalFormat(ExcelScript.ConditionalFormatType.custom);
-      const cu: ExcelScript.CustomConditionalFormat = cf.getCustom();
-      cu.getRule().setFormula("=" + formula);
-      cu.getFormat().getFill().setColor(pal[0]);
-      cu.getFormat().getFont().setColor(pal[1]);
-      if (bold) { cu.getFormat().getFont().setBold(true); }
-      // a new rule starts at the top; moving it to the anchor's old priority puts it right above the anchor
-      // (or right below it when after = true)
-      if (place === "bottom") { cf.setPriority(-1); } else if (place !== "top") { cf.setPriority(pri >= 0 ? pri : -1); }
-    } catch (e) {
-      out.push("Note: could not add a color rule on " + ws.getName() + " " + addr + " (colors only, data is fine)");
+
+  // ---------- read a V5 tab (pasted at A1, header row found in the first 12 rows) ----------
+  const readV5 = (tab: string, mustHave: string[], keyHead: string): V5Data => {
+    const res: V5Data = { tab: tab, found: false, heads: [], rows: [], note: "" };
+    const ws: ExcelScript.Worksheet = workbook.getWorksheet(tab);
+    if (!ws) { res.note = tab + ": tab not found (skipped)"; return res; }
+    const used: ExcelScript.Range = ws.getUsedRange(true);
+    if (!used) { res.note = tab + ": empty (skipped)"; return res; }
+    const ub: Bounds = bounds(used);
+    const nr: number = ub.r0 + ub.nr;
+    const nc: number = Math.min(250, ub.c0 + ub.nc);
+    if (nr < 2) { res.note = tab + ": nothing pasted (skipped)"; return res; }
+    const top: Row[] = ws.getRangeByIndexes(0, 0, Math.min(12, nr), nc).getValues();
+    const h: number = top.findIndex((x: Row) => mustHave.every((m: string) => x.some((y: Cell) => upper(y) === m)));
+    if (h < 0) { res.note = tab + ": no " + mustHave.join(" / ") + " header row found (nothing pasted?) (skipped)"; return res; }
+    res.heads = top[h].map((x: Cell) => upper(x));
+    if (h + 1 >= nr) { res.found = true; return res; }
+    // pasted with formulas instead of values: stop before anything is copied
+    const f1: string[] = ws.getRangeByIndexes(h + 1, 0, 1, nc).getFormulas()[0].map((x: Cell) => String(x));
+    if (f1.some((x: string) => x.startsWith("="))) {
+      throw new Error(tab + " has formulas. Select all on that tab, Delete, then paste again with Ctrl+Shift+V (values only). " +
+        "Nothing was changed.");
     }
-  };
-  const hasCF = (ws: ExcelScript.Worksheet, text: string): boolean => {
-    let found: boolean = false;
-    try {
-      ws.getRange().getConditionalFormats().forEach((cf: ExcelScript.ConditionalFormat) => {
-        if (!found && cf.getType() === ExcelScript.ConditionalFormatType.custom &&
-          cf.getCustom().getRule().getFormula().indexOf(text) >= 0) { found = true; }
-      });
-    } catch (e) { found = false; }
-    return found;
-  };
-  const setList = (rg: ExcelScript.Range, source: string): void => {
-    const dv: ExcelScript.DataValidation = rg.getDataValidation();
-    dv.clear();
-    dv.setRule({ list: { inCellDropDown: true, source: source } });
-    dv.setErrorAlert({ showAlert: false, style: ExcelScript.DataValidationAlertStyle.stop, message: "", title: "" });
+    const k: number = res.heads.indexOf(keyHead);
+    const keys: Row[] = readRows(ws, h + 1, nr - h - 1, k, 1);
+    let last: number = 0;
+    keys.forEach((x: Row, i: number) => { if (!blank(x[0])) { last = i + 1; } });
+    res.rows = last > 0 ? readRows(ws, h + 1, last, 0, nc) : [];
+    res.found = true;
+    return res;
   };
 
-  // ================= 1. LIST =================
-  const lhead: string[] = LIST.getRange("A1:CZ1").getValues()[0].map((x: Cell) => upper(x));
-  const lcol = (h: string, from: number): number => {
-    const k: number = lhead.indexOf(h, from);
-    if (k < 0) { throw new Error("LIST has no " + h + " header in row 1"); }
-    return k;
-  };
-  // put value in a LIST column (rows 2..last): skip if there, else insert before `before` (shifting down) or at the first blank
-  const addToList = (h: string, from: number, last: number, value: string, before: string): number => {
-    const j: number = lcol(h, from);
-    const rg: ExcelScript.Range = LIST.getRangeByIndexes(1, j, last - 1, 1);
-    const vals: string[] = rg.getValues().map((x: Row) => String(x[0]).trim());
-    if (vals.some((x: string) => upper(x) === upper(value))) { return j; }
-    let used: number = 0;
-    vals.forEach((x: string, i: number) => { if (x !== "") { used = i + 1; } });
-    if (used >= vals.length) { out.push("LIST " + h + ": full, could not add " + value); return j; }
-    const at: number = before === "" ? -1 : vals.findIndex((x: string) => upper(x) === upper(before));
-    const next: string[] = vals.slice(0, used);
-    if (at >= 0 && at < used) { next.splice(at, 0, value); } else { next.push(value); }
-    while (next.length < vals.length) { next.push(""); }
-    rg.setValues(next.map((x: string) => [x]));
-    out.push("LIST " + h + ": added " + value);
-    return j;
-  };
-  addToList("PIT PHASE", 0, 40, "PIT - Triple Jack", "PIT - Road Test");
-  addToList("TEAM", 0, 41, "TRAINER", "");
-  addToList("HIRE TYPE", 0, 10, TTT, "");
-  const ptCol: number = addToList("PIT TYPE", 0, 30, "Triple_Jack", "");
-  const ptVals: string[] = LIST.getRangeByIndexes(1, ptCol, 29, 1).getValues().map((x: Row) => String(x[0]).trim());
-  let ptLast: number = 1;
-  ptVals.forEach((x: string, i: number) => { if (x !== "") { ptLast = i + 2; } });
-  const eqCol: number = addToList("EQUIPMENT", 0, 20, "TRIPLE JACK", "");
-  let eqLast: number = 1;
-  LIST.getRangeByIndexes(1, eqCol, 19, 1).getValues().forEach((x: Row, i: number) => { if (!blank(x[0])) { eqLast = i + 2; } });
-  addToList("TRAINING FOR", 0, 41, "TRIPLE JACK", "");
-
-  // Time limit table (reference only in v6): add Triple_Jack, move the note down one row
-  const tlc: number = lcol("TIME LIMIT (MIN)", 0) - 2;
-  const tlRg: ExcelScript.Range = LIST.getRangeByIndexes(1, tlc, 40, 4);
-  const tlv: Row[] = tlRg.getValues();
-  let nTypes: number = 0;
-  while (nTypes < tlv.length && !blank(tlv[nTypes][0]) && String(tlv[nTypes][0]).indexOf(" ") < 0) { nTypes++; }
-  const NOTE_V6: string = "REFERENCE ONLY (v6, 12/23): going over the time limit is not an auto fail and not a correction. " +
-    "Pass / fail on time is the trainer's call. The log shows OVER / UNDER; idle time outside the operator's control (IDLE MIN) " +
-    "is taken out first.";
-  if (!tlv.some((x: Row) => String(x[0]).trim() === "Triple_Jack")) {
-    const noteRow: number = 1 + nTypes; // 0-based sheet row of the note
-    const oldNote: ExcelScript.Range = LIST.getRangeByIndexes(noteRow, tlc, 3, 4);
-    try { oldNote.unmerge(); } catch (e) { /* not merged */ }
-    oldNote.clear(ExcelScript.ClearApplyTo.contents);
-    LIST.getRangeByIndexes(noteRow, tlc, 1, 4).setValues([["Triple_Jack", "TRIPLE JACK", 25,
-      "Triple jack (end rider form). Crosstrain only"]]);
-    LIST.getRangeByIndexes(noteRow, tlc, 1, 4).copyFrom(LIST.getRangeByIndexes(noteRow - 1, tlc, 1, 4),
-      ExcelScript.RangeCopyType.formats);
-    const note: ExcelScript.Range = LIST.getRangeByIndexes(noteRow + 1, tlc, 3, 4);
-    note.clear(ExcelScript.ClearApplyTo.formats);
-    note.getCell(0, 0).setValue(NOTE_V6);
-    note.merge(false);
-    note.getFormat().setWrapText(true);
-    note.getFormat().setVerticalAlignment(ExcelScript.VerticalAlignment.top);
-    nTypes++;
-    out.push("LIST time limits: Triple_Jack 25 added; marked reference only");
-  }
-  const tlLast: number = 1 + nTypes; // last sheet row (1-based) of the time table
-  const tlType: string = "LIST!$" + letter(tlc) + "$2:$" + letter(tlc) + "$" + tlLast;
-  const tlName: string = "LIST!$" + letter(tlc + 1) + "$2:$" + letter(tlc + 1) + "$" + tlLast;
-  const tlMin: string = "LIST!$" + letter(tlc + 2) + "$2:$" + letter(tlc + 2) + "$" + tlLast;
-
-  // ReqTable: TRIPLE JACK column (no team needs it), TRAINER row (no X), TRIPLE JACK row (X under TRIPLE JACK)
-  if (heads(RQ).indexOf("TRIPLE JACK") < 0) {
-    const rr: ExcelScript.Range = RQ.getRange();
-    const right: ExcelScript.Range = LIST.getRangeByIndexes(rr.getRowIndex(), rr.getColumnIndex() + rr.getColumnCount(), rr.getRowCount(), 1);
-    if (right.getValues().some((x: Row) => !blank(x[0]))) {
-      throw new Error("LIST: the column right of ReqTable is not empty. Move what is there, then run again.");
+  // ---------- plan one table: v5 rows -> the same rows of the v6 table, input columns only ----------
+  // fix(v6 header, v5 rows) may return computed values for a v6 column (or undefined to copy by name)
+  const planTable = (tableName: string, label: string, v5: V5Data, keyHead: string, fix: ColFix, known: string[]): Plan | undefined => {
+    if (v5.note !== "") { out.push(v5.note); }
+    if (!v5.found) { return undefined; }
+    const tb: ExcelScript.Table = workbook.getTable(tableName);
+    if (!tb) { throw new Error("Table " + tableName + " not found. Run this in the new PIT_TRACKER_v6 file. Nothing was changed."); }
+    const ws: ExcelScript.Worksheet = tb.getWorksheet();
+    const h6: string[] = tb.getHeaderRowRange().getValues()[0].map((x: Cell) => upper(x));
+    const bb: Bounds = bounds(tb.getRangeBetweenHeaderAndTotal());
+    const f6: string[] = ws.getRangeByIndexes(bb.r0, bb.c0, 1, bb.nc).getFormulas()[0].map((x: Cell) => String(x));
+    const n: number = v5.rows.length;
+    if (n > bb.nr) {
+      throw new Error(label + ": v5 has " + n + " rows but the v6 table has " + bb.nr + ". Drag the table's corner down to add " +
+        (n - bb.nr) + " rows, then run again. Nothing was changed.");
     }
-    RQ.addColumn(-1, undefined, "TRIPLE JACK");
-    const nh: ExcelScript.Range = headCell(RQ, "TRIPLE JACK");
-    nh.copyFrom(headCell(RQ, "SIT DOWN LIFT"), ExcelScript.RangeCopyType.formats);
-    nh.getFormat().setColumnWidth(80);
-    out.push("ReqTable: TRIPLE JACK column added");
-  }
-  const addReqRow = (team: string, xCol: string): void => {
-    const rh: string[] = heads(RQ);
-    let body: ExcelScript.Range = RQ.getRangeBetweenHeaderAndTotal();
-    let vals: Row[] = body.getValues();
-    let r: number = vals.findIndex((x: Row) => upper(x[0]) === team);
-    if (r < 0) {
-      r = vals.findIndex((x: Row) => rh.every((h: string, j: number) => blank(x[j])));
-      if (r < 0) { RQ.addRow(-1); body = RQ.getRangeBetweenHeaderAndTotal(); r = body.getRowCount() - 1; }
-      body.getCell(r, 0).setValue(team);
-      out.push("ReqTable: " + team + " row added");
-    }
-    if (xCol !== "") { body.getCell(r, rh.indexOf(xCol)).setValue("X"); }
-  };
-  addReqRow("TRAINER", "");
-  addReqRow("TRIPLE JACK", "TRIPLE JACK");
-  const RQB: ExcelScript.Range = RQ.getRangeBetweenHeaderAndTotal();
-  const rq0: number = RQB.getRowIndex() + 1;
-  const rq1: number = RQB.getRowIndex() + RQB.getRowCount();
-  const EQUIP: string[] = heads(RQ).slice(1);
-  const reqCol = (h: string): string => colLetter(RQ, h);
-  const reqColRange = (h: string): string => "LIST!$" + reqCol(h) + "$" + rq0 + ":$" + reqCol(h) + "$" + rq1;
-  const reqAll: string = "LIST!$" + reqCol(EQUIP[0]) + "$" + rq0 + ":$" + reqCol(EQUIP[EQUIP.length - 1]) + "$" + rq1;
-  const reqTeam: string = reqColRange(heads(RQ)[0]);
-
-  // v6 settings / lists: LEAVE COUNTS AS MISSED HOURS? (NO), ATTENDANCE STATUS, TTT TRACK
-  const lhead2: string[] = LIST.getRange("A1:CZ1").getValues()[0].map((x: Cell) => upper(x));
-  let sc: number = lhead2.indexOf("LEAVE COUNTS AS MISSED HOURS?");
-  if (sc < 0) {
-    sc = lcol("FOLLOW-UP", 0) + 2;
-    while (LIST.getRangeByIndexes(0, sc, 10, 3).getValues().some((x: Row) => x.some((y: Cell) => !blank(y)))) { sc++; }
-    const hdr: ExcelScript.Range = LIST.getRangeByIndexes(0, sc, 1, 3);
-    hdr.setValues([["LEAVE COUNTS AS MISSED HOURS?", "ATTENDANCE STATUS", "TTT TRACK"]]);
-    styleHead(hdr, GREEN);
-    hdr.getFormat().setRowHeight(45);
-    const set: ExcelScript.Range = LIST.getRangeByIndexes(1, sc, 1, 1);
-    set.setValue("NO");
-    set.getFormat().getFont().setBold(true); set.getFormat().getFont().setSize(12);
-    set.getFormat().getFill().setColor("#FFF2CC");
-    set.getFormat().setHorizontalAlignment(ExcelScript.HorizontalAlignment.center);
-    const yn: number = lcol("YES/NO", 0);
-    setList(set, "=LIST!$" + letter(yn) + "$2:$" + letter(yn) + "$3");
-    const expl: ExcelScript.Range = LIST.getRangeByIndexes(2, sc, 6, 1);
-    expl.getCell(0, 0).setValue("NO (Tim confirmed 12/23) = ON LEAVE pauses the clock like OFF: 0 hours missed and the day is " +
-      "not counted in PIT HOURS. YES = an ON LEAVE weekday counts as 8 hours missed.");
-    expl.merge(false); expl.getFormat().setWrapText(true);
-    expl.getFormat().setVerticalAlignment(ExcelScript.VerticalAlignment.top);
-    LIST.getRangeByIndexes(1, sc + 1, 4, 1).setValues([["TARDY"], ["ABSENT"], ["OFF"], ["ON LEAVE"]]);
-    LIST.getRangeByIndexes(1, sc + 2, 3, 1).setValues([["PALLET JACK"], ["FORKLIFT"], ["BOTH"]]);
-    LIST.getRangeByIndexes(0, sc, 1, 1).getFormat().setColumnWidth(170);
-    LIST.getRangeByIndexes(0, sc + 1, 1, 2).getFormat().setColumnWidth(95);
-    out.push("LIST: setting 'Leave counts as missed hours?' = NO added at " + letter(sc) + "2");
-  }
-  const LEAVE: string = "LeaveCountsAsMissed";
-  if (!workbook.getNamedItem(LEAVE)) { workbook.addNamedItem(LEAVE, "=LIST!$" + letter(sc) + "$2"); }
-  const attStatusSrc: string = "=LIST!$" + letter(sc + 1) + "$2:$" + letter(sc + 1) + "$5";
-  const tttTrackSrc: string = "=LIST!$" + letter(sc + 2) + "$2:$" + letter(sc + 2) + "$4";
-  const trainersSrc: string = "=LIST!$" + letter(lcol("TRAINERS", 0)) + "$2:$" + letter(lcol("TRAINERS", 0)) + "$30";
-  // notes column
-  const nc: number = lhead.indexOf("NOTES");
-  if (nc >= 0) {
-    const nr: ExcelScript.Range = LIST.getRangeByIndexes(1, nc, 20, 1);
-    const nv: string[] = nr.getValues().map((x: Row) => String(x[0]));
-    [ "TRIPLE JACK (v6): crosstrain only (no team row has an X). Road test on the end rider form (Triple_Jack list).",
-      "TEAM TRAINER (v6) picks a job in TRAINING FOR like SUPERVISOR. HIRE TYPE TRAIN THE TRAINER works like CROSSTRAIN.",
-      "Leave setting (v6): " + letter(sc) + "2. NO = ON LEAVE pauses the clock (Tim confirmed 12/23). YES = 8 hours missed."
-    ].forEach((t: string) => {
-      if (nv.some((x: string) => x.slice(0, 18) === t.slice(0, 18))) { return; }
-      const e: number = nv.findIndex((x: string) => x.trim() === "");
-      if (e >= 0) { nr.getCell(e, 0).setValue(t); nv[e] = t; }
+    const k5: number = v5.heads.indexOf(keyHead);
+    const k6: number = h6.indexOf(keyHead);
+    // v6 rows already used: a different value at a v5 row means v6 has its own data there; stop instead of overwriting it
+    const cur: Row[] = readRows(ws, bb.r0, bb.nr, bb.c0 + k6, 1);
+    const clash: string[] = [];
+    let below: number = 0;
+    cur.forEach((x: Row, i: number) => {
+      if (blank(x[0])) { return; }
+      if (i >= n) { below++; return; }
+      if (upper(x[0]) !== upper(String(clean(v5.rows[i][k5])).replace(/^'/, ""))) { clash.push("row " + (bb.r0 + i + 1) + " (" + String(x[0]).trim() + ")"); }
     });
-  }
-
-  // ================= 2. Road Test Corrections List =================
-  const rlHead: string[] = RTL.getRange("A1:Z1").getValues()[0].map((x: Cell) => String(x).trim());
-  let lastHead: number = 0;
-  while (lastHead + 1 < rlHead.length && rlHead[lastHead + 1] !== "") { lastHead++; }
-  let removed: number = 0;
-  for (let j = 0; j <= lastHead; j++) { // the time-limit auto fail is gone in v6
-    const rg: ExcelScript.Range = RTL.getRangeByIndexes(1, j, 79, 1);
-    const vals: string[] = rg.getValues().map((x: Row) => String(x[0]));
-    const keep: string[] = vals.filter((x: string) => upper(x) !== TIME_AF);
-    if (keep.length < vals.length) {
-      removed += vals.length - keep.length;
-      while (keep.length < vals.length) { keep.push(""); }
-      rg.setValues(keep.map((x: string) => [x]));
+    if (clash.length > 0) {
+      throw new Error(label + " in v6 already has other data at " + short(clash) + ". Clear those rows in v6 (or start from a " +
+        "fresh copy of PIT_TRACKER_v6), then run again. Nothing was changed.");
     }
-  }
-  if (removed > 0) { out.push("Road Test Corrections List: removed 'Exceeded the time limit' auto fail (" + removed + " lines)"); }
-  let tjCol: number = rlHead.indexOf("Triple_Jack");
-  const erCol: number = rlHead.indexOf("End_Rider_Pallet_Jack");
-  if (erCol < 0) { throw new Error("Road Test Corrections List has no End_Rider_Pallet_Jack column"); }
-  if (tjCol < 0) {
-    tjCol = lastHead + 1;
-    const dst: ExcelScript.Range = RTL.getRangeByIndexes(0, tjCol, 80, 1);
-    if (dst.getValues().some((x: Row) => !blank(x[0]))) {
-      throw new Error("Road Test Corrections List: column " + letter(tjCol) + " is not empty. Move what is there, then run again.");
-    }
-    const src: ExcelScript.Range = RTL.getRangeByIndexes(0, erCol, 80, 1);
-    dst.copyFrom(src, ExcelScript.RangeCopyType.formats);
-    dst.setValues(src.getValues());
-    dst.getCell(0, 0).setValue("Triple_Jack");
-    dst.getFormat().setColumnWidth(260);
-    out.push("Road Test Corrections List: Triple_Jack column (copy of your End_Rider_Pallet_Jack list) at " + letter(tjCol));
-  }
-  if (!workbook.getNamedItem("Triple_Jack")) {
-    workbook.addNamedItem("Triple_Jack", "=" + q(RTL.getName()) + "$" + letter(tjCol) + "$2:$" + letter(tjCol) + "$80");
-  }
-
-  // ================= 3. PIT TRACKER columns =================
-  const SPILL: string[] = ["COMPLETED", "TERMINATED", "JOB CHANGED", "ON LEAVE"];
-  const DATEF: string = "m/d/yyyy";
-  const HIDE0: string = "General;-General;;@";
-  // Insert a tracker column right after `afterHead` (also on the four live-copy tabs, so their headers and colors line up)
-  const insertTrackerCol = (name: string, afterHead: string, fmt: string, width: number, fill: string): void => {
-    if (heads(T).indexOf(name) >= 0) { return; }
-    const hs: string[] = heads(T);
-    const idx: number = afterHead === "" ? hs.length : hs.indexOf(afterHead) + 1;
-    const visible: boolean = afterHead !== "" && idx <= hs.indexOf("NOTES");
-    T.addColumn(afterHead === "" ? -1 : idx, undefined, name);
-    const hc: ExcelScript.Range = headCell(T, name);
-    styleHead(hc, fill);
-    const col: ExcelScript.Range = bodyCol(T, name);
-    col.setNumberFormat(fmt);
-    hc.getFormat().setColumnWidth(width);
-    hc.setColumnHidden(fill === GREY);
-    if (!visible) { return; }
-    const c0: number = T.getRange().getColumnIndex() + idx;
-    SPILL.forEach((sn: string) => {
-      const ws: ExcelScript.Worksheet = workbook.getWorksheet(sn);
-      if (!ws) { return; }
-      try {
-        if (upper(ws.getRangeByIndexes(0, c0 - 1, 1, 1).getValues()[0][0]) !== upper(hs[idx - 1])) {
-          throw new Error("headers do not line up");
-        }
-        ws.getRangeByIndexes(0, c0, 1, 1).getEntireColumn().insert(ExcelScript.InsertShiftDirection.right);
-        const h: ExcelScript.Range = ws.getRangeByIndexes(0, c0, 1, 1);
-        h.setValue(name);
-        h.copyFrom(ws.getRangeByIndexes(0, c0 - 1, 1, 1), ExcelScript.RangeCopyType.formats);
-        ws.getRangeByIndexes(1, c0, 60, 1).setNumberFormat(fmt === DATEF ? DATEF + ";;" : HIDE0);
-        h.getFormat().setColumnWidth(width);
-      } catch (e) {
-        out.push("Note: " + sn + " tab: add a column " + name + " by hand after " + hs[idx - 1] + " (headers only)");
-      }
+    const cols: number[] = [];
+    const data: Row[] = [];
+    for (let i = 0; i < n; i++) { data.push([]); }
+    const missing: string[] = [];
+    h6.forEach((h: string, j: number) => {
+      if (h === "" || f6[j].startsWith("=")) { return; } // formula column: stays a formula
+      const fixed: Cell[] | undefined = fix(h, v5);
+      const i5: number = v5.heads.indexOf(h);
+      if (fixed === undefined && i5 < 0) { missing.push(h); return; }
+      cols.push(j);
+      for (let i = 0; i < n; i++) { data[i].push(fixed !== undefined ? fixed[i] : clean(i5 < v5.rows[i].length ? v5.rows[i][i5] : "")); }
     });
+    const ignored: string[] = v5.heads.filter((h: string) => h !== "" && h6.indexOf(h) < 0 && known.indexOf(h) < 0);
+    out.push(label + ": " + n + " rows from v5 (" + cols.length + " typed columns)" + (below > 0 ? "; " + below +
+      " rows already below them in v6 were left as they are" : ""));
+    if (ignored.length > 0) { out.push(label + ": v5 columns not in v6 (not copied): " + short(ignored)); }
+    if (missing.length > 0) { out.push(label + ": not in your v5 (left as they are in v6): " + short(missing)); }
+    return { label: label, ws: ws, r0: bb.r0, c0: bb.c0, n: n, cols: cols, data: data };
   };
-  // Read typed HOURS MISSED / HOURS MADE UP before HOURS MISSED becomes a formula
-  const hmF: string[] = bodyCol(T, "HOURS MISSED").getFormulas().map((x: Cell[]) => String(x[0]));
-  const converted: boolean = hmF.some((x: string) => x.toUpperCase().indexOf("ATTENDANCE") >= 0);
-  const carry: number[] = [];
+  const noFix: ColFix = (h: string, v5: V5Data): Cell[] | undefined => undefined;
+
+  // ================= read everything first (nothing is written until all checks pass) =================
+  const T5: V5Data = readV5("V5 PIT TRACKER", ["BADGE", "HIRE DATE", "COMP STATUS"], "BADGE");
+  const G5: V5Data = readV5("V5 CORRECTIONS LOG", ["BADGE", "ROAD TEST #", "PIT TYPE", "ISSUE 1"], "BADGE");
+  const I5: V5Data = readV5("V5 INCIDENTS", ["INC ID", "BADGE", "TYPE"], "BADGE");
+  const A5: V5Data = readV5("V5 TRAINER AUDIT", ["AUDIT #", "TRAINER", "OBSERVER"], "TRAINER");
+  const AT5: V5Data = readV5("V5 ATTENDANCE", ["DATE", "BADGE", "STATUS"], "BADGE");
+  const TT5: V5Data = readV5("V5 TTT CHECKLIST", ["BADGE", "TRACK"], "BADGE");
+  if (!T5.found) { throw new Error("V5 PIT TRACKER: " + T5.note + ". Paste your v5 PIT TRACKER tab there first (values only)."); }
+
+  // ---- PIT TRACKER: v6 HOURS MISSED is automatic (ATTENDANCE); typed v5 totals go to HOURS MISSED BEFORE V6 ----
+  const tb6: ExcelScript.Table = workbook.getTable("PITTrackerTable");
+  if (!tb6) { throw new Error("Table PITTrackerTable not found. Run this in the new PIT_TRACKER_v6 file. Nothing was changed."); }
+  if (tb6.getHeaderRowRange().getValues()[0].map((x: Cell) => upper(x)).indexOf("HOURS MISSED BEFORE V6") < 0) {
+    throw new Error("This v6 file has no HOURS MISSED BEFORE V6 column. Use the PIT_TRACKER_v6.xlsx from 12/24. Nothing was changed.");
+  }
+  const tb5: number = T5.heads.indexOf("BADGE");
+  const iBefore: number = T5.heads.indexOf("HOURS MISSED BEFORE V6");
+  const iMissed: number = T5.heads.indexOf("HOURS MISSED");
+  const iMadeUp: number = T5.heads.indexOf("HOURS MADE UP");
   const carried: string[] = [];
-  if (!converted) {
-    const badges: Row[] = bodyCol(T, "BADGE").getValues();
-    const missed: Row[] = bodyCol(T, "HOURS MISSED").getValues();
-    const madeUp: Row[] = heads(T).indexOf("HOURS MADE UP") >= 0 ? bodyCol(T, "HOURS MADE UP").getValues() : [];
-    badges.forEach((b: Row, i: number) => {
-      const v: number = blank(b[0]) ? 0 : Math.max(0, num(missed[i][0]) - (madeUp.length > 0 ? num(madeUp[i][0]) : 0));
-      carry.push(v);
-      if (v > 0) { carried.push(String(b[0]).trim() + " (" + v + ")"); }
-    });
+  const carry: Cell[] = T5.rows.map((x: Row): Cell => {
+    if (blank(x[tb5])) { return ""; }
+    // the old upgrade script already moved the typed totals (HOURS MISSED became a formula): use that column
+    const v: number = iBefore >= 0 ? num(x[iBefore]) :
+      Math.max(0, (iMissed >= 0 ? num(x[iMissed]) : 0) - (iMadeUp >= 0 ? num(x[iMadeUp]) : 0));
+    if (v > 0) { carried.push(String(x[tb5]).trim() + " (" + v + ")"); }
+    return v > 0 ? v : "";
+  });
+  const schedFix: string[] = [];
+  const trackerFix: ColFix = (h: string, v5: V5Data): Cell[] | undefined => {
+    if (h === "HOURS MISSED BEFORE V6") { return carry; }
+    // the hidden SCHED POSTED columns did not come across: treat the scheduled dates as posted (no repeat messages)
+    if ((h === "RT1 SCHED POSTED" || h === "RT2 SCHED POSTED") && v5.heads.indexOf(h) < 0) {
+      const s: number = v5.heads.indexOf(h.slice(0, 3) + " SCHEDULED");
+      if (s < 0) { return undefined; }
+      schedFix.push(h);
+      return v5.rows.map((x: Row): Cell => typeof x[s] === "number" ? Math.floor(x[s] as number) : "");
+    }
+    return undefined;
+  };
+  const tPlan: Plan | undefined = planTable("PITTrackerTable", "PIT TRACKER", T5, "BADGE", trackerFix,
+    ["HOURS MADE UP"]);
+  out.push("HOURS MISSED: " + (carried.length === 0 ? "no v5 hours to carry" : "v5 hours kept in hidden HOURS MISSED BEFORE V6 (from " +
+    (iBefore >= 0 ? "v5 HOURS MISSED BEFORE V6" : "typed HOURS MISSED" + (iMadeUp >= 0 ? " minus HOURS MADE UP" : "")) + ") for " +
+    short(carried)) + ". New missed time goes on ATTENDANCE.");
+  if (schedFix.length > 0) {
+    warn.push("v5 had no " + schedFix.join(" / ") + " column (hidden columns not copied?): scheduled dates were marked as already " +
+      "posted, so no repeat 'ROAD TEST SCHEDULED' messages.");
   }
-  insertTrackerCol("SO TRIPLE JACK", "SO SIT DOWN LIFT", DATEF, 60, DKGREEN);
-  insertTrackerCol("LAST ATTENDANCE", "HOURS MISSED", "General", 105, GREEN);
-  insertTrackerCol("TTT CHECKLIST", "SIGN-OFF CHECK", "General", 125, GREEN);
-  insertTrackerCol("HOURS MISSED BEFORE V6", "", "General", 60, GREY);
-  if (!converted) {
-    bodyCol(T, "HOURS MISSED BEFORE V6").setValues(carry.map((v: number): Cell[] => [v > 0 ? v : ""]));
-    out.push(carried.length > 0 ? "HOURS MISSED: old typed totals kept in hidden HOURS MISSED BEFORE V6 for badges " +
-      carried.join(", ") : "HOURS MISSED: no old typed hours to carry over");
-  }
-  styleHead(headCell(T, "HOURS MISSED"), GREEN); // now automatic
-  bodyCol(T, "HOURS MISSED").setNumberFormat("General");
-  bodyCol(T, "HOURS BEHIND").setNumberFormat("General");
-  if (heads(T).indexOf("HOURS MADE UP") >= 0) { // nothing uses it in v6; hidden (not deleted) so old copies keep working
-    styleHead(headCell(T, "HOURS MADE UP"), GREY);
-    headCell(T, "HOURS MADE UP").setColumnHidden(true);
-    SPILL.forEach((sn: string) => {
-      const ws: ExcelScript.Worksheet = workbook.getWorksheet(sn);
-      if (!ws) { return; }
-      const hv: string[] = ws.getRange("A1:FZ1").getValues()[0].map((x: Cell) => upper(x));
-      const k: number = hv.indexOf("HOURS MADE UP");
-      if (k >= 0) {
-        try { ws.getRangeByIndexes(0, k, 1, 1).setColumnHidden(true); } // live-copy tabs may be protected / spill
-        catch (e) { out.push("Note: could not hide HOURS MADE UP on " + sn + " (sheet locked); hide it by hand or leave it"); }
+
+  // ---- CORRECTIONS LOG: time is reference only in v6 (time-only fails now pass) ----
+  const gPlanFix: ColFix = (h: string, v5: V5Data): Cell[] | undefined => {
+    if (!/^ISSUE [1-4]$/.test(h)) { return undefined; }
+    const j: number = v5.heads.indexOf(h);
+    if (j < 0) { return undefined; }
+    return v5.rows.map((x: Row): Cell => upper(x[j]) === OLD_TIME_MARK ? "" : clean(x[j]));
+  };
+  const gPlan: Plan | undefined = planTable("CorrectionsLog", "CORRECTIONS LOG", G5, "BADGE", gPlanFix, []);
+  if (G5.found) {
+    const gh: string[] = G5.heads;
+    const iss: number[] = [1, 2, 3, 4].map((k: number) => gh.indexOf("ISSUE " + k)).filter((j: number) => j >= 0);
+    const flipped: string[] = []; const handPicked: string[] = []; let marks: number = 0;
+    G5.rows.forEach((x: Row) => {
+      const b: string = String(x[gh.indexOf("BADGE")]).trim();
+      if (b === "") { return; }
+      const who: string = b + " RT" + String(x[gh.indexOf("ROAD TEST #")]).trim() + " " + String(x[gh.indexOf("PIT TYPE")]).trim();
+      if (iss.some((j: number) => upper(x[j]) === OLD_TIME_MARK)) { marks++; }
+      if (iss.some((j: number) => upper(x[j]) === TIME_AF)) { handPicked.push(who); return; }
+      const res: number = gh.indexOf("RESULT"); const ot: number = gh.indexOf("OVER TIME");
+      if (res >= 0 && ot >= 0 && upper(x[res]) === "AUTO FAIL" && upper(x[ot]).startsWith("OVER") &&
+        !iss.some((j: number) => upper(x[j]).indexOf("AUTO FAIL") >= 0 && upper(x[j]) !== OLD_TIME_MARK)) {
+        flipped.push(who);
       }
     });
-  }
-
-  // tracker references (final positions)
-  // Positions are final from here, so column lookups are cached (each lookup is a read; doing one per row
-  // made the reply from Excel too big).
-  const memo = (fn: StrFn): StrFn => {
-    const cache: Map<string, string> = new Map<string, string>();
-    return (h: string): string => { if (!cache.has(h)) { cache.set(h, fn(h)); } return cache.get(h); };
-  };
-  const tr = memo((h: string): string => colRange(T, h));
-  const tL = memo((h: string): string => colLetter(T, h));
-  const X = (h: string, r: number): string => "$" + tL(h) + r;
-  const TRB: ExcelScript.Range = T.getRangeBetweenHeaderAndTotal();
-  const trLast: number = TRB.getRowIndex() + TRB.getRowCount();
-
-  // ================= 4. ATTENDANCE tab =================
-  const ATH: string[] = ["DATE", "BADGE", "NAME", "TEAM", "TRAINER", "STATUS", "ARRIVAL TIME", "COUNTED AS", "HOURS MISSED",
-    "HOURS PAUSED", "FLAG", "REASON", "NOTES"];
-  const ATIN: string[] = ["DATE", "BADGE", "STATUS", "ARRIVAL TIME", "REASON", "NOTES"];
-  const AT_N: number = 2000;
-  const placeAfter = (ws: ExcelScript.Worksheet, after: string): void => {
-    const a: ExcelScript.Worksheet = workbook.getWorksheet(after);
-    if (a) { ws.setPosition(a.getPosition() + 1); }
-  };
-  let AT: ExcelScript.Table = workbook.getTable("AttendanceLog");
-  if (!AT) {
-    if (workbook.getWorksheet("ATTENDANCE")) { throw new Error("A tab named ATTENDANCE already exists without the table. Rename it, then run again."); }
-    const ws: ExcelScript.Worksheet = workbook.addWorksheet("ATTENDANCE");
-    placeAfter(ws, INC.getWorksheet().getName());
-    ws.getRangeByIndexes(0, 0, 1, ATH.length).setValues([ATH]);
-    const last: number = AT_N + 1;
-    const m = (r: number): string => "MATCH($B" + r + "," + tr("BADGE") + ",0)";
-    const idx = (h: string, r: number): string => "INDEX(" + tr(h) + "," + m(r) + ")&\"\"";
-    const st = (r: number): string => "UPPER(TRIM($F" + r + "))";
-    const mins = (r: number): string => "ROUND(MOD($G" + r + ",1)*1440,0)";
-    const leaveYes: string = "UPPER(TRIM(" + LEAVE + "))=\"YES\"";
-    const F: Map<string, RowFn> = new Map<string, RowFn>();
-    F.set("NAME", (r: number) => "=IF($B" + r + "=\"\",\"\",IFERROR(" + idx("NAME", r) + ",\"\"))");
-    F.set("TEAM", (r: number) => "=IF($B" + r + "=\"\",\"\",IFERROR(" + idx("TEAM", r) + ",\"\"))");
-    F.set("TRAINER", (r: number) => "=IF($B" + r + "=\"\",\"\",IFERROR(IF(" + idx("ENDING TRAINER", r) + "<>\"\"," +
-      idx("ENDING TRAINER", r) + ",IF(" + idx("MIDDLE TRAINER", r) + "<>\"\"," + idx("MIDDLE TRAINER", r) + "," +
-      idx("BEGINNING TRAINER", r) + ")),\"\"))");
-    F.set("COUNTED AS", (r: number) => "=IF($B" + r + "=\"\",\"\",IF(OR(" + st(r) + "=\"ABSENT\"," + st(r) + "=\"OFF\"," + st(r) +
-      "=\"ON LEAVE\")," + st(r) + ",IF(ISNUMBER($G" + r + "),IF(" + mins(r) + ">480,\"ABSENT\",\"TARDY\"),IF(" + st(r) +
-      "=\"TARDY\",\"TARDY\",\"\"))))");
-    F.set("HOURS MISSED", (r: number) => "=IF($H" + r + "=\"\",\"\",IF($H" + r + "=\"ABSENT\",8,IF($H" + r + "=\"OFF\",0,IF($H" + r +
-      "=\"ON LEAVE\",IF(" + leaveYes + ",8,0),IF(ISNUMBER($G" + r + "),MAX(0,MIN(8,(" + mins(r) + "-360)/60)),\"\")))))");
-    F.set("HOURS PAUSED", (r: number) => "=IF($H" + r + "=\"\",\"\",IF(AND(OR($H" + r + "=\"OFF\",AND($H" + r + "=\"ON LEAVE\",NOT(" +
-      leaveYes + "))),ISNUMBER($A" + r + "),WEEKDAY($A" + r + ",2)<=5),8,0))");
-    F.set("FLAG", (r: number) => "=IF($B" + r + "=\"\",\"\",IF(NOT(ISNUMBER($A" + r + ")),\"Type the DATE\",IF(ISNA(" + m(r) +
-      "),\"Badge not on PIT TRACKER\",IF(AND(" + st(r) + "<>\"\"," + st(r) + "<>\"TARDY\"," + st(r) + "<>\"ABSENT\"," + st(r) +
-      "<>\"OFF\"," + st(r) + "<>\"ON LEAVE\"),\"Pick STATUS from the list\",IF(AND(" + st(r) + "=\"TARDY\",ISNUMBER($G" + r + ")," +
-      mins(r) + ">480),\"After 8:00 AM: counted as ABSENT (8 hrs)\",IF(AND(" + st(r) + "=\"TARDY\",NOT(ISNUMBER($G" + r +
-      "))),\"Type ARRIVAL TIME\",IF(AND(" + st(r) + "=\"TARDY\"," + mins(r) + "<=360),\"6:00 AM or earlier: not late?\",IF(AND(" +
-      st(r) + "=\"ABSENT\",ISNUMBER($G" + r + ")," + mins(r) + "<=480),\"Arrived by 8:00 AM: TARDY?\",IF(" + st(r) +
-      "=\"\",IF(ISNUMBER($G" + r + "),\"Pick STATUS (counted from the time)\",\"Pick STATUS\"),IF(COUNTIFS($B$2:$B$" + last +
-      ",$B" + r + ",$A$2:$A$" + last + ",$A" + r + ")>1,\"Same badge and date twice\",\"\")))))))))");
-    F.forEach((f: (r: number) => string, h: string) => {
-      const j: number = ATH.indexOf(h);
-      writeFormulas(ws, 1, j, AT_N, f);
-    });
-    AT = workbook.addTable(ws.getRangeByIndexes(0, 0, AT_N + 1, ATH.length), true);
-    AT.setName("AttendanceLog");
-    AT.setPredefinedTableStyle("TableStyleLight1");
-    ATH.forEach((h: string, j: number) => {
-      styleHead(ws.getRangeByIndexes(0, j, 1, 1), ATIN.indexOf(h) >= 0 ? DKGREEN : GREEN);
-      ws.getRangeByIndexes(0, j, 1, 1).getFormat().setColumnWidth([11, 10, 22, 18, 15, 12, 11, 12, 9, 9, 34, 30, 40][j] * 6.5);
-    });
-    ws.getRangeByIndexes(0, 0, 1, ATH.length).getFormat().setRowHeight(40);
-    ws.getRangeByIndexes(1, 0, AT_N, 1).setNumberFormat(DATEF);
-    ws.getRangeByIndexes(1, 6, AT_N, 1).setNumberFormat("h:mm AM/PM");
-    ws.getRangeByIndexes(1, 11, AT_N, 2).getFormat().setWrapText(true);
-    setList(ws.getRangeByIndexes(1, 1, AT_N, 1), "=" + tr("BADGE"));
-    setList(ws.getRangeByIndexes(1, 5, AT_N, 1), attStatusSrc);
-    ws.getFreezePanes().freezeAt("A1:B1");
-    ws.setTabColor("#1F4E78");
-    const ca: string = "H2:H" + last;
-    addCF(ws, ca, "H2=\"ABSENT\"", "red", true, "bottom", false);
-    addCF(ws, ca, "H2=\"TARDY\"", "yellow", false, "bottom", false);
-    addCF(ws, ca, "H2=\"OFF\"", "gray", false, "bottom", false);
-    addCF(ws, ca, "H2=\"ON LEAVE\"", "purple", false, "bottom", false);
-    addCF(ws, "K2:K" + last, "K2<>\"\"", "orange", true, "bottom", false);
-    addCF(ws, "I2:I" + last, "AND(ISNUMBER(I2),I2>0)", "yellow", false, "bottom", false);
-    addCF(ws, "J2:J" + last, "AND(ISNUMBER(J2),J2>0)", "gray", false, "bottom", false);
-    out.push("ATTENDANCE tab added (2,000 rows)");
-  }
-  const at = memo((h: string): string => colRange(AT, h));
-
-  // ================= 5. TTT CHECKLIST tab =================
-  const STEPS: string[] = [
-    "1 CERTIFIED ON THE PIT(S) THEY WILL TRAIN ON (prerequisite)",
-    "2 SHOWN WHERE THE PIT SAFETY TRAINING MATERIALS ARE (supply chain intranet safety page) AND REVIEWED THEM ALL",
-    "3 CLASSROOM: TABLE OF CONTENTS (New Equipment Training, Bi-Annual Recertification, Post-accident / Near Miss / Unsafe operation)",
-    "4 CLASSROOM: TRAINING GUIDE",
-    "5 CLASSROOM: PROPER DOCUMENTATION AND TIMEFRAME RECOMMENDATIONS FOR EACH SECTION",
-    "6 CLASSROOM: PIT SAFETY VIDEO",
-    "7 CLASSROOM: POWERED INDUSTRIAL TRUCK SAFETY GUIDELINES",
-    "8 CLASSROOM: SAFETY TEST",
-    "9 CLASSROOM: TRAINERS GUIDE ON CONDUCTING OPERATOR EVALUATION",
-    "10 CLASSROOM: NEW OPERATOR SKILLS EVALUATION",
-    "11 CLASSROOM: 30-60-90 DAY EVALUATION",
-    "12 CLASSROOM: RECERTIFICATION EVALUATIONS (incl. Non-Production Associate versions)",
-    "13 CLASSROOM: SAFETY CAGE AND HARNESS (FORKLIFT ONLY)",
-    "14 CLASSROOM: NEW EQUIPMENT TRAINING GUIDE AND SIGN OFF",
-    "15 OBSERVATION OF SAFE LIFTING TECHNIQUES",
-    "16 OBSERVED ALL HANDS-ON EVALUATION AND RECERTIFICATION PROCESSES",
-    "17 DEMONSTRATED CLASSROOM, HANDS-ON EVALUATION AND RECERTIFICATION WITH NEW OPERATORS (certified trainer present)",
-    "18 NEW-OPERATOR TRAINEE DOCUMENT SIGNED BY TRAINER, TRAINEE AND SUPERVISOR (with the truck type trained on)"];
-  const TTH: string[] = ["BADGE", "NAME", "TEAM", "TRAINING FOR", "TRACK", "CERTIFIED TRAINER"].concat(STEPS)
-    .concat(["STEPS DONE", "STEPS NEEDED", "PROGRESS", "COMPLETE", "LAST STEP DATE", "NOTES"]);
-  const TTIN: string[] = ["BADGE", "TRACK", "CERTIFIED TRAINER", "NOTES"].concat(STEPS);
-  const TT0: number = 6; // header row
-  const TT_N: number = 200;
-  let TTb: ExcelScript.Table = workbook.getTable("TTTChecklist");
-  if (!TTb) {
-    if (workbook.getWorksheet("TTT CHECKLIST")) { throw new Error("A tab named TTT CHECKLIST already exists without the table. Rename it, then run again."); }
-    const ws: ExcelScript.Worksheet = workbook.addWorksheet("TTT CHECKLIST");
-    const ta: ExcelScript.Worksheet = workbook.getWorksheet("TRAINER AUDIT");
-    placeAfter(ws, ta ? "TRAINER AUDIT" : "ATTENDANCE");
-    ws.getRange("A1").setValue("TRAIN THE TRAINER CHECKLIST  (ADUSA Distribution Center Train the Trainer Process for PIT Trainers)");
-    ws.getRange("A1").getFormat().getFont().setBold(true); ws.getRange("A1").getFormat().getFont().setSize(14);
-    ws.getRange("A1").getFormat().getFont().setColor("#375623");
-    const notes: string[] = [
-      "One row per TRAIN THE TRAINER trainee (HIRE TYPE on PIT TRACKER). Pick BADGE and TRACK (PALLET JACK, FORKLIFT or BOTH), " +
-      "then type the date each step is done. Step 13 is forklift only (grey and not needed for PALLET JACK). Classroom steps " +
-      "3-14: review only the documents for the truck type they will train.",
-      "Trainers Guide on Conducting a PIT Operator Evaluation: review the form first; record start and end times; minimum 20 " +
-      "minutes per observation; mark Yes / No for each section; comments are required for every behavioral opportunity; ask " +
-      "the knowledge questions; pass corrective actions to leadership; trainer and operator both sign; file the evaluation.",
-      "COMPLETE shows when every needed step has a date. It does not change PIT STATUS or COMP STATUS: set those to COMPLETED " +
-      "on PIT TRACKER as usual."];
-    notes.forEach((t: string, i: number) => {
-      const rg: ExcelScript.Range = ws.getRangeByIndexes(1 + i, 0, 1, 14);
-      rg.getCell(0, 0).setValue(t);
-      rg.merge(false); rg.getFormat().setWrapText(true);
-      rg.getFormat().setVerticalAlignment(ExcelScript.VerticalAlignment.top);
-      rg.getFormat().setRowHeight(48);
-      if (i === 1) { rg.getFormat().getFont().setItalic(true); rg.getFormat().getFont().setColor("#1F4E78"); }
-    });
-    ws.getRangeByIndexes(TT0 - 1, 0, 1, TTH.length).setValues([TTH]);
-    const c = (h: string): string => letter(TTH.indexOf(h));
-    const s1: string = c(STEPS[0]); const s18: string = c(STEPS[17]); const s13: string = c(STEPS[12]);
-    const m = (r: number): string => "MATCH($A" + r + "," + tr("BADGE") + ",0)";
-    const pj = (r: number): string => "UPPER(TRIM($" + c("TRACK") + r + "))=\"PALLET JACK\"";
-    const F: Map<string, RowFn> = new Map<string, RowFn>();
-    ["NAME", "TEAM", "TRAINING FOR"].forEach((h: string) => {
-      F.set(h, (r: number) => "=IF($A" + r + "=\"\",\"\",IFERROR(INDEX(" + tr(h) + "," + m(r) + ")&\"\",\"\"))");
-    });
-    F.set("STEPS DONE", (r: number) => "=IF($A" + r + "=\"\",\"\",COUNT($" + s1 + r + ":$" + s18 + r + ")-IF(" + pj(r) + ",COUNT($" +
-      s13 + r + "),0))");
-    F.set("STEPS NEEDED", (r: number) => "=IF($A" + r + "=\"\",\"\",IF(" + pj(r) + ",17,18))");
-    F.set("PROGRESS", (r: number) => "=IF($A" + r + "=\"\",\"\",$" + c("STEPS DONE") + r + "&\" of \"&$" + c("STEPS NEEDED") + r + ")");
-    F.set("COMPLETE", (r: number) => "=IF($A" + r + "=\"\",\"\",IF(TRIM($" + c("TRACK") + r + ")=\"\",\"Pick TRACK\",IF($" +
-      c("STEPS DONE") + r + ">=$" + c("STEPS NEEDED") + r + ",\"COMPLETE\",\"IN PROGRESS\")))");
-    F.set("LAST STEP DATE", (r: number) => "=IF(OR($A" + r + "=\"\",COUNT($" + s1 + r + ":$" + s18 + r + ")=0),\"\",MAX($" + s1 + r +
-      ":$" + s18 + r + "))");
-    F.forEach((f: (r: number) => string, h: string) => {
-      writeFormulas(ws, TT0, TTH.indexOf(h), TT_N, f);
-    });
-    TTb = workbook.addTable(ws.getRangeByIndexes(TT0 - 1, 0, TT_N + 1, TTH.length), true);
-    TTb.setName("TTTChecklist");
-    TTb.setPredefinedTableStyle("TableStyleLight1");
-    TTH.forEach((h: string, j: number) => {
-      const hc: ExcelScript.Range = ws.getRangeByIndexes(TT0 - 1, j, 1, 1);
-      styleHead(hc, TTIN.indexOf(h) >= 0 ? DKGREEN : GREEN);
-      hc.getFormat().setColumnWidth(6.5 * (h === "BADGE" ? 10 : ["NAME", "TEAM", "TRAINING FOR"].indexOf(h) >= 0 ? 20 :
-        ["TRACK", "PROGRESS", "COMPLETE"].indexOf(h) >= 0 ? 13 : h === "CERTIFIED TRAINER" ? 16 : h === "NOTES" ? 40 : 12));
-    });
-    ws.getRangeByIndexes(TT0 - 1, 0, 1, TTH.length).getFormat().setRowHeight(120);
-    ws.getRangeByIndexes(TT0, TTH.indexOf(STEPS[0]), TT_N, 18).setNumberFormat(DATEF);
-    ws.getRangeByIndexes(TT0, TTH.indexOf("LAST STEP DATE"), TT_N, 1).setNumberFormat(DATEF);
-    setList(ws.getRangeByIndexes(TT0, 0, TT_N, 1), "=" + tr("BADGE"));
-    setList(ws.getRangeByIndexes(TT0, TTH.indexOf("TRACK"), TT_N, 1), tttTrackSrc);
-    setList(ws.getRangeByIndexes(TT0, TTH.indexOf("CERTIFIED TRAINER"), TT_N, 1), trainersSrc);
-    ws.getFreezePanes().freezeAt("A1:B" + TT0);
-    ws.setTabColor("#F9B872");
-    const r0: number = TT0 + 1; const r1: number = TT0 + TT_N;
-    addCF(ws, s13 + r0 + ":" + s13 + r1, "UPPER(TRIM($" + c("TRACK") + r0 + "))=\"PALLET JACK\"", "gray", false, "bottom", false);
-    addCF(ws, s1 + r0 + ":" + s18 + r1, "ISNUMBER(" + s1 + r0 + ")", "green", false, "bottom", false);
-    addCF(ws, s1 + r0 + ":" + s18 + r1, "AND($A" + r0 + "<>\"\"," + s1 + r0 + "=\"\")", "ltred", false, "bottom", false);
-    const cp: string = c("COMPLETE");
-    addCF(ws, cp + r0 + ":" + cp + r1, cp + r0 + "=\"COMPLETE\"", "green", true, "bottom", false);
-    addCF(ws, cp + r0 + ":" + cp + r1, cp + r0 + "=\"IN PROGRESS\"", "yellow", false, "bottom", false);
-    addCF(ws, cp + r0 + ":" + cp + r1, cp + r0 + "=\"Pick TRACK\"", "ltred", true, "bottom", false);
-    out.push("TTT CHECKLIST tab added (18 steps, 200 rows)");
-  }
-  const tt = memo((h: string): string => colRange(TTb, h));
-
-  // ================= 6. PIT TRACKER formulas (rewritten every run; same result each time) =================
-  const ENDED: string[] = ["COMPLETED", "TERMINATED", "JOB CHANGED"];
-  const xhire = (r: number): string => "OR(TRIM(" + X("HIRE TYPE", r) + ")=\"CROSSTRAIN\",TRIM(" + X("HIRE TYPE", r) + ")=\"" + TTT + "\")";
-  const rqr = (r: number): string => X("REQ ROW", r);
-  const tf = new Map<string, RowFn>();
-  tf.set("REQ KEY", (r: number) => "=IF(" + X("BADGE", r) + "=\"\",\"\",IF(TRIM(" + X("TRAINING FOR", r) + ")<>\"\",TRIM(" +
-    X("TRAINING FOR", r) + "),IF(" + xhire(r) + ",\"\",TRIM(" + X("TEAM", r) + "))))");
-  tf.set("REQ ROW", (r: number) => {
-    const m: string = "MATCH(" + X("REQ KEY", r) + "," + reqTeam + ",0)";
-    return "=IF(OR(" + X("BADGE", r) + "=\"\"," + X("REQ KEY", r) + "=\"\"),\"\",IFERROR(IF(COUNTIF(INDEX(" + reqAll + "," + m +
-      ",0),\"X\")=0,\"\"," + m + "),\"\"))";
-  });
-  tf.set("REQUIRED", (r: number) => "=IF(OR(" + X("BADGE", r) + "=\"\"," + rqr(r) + "=\"\"),\"\",COUNTIF(INDEX(" + reqAll + "," +
-    rqr(r) + ",0),\"X\"))");
-  tf.set("SIGNED", (r: number) => "=IF(OR(" + X("BADGE", r) + "=\"\"," + rqr(r) + "=\"\"),\"\"," + EQUIP.map((e: string) =>
-    "(INDEX(" + reqColRange(e) + "," + rqr(r) + ")=\"X\")*(" + X("SO " + e, r) + "<>\"\")").join("+") + ")");
-  tf.set("MISSING", (r: number) => "=IF(" + X("BADGE", r) + "=\"\",\"\",IF(" + rqr(r) + "=\"\",IF(OR(" + X("TEAM", r) + "<>\"\"," +
-    xhire(r) + "),\"Pick TRAINING FOR\",\"\"),MID(" + EQUIP.map((e: string) => "IF(AND(INDEX(" + reqColRange(e) + "," + rqr(r) +
-    ")=\"X\"," + X("SO " + e, r) + "=\"\"),\", \"&LIST!$" + reqCol(e) + "$" + (rq0 - 1) + ",\"\")").join("&") + ",3,500)))");
-  tf.set("SIGN-OFF CHECK", (r: number) => {
-    const cs: string = "TRIM(" + X("COMP STATUS", r) + ")";
-    const tc: string = X("TTT CHECKLIST", r);
-    return "=IF(" + X("BADGE", r) + "=\"\",\"\",IF(AND(" + cs + "=\"COMPLETED\"," + X("REQUIRED", r) + "<>\"\",N(" + X("SIGNED", r) +
-      ")<N(" + X("REQUIRED", r) + ")),\"CHECK: \"&" + X("MISSING", r) + ",IF(AND(" + cs + "=\"COMPLETED\"," + tc + "<>\"\"," + tc +
-      "<>\"COMPLETE\"),\"CHECK: TTT checklist \"&" + tc + ",IF(AND(" + X("REQUIRED", r) + "<>\"\"," + X("SIGNED", r) + "=" +
-      X("REQUIRED", r) + "),\"All signed off\",\"\"))))";
-  });
-  tf.set("TTT CHECKLIST", (r: number) => {
-    const m: string = "MATCH(" + X("BADGE", r) + "," + tt("BADGE") + ",0)";
-    return "=IF(" + X("BADGE", r) + "=\"\",\"\",IF(TRIM(" + X("HIRE TYPE", r) + ")<>\"" + TTT + "\",\"\",IFERROR(IF(INDEX(" +
-      tt("COMPLETE") + "," + m + ")=\"COMPLETE\",\"COMPLETE\",INDEX(" + tt("COMPLETE") + "," + m + ")&\" (\"&INDEX(" +
-      tt("PROGRESS") + "," + m + ")&\")\"),\"Add to TTT CHECKLIST\")))";
-  });
-  // End of a trainee's clock: SIGN OFF DATE, else STATUS DATE once COMPLETED / TERMINATED / JOB CHANGED, else today.
-  // Attendance rows after that date are not counted (Tim 12/24: no attendance tracking after completion).
-  const endOf = (r: number): string => {
-    const cs: string = "TRIM(" + X("COMP STATUS", r) + ")";
-    const ended: string = "OR(" + ENDED.map((e: string) => cs + "=\"" + e + "\"").join(",") + ")";
-    return "IF(" + X("SIGN OFF DATE", r) + "<>\"\"," + X("SIGN OFF DATE", r) + ",IF(AND(" + ended + ",ISNUMBER(" +
-      X("STATUS DATE", r) + ")),INT(" + X("STATUS DATE", r) + "),TODAY()))";
-  };
-  tf.set("HOURS MISSED", (r: number) => "=IF(" + X("BADGE", r) + "=\"\",\"\",SUMIFS(" + at("HOURS MISSED") + "," + at("BADGE") +
-    "," + X("BADGE", r) + "," + at("DATE") + ",\"<\"&(INT(" + endOf(r) + ")+1))+N(" + X("HOURS MISSED BEFORE V6", r) + "))");
-  tf.set("HOURS BEHIND", (r: number) => "=IF(" + X("BADGE", r) + "=\"\",\"\",N(" + X("HOURS MISSED", r) + "))");
-  tf.set("PIT HOURS", (r: number) => {
-    const endx: string = endOf(r);
-    const hd: string = X("HIRE DATE", r);
-    return "=IF(OR(" + X("BADGE", r) + "=\"\"," + hd + "=\"\"),\"\",MAX(0,MAX(0,NETWORKDAYS(" + hd + "+1," + endx + "))*8-SUMIFS(" +
-      at("HOURS PAUSED") + "," + at("BADGE") + "," + X("BADGE", r) + "," + at("DATE") + ",\">=\"&(" + hd + "+1)," + at("DATE") +
-      ",\"<\"&(INT(" + endx + ")+1))))";
-  });
-  tf.set("LAST ATTENDANCE", (r: number) => {
-    const md: string = "MAXIFS(" + at("DATE") + "," + at("BADGE") + "," + X("BADGE", r) + ")";
-    return "=IF(" + X("BADGE", r) + "=\"\",\"\",IFERROR(LOOKUP(2,1/((" + at("BADGE") + "=" + X("BADGE", r) + ")*(" + at("DATE") + "=" +
-      md + ")*(" + at("COUNTED AS") + "<>\"\"))," + at("COUNTED AS") + ")&\" \"&TEXT(" + md + ",\"m/d/yyyy\"),\"\"))";
-  });
-  tf.forEach((f: (r: number) => string, h: string) => fillFormulas(T, h, f));
-  out.push("PIT TRACKER: formulas updated (HOURS MISSED from ATTENDANCE, HOURS BEHIND = HOURS MISSED, PIT HOURS pauses " +
-    "OFF / ON LEAVE, TRIPLE JACK, TRAIN THE TRAINER, LAST ATTENDANCE, TTT CHECKLIST)");
-
-  // ================= 7. CORRECTIONS LOG: time is reference only =================
-  const GS: ExcelScript.Worksheet = G.getWorksheet();
-  const gL = memo((h: string): string => colLetter(G, h));
-  const Y = (h: string, r: number): string => "$" + gL(h) + r;
-  if (KEEP_OLD_TIME_FAILS) {
-    const gb: ExcelScript.Range = G.getRangeBetweenHeaderAndTotal();
-    const gv: Row[] = gb.getValues();
-    const gh: string[] = heads(G);
-    const iss: number[] = [1, 2, 3, 4].map((k: number) => gh.indexOf("ISSUE " + k));
-    const kept: string[] = [];
-    gv.forEach((row: Row, r: number) => {
-      if (blank(row[gh.indexOf("BADGE")]) || upper(row[gh.indexOf("OVER TIME")]) !== "OVER" ||
-        upper(row[gh.indexOf("RESULT")]) !== "AUTO FAIL") { return; }
-      if (iss.some((j: number) => upper(row[j]).indexOf("AUTO FAIL") >= 0)) { return; }
-      const free: number = iss.find((j: number) => blank(row[j])) ?? -1;
-      if (free >= 0) { gb.getCell(r, free).setValue(OLD_TIME_MARK); }
-      kept.push(String(row[gh.indexOf("BADGE")]).trim() + " RT" + String(row[gh.indexOf("ROAD TEST #")]).trim());
-    });
-    if (kept.length > 0) {
-      out.push("Old time-only fails kept as fails (history): " + kept.join(", ") +
-        ". To pass one, clear that 'Exceeded the time limit (v5 rule...)' issue.");
+    if (flipped.length > 0) { out.push("CORRECTIONS LOG: v5 time-only fails now pass (time is reference only): " + short(flipped)); }
+    if (marks > 0) { out.push("CORRECTIONS LOG: " + marks + " old 'time limit (v5 rule)' marks from the upgrade script dropped"); }
+    if (handPicked.length > 0) {
+      warn.push("'Exceeded the time limit' was picked by hand on " + short(handPicked) + ": still an Auto Fail. To pass it, clear " +
+        "that issue on the CORRECTIONS LOG.");
     }
   }
-  const lf = new Map<string, RowFn>();
-  lf.set("TIME LIMIT", (r: number) => "=IF(" + Y("PIT TYPE", r) + "=\"\",\"\",IFERROR(INDEX(" + tlMin + ",MATCH(" + Y("PIT TYPE", r) +
-    "," + tlType + ",0)),\"\"))");
-  lf.set("MACHINE", (r: number) => "=IF(" + Y("PIT TYPE", r) + "=\"\",\"\",IFERROR(INDEX(" + tlName + ",MATCH(" + Y("PIT TYPE", r) +
-    "," + tlType + ",0)),SUBSTITUTE(" + Y("PIT TYPE", r) + ",\"_\",\" \")))");
-  lf.set("OVER TIME", (r: number) => {
-    const mn: string = Y("MINUTES", r); const tl: string = Y("TIME LIMIT", r);
-    return "=IF(" + mn + "=\"\",\"\",IF(NOT(ISNUMBER(" + tl + ")),\"NO LIMIT\",IF(" + mn + ">" + tl + ",\"OVER \"&(" + mn + "-" + tl +
-      ")&\" min\",IF(" + mn + "<" + tl + ",\"UNDER \"&(" + tl + "-" + mn + ")&\" min\",\"AT LIMIT\"))))";
-  });
-  lf.set("AUTO FAIL", (r: number) => "=IF(" + Y("BADGE", r) + "=\"\",\"\",COUNTIF(" + Y("ISSUE 1", r) + ":" + Y("ISSUE 4", r) +
-    ",\"*Auto Fail*\"))");
-  const tcap = (r: number): string => "IF(" + Y("MINUTES", r) + "=\"\",\"\",\"Time: \"&" + Y("MINUTES", r) + "&\" min (\"&IF(ISNUMBER(" +
-    Y("TIME LIMIT", r) + "),\"limit \"&" + Y("TIME LIMIT", r) + "&\", \"&LOWER(" + Y("OVER TIME", r) + "),\"no limit\")&\")\")";
-  lf.set("MACHINE RESULT", (r: number) => {
-    const res: string = Y("RESULT", r); const cr: string = Y("CORRECTIONS", r);
-    return "=IF(" + res + "=\"\",\"\"," + Y("MACHINE", r) + "&\": \"&IF(" + res + "=\"Auto Fail\",\"Auto Fail\",IF(N(" + Y("FAILED", r) +
-      ")=1,\"Fail (\"&" + cr + "&\")\",IF(N(" + cr + ")=0,\"Pass\",\"Pass (\"&" + cr + "&\")\")))&IF(" + Y("MINUTES", r) +
-      "=\"\",\"\",\" - \"&" + tcap(r) + "))";
-  });
-  lf.set("ROW SUMMARY", (r: number) => {
-    const parts: string[] = ["IF(" + Y("CATEGORY", r) + "=\"\",\"\",\" | \"&" + Y("CATEGORY", r) + ")",
-      "IF(" + Y("MINUTES", r) + "=\"\",\"\",\" | \"&" + tcap(r) + ")"].concat([1, 2, 3, 4].map((k: number) =>
-      "IF(" + Y("ISSUE " + k, r) + "=\"\",\"\",\" | \"&" + Y("ISSUE " + k, r) + ")"));
-    return "=IF(N(" + Y("TESTED", r) + ")=0,\"\"," + Y("MACHINE", r) + "&\" [\"&" + Y("RESULT", r) + "&\"]\"&" + parts.join("&") + ")";
-  });
-  lf.forEach((f: (r: number) => string, h: string) => fillFormulas(G, h, f));
-  setList(bodyCol(G, "PIT TYPE"), "=LIST!$" + letter(ptCol) + "$2:$" + letter(ptCol) + "$" + ptLast);
-  out.push("CORRECTIONS LOG: time no longer fails a machine; OVER TIME shows OVER / UNDER; results show 'Time: x min (limit y, ...)'");
-  const otc: string = colLetter(G, "OVER TIME");
-  const gl: number = G.getRangeBetweenHeaderAndTotal().getRowIndex() + G.getRangeBetweenHeaderAndTotal().getRowCount();
-  if (!hasCF(GS, "LEFT(" + otc + "2,4)=\"OVER\"")) {
-    addCF(GS, otc + "2:" + otc + gl, "LEFT(" + otc + "2,4)=\"OVER\"", "orange", false, otc + "2=\"OVER\"", false);
-    addCF(GS, otc + "2:" + otc + gl, "OR(LEFT(" + otc + "2,5)=\"UNDER\"," + otc + "2=\"AT LIMIT\")", "green", false, otc + "2=\"OVER\"", false);
+  const iPlan: Plan | undefined = planTable("IncidentsLog", "INCIDENTS", I5, "BADGE", noFix, []);
+  const aPlan: Plan | undefined = planTable("TrainerAudit", "TRAINER AUDIT", A5, "TRAINER", noFix, []);
+  const atPlan: Plan | undefined = planTable("AttendanceLog", "ATTENDANCE", AT5, "BADGE", noFix, []);
+  const ttPlan: Plan | undefined = planTable("TTTChecklist", "TTT CHECKLIST", TT5, "BADGE", noFix, []);
+
+  // ---- LIST (trainer names, added phases / teams / training for / hire types, ReqTable X marks, time limits, leave setting) ----
+  const L5ws: ExcelScript.Worksheet = workbook.getWorksheet("V5 LIST");
+  const L6: ExcelScript.Worksheet = workbook.getWorksheet("LIST");
+  let L5: Row[] = [];
+  if (L5ws && L6) {
+    const top: Row[] = L5ws.getRange("A1:BZ81").getValues();
+    if (top[0].some((x: Cell) => upper(x) === "PIT PHASE") && top[0].some((x: Cell) => upper(x) === "TRAINERS")) {
+      if (L5ws.getRange("A2:BZ2").getFormulas()[0].some((x: string) => String(x).startsWith("="))) {
+        throw new Error("V5 LIST has formulas. Delete it all and paste again with Ctrl+Shift+V (values only). Nothing was changed.");
+      }
+      L5 = top;
+    } else { out.push("V5 LIST: nothing pasted (skipped)"); }
   }
-  const coc: string = colLetter(G, "COAST CERTIFIED");
-  const ptl: string = colLetter(G, "PIT TYPE");
-  if (!hasCF(GS, "Triple_Jack")) { // coast certified: the triple jack is a pallet jack (not greyed out)
-    try {
-      GS.getRange().getConditionalFormats().forEach((cf: ExcelScript.ConditionalFormat) => {
-        if (cf.getType() === ExcelScript.ConditionalFormatType.custom &&
-          cf.getCustom().getRule().getFormula().indexOf("Pallet_Jack") >= 0) {
-          cf.getCustom().getRule().setFormula("=AND($A2<>\"\",ISERROR(SEARCH(\"Pallet_Jack\",$" + ptl + "2)),ISERROR(SEARCH(\"Triple_Jack\",$" +
-            ptl + "2)))");
-        }
+  const RT5ws: ExcelScript.Worksheet = workbook.getWorksheet("V5 RT LIST");
+  const RT6: ExcelScript.Worksheet = workbook.getWorksheet("Road Test Corrections List");
+  let R5: Row[] = [];
+  if (RT5ws && RT6) {
+    const top: Row[] = RT5ws.getRange("A1:Z81").getValues();
+    if (top[0].some((x: Cell) => upper(x) === "END_RIDER_PALLET_JACK")) { R5 = top; } else { out.push("V5 RT LIST: nothing pasted (skipped)"); }
+  }
+
+  // ================= write =================
+  [tPlan, gPlan, iPlan, aPlan, atPlan, ttPlan].forEach((p: Plan | undefined) => {
+    if (p === undefined || p.n === 0) { return; }
+    // contiguous runs of typed columns, written in small pieces
+    let a: number = 0;
+    while (a < p.cols.length) {
+      let b: number = a;
+      while (b + 1 < p.cols.length && p.cols[b + 1] === p.cols[b] + 1) { b++; }
+      writeRows(p.ws, p.r0, p.c0 + p.cols[a], p.data.map((x: Row) => x.slice(a, b + 1)));
+      a = b + 1;
+    }
+  });
+
+  if (L5.length > 0 && L6) {
+    const L: Row[] = L6.getRange("A1:BZ81").getValues();
+    const h5: string[] = L5[0].map((x: Cell) => upper(x));
+    const h6: string[] = L[0].map((x: Cell) => upper(x));
+    const changed: Map<number, number[]> = new Map<number, number[]>(); // column -> changed rows (0-based sheet rows)
+    const mark = (j: number, i: number): void => {
+      const rs: number[] = changed.has(j) ? changed.get(j) as number[] : [];
+      rs.push(i); changed.set(j, rs);
+    };
+    const colVals = (rows: Row[], j: number, last: number): string[] => {
+      const r: string[] = [];
+      for (let i = 1; i <= last; i++) { r.push(i < rows.length && j < rows[i].length ? String(rows[i][j]).trim() : ""); }
+      return r;
+    };
+    // trainer names (rows 2-30): v5 is the real list
+    const tj5: number = h5.indexOf("TRAINERS"); const tj6: number = h6.indexOf("TRAINERS");
+    if (tj5 >= 0 && tj6 >= 0) {
+      const v5n: string[] = colVals(L5, tj5, 29);
+      if (v5n.some((x: string, i: number) => x !== String(L[i + 1][tj6]).trim())) {
+        v5n.forEach((x: string, i: number) => { L[i + 1][tj6] = x; mark(tj6, i + 1); });
+        out.push("LIST: trainer names copied (" + v5n.filter((x: string) => x !== "").length + ")");
+      }
+    }
+    // lists you can add to: v5 entries that v6 does not have go in the first empty cells
+    [["PIT PHASE", 39], ["TEAM", 40], ["TRAINING FOR", 40], ["HIRE TYPE", 9]].forEach((d: (string | number)[]) => {
+      const h: string = d[0] as string; const last: number = d[1] as number;
+      const j5: number = h5.indexOf(h); const j6: number = h6.indexOf(h);
+      if (j5 < 0 || j6 < 0) { return; }
+      const now6: string[] = colVals(L, j6, last).map((x: string) => x.toUpperCase());
+      const added: string[] = [];
+      colVals(L5, j5, 80).forEach((s: string) => {
+        if (s === "" || (upper(s) === "CROSSTRAIN" && h === "TEAM") || now6.indexOf(upper(s)) >= 0) { return; }
+        const e: number = now6.indexOf("");
+        if (e < 0) { warn.push("LIST " + h + ": full, not added: " + s); return; }
+        L[e + 1][j6] = s; now6[e] = upper(s); added.push(s); mark(j6, e + 1);
       });
-    } catch (e) { out.push("Note: COAST CERTIFIED stays grey on Triple_Jack rows (color only)"); }
-  }
-
-  // ================= 8. INCIDENTS equipment list =================
-  setList(bodyCol(INC, "EQUIPMENT"), "=LIST!$" + letter(eqCol) + "$2:$" + letter(eqCol) + "$" + eqLast);
-
-  // ================= 9. DASHBOARD / DAILY SUMMARY =================
-  const findRow = (ws: ExcelScript.Worksheet, a: string, b: string): number => {
-    const v: Row[] = ws.getRange("A1:B200").getValues();
-    return v.findIndex((x: Row) => upper(x[0]) === a && upper(x[1]) === b) + 1; // 1-based, 0 = not found
-  };
-  const rowsUntil = (ws: ExcelScript.Worksheet, start: number, stop: string): number => { // first row after start with A = stop (or blank)
-    const v: Row[] = ws.getRange("A" + (start + 1) + ":A" + (start + 80)).getValues();
-    const k: number = v.findIndex((x: Row) => stop === "" ? blank(x[0]) : upper(x[0]) === stop);
-    return k < 0 ? 0 : start + 1 + k;
-  };
-  const hasA = (ws: ExcelScript.Worksheet, from: number, to: number, val: string): boolean =>
-    ws.getRange("A" + from + ":A" + to).getValues().some((x: Row) => String(x[0]).trim() === val);
-  // add a row before TOTAL: the TOTAL row moves down one (the row under it must be empty)
-  const addBeforeTotal = (ws: ExcelScript.Worksheet, head: number, label: string, cols: string,
-    f: (r: number, col: string) => string): void => {
-    const tot: number = rowsUntil(ws, head, "TOTAL");
-    if (tot === 0 || hasA(ws, head + 1, tot, label)) { return; }
-    const lastCol: string = cols[cols.length - 1];
-    if (ws.getRange("A" + (tot + 1) + ":" + lastCol + (tot + 1)).getValues()[0].some((x: Cell) => !blank(x))) {
-      out.push("Note: " + ws.getName() + ": no room for a " + label + " row (row " + (tot + 1) + " is not empty)");
-      return;
-    }
-    ws.getRange("A" + (tot + 1) + ":" + lastCol + (tot + 1)).copyFrom(ws.getRange("A" + tot + ":" + lastCol + tot), ExcelScript.RangeCopyType.formats);
-    ws.getRange("A" + tot + ":" + lastCol + tot).copyFrom(ws.getRange("A" + (tot - 1) + ":" + lastCol + (tot - 1)), ExcelScript.RangeCopyType.formats);
-    ws.getRange("A" + (tot + 1)).setValue("TOTAL");
-    ws.getRange("A" + tot).setValue(label);
-    for (let k = 1; k < cols.length; k++) {
-      const cl: string = cols[k];
-      const old: string = String(ws.getRange(cl + tot).getFormulas()[0][0]);
-      if (old.toUpperCase().indexOf("SUM(") === 0 || old.toUpperCase().indexOf("=SUM(") === 0) {
-        ws.getRange(cl + (tot + 1)).setFormula("=SUM(" + cl + (head + 1) + ":" + cl + tot + ")");
-      } else if (old !== "") {
-        ws.getRange(cl + (tot + 1)).setFormula(f(tot + 1, cl) === "" ? old : f(tot + 1, cl));
-      }
-      ws.getRange(cl + tot).setFormula(f(tot, cl));
-    }
-    ws.getRange("A" + (tot + 1) + ":" + lastCol + (tot + 1)).getFormat().getFont().setBold(true);
-    out.push(ws.getName() + ": " + label + " row added");
-  };
-  const act: string = tr("COMP STATUS") + ",\"ACTIVE\"";
-  const D: ExcelScript.Worksheet = workbook.getWorksheet("DASHBOARD");
-  if (D) {
-    const th: number = findRow(D, "TEAM", "IN TRAINING");
-    if (th > 0) {
-      addBeforeTotal(D, th, "TRAINER", "ABCDEF", (r: number, cl: string): string => {
-        const t: string = tr("TEAM") + ",$A" + r;
-        return cl === "B" ? "=COUNTIFS(" + t + "," + act + ")" : cl === "C" ? "=COUNTIFS(" + t + "," + tr("COMP STATUS") + ",\"COMPLETED\")" :
-          cl === "D" ? "=B" + r + "+C" + r : cl === "E" ? "=SUMIFS(" + tr("OPEN SAFETY RETESTS") + "," + t + "," + act + ")+SUMIFS(" +
-          tr("OPEN COACHING RETESTS") + "," + t + "," + act + ")" : "=COUNTIFS(" + t + "," + tr("COMP STATUS") + ",\"TERMINATED\")+COUNTIFS(" +
-          t + "," + tr("COMP STATUS") + ",\"JOB CHANGED\")";
-      });
-      const tot: number = rowsUntil(D, th, "TOTAL");
-      if (tot > 0 && !hasCF(D, "$A" + (tot - 1) + "=\"TRAINER\"")) {
-        addCF(D, "A" + (tot - 1) + ":F" + (tot - 1), "$A" + (tot - 1) + "=\"TRAINER\"", "trainer", false, "bottom", false);
-      }
-    }
-    const eh: number = findRow(D, "EQUIPMENT", "IN TRAINING (PHASE)");
-    if (eh > 0) {
-      const e1: number = rowsUntil(D, eh, "");
-      if (e1 > 0 && !hasA(D, eh + 1, e1, "TRIPLE JACK")) {
-        D.getRange("A" + e1 + ":D" + e1).copyFrom(D.getRange("A" + (e1 - 1) + ":D" + (e1 - 1)), ExcelScript.RangeCopyType.formats);
-        D.getRange("A" + e1 + ":D" + e1).setFormulas([["TRIPLE JACK", "=COUNTIFS(" + tr("PIT PHASE") + ",\"*Triple Jack*\"," + act + ")",
-          "=COUNT(" + tr("SO TRIPLE JACK") + ")", "=SUMPRODUCT((" + tr("COMP STATUS") + "=\"ACTIVE\")*(" + tr("SO TRIPLE JACK") +
-          "=\"\")*(COUNTIFS(" + reqTeam + "," + tr("REQ KEY") + "," + reqColRange("TRIPLE JACK") + ",\"X\")>0))"]]);
-        out.push("DASHBOARD: TRIPLE JACK equipment row added");
-      }
-    }
-    const mh: number = findRow(D, "PIT TYPE", "TESTS LOGGED");
-    if (mh > 0) {
-      const lg = memo((h: string): string => colRange(G, h));
-      const mrow = (r: number, cl: string): string => {
-        const p: string = lg("PIT TYPE") + ",$A" + r;
-        const m: Map<string, string> = new Map<string, string>([
-          ["B", "=SUMIFS(" + lg("TESTED") + "," + p + ")"], ["C", "=SUMIFS(" + lg("CORRECTIONS") + "," + p + ")"],
-          ["D", "=IF(B" + r + "=0,\"\",C" + r + "/B" + r + ")"], ["E", "=COUNTIFS(" + p + "," + lg("AUTO FAIL") + ",\">0\")"],
-          ["F", "=COUNTIFS(" + p + "," + lg("OVER TIME") + ",\"OVER*\")"], ["G", "=COUNTIFS(" + p + "," + lg("CATEGORY") + ",\"Clean Pass\")"],
-          ["H", "=IFERROR(AVERAGEIFS(" + lg("MINUTES") + "," + p + "),\"\")"],
-          ["I", "=IFERROR(INDEX(" + tlMin + ",MATCH($A" + r + "," + tlType + ",0)),\"\")"], ["J", "=SUMIFS(" + lg("FAILED") + "," + p + ")"],
-          ["K", "=IF(B" + r + "=0,\"\",J" + r + "/B" + r + ")"], ["L", "=COUNTIFS(" + p + "," + lg("RETEST") + ",\"Open\")"]]);
-        return m.has(cl) ? m.get(cl) as string : "";
-      };
-      addBeforeTotal(D, mh, "Triple_Jack", "ABCDEFGHIJKL", (r: number, cl: string): string =>
-        (cl === "D" || cl === "K") && upper(D.getRange("A" + r).getValues()[0][0]) === "TOTAL" ?
-          (cl === "D" ? "=IF(B" + r + "=0,\"\",C" + r + "/B" + r + ")" : "=IF(B" + r + "=0,\"\",J" + r + "/B" + r + ")") : mrow(r, cl));
-      const mt: number = rowsUntil(D, mh, "TOTAL");
-      for (let r = mh + 1; r < mt; r++) { D.getRange("F" + r).setFormula(mrow(r, "F")); D.getRange("I" + r).setFormula(mrow(r, "I")); }
-      D.getRange("F" + mh).setValue("OVER TIME (info)");
-    }
-    // v6 block H3:I11
-    if (upper(D.getRange("H3").getValues()[0][0]) !== "ATTENDANCE / TRAIN THE TRAINER") {
-      if (D.getRange("H3:I11").getValues().some((x: Row) => x.some((y: Cell) => !blank(y)))) {
-        out.push("Note: DASHBOARD H3:I11 is not empty, attendance counts not added");
-      } else {
-        const d30: string = at("DATE") + ",\">=\"&(TODAY()-30)";
-        const rows: string[][] = [["ATTENDANCE / TRAIN THE TRAINER", "COUNT"],
-          ["Tardies (last 30 days)", "=COUNTIFS(" + at("COUNTED AS") + ",\"TARDY\"," + d30 + ")"],
-          ["Absences (last 30 days)", "=COUNTIFS(" + at("COUNTED AS") + ",\"ABSENT\"," + d30 + ")"],
-          ["Hours missed (last 30 days)", "=SUMIFS(" + at("HOURS MISSED") + "," + d30 + ")"],
-          ["Tardies (all time)", "=COUNTIFS(" + at("COUNTED AS") + ",\"TARDY\")"],
-          ["Absences (all time)", "=COUNTIFS(" + at("COUNTED AS") + ",\"ABSENT\")"],
-          ["Attendance rows to check (FLAG)", "=COUNTIF(" + at("FLAG") + ",\"?*\")"],
-          ["Train the Trainer (active)", "=COUNTIFS(" + tr("HIRE TYPE") + ",\"" + TTT + "\"," + tr("COMP STATUS") + ",\"ACTIVE\")"],
-          ["TTT checklists COMPLETE", "=COUNTIF(" + tt("COMPLETE") + ",\"COMPLETE\")"]];
-        D.getRange("H3:I11").setFormulas(rows);
-        styleHead(D.getRange("H3:I3"), GREEN);
-        D.getRange("H4:H11").getFormat().getFont().setBold(true);
-        D.getRange("I4:I11").getFormat().getFill().setColor("#E2EFDA");
-        addCF(D, "I4:I9", "AND(ISNUMBER(I4),I4>0)", "yellow", false, "bottom", false);
-        out.push("DASHBOARD: attendance and TTT counts added at H3");
-      }
-    }
-  }
-  const DS: ExcelScript.Worksheet = workbook.getWorksheet("DAILY SUMMARY");
-  if (DS) {
-    const th: number = findRow(DS, "TEAM", "IN TRAINING");
-    if (th > 0) {
-      addBeforeTotal(DS, th, "TRAINER", "ABCDEF", (r: number, cl: string): string => {
-        const b: string = tr("TEAM") + ",$A" + r;
-        return cl === "B" ? "=COUNTIFS(" + b + "," + act + ")" : cl === "C" ? "=COUNTIFS(" + b + "," + act + "," + tr("PIT PHASE") +
-          ",\"Campus*\")" : cl === "D" ? "=COUNTIFS(" + b + "," + act + "," + tr("PIT PHASE") + ",\"<>Campus*\")" : cl === "E" ?
-          "=COUNTIFS(" + b + "," + tr("PIT STATUS") + ",\"ON LEAVE\")" : "=COUNTIFS(" + b + "," + tr("SIGN OFF DATE") + ",TODAY())";
-      });
-      const tot: number = rowsUntil(DS, th, "TOTAL");
-      if (tot > 0 && !hasCF(DS, "$A" + (tot - 1) + "=\"TRAINER\"")) {
-        addCF(DS, "A" + (tot - 1) + ":F" + (tot - 1), "$A" + (tot - 1) + "=\"TRAINER\"", "trainer", false, "bottom", false);
-      }
-    }
-  }
-
-  // ================= 10. colors: TRAINER team, TRAIN THE TRAINER hire type, new tracker columns =================
-  const tl: number = trLast;
-  const vis: string = "A2:" + colLetter(T, "NOTES") + tl;
-  const teamL: string = colLetter(T, "TEAM");
-  const hireL: string = colLetter(T, "HIRE TYPE");
-  if (!hasCF(TS, "=\"TRAINER\")")) {
-    addCF(TS, vis, "AND($A2<>\"\",OR(TRIM($" + teamL + "2)=\"TRAINER\"))", "trainer", false, "\"SUPERVISOR\"", false);
-    SPILL.forEach((sn: string) => {
-      const ws: ExcelScript.Worksheet = workbook.getWorksheet(sn);
-      if (ws) { try { addCF(ws, vis, "AND($A2<>\"\",OR(TRIM($" + teamL + "2)=\"TRAINER\"))", "trainer", false, "\"SUPERVISOR\"", false); } catch (e) { out.push("Note: TRAINER color not added on " + sn + " (sheet locked)"); } }
+      if (added.length > 0) { out.push("LIST " + h + ": added " + short(added)); }
     });
-    const ic: string = colLetter(INC, "TEAM");
-    const il: number = INC.getRange().getRowIndex() + INC.getRange().getRowCount();
-    addCF(INC.getWorksheet(), "A2:" + letter(INC.getRange().getColumnCount() - 1) + il, "AND($" + colLetter(INC, "BADGE") +
-      "2<>\"\",OR(TRIM($" + ic + "2)=\"TRAINER\"))", "trainer", false, "\"SUPERVISOR\"", false);
-    const tc: string = letter(lcol("TEAM", 0));
-    addCF(LIST, tc + "2:" + tc + "41", "OR(TRIM(" + tc + "2)=\"TRAINER\")", "trainer", false, "\"SUPERVISOR\"", false);
-    const qc: string = reqCol(heads(RQ)[0]);
-    addCF(LIST, qc + "2:" + qc + rq1, "OR(TRIM(" + qc + "2)=\"TRAINER\")", "trainer", false, "\"SUPERVISOR\"", false);
-  }
-  if (!hasCF(TS, "=\"" + TTT + "\"")) {
-    addCF(TS, hireL + "2:" + hireL + tl, "TRIM(" + hireL + "2)=\"" + TTT + "\"", "ttt", true, "\"CROSSTRAIN\"", false);
-    SPILL.forEach((sn: string) => {
-      const ws: ExcelScript.Worksheet = workbook.getWorksheet(sn);
-      if (ws) { try { addCF(ws, hireL + "2:" + hireL + tl, "TRIM(" + hireL + "2)=\"" + TTT + "\"", "ttt", true, "\"CROSSTRAIN\"", false); } catch (e) { out.push("Note: TTT color not added on " + sn + " (sheet locked)"); } }
-    });
-  }
-  const onHold: string = "=\"ON HOLD\")";
-  const so: string = colLetter(T, "SO TRIPLE JACK");
-  const rqL: string = colLetter(T, "REQ ROW");
-  const reqTJ: string = "INDEX(LIST!$" + reqCol("TRIPLE JACK") + "$" + rq0 + ":$" + reqCol("TRIPLE JACK") + "$" + rq1 + ",$" + rqL + "2)";
-  if (!hasCF(TS, reqCol("TRIPLE JACK") + "$" + rq0 + ":$" + reqCol("TRIPLE JACK"))) {
-    const rg: string = so + "2:" + so + tl;
-    addCF(TS, rg, "AND($A2<>\"\",$" + rqL + "2<>\"\",IFERROR(" + reqTJ + "<>\"X\",FALSE))", "gray", false, onHold, true);
-    addCF(TS, rg, "AND($A2<>\"\",$" + rqL + "2<>\"\"," + so + "2=\"\",IFERROR(" + reqTJ + "=\"X\",FALSE))", "ltred", false, onHold, true);
-    addCF(TS, rg, "AND($A2<>\"\",$" + rqL + "2<>\"\"," + so + "2<>\"\",IFERROR(" + reqTJ + "=\"X\",FALSE))", "green", false, onHold, true);
-    const la: string = colLetter(T, "LAST ATTENDANCE");
-    addCF(TS, la + "2:" + la + tl, "OR(LEFT(" + la + "2,3)=\"OFF\",LEFT(" + la + "2,8)=\"ON LEAVE\")", "gray", false, onHold, true);
-    addCF(TS, la + "2:" + la + tl, "LEFT(" + la + "2,5)=\"TARDY\"", "yellow", false, onHold, true);
-    addCF(TS, la + "2:" + la + tl, "LEFT(" + la + "2,6)=\"ABSENT\"", "red", false, onHold, true);
-    const tc: string = colLetter(T, "TTT CHECKLIST");
-    addCF(TS, tc + "2:" + tc + tl, tc + "2<>\"\"", "yellow", false, onHold, true);
-    addCF(TS, tc + "2:" + tc + tl, tc + "2=\"Add to TTT CHECKLIST\"", "ltred", true, onHold, true);
-    addCF(TS, tc + "2:" + tc + tl, tc + "2=\"COMPLETE\"", "green", true, onHold, true);
-  }
-
-  // ================= 11. HOW TO USE (DAILY) =================
-  const H: ExcelScript.Worksheet = workbook.getWorksheet("HOW TO USE (DAILY)");
-  if (H) {
-    const hr: ExcelScript.Range = H.getRange("B1:B200");
-    const hv: string[] = hr.getValues().map((x: Row) => String(x[0]));
-    const swap: string[][] = [
-      ["   BADGE, NAME, TEAM, SCH, HIRE TYPE", "   BADGE, NAME, TEAM, SCH, HIRE TYPE (New Hire, Rehire, INTERNAL TRANSFER, CROSSTRAIN or TRAIN THE TRAINER), HIRE DATE (day 1)"],
-      ["   TRAINING FOR: only when", "   TRAINING FOR: only when TEAM is SUPERVISOR, MANAGER or TRAINER (pick the job they train for) or HIRE TYPE is CROSSTRAIN / TRAIN THE TRAINER (pick the machine). Leave blank for everyone else."],
-      ["   CROSSTRAIN: TEAM =", "   CROSSTRAIN: TEAM = the team they are on, HIRE TYPE = CROSSTRAIN, TRAINING FOR = the one machine (TRIPLE JACK is crosstrain only). TRAIN THE TRAINER: same, then add them on the TTT CHECKLIST tab."],
-      ["Missed time:", "Not on time? Add ONE row on the ATTENDANCE tab (see ATTENDANCE at the bottom). Do not type on PIT TRACKER: HOURS MISSED adds itself up."],
-      ["Made up time:", "Hours are not made up (v6). HOURS BEHIND = HOURS MISSED."],
-      ["The flow switches PIT STATUS from ON SCHEDULE", "The flow switches PIT STATUS from ON SCHEDULE to IN PROGRESS when HOURS BEHIND (= HOURS MISSED) reaches 8."],
-      ["Any 'Auto Fail' issue, or going over the time limit", "Any 'Auto Fail' issue fails that machine. TIME LIMIT (v6) is reference only: going over is NOT an auto fail and NOT a correction; pass / fail on time is the trainer's call. The log shows OVER TIME (example OVER 2 min); PIT TRACKER shows 'Time: 27 min (limit 25, over 2 min)'. TRIPLE JACK: crosstrain only, end rider form and rules."]];
-    swap.forEach((p: string[]) => {
-      const k: number = hv.findIndex((x: string) => x.indexOf(p[0]) === 0 && x !== p[1]);
-      if (k >= 0) { hr.getCell(k, 0).setValue(p[1]); hv[k] = p[1]; }
-    });
-    if (hv.indexOf("ATTENDANCE (only days a trainee is NOT on time)") < 0) {
-      let last: number = 0;
-      hv.forEach((x: string, i: number) => { if (x.trim() !== "") { last = i; } });
-      const headRow: number = hv.findIndex((x: string) => x.indexOf("INCIDENTS (") === 0);
-      const autoRow: number = hv.findIndex((x: string) => x.indexOf("STATUS turns Complete") === 0);
-      const plainRow: number = headRow + 1;
-      const add: string[][] = [["", ""],
-        ["ATTENDANCE (only days a trainee is NOT on time)", "h"],
-        ["Shift 6:00 AM to 2:30 PM = 8 training hours. On time = no row. Tab: ATTENDANCE, next empty row: DATE, BADGE, STATUS, ARRIVAL TIME (tardy only), REASON (OFF / ON LEAVE), NOTES.", "p"],
-        ["TARDY: arrived 6:01 to 8:00. Hours missed = arrival minus 6:00 (7:15 = 1.25). ABSENT: after 8:00 or no show = 8 hours. TARDY with a time after 8:00 counts as ABSENT and FLAG says so.", "p"],
-        ["OFF (scheduled day off) and ON LEAVE: 0 hours missed, and the weekday comes off PIT HOURS (the clock pauses). LIST setting 'Leave counts as missed hours?' = NO (Tim confirmed 12/23); YES makes ON LEAVE 8 hours missed.", "p"],
-        ["NAME, TEAM, TRAINER, COUNTED AS, HOURS MISSED, HOURS PAUSED and FLAG fill by themselves. Fix anything FLAG lists. PIT TRACKER: HOURS MISSED total, LAST ATTENDANCE. No Teams messages.", "a"],
-        ["", ""],
-        ["TRAIN THE TRAINER (TTT CHECKLIST tab)", "h"],
-        ["One row per TRAIN THE TRAINER trainee: BADGE, TRACK (PALLET JACK, FORKLIFT or BOTH), CERTIFIED TRAINER, then the date each of the 18 steps is done. Step 13 is forklift only.", "p"],
-        ["PROGRESS shows '12 of 17'. PIT TRACKER TTT CHECKLIST shows progress or COMPLETE; then sign them off as usual. SIGN-OFF CHECK warns if COMPLETED is set first.", "a"]];
-      add.forEach((p: string[], i: number) => {
-        const c: ExcelScript.Range = H.getRange("B" + (last + 2 + i));
-        c.setValue(p[0]);
-        const src: number = p[1] === "h" ? headRow : p[1] === "a" ? autoRow : plainRow;
-        if (p[1] !== "" && src >= 0) { c.copyFrom(H.getRange("B" + (src + 1)), ExcelScript.RangeCopyType.formats); }
+    // correction labels (K:L, rows 2-30) you added
+    const k5: number = h5.indexOf("LABEL"); const k6: number = h6.indexOf("LABEL");
+    if (k5 >= 0 && k6 >= 0) {
+      const have: string[] = colVals(L, k6, 29).map((x: string) => x.toUpperCase());
+      let added: number = 0;
+      colVals(L5, k5, 29).forEach((s: string, i: number) => {
+        if (s === "" || have.indexOf(upper(s)) >= 0) { return; }
+        const e: number = have.indexOf("");
+        if (e < 0) { warn.push("LIST LABEL: full, not added: " + s); return; }
+        L[e + 1][k6] = s; L[e + 1][k6 + 1] = String(L5[i + 1][k5 + 1]).trim(); have[e] = upper(s); added++;
+        mark(k6, e + 1); mark(k6 + 1, e + 1);
       });
-      out.push("HOW TO USE (DAILY): updated for v6");
+      if (added > 0) { out.push("LIST: " + added + " correction labels added"); }
+    }
+    // coaching tips (O) for the same bucket names (N)
+    const b5: number = h5.indexOf("COACHING TIP"); const b6: number = h6.indexOf("COACHING TIP");
+    if (b5 > 0 && b6 > 0) {
+      let tips: number = 0;
+      for (let i = 1; i <= 8; i++) {
+        const bucket: string = upper(L[i][b6 - 1]);
+        const r5: number = L5.findIndex((x: Row, q: number) => q > 0 && upper(x[b5 - 1]) === bucket);
+        if (bucket === "" || r5 < 0 || blank(L5[r5][b5]) || String(L5[r5][b5]).trim() === String(L[i][b6]).trim()) { continue; }
+        L[i][b6] = String(L5[r5][b5]).trim(); tips++; mark(b6, i);
+      }
+      if (tips > 0) { out.push("LIST: " + tips + " coaching tips copied"); }
+    }
+    // time limits (reference only in v6): your v5 minutes per PIT TYPE
+    const tl5: number = h5.indexOf("TIME LIMIT (MIN)"); const tl6: number = h6.indexOf("TIME LIMIT (MIN)");
+    if (tl5 >= 2 && tl6 >= 2) {
+      let n: number = 0;
+      for (let i = 1; i < 30; i++) {
+        const p: string = upper(L[i][tl6 - 2]);
+        if (p === "" || p.indexOf(" ") >= 0) { break; }
+        const r5: number = L5.findIndex((x: Row, q: number) => q > 0 && upper(x[tl5 - 2]) === p);
+        if (r5 < 0 || typeof L5[r5][tl5] !== "number" || L5[r5][tl5] === L[i][tl6]) { continue; }
+        L[i][tl6] = L5[r5][tl5]; n++; mark(tl6, i);
+      }
+      if (n > 0) { out.push("LIST: " + n + " time limits copied from v5 (reference only in v6)"); }
+    }
+    // leave setting, if the old upgrade script had added it
+    const lv5: number = h5.indexOf("LEAVE COUNTS AS MISSED HOURS?"); const lv6: number = h6.indexOf("LEAVE COUNTS AS MISSED HOURS?");
+    if (lv5 >= 0 && lv6 >= 0 && ["YES", "NO"].indexOf(upper(L5[1][lv5])) >= 0 && upper(L5[1][lv5]) !== upper(L[1][lv6])) {
+      L[1][lv6] = upper(L5[1][lv5]); mark(lv6, 1);
+      out.push("LIST: leave setting = " + upper(L5[1][lv5]) + " (from v5)");
+    }
+    // write only the span of changed rows in each column (the time-limit note below the table is a merged cell)
+    changed.forEach((rs: number[], j: number) => {
+      const a: number = Math.min(...rs); const b: number = Math.max(...rs);
+      L6.getRangeByIndexes(a, j, b - a + 1, 1).setValues(L.slice(a, b + 1).map((x: Row): Row => [clean(x[j])]));
+      flush(L6);
+    });
+    // ReqTable X marks (v5: TEAM + one column per machine, right after the second TEAM header)
+    const q5: number = h5.indexOf("TEAM", h5.indexOf("TEAM") + 1);
+    const req: ExcelScript.Table = workbook.getTable("ReqTable");
+    if (q5 >= 0 && req) {
+      const rh: string[] = req.getHeaderRowRange().getValues()[0].map((x: Cell) => upper(x));
+      const rb: ExcelScript.Range = req.getRangeBetweenHeaderAndTotal();
+      const rv: Row[] = rb.getValues();
+      const eq5: string[] = [];
+      for (let j = q5 + 1; j < h5.length && h5[j] !== ""; j++) { eq5.push(h5[j]); }
+      const ch: string[] = []; const full: string[] = [];
+      L5.slice(1).forEach((x: Row) => {
+        const team: string = String(x[q5]).trim();
+        if (team === "" || upper(team) === "CROSSTRAIN") { return; }
+        let r: number = rv.findIndex((y: Row) => upper(y[0]) === upper(team));
+        if (r < 0) { r = rv.findIndex((y: Row) => y.every((z: Cell) => blank(z))); }
+        if (r < 0) { full.push(team); return; }
+        const next: Row = rh.map((h: string, j: number): Cell => {
+          if (j === 0) { return r >= 0 && !blank(rv[r][0]) ? rv[r][0] : team; }
+          const k: number = eq5.indexOf(h);
+          return k < 0 ? rv[r][j] : (upper(x[q5 + 1 + k]) === "X" ? "X" : "");
+        });
+        if (next.some((y: Cell, j: number) => upper(y) !== upper(rv[r][j]))) { rv[r] = next; ch.push(team); }
+      });
+      if (ch.length > 0) { rb.setValues(rv); flush(L6); }
+      out.push("ReqTable: " + (ch.length > 0 ? ch.length + " rows set to your v5 marks (" + short(ch) + ")" : "already matches v5"));
+      if (full.length > 0) { warn.push("ReqTable: no empty row for " + short(full)); }
     }
   }
-  out.push("Done. Next: paste the v6 StampAndNotify script over the old one, then turn the flow back on.");
+
+  // ---- Road Test Corrections List: your v5 lines that v6 does not have (End_Rider lines also go to Triple_Jack) ----
+  if (R5.length > 0 && RT6) {
+    const R: Row[] = RT6.getRange("A1:Z81").getValues();
+    const h6: string[] = R[0].map((x: Cell) => upper(x));
+    const tj: number = h6.indexOf("TRIPLE_JACK");
+    const changed: Set<number> = new Set<number>();
+    let added: number = 0;
+    const unknown: string[] = [];
+    const addLine = (j: number, s: string): void => {
+      const col: string[] = R.slice(1, 80).map((x: Row) => upper(x[j]));
+      if (col.indexOf(upper(s)) >= 0) { return; }
+      const e: number = col.indexOf("");
+      if (e < 0) { warn.push("Road Test Corrections List " + R[0][j] + ": full (row 80), not added: " + s); return; }
+      R[e + 1][j] = s; changed.add(j); added++;
+    };
+    R5[0].forEach((hc: Cell, j: number) => {
+      const h: string = upper(hc);
+      if (j === 0 || h === "" || h.indexOf(" ") >= 0 && h.length > 30) { return; } // Category, notes column
+      const k: number = h6.indexOf(h);
+      if (k < 1) { unknown.push(String(hc)); return; }
+      R5.slice(1, 80).forEach((x: Row) => {
+        const s: string = j < x.length ? String(x[j]).trim() : "";
+        if (s === "" || upper(s) === TIME_AF || upper(s) === OLD_TIME_MARK) { return; }
+        addLine(k, s);
+        if (h === "END_RIDER_PALLET_JACK" && tj > 0) { addLine(tj, s); }
+      });
+    });
+    changed.forEach((j: number) => {
+      RT6.getRangeByIndexes(1, j, 79, 1).setValues(R.slice(1, 80).map((x: Row): Row => [clean(x[j])]));
+      flush(RT6);
+    });
+    out.push("Road Test Corrections List: " + added + " of your v5 lines added (time-limit auto fail left out)");
+    if (unknown.length > 0) { warn.push("Road Test Corrections List: v5 columns not in v6 (not copied): " + short(unknown)); }
+  }
+
+  if (errorsDropped > 0) { out.push(errorsDropped + " error values (#N/A, #REF!, ...) in typed v5 cells were left blank"); }
+  warn.forEach((w: string) => out.push("CHECK: " + w));
+  out.push("Done. Check PIT TRACKER, CORRECTIONS LOG, INCIDENTS, ATTENDANCE and LIST, then delete the grey V5 tabs " +
+    "(right-click > Delete). Running this again writes the same data (no duplicates).");
   return out;
 }
 ```
 
 ## Part 2. The flow
-Nothing changes in the flow for the upgrade. For a fresh file:
+Moving from v5: only the File in the Run script step changes (Part 0, step 8). For a brand-new flow:
 1. make.powerautomate.com (work account) > Create > Scheduled cloud flow. Name: PIT Tracker - Stamp and Notify. Repeat every 15 Minute.
 2. New step: Excel Online (Business) > Run script. Location: your SharePoint site or OneDrive for Business, File: the tracker, Script: StampAndNotify.
 3. New step: Control > Apply to each. Select an output: dynamic content > result (from Run script).
 4. Inside Apply to each: Microsoft Teams > Post message in a chat or channel. Post as: Flow bot. Message: dynamic content > Current item.
 5. Save. Test > Manually > Test. Only one flow may run against the tracker.
 
-## Part 3. Test after the upgrade (use a test badge, then clear it)
+## Part 3. Test after the move (use a test badge, then clear it)
 1. PIT TRACKER test row: badge 99999, TEAM FULL CASE FL, HIRE TYPE New Hire, HIRE DATE = a week ago, COMP STATUS ACTIVE, PIT STATUS ON SCHEDULE. Run the flow: 2 road test 1 rows appear.
 2. Time is not a fail: on the Center Rider row type CATEGORY Coaching, START 9:00 AM, END 9:27 AM, one issue. RESULT = Pass w/ Corrections, OVER TIME = OVER 2 min, RT1 BY MACHINE ends with "Time: 27 min (limit 25, over 2 min)".
 3. ATTENDANCE: DATE = a weekday this week, BADGE 99999, STATUS TARDY, ARRIVAL TIME 7:15 AM: HOURS MISSED 1.25; PIT TRACKER HOURS MISSED 1.25, LAST ATTENDANCE "TARDY (date)". Change the time to 8:30 AM: COUNTED AS ABSENT, 8 hours, FLAG explains. The flow turns PIT STATUS IN PROGRESS (8 hours behind).
@@ -1374,4 +876,5 @@ Nothing changes in the flow for the upgrade. For a fresh file:
 - WEEK and DAYS PIT are calendar counts and do not pause; PIT HOURS and TRAINED HOURS do.
 - Capacity: 2,000 attendance rows and 200 TTT rows (plus the v5 limits). Add rows inside the tables (next empty row).
 - Daylight time: OFFSET_HOURS -4 in March, -5 in November (top of StampAndNotify).
-- If a script stops with an error, nothing after that point ran. Fix what it says and run it again; it skips what is already done. Worst case, go back to the backup copy.
+- If StampAndNotify stops with an error, nothing after that point ran. Fix what it says and run it again. Your v5 file is the backup: until you delete it, you can always start the move again from a fresh PIT_TRACKER_v6.xlsx.
+- UpgradeToV6 is retired (12/24). Do not run it.

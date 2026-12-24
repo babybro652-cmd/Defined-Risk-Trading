@@ -1,4 +1,4 @@
-// Minimal ExcelScript typings (subset used by StampAndNotify_v6 / UpgradeToV6), signatures as in the Office Scripts docs.
+// Minimal ExcelScript typings (subset used by StampAndNotify_v6 / ImportFromV5 / UpgradeToV6), signatures as in the Office Scripts docs.
 declare namespace ExcelScript {
   enum InsertShiftDirection { down = "Down", right = "Right" }
   enum RangeCopyType { all = "All", formulas = "Formulas", values = "Values", formats = "Formats" }
@@ -20,6 +20,7 @@ declare namespace ExcelScript {
     getName(): string;
     getRange(address?: string): Range;
     getRangeByIndexes(startRow: number, startColumn: number, rowCount: number, columnCount: number): Range;
+    getUsedRange(valuesOnly?: boolean): Range;
     getPosition(): number;
     setPosition(position: number): void;
     setTabColor(tabColor: string): void;

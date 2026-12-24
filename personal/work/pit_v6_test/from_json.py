@@ -1,3 +1,4 @@
+"""model JSON -> xlsx. Default adds the fake attendance / TTT rows of the UpgradeToV6 test; --plain writes the model as is."""
 import sys, json, re, datetime, openpyxl
 from openpyxl.worksheet.formula import ArrayFormula
 from openpyxl.workbook.defined_name import DefinedName
@@ -13,8 +14,12 @@ for s in m["sheets"]:
             ws[a] = ArrayFormula(a, fx(d["f"])) if d.get("arr") else fx(d["f"])
         else:
             ws[a] = d["v"]
+            if d.get("t") == "s":   # text kept as text (typed with a leading apostrophe)
+                ws[a].data_type = "s"
 for n, ref in m["names"].items():
     wb.defined_names[n] = DefinedName(n, attr_text=ref.lstrip("="))
+if "--plain" in sys.argv:   # model as is (ImportFromV5 test), no fake rows
+    wb.save(out); print("saved", out); sys.exit()
 # test data (same as the v6 --test build), written by header name
 def put(sheet, hrow, rec, row):
     ws = wb[sheet]; hs = {ws.cell(hrow, c).value: c for c in range(1, 200) if ws.cell(hrow, c).value}

@@ -5,6 +5,27 @@ const vm = require("vm");
 const [, , modelIn, scriptJs, modelOut] = process.argv;
 const M = JSON.parse(fs.readFileSync(modelIn, "utf8"));
 const log = { cf: [], dv: [], fmt: 0, hidden: [], merges: [], inserts: [] };
+// Excel Online limits (12/24): one read/write call may not move more than ~5 MB; we fail at 4 MB, and also on any single
+// getValues/getFormulas over 500 rows or setValues/setFormulas over 150 rows (the script rules). MOCK_NO_LIMITS=1 turns this off.
+const LIMITS = !process.env.MOCK_NO_LIMITS;
+const MAX_READ_ROWS = 500, MAX_WRITE_ROWS = 150, MAX_BYTES = 4e6;
+const stats = { reads: 0, writes: 0, maxReadRows: 0, maxWriteRows: 0, maxReadBytes: 0, maxPendingBytes: 0 };
+let pending = 0;
+function onRead(nr, payload) {
+  stats.reads++; stats.maxReadRows = Math.max(stats.maxReadRows, nr);
+  const b = payload === undefined ? 0 : JSON.stringify(payload).length;
+  stats.maxReadBytes = Math.max(stats.maxReadBytes, b);
+  if (LIMITS && nr > MAX_READ_ROWS) throw new Error(`LIMIT: one read of ${nr} rows (max ${MAX_READ_ROWS})`);
+  if (LIMITS && b > MAX_BYTES) throw new Error(`LIMIT: ResponsePayloadSizeLimitExceeded (${b} bytes in one read)`);
+  pending = 0; // a read syncs: the queued writes went out
+}
+function onWrite(nr, payload) {
+  stats.writes++; stats.maxWriteRows = Math.max(stats.maxWriteRows, nr);
+  pending += JSON.stringify(payload).length + 40;
+  stats.maxPendingBytes = Math.max(stats.maxPendingBytes, pending);
+  if (LIMITS && nr > MAX_WRITE_ROWS) throw new Error(`LIMIT: one write of ${nr} rows (max ${MAX_WRITE_ROWS})`);
+  if (LIMITS && pending > MAX_BYTES) throw new Error(`LIMIT: RequestPayloadSizeLimitExceeded (${pending} bytes queued since the last read)`);
+}
 
 global.ExcelScript = {
   InsertShiftDirection: { down: "Down", right: "Right" },
@@ -93,16 +114,21 @@ class Range {
   get sh() { return sheets.get(this.sheet); }
   cell(r, c) { return this.sh.cells.get(`${this.r0 + r},${this.c0 + c}`); }
   put(r, c, d) { const k = `${this.r0 + r},${this.c0 + c}`; if (d === null) this.sh.cells.delete(k); else this.sh.cells.set(k, d); }
-  getValues() { const o = []; for (let r = 0; r < this.nr; r++) { const row = []; for (let c = 0; c < this.nc; c++) { const d = this.cell(r, c); row.push(d && d.v !== undefined && d.v !== null ? d.v : ""); } o.push(row); } return o; }
-  getFormulas() { const o = []; for (let r = 0; r < this.nr; r++) { const row = []; for (let c = 0; c < this.nc; c++) { const d = this.cell(r, c); row.push(d ? (d.f !== undefined ? d.f : (d.v === undefined || d.v === null ? "" : d.v)) : ""); } o.push(row); } return o; }
+  getValues() { const o = this._getValues(); onRead(this.nr === 1048576 ? 1 : this.nr, o); return o; }
+  _getValues() { const o = []; for (let r = 0; r < this.nr; r++) { const row = []; for (let c = 0; c < this.nc; c++) { const d = this.cell(r, c); row.push(d && d.v !== undefined && d.v !== null ? d.v : ""); } o.push(row); } return o; }
+  getFormulas() { const o = this._getFormulas(); onRead(this.nr, o); return o; }
+  _getFormulas() { const o = []; for (let r = 0; r < this.nr; r++) { const row = []; for (let c = 0; c < this.nc; c++) { const d = this.cell(r, c); row.push(d ? (d.f !== undefined ? d.f : (d.v === undefined || d.v === null ? "" : d.v)) : ""); } o.push(row); } return o; }
   _set(r, c, x) {
+    // like typing: a leading apostrophe keeps text; a number-looking text becomes a number
+    if (typeof x === "string" && x.startsWith("'")) { this.put(r, c, { v: x.slice(1), t: "s" }); return; }
+    if (typeof x === "string" && /^-?\d+(\.\d+)?$/.test(x.trim())) { this.put(r, c, { v: parseFloat(x) }); return; }
     if (typeof x === "string" && x.startsWith("=")) this.put(r, c, { f: x, v: "" });
     else if (x === "" || x === null || x === undefined) this.put(r, c, null);
     else this.put(r, c, { v: x });
   }
-  setValues(v) { if (v.length !== this.nr || v[0].length !== this.nc) throw new Error(`setValues size ${v.length}x${v[0].length} vs ${this.nr}x${this.nc} at ${this.getAddress()}`); v.forEach((row, r) => row.forEach((x, c) => this._set(r, c, x))); }
-  setValue(x) { for (let r = 0; r < this.nr; r++) for (let c = 0; c < this.nc; c++) this._set(r, c, x); }
-  setFormulas(v) { if (v.length !== this.nr || v[0].length !== this.nc) throw new Error(`setFormulas size ${v.length}x${v[0].length} vs ${this.nr}x${this.nc} at ${this.getAddress()}`); v.forEach((row, r) => row.forEach((x, c) => this._set(r, c, x))); }
+  setValues(v) { onWrite(v.length, v); if (v.length !== this.nr || v[0].length !== this.nc) throw new Error(`setValues size ${v.length}x${v[0].length} vs ${this.nr}x${this.nc} at ${this.getAddress()}`); v.forEach((row, r) => row.forEach((x, c) => this._set(r, c, x))); }
+  setValue(x) { onWrite(1, [[x]]); for (let r = 0; r < this.nr; r++) for (let c = 0; c < this.nc; c++) this._set(r, c, x); }
+  setFormulas(v) { onWrite(v.length, v); if (v.length !== this.nr || v[0].length !== this.nc) throw new Error(`setFormulas size ${v.length}x${v[0].length} vs ${this.nr}x${this.nc} at ${this.getAddress()}`); v.forEach((row, r) => row.forEach((x, c) => this._set(r, c, x))); }
   setFormula(x) { this.setValue(x); }
   setNumberFormat() { log.fmt++; }
   getFormat() { return stub(); }
@@ -110,16 +136,18 @@ class Range {
   getColumn(c) { return new Range(this.sheet, this.r0, this.c0 + c, this.nr, 1); }
   getResizedRange(dr, dc) { return new Range(this.sheet, this.r0, this.c0, this.nr + dr, this.nc + dc); }
   getEntireColumn() { return new Range(this.sheet, 0, this.c0, 1048576, this.nc); }
-  getRowIndex() { return this.r0; } getColumnIndex() { return this.c0; } getRowCount() { return this.nr; } getColumnCount() { return this.nc; }
+  getRowIndex() { onRead(1); return this.r0; } getColumnIndex() { onRead(1); return this.c0; }
+  getRowCount() { onRead(1); return this.nr; } getColumnCount() { onRead(1); return this.nc; }
   getWorksheet() { return new Worksheet(this.sheet); }
-  getAddress() { return `'${this.sheet}'!${colStr(this.c0)}${this.r0 + 1}:${colStr(this.c0 + this.nc - 1)}${this.r0 + this.nr}`; }
+  getAddress() { onRead(1); return this._addr(); }
+  _addr() { return `'${this.sheet}'!${colStr(this.c0)}${this.r0 + 1}:${colStr(this.c0 + this.nc - 1)}${this.r0 + this.nr}`; }
   insert(dir) { if (dir !== "Right" || this.nr !== 1048576) throw new Error("mock: only entire-column insert right"); insertColumns(this.sheet, this.c0, this.nc, 0, 1048576); return this; }
   clear(t) { if (t === "Formats") return; for (let r = 0; r < this.nr; r++) for (let c = 0; c < this.nc; c++) this.put(r, c, null); }
-  merge() { log.merges.push(this.getAddress()); } unmerge() {}
+  merge() { log.merges.push(this._addr()); } unmerge() {}
   copyFrom(src, type) { if (type !== "Formats") throw new Error("mock: copyFrom only formats"); }
   setColumnHidden(h) { log.hidden.push([this.sheet, colStr(this.c0), h]); }
-  getDataValidation() { const a = this.getAddress(); return { clear: () => {}, setRule: (r) => log.dv.push([a, r.list.source]), setErrorAlert: () => {} }; }
-  addConditionalFormat() { const cf = new CF(this.sh, this.getAddress()); this.sh.cfs.unshift(cf); log.cf.push(cf); return cf; }
+  getDataValidation() { const a = this._addr(); return { clear: () => {}, setRule: (r) => log.dv.push([a, r.list.source]), setErrorAlert: () => {} }; }
+  addConditionalFormat() { const cf = new CF(this.sh, this._addr()); this.sh.cfs.unshift(cf); log.cf.push(cf); return cf; }
   getConditionalFormats() { return this.sh.cfs.slice(); }
 }
 class Worksheet {
@@ -131,6 +159,16 @@ class Worksheet {
     return new Range(this.name, r0, c0, r1 - r0 + 1, c1 - c0 + 1);
   }
   getRangeByIndexes(r, c, nr, nc) { return new Range(this.name, r, c, nr, nc); }
+  getUsedRange() {
+    onRead(1);
+    let r0 = Infinity, c0 = Infinity, r1 = -1, c1 = -1;
+    for (const [k, d] of sheets.get(this.name).cells) {
+      if (d.f === undefined && (d.v === "" || d.v === null || d.v === undefined)) continue;
+      const [r, c] = k.split(",").map(Number);
+      r0 = Math.min(r0, r); c0 = Math.min(c0, c); r1 = Math.max(r1, r); c1 = Math.max(c1, c);
+    }
+    return r1 < 0 ? new Range(this.name, 0, 0, 1, 1) : new Range(this.name, r0, c0, r1 - r0 + 1, c1 - c0 + 1);
+  }
   getPosition() { return order.indexOf(this.name); }
   setPosition(p) { order.splice(order.indexOf(this.name), 1); order.splice(p, 0, this.name); }
   setTabColor() {} getFreezePanes() { return { freezeAt: () => {} }; }
@@ -168,7 +206,8 @@ const code = fs.readFileSync(scriptJs, "utf8");
 vm.runInThisContext(code + "\n;globalThis.__main = main;");
 const res = globalThis.__main(workbook);
 console.log(JSON.stringify(res, null, 1));
-console.error(JSON.stringify({ inserts: log.inserts, cfs: log.cf.length, dvs: log.dv, hidden: log.hidden }, null, 0));
+console.error(JSON.stringify({ inserts: log.inserts, cfs: log.cf.length, dvs: log.dv.length, hidden: log.hidden }, null, 0));
+console.error("STATS " + JSON.stringify(stats));
 // prior CF list per sheet (so priority checks can be inspected)
 const outM = { sheets: order.map((n) => ({ name: n, cells: Object.fromEntries(sheets.get(n).cells),
   cfs: sheets.get(n).cfs.map((c) => [c.addr, c.formula, c.orig ? "expression" : "new:" + c.fill]) })),

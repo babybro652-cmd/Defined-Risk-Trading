@@ -1,3 +1,4 @@
+// RETIRED 12/24/2026: do NOT run. Excel Online kept stopping it. Use ImportFromV5 in a fresh PIT_TRACKER_v6.xlsx instead.
 interface RowFn { (r: number): string; }
 interface StrFn { (h: string): string; }
 

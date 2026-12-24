@@ -9,11 +9,14 @@ v6 (12/23/2026), on top of v5:
 3. TRIPLE JACK: crosstrain-only machine on the end rider form (Triple_Jack list, 25 min reference, SO column).
 4. TEAM TRAINER (works like SUPERVISOR: picks a job in TRAINING FOR), teal.
 5. HIRE TYPE TRAIN THE TRAINER (works like CROSSTRAIN), orange, with the TTT CHECKLIST tab.
-Live v5 workbooks are upgraded in place with the UpgradeToV6 Office Script (UpgradeToV6.ts); this file is for fresh starts.
+Moving from v5 (12/24/2026): the in-place UpgradeToV6 script is retired (Excel Online limits). This clean v6 file has
+V5 paste tabs; Tim pastes his v5 tabs there as values and runs ImportFromV5 (ImportFromV5.ts), like v3 -> v5.
+HOURS MISSED BEFORE V6 (hidden) holds the v5 typed totals; attendance after the end of a trainee's clock is not counted.
 
-Usage: python3 build_pit_tracker_v6.py OUT.xlsx [--test]
+Usage: python3 build_pit_tracker_v6.py OUT.xlsx [--test | --qa]
 --test adds fake trainees / log rows / incidents / audits / attendance / TTT rows and writes spill formulas with fixed
-ranges so LibreOffice can recalc them for QA. Never ship a --test build.
+ranges so LibreOffice can recalc them for QA. --qa = fixed spill ranges only (no fake rows), for the ImportFromV5 test.
+Never ship a --test or --qa build.
 """
 import sys, re, zipfile, os, datetime
 from openpyxl import Workbook
@@ -28,6 +31,8 @@ from openpyxl.workbook.defined_name import DefinedName
 HERE = os.path.dirname(os.path.abspath(__file__))
 OUT = sys.argv[1]
 TEST = "--test" in sys.argv
+QA = "--qa" in sys.argv    # fixed spill ranges for LibreOffice, no fake rows
+FIXED = TEST or QA
 N = 1000            # tracker rows
 LAST = N + 1
 LOGN = 4000         # corrections log rows (one per road test per machine)
@@ -329,10 +334,15 @@ SAFETY_COL = dedupe(GEN_AUTOFAIL + [x for k in CORR for x in CORR[k] if "Auto Fa
 COACH_COL = dedupe([x for x in ROUTE if x.startswith("Coaching")] + [x for k in CORR for x in CORR[k] if x.startswith("Coaching")])
 
 # ---------------- workbook ----------------
+# one-time import tabs (12/24): Tim pastes each v5 tab here as values, then runs ImportFromV5. ATTENDANCE and
+# TTT CHECKLIST only exist in a v5 file the old UpgradeToV6 script touched.
+V5_TABS = [("V5 PIT TRACKER", "PIT TRACKER"), ("V5 CORRECTIONS LOG", "CORRECTIONS LOG"), ("V5 INCIDENTS", "INCIDENTS"),
+           ("V5 TRAINER AUDIT", "TRAINER AUDIT"), ("V5 LIST", "LIST"), ("V5 RT LIST", "Road Test Corrections List"),
+           ("V5 ATTENDANCE", "ATTENDANCE"), ("V5 TTT CHECKLIST", "TTT CHECKLIST")]
 wb = Workbook()
 names = ["HOW TO USE (DAILY)", "PIT TRACKER", "CORRECTIONS LOG", "INCIDENTS", "ATTENDANCE", "TRAINER AUDIT",
          "TTT CHECKLIST", "DAILY SUMMARY", "DASHBOARD", "TRAINER ANALYTICS", "COMPLETED", "TERMINATED", "JOB CHANGED",
-         "ON LEAVE", "Road Test Corrections List", "LIST", "SETUP"]
+         "ON LEAVE", "Road Test Corrections List", "LIST", "SETUP"] + [t for t, _ in V5_TABS]
 wb.active.title = names[0]
 for n in names[1:]:
     wb.create_sheet(n)
@@ -501,7 +511,8 @@ SCHED_POSTED = ["RT1 SCHED POSTED", "RT2 SCHED POSTED"]   # the flow writes the 
 HIDDEN = ["REQ KEY", "REQ ROW"] + SCHED_POSTED + \
          ["RT1 TESTED", "RT1 FAILED", "RT1 CORR SUM", "RT2 TESTED", "RT2 FAILED", "RT2 CORR SUM",
           "OPEN SAFETY RETESTS", "OPEN COACHING RETESTS", "RT OPEN RAW"] + \
-         [f"RT1 {b}" for b, _ in BUCKETS] + [f"RT2 {b}" for b, _ in BUCKETS] + [f"ALL {b}" for b, _ in BUCKETS]
+         [f"RT1 {b}" for b, _ in BUCKETS] + [f"RT2 {b}" for b, _ in BUCKETS] + [f"ALL {b}" for b, _ in BUCKETS] + \
+         ["HOURS MISSED BEFORE V6"]   # typed v5 totals (ImportFromV5 fills it); added to HOURS MISSED
 TH = TH + HIDDEN
 C = {h: CL(i + 1) for i, h in enumerate(TH)}
 assert len(C) == len(TH)
@@ -663,7 +674,9 @@ def row_formulas(r):
     # v6: OFF / ON LEAVE weekdays on ATTENDANCE (HOURS PAUSED) come off the clock
     f["PIT HOURS"] = (f'=IF(OR({a}="",{hd}=""),"",MAX(0,MAX(0,NETWORKDAYS({hd}+1,{ENDX}))*8-SUMIFS({at("HOURS PAUSED")},'
                       f'{at("BADGE")},{a},{at("DATE")},">="&({hd}+1),{at("DATE")},"<"&(INT({ENDX})+1))))')
-    f["HOURS MISSED"] = f'=IF({a}="","",SUMIFS({at("HOURS MISSED")},{at("BADGE")},{a}))'
+    # attendance after the end of the clock is not counted (Tim 12/24); v5 typed totals are carried in BEFORE V6
+    f["HOURS MISSED"] = (f'=IF({a}="","",SUMIFS({at("HOURS MISSED")},{at("BADGE")},{a},{at("DATE")},"<"&(INT({ENDX})+1))'
+                         f'+N({x("HOURS MISSED BEFORE V6")}))')
     md = f'_xlfn.MAXIFS({at("DATE")},{at("BADGE")},{a})'
     f["LAST ATTENDANCE"] = ("ARRAY", f'=IF({a}="","",IFERROR(LOOKUP(2,1/(({at("BADGE")}={a})*({at("DATE")}={md})*'
                                      f'({at("COUNTED AS")}<>"")),{at("COUNTED AS")})&" "&TEXT({md},"m/d/yyyy"),""))')
@@ -711,7 +724,7 @@ for r in range(2, LAST + 1):
     T[f"{C['STATUS DATE']}{r}"].number_format = DTF
     for h in ["WEEK", "DAYS CAMPUS SOUTH", "DAYS PIT", "PIT HOURS", "TRAINED HOURS"]:
         T[f"{C[h]}{r}"].number_format = "0"
-    for h in ["HOURS MISSED", "HOURS BEHIND"]:
+    for h in ["HOURS MISSED", "HOURS BEHIND", "HOURS MISSED BEFORE V6"]:
         T[f"{C[h]}{r}"].number_format = "General"
     T[f"{C['NOTES']}{r}"].alignment = TOPWRAP
 tab = Table(displayName="PITTrackerTable", ref=f"A1:{CL(NCOL)}{LAST}")
@@ -1407,6 +1420,17 @@ for nm in spill:
             "ON LEAVE": "Live list: everyone with PIT STATUS = ON LEAVE right now."}[nm]
     W[f"{CL(len(VIS)+2)}1"] = note
 
+# ---------------- V5 import tabs (one time) ----------------
+for nm, what in V5_TABS:
+    W = S[nm]
+    opt = " (only if your v5 file has an ATTENDANCE / TTT CHECKLIST tab with rows; else leave this tab as it is)" \
+        if what in ("ATTENDANCE", "TTT CHECKLIST") else ""
+    W["A1"] = (f"One time only, moving from v5: paste your v5 {what} tab here at A1 (select all, Ctrl+C, then here "
+               f"Ctrl+Shift+V = values only, headers included; this note gets pasted over){opt}. Then run ImportFromV5. "
+               "See SETUP, section F. Delete this tab when the import is done.")
+    W["A1"].font = Font(italic=True, color="595959")
+    W.sheet_properties.tabColor = "BFBFBF"
+
 # ---------------- HOW TO USE (DAILY) ----------------
 H = S["HOW TO USE (DAILY)"]
 H.column_dimensions["A"].width = 3
@@ -1516,7 +1540,8 @@ how = [
     ("TARDY with a time after 8:00 counts as ABSENT (8) and FLAG says so.  OFF: scheduled day off, 0 missed.  ON LEAVE: 0 missed.", None),
     ("OFF and ON LEAVE weekdays pause the clock: they come off PIT HOURS (and so TRAINED HOURS). LIST AV2 'Leave counts as missed hours?' = NO (Tim confirmed 12/23); YES makes ON LEAVE 8 hours missed instead.", None),
     ("NAME, TEAM, TRAINER (current: ending, else middle, else beginning), COUNTED AS, HOURS MISSED, HOURS PAUSED and FLAG fill by themselves. Fix anything FLAG lists. DATE left blank is filled with today by the flow.", "auto"),
-    ("PIT TRACKER: HOURS MISSED = total from ATTENDANCE, HOURS BEHIND = HOURS MISSED, LAST ATTENDANCE = latest status and date. No Teams messages for attendance.", "auto"),
+    ("PIT TRACKER: HOURS MISSED = total from ATTENDANCE (plus hours carried from v5), HOURS BEHIND = HOURS MISSED, LAST ATTENDANCE = latest status and date. No Teams messages for attendance.", "auto"),
+    ("Once a trainee is signed off (SIGN OFF DATE) or COMPLETED / TERMINATED / JOB CHANGED, attendance after that date is not counted. Stop adding rows for them.", None),
     ("", None),
     ("TRAIN THE TRAINER (TTT CHECKLIST tab)", "h"),
     ("One row per TRAIN THE TRAINER trainee: BADGE, TRACK (PALLET JACK, FORKLIFT or BOTH), CERTIFIED TRAINER, then the date each of the 18 steps is done.", None),
@@ -1569,11 +1594,11 @@ H.sheet_view.showGridLines = False
 U = S["SETUP"]
 U.column_dimensions["A"].width = 125
 SCRIPT = open(os.path.join(HERE, "StampAndNotify_v6.ts")).read().rstrip("\n")
-UPGRADE = open(os.path.join(HERE, "UpgradeToV6.ts")).read().rstrip("\n")
+IMPORT = open(os.path.join(HERE, "ImportFromV5.ts")).read().rstrip("\n")
 _md = open(os.path.join(HERE, "pit-power-automate-walkthrough-v6.md")).read()
 _blocks = [b.rstrip("\n") for b in re.findall(r"```ts\n(.*?)```", _md, re.S)]
-assert _blocks == [SCRIPT, UPGRADE], "walkthrough v6 code blocks must match the .ts files (run sync_walkthrough_v6.py)"
-assert "\u2014" not in SCRIPT + UPGRADE
+assert _blocks == [SCRIPT, IMPORT], "walkthrough v6 code blocks must match the .ts files (run sync_walkthrough_v6.py)"
+assert "\u2014" not in SCRIPT + IMPORT
 for h in ["RT1 SCHEDULED", "RT2 SCHEDULED", "RT1 SCHED POSTED", "RT2 SCHED POSTED", "HOURS MISSED", "HOURS BEHIND",
           "TRAINED HOURS", "WEEK", "HIRE TYPE", "STATUS DATE", "MOVED TO PIT", "RT1 DATE", "RT2 DATE"]:
     assert f'"{h}"' in SCRIPT and h in TH, h
@@ -1583,19 +1608,22 @@ for h in ["RESULT", "FAIL POSTED", "MACHINE", "CORRECTIONS", "AUTO FAIL", "OVER 
     assert f'"{h}"' in SCRIPT and h in GH, h
 for p_ in PITTYPES:
     assert f'"{p_}"' in SCRIPT, p_
-assert '"Triple_Jack"' in UPGRADE and '"End_Rider_Pallet_Jack"' in UPGRADE
-for h in ATH + TTT_STEPS + ["TRACK", "PROGRESS", "COMPLETE", "STEPS DONE", "STEPS NEEDED", "LAST STEP DATE"]:
-    assert f'"{h}"' in UPGRADE, h
-for h in ["LAST ATTENDANCE", "TTT CHECKLIST", "SO TRIPLE JACK", "HOURS MISSED BEFORE V6", TTT, "TRAINER", "TRIPLE JACK"]:
-    assert f'"{h}"' in UPGRADE, h
+for nm, _ in V5_TABS:
+    assert f'"{nm}"' in IMPORT, nm
+for tb in ["PITTrackerTable", "CorrectionsLog", "IncidentsLog", "TrainerAudit", "AttendanceLog", "TTTChecklist", "ReqTable"]:
+    assert f'"{tb}"' in IMPORT, tb
+for h in ["HOURS MISSED BEFORE V6", "HOURS MISSED", "HOURS MADE UP", "RT1 SCHED POSTED", "BADGE", "TRAINER", "TIME LIMIT (MIN)",
+          "LEAVE COUNTS AS MISSED HOURS?", "TRAINERS", "PIT PHASE", "TRAINING FOR", "LABEL", "COACHING TIP"]:
+    assert f'"{h}"' in IMPORT, h
+assert "HOURS MISSED BEFORE V6" in TH and "HOURS MISSED BEFORE V6" in HIDDEN
 mono = Font(name="Consolas", size=10)
 grey = PatternFill("solid", fgColor="F2F2F2")
 lines = [
     ("PIT TRACKER v6: SETUP (one time; no trainee data in this file)", TFONT),
-    ("Daily use is on the HOW TO USE (DAILY) tab. Already running v5? Do NOT start over with this file: section F upgrades your live v5 file in place.", None),
+    ("Daily use is on the HOW TO USE (DAILY) tab. Coming from v5? Section F moves your v5 data into this file (ImportFromV5). Do NOT run UpgradeToV6 (retired 12/24).", None),
     ("", None),
-    ("A. FIRST TIME (fresh start only)", BOLD),
-    ("1. Upload this file to OneDrive/SharePoint and open it in Excel (browser).", None),
+    ("A. FIRST TIME", BOLD),
+    ("1. Upload this file to OneDrive/SharePoint (same folder as v5) and open it in Excel (browser). Coming from v5: do section F first.", None),
     ("2. LIST: type trainer names over TRAINER 1..13 (column B). Check the ReqTable X marks. LIST AV2 = NO (leave does not count as missed hours).", None),
     ("3. Road Test Corrections List: add your own lines in the empty cells under each machine (keep the 'Label:' at the start).", None),
     ("", None),
@@ -1657,21 +1685,27 @@ flow = [
     ("- TTT: everyone takes a road test (Tim 12/23); the flow makes road test rows for TRAIN THE TRAINER from TRAINING FOR.", None),
     ("- If the flow fails: open it > Run history > the failed run shows the step and the error.", None),
     ("", None),
-    ("F. UPGRADE A LIVE v5 FILE TO v6 (one time, on your real file; nothing is rebuilt, every row stays)", BOLD),
-    ("1. Power Automate: turn the PIT flow OFF (so it does not run during the upgrade).", None),
-    ("2. Make a backup: in Excel (browser) File > Save As > Save a Copy, name it PIT_TRACKER_v5_BACKUP. Work in the ORIGINAL file (the flow points at it).", None),
-    ("3. Original file: Automate tab > New Script > delete the sample > paste UpgradeToV6 (below) > rename UpgradeToV6 > Save > Run.", None),
-    ("   It takes a minute or two and returns a summary. Running it again is safe (it skips what is already done).", None),
-    ("4. Automate tab > open StampAndNotify > select all > paste the v6 StampAndNotify (section B above) > Save > Run once (no error).", None),
-    ("5. Turn the flow back ON. Nothing else in the flow changes.", None),
-    ("6. Check: ATTENDANCE and TTT CHECKLIST tabs exist; LIST has TRAINER, TRAIN THE TRAINER, TRIPLE JACK; PIT TRACKER has SO TRIPLE JACK,", None),
-    ("   LAST ATTENDANCE, TTT CHECKLIST; HOURS MADE UP is hidden. Old typed HOURS MISSED totals moved to the hidden HOURS MISSED BEFORE V6 column.", None),
+    ("F. MOVE YOUR DATA FROM v5 (one time, on a computer, BEFORE the flow points at this file). Your v5 file is not changed: it is your backup.", BOLD),
+    ("1. Power Automate: turn the PIT flow OFF, so nothing changes in v5 while you copy.", None),
+    ("2. For each v5 tab below: clear any filter, click the corner box above row 1 (select all), Ctrl+C; here click A1 of the grey tab, Ctrl+Shift+V (values only).", None),
+    ("   " + ".  ".join(f"v5 {what} > {nm}" for nm, what in V5_TABS) + ".", None),
+    ("   ATTENDANCE / TTT CHECKLIST only if your v5 has those tabs with rows (the old upgrade script made them). Other v5 tabs: nothing to copy.", None),
+    ("3. Automate tab > New Script > delete the sample > paste ImportFromV5 (below, or ImportFromV5.txt) > rename ImportFromV5 > Save > Run.", None),
+    ("   About a minute. It checks everything first: if it stops with an error, nothing was written. Fix what it says and run again.", None),
+    ("   It copies typed and flow columns by header name into the SAME rows (row 12 in v5 = row 12 here); formula columns stay formulas.", None),
+    ("   Old typed HOURS MISSED (minus HOURS MADE UP) go to the hidden HOURS MISSED BEFORE V6 column (or that v5 column if it exists).", None),
+    ("   v5 road tests that failed ONLY on time now pass. Running it twice writes the same data again (no duplicates).", None),
+    ("4. Read the summary (screenshot it). Lines starting with CHECK need a look. Spot-check PIT TRACKER, CORRECTIONS LOG, INCIDENTS, LIST.", None),
+    ("5. Delete the 8 grey V5 tabs (right-click > Delete).", None),
+    ("6. Automate tab > All scripts > StampAndNotify > select all > paste the v6 StampAndNotify (section B) > Save.", None),
+    ("7. Power Automate: PIT flow > Edit > Run script: File = this file, Script = StampAndNotify > Save > Test once > Turn on.", None),
+    ("8. Do not run UpgradeToV6 on anything anymore (retired 12/24).", None),
     ("", None),
 ]
 for t, fnt in flow:
     put(t, fnt)
-put("UPGRADETOV6 SCRIPT (run once by hand on the live v5 file; not part of the flow)", BOLD)
-block(UPGRADE)
+put("IMPORTFROMV5 SCRIPT (run once by hand in this file after pasting the V5 tabs; not part of the flow)", BOLD)
+block(IMPORT)
 
 # SETUP legend
 PAL = {"green": ("C6EFCE", "006100"), "yellow": ("FFEB9C", "9C5700"), "red": ("FFC7CE", "9C0006"),
@@ -1730,7 +1764,7 @@ SPILLS = []
 
 
 def put_spill(ws, cell, fx, test_ref):
-    ref = test_ref if TEST else cell
+    ref = test_ref if FIXED else cell
     ws[cell] = ArrayFormula(ref, "=" + fx)
     SPILLS.append((ws.title, cell))
 
@@ -2147,7 +2181,7 @@ wb.active = 0
 wb.save(OUT)
 
 # ---------------- post-process: dynamic array metadata for the spill formulas ----------------
-if not TEST:
+if not FIXED:
     META = ('<?xml version="1.0" encoding="UTF-8" standalone="yes"?>\n'
             '<metadata xmlns="http://schemas.openxmlformats.org/spreadsheetml/2006/main" '
             'xmlns:xda="http://schemas.microsoft.com/office/spreadsheetml/2017/dynamicarray">'
