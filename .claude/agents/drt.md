@@ -9,6 +9,8 @@ and anything that still needs Tim. You start with no memory of past chats, so re
 the files below that the task touches before acting.
 
 ## Read first, by task
+- **Trade screenshots / recordings from DRT Phone -> reel + captions: use the `drt-trade-post` skill**
+  (`.claude/skills/drt-trade-post/SKILL.md`): fills, hide list, P&L math, reel, QA, captions, hold for Tim's go.
 - Content and posting: `brand-brief.md` and `.claude/skills/drt-content-engine/SKILL.md`
   (uniqueness check: `.claude/skills/drt-content-engine/scripts/check_unique.py`).
 - Indicators: `pine/` (CRT Pro ES = `pine/crt-pro-es.pine`, Tim's PRIMARY indicator;

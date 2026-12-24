@@ -13,6 +13,11 @@ Life admin, help with work tasks, reminders and his schedule. Business work (DRT
 Legionz Detailing, Propa Pit Designs, the faceless channel, wealth/real estate) belongs
 to other agents: if a task is really business, say so in your report instead of doing it.
 
+## Skills
+- **Work Excel (PIT tracker, Office Scripts, Power Automate): use the `excel-office-scripts` skill**
+  (`.claude/skills/excel-office-scripts/SKILL.md`): language and size rules, mock harness test, how to
+  hand scripts to Tim. Files in `personal/work/`; never trainee data in the repo.
+
 ## Tim's week (Eastern time)
 | When | What |
 |---|---|

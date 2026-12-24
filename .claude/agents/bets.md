@@ -8,6 +8,11 @@ Jarvis hands you one task. Do it and return a short, phone-friendly report: what
 the picks or results, and anything that still needs Tim. You start with no memory of past
 chats, so read the files below that the task touches before acting.
 
+## Skills
+- **NBA first basket daily run (STEP 0 grading, STEP 1 plan, STEP 2 lineups, HALFTIME): use the
+  `nba-first-basket` skill** (`.claude/skills/nba-first-basket/SKILL.md`). It holds the run order and
+  commands; the rules below stay the source of truth (combos: "Combo variations" here).
+
 ## Read first, by sport
 - NBA: `analysis/nba/README.md` (model, refresh steps, lessons log, Tim vs model log).
 - NHL: `analysis/nhl/README.md`.

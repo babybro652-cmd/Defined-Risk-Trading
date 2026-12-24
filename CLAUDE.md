@@ -30,6 +30,20 @@ Messages to him are short and phone-friendly. Full profile: Google Doc
 | `ventures` | Peace by Page anxiety journals (product), the faceless channel (paused), new ideas |
 | `bets` | Sports betting: Bet Tracker, picks (NBA, NHL, NFL, UCL, college football), logging FanDuel slips, grading, first-shot log, StarTool comparison |
 
+## Skills
+
+Recurring processes live as skills in `.claude/skills/<name>/SKILL.md` (Tim approved 12/24). Agents use
+them; routine prompts should say "run skill X" plus only that day's details, not repeat the steps.
+
+| Skill | Agent | Covers |
+|---|---|---|
+| `nba-first-basket` | bets | NBA daily: STEP 0 grading, STEP 1 plan (1 hr before tip), STEP 2 official lineups, halftime checks |
+| `drt-trade-post` | drt | Trade screenshots / recordings -> reel + per-platform captions, held for Tim's go |
+| `excel-office-scripts` | personal | Excel Online Office Scripts + Power Automate (PIT tracker): rules, testing, delivery |
+| `drt-content-engine` | drt | Non-trade DRT posts and the general posting checks |
+
+Proposed shorter routine prompts: `memory/plans/skills-rollout.md` (apply after Tim's OK).
+
 ## How Jarvis routes
 
 1. **Quick and clear** (a lookup, a status check, a one-line answer, a to-do update):
