@@ -477,17 +477,24 @@ function main(workbook: ExcelScript.Workbook): string[] {
     rg.getFormat().setHorizontalAlignment(ExcelScript.HorizontalAlignment.center);
     rg.getFormat().setVerticalAlignment(ExcelScript.VerticalAlignment.center);
   };
+  // Excel Online rejects one request over ~5 MB, so long formula columns go in chunks with a small read
+  // between them (a read makes the script send what it has queued so far).
+  const CHUNK: number = 150;
+  const flush = (ws: ExcelScript.Worksheet): void => { ws.getRange("A1").getValues(); };
+  // Writes f(sheet row) into column j of ws, rows r0 .. r0+n-1 (0-based row index r0)
+  const writeFormulas = (ws: ExcelScript.Worksheet, r0: number, j: number, n: number, f: (r: number) => string): void => {
+    for (let s = 0; s < n; s += CHUNK) {
+      const k: number = Math.min(CHUNK, n - s);
+      const block: string[][] = [];
+      for (let i = 0; i < k; i++) { block.push([f(r0 + s + i + 1)]); }
+      ws.getRangeByIndexes(r0 + s, j, k, 1).setFormulas(block);
+      flush(ws);
+    }
+  };
   // Writes one formula per body row: f(sheet row number)
   const fillFormulas = (tb: ExcelScript.Table, h: string, f: (r: number) => string): void => {
     const col: ExcelScript.Range = bodyCol(tb, h);
-    const r0: number = col.getRowIndex() + 1;
-    const n: number = col.getRowCount();
-    for (let s = 0; s < n; s += 1000) {
-      const k: number = Math.min(1000, n - s);
-      const block: string[][] = [];
-      for (let i = 0; i < k; i++) { block.push([f(r0 + s + i)]); }
-      col.getCell(s, 0).getResizedRange(k - 1, 0).setFormulas(block);
-    }
+    writeFormulas(tb.getWorksheet(), col.getRowIndex(), col.getColumnIndex(), col.getRowCount(), f);
   };
   // Conditional format. place: "top", "bottom", or a text found in an existing rule's formula on that sheet
   // (the new rule takes that rule's priority, i.e. it sits right above it).
@@ -850,9 +857,7 @@ function main(workbook: ExcelScript.Workbook): string[] {
       ",$B" + r + ",$A$2:$A$" + last + ",$A" + r + ")>1,\"Same badge and date twice\",\"\")))))))))");
     F.forEach((f: (r: number) => string, h: string) => {
       const j: number = ATH.indexOf(h);
-      const block: string[][] = [];
-      for (let r = 2; r <= last; r++) { block.push([f(r)]); }
-      ws.getRangeByIndexes(1, j, AT_N, 1).setFormulas(block);
+      writeFormulas(ws, 1, j, AT_N, f);
     });
     AT = workbook.addTable(ws.getRangeByIndexes(0, 0, AT_N + 1, ATH.length), true);
     AT.setName("AttendanceLog");
@@ -950,9 +955,7 @@ function main(workbook: ExcelScript.Workbook): string[] {
     F.set("LAST STEP DATE", (r: number) => "=IF(OR($A" + r + "=\"\",COUNT($" + s1 + r + ":$" + s18 + r + ")=0),\"\",MAX($" + s1 + r +
       ":$" + s18 + r + "))");
     F.forEach((f: (r: number) => string, h: string) => {
-      const block: string[][] = [];
-      for (let r = TT0 + 1; r <= TT0 + TT_N; r++) { block.push([f(r)]); }
-      ws.getRangeByIndexes(TT0, TTH.indexOf(h), TT_N, 1).setFormulas(block);
+      writeFormulas(ws, TT0, TTH.indexOf(h), TT_N, f);
     });
     TTb = workbook.addTable(ws.getRangeByIndexes(TT0 - 1, 0, TT_N + 1, TTH.length), true);
     TTb.setName("TTTChecklist");
