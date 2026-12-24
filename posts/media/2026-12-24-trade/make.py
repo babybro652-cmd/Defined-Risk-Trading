@@ -30,7 +30,7 @@ slides=[
  (text(s1,["EVAL ACCOUNT, 2 ES","Scalps 1 and 2: +$100, -$200","Then long 7,467.25 > 7,472.50","+5.25 pts x 2 = +$525"],170),5.5),
  (text(s2,["EVAL ACCOUNT","Long 7,477.00 > 7,482.50","+5.50 pts x 2 = +$550"],1340+off),5.0),
  (text(s3,["EVAL ACCOUNT","Last one: 7,477.50 and 7,474.25","+3.25 pts x 2 = +$325"],170),5.0),
- (text(s3,["5 trades: 4 green, 1 red","Net +$1,300 on ES","Eval account"],1100+off),4.0),
+ (text(s3,["5 trades: 4 green, 1 red","Net +$1,265 on ES","Eval account"],1100+off),4.0),
 ]
 lst=[]
 for i,(im,dur) in enumerate(slides):
