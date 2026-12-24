@@ -403,3 +403,10 @@ Tracking only. Halftime (kickoff + 95 min, games with Tim's open bets): `python3
 
 Tracking from 12/13: `nfl_track.py plan --week N` after each first TD run (Thu, Sat, Sun inactives), `grade --week N` Tuesday,
 real prices via `analysis/reports/model_track.py odds --sport NFL`. Weekly: `analysis/reports/model_scorecard.py`.
+
+## Model audit (12/24/26, Tim: "check all NFL models before making them skills")
+
+`python3 analysis/nfl/model_audit.py` -> `out/model_audit.txt` / `.json` (read only): live tracking per model (hits vs expected,
+Brier / log loss vs the market consensus and FanDuel, ROI at FanDuel on all priced rows and TAKE rows only, by week), walk-forward
+backtests with SE by bucket, combos, receptions, fix tests and a name-match check. Verdicts and routine steps:
+`analysis/nfl/model-audit-2026-12-24.md`. Rerun Tuesdays after `td_model_test.py`.

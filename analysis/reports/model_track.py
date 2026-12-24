@@ -222,6 +222,10 @@ def set_field(sport, date, pairs, field, model=None):
         hit = _match(rows, date, needle.strip(), model)
         if not hit:
             print(f'no {sport} row on {date} matching "{needle}"'); continue
+        if not model and len({r['model'] for r in hit}) > 1:
+            # 12/24 audit: "Kyren Williams=+450" also hits his anytime, 2+ TD, either and combo rows
+            print(f'WARNING: "{needle}" matches {len(hit)} rows across models {sorted({r["model"] for r in hit})}; '
+                  f'pass --model to set only one market')
         for r in hit:
             if field == 'result':
                 res, _, act = val.partition(':')

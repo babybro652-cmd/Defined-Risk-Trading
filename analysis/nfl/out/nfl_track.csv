@@ -350,7 +350,7 @@ date,sport,model,game,market,pick,line,rank,inputs,model_p,fair,take_at,book_pri
 2026-12-13,NFL,nfl_first_td,TB @ BAL,First TD,Bucky Irving,,2,team=TB; pos=RB; team_first=0.428; share=0.356; status=; spread=2.5; total=43.5; p_home_recv=0.515,0.1524,+556,+687,,,Pick,L,Josh Cuevas,,live
 2026-12-13,NFL,nfl_first_td,TEN @ DET,First TD,Sione Vaki,,1,team=DET; pos=RB; team_first=0.644; share=0.250; status=; spread=10; total=53.5; p_home_recv=0.446,0.1609,+521,+646,,,Pick,L,Jared Goff,,live
 2026-12-13,NFL,nfl_first_td,TEN @ DET,First TD,Isiah Pacheco,,2,team=DET; pos=RB; team_first=0.644; share=0.186; status=Questionable (IR return window); spread=10; total=53.5; p_home_recv=0.446,0.1195,+737,+904,,,Pick,L,Jared Goff,,live
-2026-12-13,NFL,nfl_ftd_combo,BUF@GB / NYG@SEA,2+ TDs combo 2-leg,James Cook III 2+ TDs + Zach Charbonnet 2+ TDs,,,legs=2; type=2+ TDs,0.0397,+2419,+2923,,,Pick,L,0/2 legs,,live
+2026-12-13,NFL,nfl_ftd_combo,BUF@GB / NYG@SEA,2+ TDs combo 2-leg,James Cook III 2+ TDs + Zach Charbonnet 2+ TDs,,,legs=2; type=2+ TDs,0.0397,+2419,+2923,,,Pick,L,1/2 legs,,live
 2026-12-13,NFL,nfl_ftd_combo,BUF@GB / NYG@SEA,2+ TDs combo 2-leg,Josh Jacobs 2+ TDs (Q) + Zach Charbonnet 2+ TDs,,,legs=2; type=2+ TDs,0.0487,+1953,+2364,,,Pick,L,0/2 legs,,live
 2026-12-13,NFL,nfl_ftd_combo,CHI@MIA / NO@CAR,First TD combo 2-leg,Kyle Monangai CHI + Chuba Hubbard CAR,,,legs=2; type=First TD,0.0409,+2345,+2834,,,Pick,L,0/2 legs,,live
 2026-12-13,NFL,nfl_ftd_combo,CHI@MIA / NO@CAR / TB@BAL,First TD combo 3-leg,Kyle Monangai CHI + Chuba Hubbard CAR + Derrick Henry BAL,,,legs=3; type=First TD,0.0072,+13789,+16567,,,Pick,L,0/3 legs,,live
@@ -361,11 +361,11 @@ date,sport,model,game,market,pick,line,rank,inputs,model_p,fair,take_at,book_pri
 2026-12-13,NFL,nfl_ftd_combo,CHI@MIA / TB@BAL / LA@SF / NYG@SEA,First TD combo 4-leg,Rome Odunze CHI + Bucky Irving TB + Christian McCaffrey SF + Zach Charbonnet SEA,,,legs=4; type=First TD,0.0006,+166567,+199900,,,Pick,L,1/4 legs,,live
 2026-12-13,NFL,nfl_ftd_combo,IND@PHI / LA@SF / NYG@SEA,First TD combo 3-leg,Jonathan Taylor IND + Christian McCaffrey SF + Zach Charbonnet SEA,,,legs=3; type=First TD,0.0049,+20308,+24390,,,Pick,L,1/3 legs,,live
 2026-12-13,NFL,nfl_ftd_combo,IND@PHI / NYG@SEA,First TD combo 2-leg,Saquon Barkley PHI + Jaxon Smith-Njigba SEA,,,legs=2; type=First TD,0.0138,+7146,+8596,,,Pick,L,0/2 legs,,live
-2026-12-13,NFL,nfl_ftd_combo,LA@SF / BUF@GB,2+ TDs combo 2-leg,Christian McCaffrey 2+ TDs + James Cook III 2+ TDs,,,legs=2; type=2+ TDs,0.0593,+1586,+1924,,,Pick,L,0/2 legs,,live
+2026-12-13,NFL,nfl_ftd_combo,LA@SF / BUF@GB,2+ TDs combo 2-leg,Christian McCaffrey 2+ TDs + James Cook III 2+ TDs,,,legs=2; type=2+ TDs,0.0593,+1586,+1924,,,Pick,L,1/2 legs,,live
 2026-12-13,NFL,nfl_ftd_combo,LA@SF / BUF@GB,2+ TDs combo 2-leg,Christian McCaffrey 2+ TDs + Josh Jacobs 2+ TDs (Q),,,legs=2; type=2+ TDs,0.0728,+1274,+1548,,,Pick,L,0/2 legs,,live
 2026-12-13,NFL,nfl_ftd_combo,LA@SF / NYG@SEA,2+ TDs combo 2-leg,Christian McCaffrey 2+ TDs + Zach Charbonnet 2+ TDs,,,legs=2; type=2+ TDs,0.0605,+1553,+1883,,,Pick,L,0/2 legs,,live
 2026-12-13,NFL,nfl_ftd_combo,LA@SF / NYG@SEA,First TD combo 2-leg,Christian McCaffrey SF + Zach Charbonnet SEA,,,legs=2; type=First TD,0.0283,+3434,+4140,,,Pick,L,1/2 legs,,live
-2026-12-13,NFL,nfl_ftd_combo,LA@SF / NYG@SEA,2+ TDs combo 2-leg,Kyren Williams 2+ TDs + Jaxon Smith-Njigba 2+ TDs,,,legs=2; type=2+ TDs,0.0067,+14825,+17810,,,Pick,L,0/2 legs,,live
+2026-12-13,NFL,nfl_ftd_combo,LA@SF / NYG@SEA,2+ TDs combo 2-leg,Kyren Williams 2+ TDs + Jaxon Smith-Njigba 2+ TDs,,,legs=2; type=2+ TDs,0.0067,+14825,+17810,,,Pick,L,1/2 legs,,live
 2026-12-13,NFL,nfl_ftd_combo,NO@CAR / IND@PHI / LA@SF / NYG@SEA,First TD combo 4-leg,Tetairoa McMillan CAR + Saquon Barkley PHI + Kyren Williams LA + Jaxon Smith-Njigba SEA,,,legs=4; type=First TD,0.0002,+499900,+599900,,,Pick,L,0/4 legs,,live
 2026-12-13,NFL,nfl_ftd_combo,NO@CAR / LA@SF,First TD combo 2-leg,Tetairoa McMillan CAR + Kyren Williams LA,,,legs=2; type=First TD,0.0111,+8909,+10711,,,Pick,L,0/2 legs,,live
 2026-12-13,NFL,nfl_ftd_combo,NO@CAR / LA@SF / NYG@SEA,First TD combo 3-leg,Tetairoa McMillan CAR + Kyren Williams LA + Jaxon Smith-Njigba SEA,,,legs=3; type=First TD,0.0013,+76823,+92208,,,Pick,L,0/3 legs,,live

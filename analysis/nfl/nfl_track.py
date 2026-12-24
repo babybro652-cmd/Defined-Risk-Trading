@@ -144,7 +144,8 @@ def grade(week, season=2026):
         if r['result'] or r['date'] not in dates or r['model'] not in ('nfl_first_td', 'nfl_either', 'nfl_anytime_td', 'nfl_2td', 'nfl_ftd_combo'):
             continue
         if r['model'] == 'nfl_ftd_combo':
-            legs = [re.sub(r'\s+[A-Z]{2,3}$', '', x.strip()) for x in r['pick'].split(' + ')]
+            # 12/24 fix: 2+ TD legs read "Name 2+ TDs (Q)"; nm() kept "tds" so no 2+ leg ever matched (no result changed)
+            legs = [re.sub(r'\s*2\+ TDs.*$', '', re.sub(r'\s+[A-Z]{2,3}$', '', x.strip())) for x in r['pick'].split(' + ')]
             gs = [x.strip() for x in r['game'].split(' / ')]
             outs = []
             for leg, gm in zip(legs, gs):
