@@ -793,7 +793,10 @@ function main(workbook: ExcelScript.Workbook): string[] {
       if (!ws) { return; }
       const hv: string[] = ws.getRange("A1:FZ1").getValues()[0].map((x: Cell) => upper(x));
       const k: number = hv.indexOf("HOURS MADE UP");
-      if (k >= 0) { ws.getRangeByIndexes(0, k, 1, 1).setColumnHidden(true); }
+      if (k >= 0) {
+        try { ws.getRangeByIndexes(0, k, 1, 1).setColumnHidden(true); } // live-copy tabs may be protected / spill
+        catch (e) { out.push("Note: could not hide HOURS MADE UP on " + sn + " (sheet locked); hide it by hand or leave it"); }
+      }
     });
   }
 
@@ -1247,7 +1250,7 @@ function main(workbook: ExcelScript.Workbook): string[] {
     addCF(TS, vis, "AND($A2<>\"\",OR(TRIM($" + teamL + "2)=\"TRAINER\"))", "trainer", false, "\"SUPERVISOR\"", false);
     SPILL.forEach((sn: string) => {
       const ws: ExcelScript.Worksheet = workbook.getWorksheet(sn);
-      if (ws) { addCF(ws, vis, "AND($A2<>\"\",OR(TRIM($" + teamL + "2)=\"TRAINER\"))", "trainer", false, "\"SUPERVISOR\"", false); }
+      if (ws) { try { addCF(ws, vis, "AND($A2<>\"\",OR(TRIM($" + teamL + "2)=\"TRAINER\"))", "trainer", false, "\"SUPERVISOR\"", false); } catch (e) { out.push("Note: TRAINER color not added on " + sn + " (sheet locked)"); } }
     });
     const ic: string = colLetter(INC, "TEAM");
     const il: number = INC.getRange().getRowIndex() + INC.getRange().getRowCount();
@@ -1262,7 +1265,7 @@ function main(workbook: ExcelScript.Workbook): string[] {
     addCF(TS, hireL + "2:" + hireL + tl, "TRIM(" + hireL + "2)=\"" + TTT + "\"", "ttt", true, "\"CROSSTRAIN\"", false);
     SPILL.forEach((sn: string) => {
       const ws: ExcelScript.Worksheet = workbook.getWorksheet(sn);
-      if (ws) { addCF(ws, hireL + "2:" + hireL + tl, "TRIM(" + hireL + "2)=\"" + TTT + "\"", "ttt", true, "\"CROSSTRAIN\"", false); }
+      if (ws) { try { addCF(ws, hireL + "2:" + hireL + tl, "TRIM(" + hireL + "2)=\"" + TTT + "\"", "ttt", true, "\"CROSSTRAIN\"", false); } catch (e) { out.push("Note: TTT color not added on " + sn + " (sheet locked)"); } }
     });
   }
   const onHold: string = "=\"ON HOLD\")";
