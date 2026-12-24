@@ -410,3 +410,13 @@ real prices via `analysis/reports/model_track.py odds --sport NFL`. Weekly: `ana
 Brier / log loss vs the market consensus and FanDuel, ROI at FanDuel on all priced rows and TAKE rows only, by week), walk-forward
 backtests with SE by bucket, combos, receptions, fix tests and a name-match check. Verdicts and routine steps:
 `analysis/nfl/model-audit-2026-12-24.md`. Rerun Tuesdays after `td_model_test.py`.
+
+## Audit fixes applied 12/24/26 (Tim approved; model-audit-2026-12-24.md)
+
+- Receptions (`rec_shortlist.py`): shrunk Poisson estimate, mean = 0.85 x (0.7 season + 0.3 last 5 catches/game) +
+  0.15 x 4.0, est = P(catches > line). Old 70/30 over-rate kept as `est_old`. Every priced row logs to nfl_track as
+  `nfl_props` ("Name Over 4.5 receptions"); `nfl_track.py grade --week N` grades it from data/games_<season>.json.
+  Track only; dropped from the parlay-leg list until 50 priced rows beat the price. Week 15 check: 31-27-1 graded.
+- First TD position multipliers held off until the Week 18 recheck.
+- NFL price rule (bets.md 12/24): bettable at any FanDuel price except -300 or shorter; take-at shown as info.
+- Run order: `.claude/skills/nfl-first-td/SKILL.md`.

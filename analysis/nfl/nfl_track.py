@@ -181,8 +181,41 @@ def grade(week, season=2026):
                 r['result'] = 'W' if ok else 'L'
         r['pnl_1'] = mt.pnl(r['result'], r['book_price'])
         n += 1
+    n += grade_props(rows, week, season)
     mt.write(path, rows)
     print(f'graded {n} NFL rows for week {week}')
+
+
+def grade_props(rows, week, season=2026):
+    """Receptions rows (model nfl_props, from rec_shortlist.py since 12/24) graded from data/games_<season>.json catches."""
+    gp = os.path.join(DATA, f'games_{season}.json')
+    if not os.path.exists(gp):
+        return 0
+    esp = {'LAR': 'LA', 'WSH': 'WAS'}
+    box = {}
+    for g in json.load(open(gp)).values():
+        if g['week'] != week:
+            continue
+        for r in g['rows']:
+            box[(esp.get(r['team'], r['team']), nm(r['name']))] = r['rec']
+    played = {t for t, _ in box}
+    n = 0
+    for r in rows:
+        if r['result'] or r['model'] != 'nfl_props' or f'week={week};' not in r['inputs'] or r['market'] != 'Receptions':
+            continue
+        team = re.search(r'team=([A-Z]+)', r['inputs']).group(1)
+        team = esp.get(team, team)
+        if team not in played:
+            continue
+        name = re.sub(r'\s+Over\s+[\d.]+\s+receptions$', '', r['pick'])
+        rec = box.get((team, nm(name)))
+        if rec is None:
+            r['result'], r['actual'] = 'Void', 'did not play'
+        else:
+            r['result'] = 'W' if rec > float(r['line']) else 'L'; r['actual'] = f'{rec} rec'
+        r['pnl_1'] = mt.pnl(r['result'], r['book_price'])
+        n += 1
+    return n
 
 
 if __name__ == '__main__':

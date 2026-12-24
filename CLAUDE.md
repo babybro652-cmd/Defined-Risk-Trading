@@ -41,6 +41,7 @@ them; routine prompts should say "run skill X" plus only that day's details, not
 | `drt-trade-post` | drt | Trade screenshots / recordings -> reel + per-platform captions, held for Tim's go |
 | `excel-office-scripts` | personal | Excel Online Office Scripts + Power Automate (PIT tracker): rules, testing, delivery |
 | `drt-content-engine` | drt | Non-trade DRT posts and the general posting checks |
+| `nfl-first-td` | bets | NFL weekly: Tue tracker + grading + model checks, game-day first TD runs (prelim + final after inactives), Sat injury recheck, Sun inactives rerun, halftime, Week 18 |
 
 Proposed shorter routine prompts: `memory/plans/skills-rollout.md` (apply after Tim's OK).
 

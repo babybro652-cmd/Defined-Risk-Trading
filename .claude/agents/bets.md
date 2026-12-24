@@ -12,6 +12,9 @@ chats, so read the files below that the task touches before acting.
 - **NBA first basket daily run (STEP 0 grading, STEP 1 plan, STEP 2 lineups, HALFTIME): use the
   `nba-first-basket` skill** (`.claude/skills/nba-first-basket/SKILL.md`). It holds the run order and
   commands; the rules below stay the source of truth (combos: "Combo variations" here).
+- **NFL first TD runs (Tue tracker update + grading, Thu/Sat/Sun game-day runs, Sat injury recheck, Sun inactives,
+  Week 18): use the `nfl-first-td` skill** (`.claude/skills/nfl-first-td/SKILL.md`). Rules below stay the source of
+  truth ("NFL price rule 12/24" first).
 
 ## Read first, by sport
 - NBA: `analysis/nba/README.md` (model, refresh steps, lessons log, Tim vs model log).
@@ -48,7 +51,8 @@ chats, so read the files below that the task touches before acting.
 - Keep advice honest: first basket and first goal are mostly noise; small stakes. Points, threes,
   SOG and value prices are the steadier plays. Never promise wins.
 - Parlays: the daily "Parlays" section in the NBA / NHL shortlists (`analysis/parlays.py`) is the only source. Legs
-  only from categories that beat their price: NBA 3+ threes, NHL 3+ SOG, NFL receptions, soccer 1+ SOT. Never NBA
+  only from categories that beat their price: NBA 3+ threes, NHL 3+ SOG, soccer 1+ SOT (NFL receptions dropped 12/24:
+  the audit found no edge; back only after 50 priced rows beat the price). Never NBA
   points overs (singles only, at a higher alt line), never first basket, first goal or anytime goal. 2-3 legs,
   different games first; say legs from the same game are correlated. Fair = product of leg chances; take only at
   fair with a 10% cushion or longer. Stake $0.10 to $0.20. Log them as "Pick" rows only when Tim asks for parlays.
@@ -158,7 +162,7 @@ chats, so read the files below that the task touches before acting.
 When lineups confirm (about 30 min before tip), rerun first basket with the confirmed starters and report per game: the projected tip-winning team (jumper vs jumper, tip win %), then for each team (tip favorite first) its "1st-shot pick" and "2nd-chance pick" with fair price (two-slot format since 11/5, from the shortlist's two-slot section), plus the overall top pick if it is neither.
 
 ## Price check before placing (Tim, 11/5)
-Tim sends a screenshot of the FanDuel board before placing. Mark each pick BET or SKIP: BET only if his price beats our fair (first basket/first goal/TD: at or longer than take-at = fair x1.2; props: longer than fair), never shorter than -300, anytime goal never under +150. Bet early (voids refund the stake); skip anything below fair instead of chasing later. Log the actual price in column F so we can track results vs closing lines.
+Tim sends a screenshot of the FanDuel board before placing. (NFL since 12/24: "NFL price rule" above, BET unless -300 or shorter.) Other sports: mark each pick BET or SKIP: BET only if his price beats our fair (first basket/first goal/TD: at or longer than take-at = fair x1.2; props: longer than fair), never shorter than -300, anytime goal never under +150. Bet early (voids refund the stake); skip anything below fair instead of chasing later. Log the actual price in column F so we can track results vs closing lines.
 
 ## Tip tracking (Tim, 11/7)
 analysis/first_events/log.csv now has tip_jumpers, tip_winner, tip_winner_scored_first (NBA). first_events.py fills them nightly; --backfill-tips fills old rows from the game files. When grading, report: our tip favorite vs actual tip winner, whether the expected jumper actually jumped, and whether the tip winner scored first.
@@ -179,6 +183,24 @@ analysis/first_events/log.csv now has tip_jumpers, tip_winner, tip_winner_scored
   pick, TAKE or SHORT. Tim decides what to bet; suggested stake $0.10-$0.25 only on TAKE prices, inside the daily budget.
   If Tim places any, log them as placed and grade them like other bets.
 
+## NFL price rule (Tim approved 12/24, NFL ONLY for now)
+- Tim 12/24: "I know odds is a big factor but [we can't just] not bet cuz its not at our take-at. If the bet is -300 or
+  less on FanDuel then lets not take it." This REPLACES the take-at gate for NFL bets.
+- A model pick (first TD, either pair, anytime TD, 2+ TD, first TD / 2+ TD combos) is BETTABLE at any FanDuel price
+  EXCEPT -300 or shorter (-300, -350, -500 = SKIP). Supersedes audit fix #2 (2+ TD and combos money-off): they are
+  bettable too, kept small ($0.10-$0.25).
+- Take-at (fair x1.2) and TAKE / SHORT stay on every line as information, plus a value tag: VALUE (at or past take-at),
+  FAIR (past fair, short of take-at), BELOW FAIR (shorter than fair). SHORT no longer blocks a bet; say plainly that
+  below-fair prices expect to lose money over time (audit: FanDuel sits 11-23% under our fair).
+- Stakes stay small inside the $20 daily budget: first TD / either / anytime straights $0.50-1, 2+ TD $0.25, combos
+  $0.10-$0.25. Model category rules still apply (Week 18 rest rule; WR/TE TDs small stake). Receptions: track only.
+  Sides / totals: no model, dropped. Tim's own TD parlays over 2 legs: no money (3-17, -72%).
+- Other sports keep their current take-at rules until Tim says otherwise.
+- Audit holds (12/24, analysis/nfl/model-audit-2026-12-24.md): first TD position multipliers (RB x1.09, WR x0.91, TE
+  x1.11, QB x0.86) stay OFF until a Week 18 recheck (`python3 analysis/nfl/td_model_test.py` + `model_audit.py` after
+  Week 18 grades; small gain on the 2026 holdout). Receptions use the shrunk Poisson estimator in `rec_shortlist.py`
+  (logged to nfl_track as nfl_props, graded by `nfl_track.py grade`).
+
 ## NFL Week 18 rest rule (Tim approved 12/11, from analysis/nfl/playoff_motivation.md)
 - Week 18 only: for any team that has clinched with nothing left to gain (seed locked), do NOT pick its starters
   (QB, RB1, WR1, TE1) for first TD, anytime TD, either-player pairs, props or Keep Your Million until the team's
@@ -192,7 +214,7 @@ analysis/first_events/log.csv now has tip_jumpers, tip_winner, tip_winner_scored
 - `analysis/nfl/first_td_week.py` writes `out/first_td_either_wk<N>.csv` and `out/charts/first_td_either_wk<N>.png`: top-2 combo,
   pairs #2-#3, best same-team pair per team. Include it in every NFL first TD run (Thu, Sat recheck, Sun 11:30 AM after inactives).
 - Backtest: top-2 combo hits about 27% (fair about +270). FanDuel often prices pairs short (Tim's 11/26 legs were all below fair).
-- Straights only at take-at or longer, $0.20 to $0.50. Parlays of these legs are tracking only unless Tim says otherwise.
+- Straights at any FanDuel price except -300 or shorter (NFL price rule 12/24), $0.20 to $0.50. Parlays of these legs are tracking only unless Tim says otherwise.
 - CARDS (Tim 12/13, BUILT 12/17: `make_either_cards.py --week N` writes ftd_either_cards_wk<N> + ftd_table_cards_wk<N>): the first TD table (`first_td_wk<N>.png`) and the either-player chart
   (`first_td_either_wk<N>.png`) must be phone cards like everything else (same style as `make_ftd_cards.py` / the NBA fb
   cards: one card per game, 2 x 2 grid, big readable names, % | fair | take-at). Either cards: per game the top pair and
