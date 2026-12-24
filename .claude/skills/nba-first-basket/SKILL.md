@@ -142,7 +142,7 @@ git add analysis/nba/data analysis/nba/out analysis/odds/out analysis/reports <f
 git commit -m "NBA <date> <step>: <one-line result>"   # with the session trailers
 git fetch origin main && git merge origin/main && git push origin claude/custom-jarvis-claude-8t99na
 ```
-bets.md says repo changes go to both the branch and `main`; follow what Jarvis says for `main` that day.
+Commit and push to the branch and `main`, as bets.md says. ("Keep main" on 12/24 meant the main COMBOS, not the git branch.)
 
 ## Report to Tim (via Jarvis)
 
