@@ -1,8 +1,6 @@
 # Skills rollout (built 12/24/2026, Tim approved turning recurring tasks into skills)
 
 Status: 3 skills built and wired into the agents. **Applied 12/24 (Tim OK):** NBA routine trig_01RziLDjexK575ckWe7fgmNN now runs skill nba-first-basket; daily DRT wrapper trig_018iVyyt2hxJYqeCxqrn3DHU runs skill drt-trade-post for new trade media. Schedules unchanged, run without asking.
-prompts below with `update_trigger` (prompt field only) after Tim says OK. Keep the old prompt text in this file's
-"Old prompt" notes or the trigger history before replacing, so it can be rolled back.
 
 ## Built
 
