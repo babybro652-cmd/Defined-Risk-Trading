@@ -171,8 +171,13 @@ analysis/first_events/log.csv now has tip_jumpers, tip_winner, tip_winner_scored
 - MODEL SWITCH 12/24 (Tim approved, analysis/nba/team-fb-recheck-2026-12-24.md): team FB top 2, % and fair / take-at now use
   the team chain share shrunk 0.1 to 1/5 (`team_share` in fb_candidates.json; `--team-fb old` rebuilds the old way). The old
   number (game first chance / team scores-first chance, ran hot: 22% hit vs 26%) is kept as `team_share_old`. For a few
-  weeks add "old=<team_share_old>" to each team FB row's inputs in props_track so live results grade both. Team FB stays
-  tracking only, no money. Recheck at 150 live graded rows on the new %.
+  weeks add "old=<team_share_old>" to each team FB row's inputs in props_track so live results grade both. Recheck at 150
+  live graded rows on the new %.
+- BETTABLE + LINKS (Tim 12/24: "make sure it still provides me those to bet on and create links for them"): every NBA
+  STEP 1 and STEP 2 report lists the team FB top 2 per team with our %, fair, take-at (fair x1.2), FanDuel's team first
+  basket price (market 159 via the odds feed), TAKE/SHORT, and a tagged Gambly link (?utm_campaign=timwilliams) for EVERY
+  pick, TAKE or SHORT. Tim decides what to bet; suggested stake $0.10-$0.25 only on TAKE prices, inside the daily budget.
+  If Tim places any, log them as placed and grade them like other bets.
 
 ## NFL Week 18 rest rule (Tim approved 12/11, from analysis/nfl/playoff_motivation.md)
 - Week 18 only: for any team that has clinched with nothing left to gain (seed locked), do NOT pick its starters
