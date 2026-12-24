@@ -416,7 +416,7 @@ function main(workbook: ExcelScript.Workbook): string[] {
 interface Bounds { r0: number; c0: number; nr: number; nc: number; }
 interface V5Data { tab: string; found: boolean; heads: string[]; rows: (string | number | boolean)[][]; note: string; }
 interface ColFix { (h: string, v5: V5Data): (string | number | boolean)[] | undefined; }
-interface Plan { label: string; ws: ExcelScript.Worksheet; r0: number; c0: number; n: number; cols: number[];
+interface Plan { label: string; sheet: string; r0: number; c0: number; n: number; cols: number[];
   data: (string | number | boolean)[][]; }
 
 function main(workbook: ExcelScript.Workbook): string[] {
@@ -568,7 +568,7 @@ function main(workbook: ExcelScript.Workbook): string[] {
       " rows already below them in v6 were left as they are" : ""));
     if (ignored.length > 0) { out.push(label + ": v5 columns not in v6 (not copied): " + short(ignored)); }
     if (missing.length > 0) { out.push(label + ": not in your v5 (left as they are in v6): " + short(missing)); }
-    return { label: label, ws: ws, r0: bb.r0, c0: bb.c0, n: n, cols: cols, data: data };
+    return { label: label, sheet: ws.getName(), r0: bb.r0, c0: bb.c0, n: n, cols: cols, data: data };
   };
   const noFix: ColFix = (h: string, v5: V5Data): Cell[] | undefined => undefined;
 
@@ -687,7 +687,7 @@ function main(workbook: ExcelScript.Workbook): string[] {
     while (a < p.cols.length) {
       let b: number = a;
       while (b + 1 < p.cols.length && p.cols[b + 1] === p.cols[b] + 1) { b++; }
-      writeRows(p.ws, p.r0, p.c0 + p.cols[a], p.data.map((x: Row) => x.slice(a, b + 1)));
+      writeRows(workbook.getWorksheet(p.sheet), p.r0, p.c0 + p.cols[a], p.data.map((x: Row) => x.slice(a, b + 1)));
       a = b + 1;
     }
   });
