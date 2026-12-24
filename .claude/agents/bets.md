@@ -80,6 +80,19 @@ chats, so read the files below that the task touches before acting.
     Murray; every one of those players appears in at least one combo per size). Run method_longshots.py first.
     Method combos: the 2 best method bets per game (2 different players, same as the fb cards), 6 two-leg combos from
     the top 3 games with every player covered; add --method3 only when every leg's edge is really strong.
+  - Combo TEST, tip split (Tim 12/24, after analysis/nba/tip-calibration-check-2026-12-24.md): "the tip favored combo as a
+    test, keep main for now." MAIN combos above stay exactly as they are and stay the default. Every night ALSO build two
+    SEPARATE test lists that never mix legs: "Tip 60%+ combos" (legs only from tip-favored teams at 60%+ calibrated tip, as
+    shown rounded on the cards) and "Lower-tip combos" (legs only from tip-favored teams under 60%). Same build: top 2 of
+    the tip-favored team by our model, one leg per game, 2/3/4-leg, up to 4 per size, each player at most twice per size.
+    Each combo: combined %, fair, take-at (fair x1.2), FD product, TAKE/SHORT, ONE Gambly parlay link, $0.10, every link
+    shown TAKE or SHORT. make_combo_chart.py writes the main chart plus `combos_fbtest_<date>.png` (both groups) and
+    `combos_<date>.json` (group main / tip60 / lowtip); then `python3 analysis/nba/combo_links.py links <date>` prices the
+    legs, builds the parlay links (`out/combo_links_<date>.json`) and logs every combo in `out/combo_test_log.csv`
+    (reruns replace ungraded rows). Tim's slips: `combo_links.py placed <date> --group main|tip60|lowtip [--legs "A + B"]`.
+    Next morning: `combo_links.py grade <yesterday> [--void "Name"]` (first points incl FT). Weekly: `combo_links.py report`
+    (hit vs expected, paper ROI at FD product, real P&L, by group and size). Compare main vs tip60 vs lowtip at about 30
+    nights. Report each group on its own line; "mixed" is 12/23 history only.
     Daily: run make_fb_chart.py AND make_combo_chart.py in STEP 1, re-run both in STEP 2 if legs change, send all.
   - Same-game parlays (Tim 12/12): when Tim asks for an SGP, lead with the CORE (4-5 legs, ~50%, take near even money) as the main play and offer the long version (10+ legs) as a small side bet. 12/11: core went 5/5, 12-leg missed by one leg.
   - Top-guard tracking (Tim 12/11, TRACKING ONLY, no money): every NBA night log each game's model top guard (G) with
@@ -155,6 +168,10 @@ analysis/first_events/log.csv now has tip_jumpers, tip_winner, tip_winner_scored
 - Price check: BET only at take-at or longer, $0.20.
 - Caution (11/8 report): our team-level top-2 hit rate is about random (42% vs 40%), so lean only on teams where the first basket is concentrated and the model has been consistent (UTAH Markkanen, SA Wemby/Fox, MIL Jaquez, DEN, TOR); skip POR, CHA, CHI, DET, IND, LAC until that changes. Recheck weekly with analysis/reports/model_consistency_by_team.py.
 - FanDuel team first basket counts free throws (Tim confirmed 11/8): grade on the team's first points.
+- Recheck 12/24 (analysis/nba/team-fb-recheck-2026-12-24.md): the logged team FB % runs hot (501 graded, 22% hit vs 26%).
+  PROPOSED, NOT APPLIED (Tim approves "team FB: switch to the team chain %"): use the team chain share shrunk 0.1 to 1/5.
+  Until then log both: the build writes `team_share_tf` in fb_candidates.json; add "tf=<team_share_tf>" to each team FB
+  row's inputs in props_track. Team FB stays tracking only, no money.
 
 ## NFL Week 18 rest rule (Tim approved 12/11, from analysis/nfl/playoff_motivation.md)
 - Week 18 only: for any team that has clinched with nothing left to gain (seed locked), do NOT pick its starters

@@ -656,6 +656,36 @@ otherwise), first_scorer (first points incl FT) and tip_winner. Script: `analysi
   tip_calib_bt.py back-test), all ranks 24 of 151 (15.9%); rule_pass N #1 20 of 185 (10.8%).
 - Readers checked: hotcold.py now skips ungraded rows; tip_calib_bt.py reads only graded pre-12/13 rows.
 
+## Combo test 12/24/26: Main vs Tip 60%+ vs Lower-tip (Tim: "the tip favored combo as a test, keep main for now")
+
+From the tip calibration check (`tip-calibration-check-2026-12-24.md`): 55-60% tip favorites ran near coin flips since
+12/13, and the 12/23 tip-favored combos took legs from them. Tim kept the MAIN combo build as the default, unchanged, and
+added a test in two separate lists that never mix legs.
+- Main: `make_combo_chart.py` as before (top 2 of each game's tip-favored team, 60%+ games first, then best leg; every
+  player covered). Chart `combos_fb_<date>.png`. Checked on 12/23: identical combos to the published ones.
+- Tip 60%+ test: legs only from games whose calibrated tip favorite is 60%+ (rounded, as on the cards). Lower-tip test:
+  legs only from tip favorites under 60%. Top 2 of the favored team, one leg per game, 2/3/4-leg, up to 4 per size,
+  each player at most twice per size, first pass forces a new game per combo for variety. Chart `combos_fbtest_<date>.png`
+  (green = Tip 60%+, orange = Lower-tip). `combos_<date>.json` rows carry group main / tip60 / lowtip.
+- `combo_links.py links <date>`: FanDuel price per leg (Unabated feed), ONE Gambly parlay link per combo (tagged), FD
+  product vs take-at (TAKE / SHORT), `out/combo_links_<date>.json`, rows in `out/combo_test_log.csv` (date, group, size,
+  legs, games, teams, leg_p, leg_tip, combined_p, fair, take, fd_legs, fd_product, vs_take, link, status, stake, placed,
+  result, leg_results, pnl_paper, pnl_real). `placed`, `grade` (first points incl FT, void legs drop out) and `report`.
+- Backfill 12/23: main = 13 combos (11 placed, -$1.10; 2 Holiday combos had no FD line). The 12 ad hoc tip-favored
+  combos: tip60 1, lowtip 1, mixed 10 (history only; Tim's 3 placed TAKE combos are all mixed, -$0.30). All 25 lost.
+  The 12/23 main combos were in effect all Tip 60%+ legs (SA, ORL, POR, LAC).
+- Read at about 30 nights: hit vs expected and paper ROI at the FD product by group. Expect 0 hits most nights (combined
+  chances 0.02-5%); the comparison needs the full sample.
+
+## Team first basket recheck 12/24/26. Proposed, not adopted (`team-fb-recheck-2026-12-24.md`)
+
+Logged team FB % (team_share = his game first chance / his team's chance to score first) conditions on the team scoring
+first and runs hot: 501 graded, 22.0% vs 25.7%; live since 12/16 18.4% vs 25.6%, worst when the team lost the tip /
+scored second. Not lineups (9 non-starters, bench first scorer 0.1-0.2%). `backtest_teamfb.py`: the chain's own
+team_first(), shrunk 0.1 to 1/5, beats it out of sample (2026-27 LL -0.0080, SE 0.0025; #1 priced 26.1% hit 24.8% vs
+current 28.0% / 22.5%); top 2 hit unchanged (48%). The build now also writes `team_share_tf` (tracking). Tim approves
+"team FB: switch to the team chain %" before picks change.
+
 ## Diagnostic 11/19/26 (Tim: "What's missing?")
 
 Full write-up: `analysis/nba/reports/diagnostic-2026-11-19.md`. Scripts: `analysis/nba/reports/diagnostic.py` (live
@@ -961,5 +991,6 @@ On game days Tim sends the StarTool Analytics "Game Script" card for each game (
 - 12/17 results (graded 12/18; files only, Bets tab full; no play list, no NBA bets placed): first points Ja Morant 11-ft fadeaway (POR@IND), Cooper Flagg FT (DAL@PHI), Nikola Jokic driving layup (ATL@DEN). Top 3 2 of 3 (#1 Flagg at FD +650, past take-at; #1 Jokic at FD +430, SHORT); 11/4 to 12/17: 101 of 260 (39%). Tips: ours 2 of 3 (POR, PHI right; ATL beat DEN); tip winner scored first 1 of 3. FB combos 0 of 8 (POR@IND legs lost), method 0 of 4 (Jokic scored on a layup, not Other), method combos 0 of 6. Team FB top 2: 3 of 12 (Flagg, Brown, Jokic). Top guard: Morant game W (FD +550, fair +811), 1 of 3. DD 4-2, no bets. Streaks 1-1 (Edgecombe 4 ast W; Morant 13 ast L), backup Barlow 2 pts L, Morez Johnson dropped (3 pts). No live parlays. rule_pass #1 since 12/13 unchanged: 5 bets, 1 hit. Caches refreshed without a tab build; COMMITS 12/17 = 78383e6.
 - 12/18 results (graded 12/19; files only, Bets tab full): first points Ajay Mitchell, Kyshawn George, Poeltl FT, Markkanen, Bitadze, Merrill 3, Ingram, Sengun 3, Ware, Reaves FT, Jalen Green 3, Giddey. Top 3 5 of 12 (#1 Sengun, Bitadze, Markkanen; #2 Poeltl, Reaves; Duren DNP); 11/4 to 12/18: 106 of 272 (39%). Tim placed 8 three-leg FB parlays at $1 and 2 four-leg at $0.10, all L: -$8.20 (logged in props_track as placed Yes). Paper: FB combos 0 of 13, method 0 of 4, method combos 0 of 6, live parlays 0 of 4, team FB top 2 10 of 44, top guard 0 of 12. DD 11-13, Diabate and Kessler L (paper). Streaks 0-2 (Zion 20, Kessler 8 reb); backups SGA L, Garland W. Tip winner scored first 8 of 12. Tip-underdog #1 test (48 games): 12.5% vs 14.5% expected; best tip-favored swap 8.5% vs 12.7%. rule_pass #1: 56 graded, 19.6% vs 22.4%, since 12/13 6 bets 1 hit. Caches refreshed without a tab build; COMMITS 12/18 = a48224c.
 - 12/23 results (graded 12/24; files only, Bets tab full; no NBA 12/24): play list Wembanyama L (SA won the tip, Danny Wolf 3 first; SHORT, not bet). Top 3 3 of 15 (#1 Booker, #2 J. Allen, #3 Reaves); 11/4 to 12/23: 111 of 291 (38%). Tips: ours 5 of 15 (P of 5 or fewer 5%); 60%+ 2 of 3 plus POR at 59.95% L; tip winner scored first 10 of 15. Tim's 14 placed $0.10 combos 0 of 14 (-$1.40). Method 1 of 28 (Booker - Other), method combos 0 of 6, FB combos 0 of 13, team FB top 2 8 of 58, top guard 1 of 15. Props 5-1. Streaks 1-1 (Towns W, Wemby 25 L). DD 9-20, bet-eligible 3-6, no bet. Gemini composite #1 0 of 15 vs ours 1 of 15. rule_pass #1: 57 graded, 19.3% vs 22.4%; since 12/13 7 bets 1 hit. Tip calibration check 12/24 (`tip-calibration-check-2026-12-24.md`): season calibrated 57.2% won vs 58.9% priced, no change to b; proposal: tip-favored combo legs from 60%+ teams only. Caches refreshed without a tab build; COMMITS 12/23 = 538d001.
+- 12/24 (Tim): combo TEST split adopted (main unchanged; Tip 60%+ and Lower-tip lists, `combo_links.py`, `out/combo_test_log.csv`, 12/23 backfilled). Team FB recheck: logged % runs hot because it conditions on the team scoring first; proposed fix team chain shrink 0.1 (`team-fb-recheck-2026-12-24.md`), tracking column `team_share_tf` added, not adopted.
 - 12/5 7:00 PM (step 2, BOS@DET, MEM@POR): feed and RotoWire still Expected, fives unchanged, no starter injuries. Tips BOS 54, POR 58: no plays. No pick, Streaks 2 or 1Q changes; charts not re-rendered.
 - 11/29 3:00 PM (step 2, MIA@CLE, LAL@MEM, BOS@SA): feed still "Expected", fives unchanged; Stewart Q (if out, Hendricks jumps, LAL 84%). Tips MIA 52, LAL 89, SA 91. No pick or price changes; charts not re-rendered.

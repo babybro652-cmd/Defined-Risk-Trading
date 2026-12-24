@@ -2,7 +2,11 @@
 Legs come from different games. Card style like make_fb_chart.py (big text, 2 columns).
 Usage: python3 analysis/nba/make_combo_chart.py DATE 'AWAY,HOME,TIME,AWAYTIP;...' [outname] [--method3]
   reads analysis/nba/out/fb_candidates.json and analysis/nba/out/method_longshots_<DATE>.json
-  writes analysis/nba/out/charts/combos_fb_<out>.png and combos_method_<out>.png
+  writes analysis/nba/out/charts/combos_fb_<out>.png, combos_fbtest_<out>.png and combos_method_<out>.png
+TEST (Tim 12/24, tracked separately, never mixes legs): "Tip 60%+" combos use legs only from games whose calibrated tip
+favorite is 60%+, "Lower-tip" combos only from games under 60%. Top 2 of the tip-favored team, one leg per game,
+2/3/4-leg, up to 4 per size (each player at most twice per size). Main build above is unchanged and stays the default.
+Then run analysis/nba/combo_links.py DATE for FD prices, one Gambly parlay link per combo and the combo_test_log.csv rows.
 FB legs: top 2 scorers of the tip-favored team in each game (Tim 12/12); games ranked tip-edge 60%+ (calibrated, 12/13) first, then
 best leg. Each size uses the top N games and mixes both players per game. Method legs: best player+method per game. Combined = product
 (different games, independent), fair = 1/combined, take-at = fair x 1.2. $0.10 each."""
@@ -56,7 +60,7 @@ for a, h, tm, ap in games:
     if not pool: continue
     edge = max(ap, 100 - ap)
     fb_games.append(dict(game=f"{a}@{h}", edge=edge,
-                         legs=[dict(game=f"{a}@{h}", label=r['player'], p=r['p_v2']) for r in pool]))
+                         legs=[dict(game=f"{a}@{h}", label=r['player'], p=r['p_v2'], tm=fav, edge=edge) for r in pool]))
 fb_games.sort(key=lambda G: (G['edge'] < PLAY_TIP, -G['legs'][0]['p']))
 
 
@@ -135,7 +139,7 @@ DUMP = {}   # 12/16: also write the combos as data (out/combos_<out>.json) for m
 
 def render(sections, heading, name):
     import math as _m
-    DUMP[name] = [dict(section=st, legs=[dict(label=L['label'], game=L['game'], p=L['p']) for L in c],
+    DUMP[name] = [dict(section=st, legs=[dict(label=L['label'], game=L['game'], p=L['p'], tm=L.get('tm'), tip=L.get('edge')) for L in c],
                        p=_m.prod(L['p'] for L in c), fair=am(_m.prod(L['p'] for L in c)),
                        take=take(_m.prod(L['p'] for L in c))) for st, cs in sections for c in cs]
     rows = []   # (section title, [combos]) laid out 2 per row
@@ -162,7 +166,7 @@ def render(sections, heading, name):
         if item[0] == 'head':
             _, st, off = item
             ax.text(0.45, H - off - 0.15, st, ha='left', va='center', fontsize=18, fontweight='bold',
-                    color=PURPLE if 'ethod' in heading else GREEN)
+                    color=PURPLE if 'ethod' in heading else ('#b35900' if 'Lower' in st else GREEN))
         else:
             _, pair, off, size = item
             for j, c in enumerate(pair):
@@ -181,4 +185,40 @@ if m_legs:
     if METHOD3 and len(m_games) >= 3:
         secs.append(("3-leg (strong edge only)", fb_combos(3, 4, m_games)))
     render(secs, f"First Basket Method Combos  {date}", f"combos_method_{out}")
+
+
+# ---------- TEST groups (Tim 12/24): Tip 60%+ vs Lower-tip, separate lists, legs never mix ----------
+def test_combos(gl, size, n=4, max_use=2):
+    import math as _m
+    if len(gl) < size: return []
+    cs = [c for sub in itertools.combinations(gl, size) for c in itertools.product(*[G['legs'] for G in sub])]
+    cs.sort(key=lambda c: -_m.prod(L['p'] for L in c))
+    picked, use, games_seen = [], collections.Counter(), set()
+    for need_new in (True, False):   # first pass: each combo must add a game not yet used in this size (variety)
+        for c in cs:
+            if len(picked) >= n: break
+            if c in picked or any(use[L['label']] >= max_use for L in c): continue
+            if need_new and all(L['game'] in games_seen for L in c): continue
+            picked.append(c); use.update(L['label'] for L in c); games_seen |= {L['game'] for L in c}
+    picked.sort(key=lambda c: -_m.prod(L['p'] for L in c))
+    return picked
+
+
+TEST_GROUPS = [('tip60', 'Tip 60%+ test', [G for G in fb_games if G['edge'] >= PLAY_TIP]),
+               ('lowtip', 'Lower-tip test', [G for G in fb_games if G['edge'] < PLAY_TIP])]
+test_secs, TEST_GROUP_OF = [], {}
+for key, title, gl in TEST_GROUPS:
+    for n in (2, 3, 4):
+        cs = test_combos(gl, n)
+        if cs:
+            test_secs.append((f"{title}: {n}-leg", cs))
+            TEST_GROUP_OF[f"{title}: {n}-leg"] = key
+    _gs = ', '.join('%s %d%%' % (G['game'], G['edge']) for G in gl) or 'none'
+    print(f"{title}: {len(gl)} games ({_gs})", file=sys.stderr)
+if test_secs:
+    render(test_secs, f"First Basket Combos TEST  {date}", f"combos_fbtest_{out}")
+for name, rows in DUMP.items():
+    for r in rows:
+        r['group'] = ('main' if name.startswith('combos_fb_') else 'method' if name.startswith('combos_method_')
+                      else TEST_GROUP_OF.get(r['section'], 'test'))
 json.dump(DUMP, open(f'analysis/nba/out/combos_{out}.json', 'w'), indent=1)

@@ -703,6 +703,8 @@ def build(start, log, lineups=None):
         for t, tm in enumerate((g['away'], g['home'])):
             s1, s2, tf, fe, sec = CM.two_slot(TT[t])
             g['slots'][tm] = [(TT[t].P[i]['pid'], tf[i], fe[i], sec[i]) for i in (s1, s2)]
+            _z = sum(tf) or 1.0   # 12/24 team FB recheck (TRACKING ONLY): team_first chain share, shrunk 0.1 to 1/5
+            g.setdefault('tfm', {}).update({TT[t].P[i]['pid']: 0.9 * tf[i] / _z + 0.02 for i in range(len(tf))})
 
     cands = []
     for tm, (g, at, opp, pteam) in side.items():
@@ -721,7 +723,8 @@ def build(start, log, lineups=None):
                           'p1': pteam * share(pid), 'mult': mu, 'gid': g['id'], 'inj': st, 'rip': ripple_note(tm),
                           'time': g['time'], 'ptip': ptip,
                           'ptip_raw': g['ptip_raw'] if tm == g['away'] else 1 - g['ptip_raw'],
-                          'p_tipraw': g['chain_raw'][pid] if CHAIN else None})
+                          'p_tipraw': g['chain_raw'][pid] if CHAIN else None,
+                          'share_tf': g.get('tfm', {}).get(pid)})
     for gid in ({c['gid'] for c in cands} if not CHAIN else ()):   # 10/30 top-end shrink (not with the chain)
         cg = [c for c in cands if c['gid'] == gid]
         adj = shrink_top({c['pid']: c['p'] for c in cg})
@@ -734,6 +737,7 @@ def build(start, log, lineups=None):
     json.dump([{'player': nm(c['pid']), 'tm': c['tm'], 'opp': c['opp'], 'time': c['time'], 'p_v2': round(c['p'], 4), 'p_before_10_30_fix': round(c['p_raw'], 4), 'tip_jumper': c['jumper'],
                 'p_v1': round(c['p1'], 4), 'fair_v2': american(c['p']), 'fair_v1': american(c['p1']),
                 'def_mult': round(c['mult'], 3), 'ripple': c['rip'], 'inj': c['inj'], 'team_share': round(c['share'], 4), 'p_team_first': round(c['pteam'], 4),
+                'team_share_tf': (round(c['share_tf'], 4) if c.get('share_tf') is not None else None),
                 'p_tip_team': round(c['ptip'], 4), 'p_tip_team_raw': round(c['ptip_raw'], 4),
                 'p_v2_tipraw': round(c['p_tipraw'], 4), 'at': c['at']}
                for c in sorted(cands, key=lambda c: (c['time'], c['gid'], -c['p']))],
