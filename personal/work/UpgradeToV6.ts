@@ -637,14 +637,19 @@ function main(workbook: ExcelScript.Workbook): string[] {
       tt("COMPLETE") + "," + m + ")=\"COMPLETE\",\"COMPLETE\",INDEX(" + tt("COMPLETE") + "," + m + ")&\" (\"&INDEX(" +
       tt("PROGRESS") + "," + m + ")&\")\"),\"Add to TTT CHECKLIST\")))";
   });
-  tf.set("HOURS MISSED", (r: number) => "=IF(" + X("BADGE", r) + "=\"\",\"\",SUMIFS(" + at("HOURS MISSED") + "," + at("BADGE") +
-    "," + X("BADGE", r) + ")+N(" + X("HOURS MISSED BEFORE V6", r) + "))");
-  tf.set("HOURS BEHIND", (r: number) => "=IF(" + X("BADGE", r) + "=\"\",\"\",N(" + X("HOURS MISSED", r) + "))");
-  tf.set("PIT HOURS", (r: number) => {
+  // End of a trainee's clock: SIGN OFF DATE, else STATUS DATE once COMPLETED / TERMINATED / JOB CHANGED, else today.
+  // Attendance rows after that date are not counted (Tim 12/24: no attendance tracking after completion).
+  const endOf = (r: number): string => {
     const cs: string = "TRIM(" + X("COMP STATUS", r) + ")";
     const ended: string = "OR(" + ENDED.map((e: string) => cs + "=\"" + e + "\"").join(",") + ")";
-    const endx: string = "IF(" + X("SIGN OFF DATE", r) + "<>\"\"," + X("SIGN OFF DATE", r) + ",IF(AND(" + ended + ",ISNUMBER(" +
+    return "IF(" + X("SIGN OFF DATE", r) + "<>\"\"," + X("SIGN OFF DATE", r) + ",IF(AND(" + ended + ",ISNUMBER(" +
       X("STATUS DATE", r) + ")),INT(" + X("STATUS DATE", r) + "),TODAY()))";
+  };
+  tf.set("HOURS MISSED", (r: number) => "=IF(" + X("BADGE", r) + "=\"\",\"\",SUMIFS(" + at("HOURS MISSED") + "," + at("BADGE") +
+    "," + X("BADGE", r) + "," + at("DATE") + ",\"<\"&(INT(" + endOf(r) + ")+1))+N(" + X("HOURS MISSED BEFORE V6", r) + "))");
+  tf.set("HOURS BEHIND", (r: number) => "=IF(" + X("BADGE", r) + "=\"\",\"\",N(" + X("HOURS MISSED", r) + "))");
+  tf.set("PIT HOURS", (r: number) => {
+    const endx: string = endOf(r);
     const hd: string = X("HIRE DATE", r);
     return "=IF(OR(" + X("BADGE", r) + "=\"\"," + hd + "=\"\"),\"\",MAX(0,MAX(0,NETWORKDAYS(" + hd + "+1," + endx + "))*8-SUMIFS(" +
       at("HOURS PAUSED") + "," + at("BADGE") + "," + X("BADGE", r) + "," + at("DATE") + ",\">=\"&(" + hd + "+1)," + at("DATE") +
