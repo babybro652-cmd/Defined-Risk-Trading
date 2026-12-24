@@ -65,6 +65,7 @@ V2 = {'w_shot': 0.5,      # share = (1 - w) x first-FG share + w x first-shot sh
 # opening.py caches each game's team first points scorer and the shot-type box (data/opening_<season>.json).
 FP = {'fit_fp': True, 'w_shot3': 0.7, 'k_mix': 30, 'k_fg': 40, 'k_ftr': 100, 'k_fts': 20}
 FB_MODEL = {'name': 'chain'}   # 'fp' = the 11/5 model, 'fg' = the 11/2 model (set by --fb-model)
+TEAM_FB = {'name': 'chain'}   # 12/24/26: team FB % source (main --team-fb)
 JUMPER_RULE = {'name': 'costart'}   # 11/19/26 diagnostic: 'costart' (default) or 'old' (set by --jumper-rule)
 # Chain model (11/5/26 evening, Tim's idea; chain_model.py, backtest_chain.py, README "Model change 11/5/26 (chain)"):
 # the opening is played possession by possession (tip, shooter, make / FT trip, offensive rebound, putback,
@@ -725,6 +726,10 @@ def build(start, log, lineups=None):
                           'ptip_raw': g['ptip_raw'] if tm == g['away'] else 1 - g['ptip_raw'],
                           'p_tipraw': g['chain_raw'][pid] if CHAIN else None,
                           'share_tf': g.get('tfm', {}).get(pid)})
+    for c in cands:   # 12/24/26 team FB switch (Tim approved): team chain share, shrink 0.1 to 1/5; old % kept for tracking
+        c['share_old'] = c['share']
+        if TEAM_FB['name'] == 'chain' and c.get('share_tf') is not None:
+            c['share'] = c['share_tf']
     for gid in ({c['gid'] for c in cands} if not CHAIN else ()):   # 10/30 top-end shrink (not with the chain)
         cg = [c for c in cands if c['gid'] == gid]
         adj = shrink_top({c['pid']: c['p'] for c in cg})
@@ -738,6 +743,7 @@ def build(start, log, lineups=None):
                 'p_v1': round(c['p1'], 4), 'fair_v2': american(c['p']), 'fair_v1': american(c['p1']),
                 'def_mult': round(c['mult'], 3), 'ripple': c['rip'], 'inj': c['inj'], 'team_share': round(c['share'], 4), 'p_team_first': round(c['pteam'], 4),
                 'team_share_tf': (round(c['share_tf'], 4) if c.get('share_tf') is not None else None),
+                'team_share_old': round(c['share_old'], 4),
                 'p_tip_team': round(c['ptip'], 4), 'p_tip_team_raw': round(c['ptip_raw'], 4),
                 'p_v2_tipraw': round(c['p_tipraw'], 4), 'at': c['at']}
                for c in sorted(cands, key=lambda c: (c['time'], c['gid'], -c['p']))],
@@ -1083,8 +1089,12 @@ def main():
                          'the five by co-start tip history; old: this season tip history for any player on the team')
     ap.add_argument('--tip-b', type=float, default=TIP_CAL['b'],
                     help='tip calibration slope (default 0.5 since 12/13/26; 1 = the old raw jumper-vs-jumper tip %%)')
+    ap.add_argument('--team-fb', choices=('chain', 'old'), default='chain',
+                    help="team first basket %%: chain (default since 12/24/26, Tim approved) = team_first chain share shrunk 0.1 "
+                         "to 1/5; old = game first chance / team scores-first chance (logged as team_share_old either way)")
     a = ap.parse_args()
     FB_MODEL['name'] = a.fb_model
+    TEAM_FB['name'] = a.team_fb
     JUMPER_RULE['name'] = a.jumper_rule
     TIP_CAL['b'] = a.tip_b
     lu = json.load(open(a.lineups)) if a.lineups else None

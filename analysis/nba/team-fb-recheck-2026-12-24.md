@@ -82,7 +82,12 @@ Shrink = (1 - s) x p + s / 5. Calibration of the #1 and #2 picks, 2026-27, 25-30
   the unchanged `team_share`. Tested on the 12/23 slate (each team sums to 1.0). Picks, ranks, fairs still use team_share.
 - bets.md: log "tf=<team_share_tf>" in each team FB row's inputs so live results can grade both side by side.
 
-## What Tim must approve
+## Tim approved 12/24: switched
+
+The build now uses the team chain shrink 0.1 as `team_share` (top 2, %, fair, team chart); the old % is
+`team_share_old`, logged as "old=" in props_track inputs for a few weeks. `--team-fb old` rebuilds the old way.
+
+## What Tim approved
 
 "Team FB: switch to the team chain %." That means: the team FB top 2 per team, their % and fair / take-at come from
 `team_share_tf` (team chain, shrink 0.1) instead of `team_share`. About 1 in 5 teams gets a different top 2. Still no

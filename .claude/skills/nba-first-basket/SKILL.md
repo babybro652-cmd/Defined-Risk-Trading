@@ -78,7 +78,7 @@ Run in this order (D = today):
 4. `python3 analysis/nba/top3_track.py plan --date D` (logs #1/#2/#3 with tip_raw, tip_cal, p_raw, rule_pass).
 5. Save Tim's StarTool cards / cheat sheets to `analysis/nba/out/startool/` and `out/cheatsheet/` (comparison only).
 6. Play list (rule 2) into `out/play_list_D.md`, in tip-time order: tip side and %, the #1 straight with fair and
-   take-at. Team first basket top 2 per team: logged for tracking, no money.
+   take-at. Team first basket top 2 per team (team chain % since 12/24, Tim approved; log "old=<team_share_old>" in the inputs): tracking, no money.
 7. `python3 analysis/nba/method_longshots.py ...` (player + method only, FanDuel format), THEN the fb cards:
    `python3 analysis/nba/make_fb_chart.py D 'AWAY,HOME,TIME,AWAYTIP;...'` (2 x 2 grid, 2 best method bets per game
    from 2 different players).

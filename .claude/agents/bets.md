@@ -164,14 +164,15 @@ Tim sends a screenshot of the FanDuel board before placing. Mark each pick BET o
 analysis/first_events/log.csv now has tip_jumpers, tip_winner, tip_winner_scored_first (NBA). first_events.py fills them nightly; --backfill-tips fills old rows from the game files. When grading, report: our tip favorite vs actual tip winner, whether the expected jumper actually jumped, and whether the tip winner scored first.
 
 ## Team first basket scorer (Tim, 11/8: FanDuel offers it; add to the bets list)
-- Every NBA slate: for each team, log the model's TOP 2 team-first-basket picks (Tim 11/8: 2 per team until the model proves above average at team level) (share of the team's first points, FT counts) as a Bets "Pick" row, labeled "Team first basket", with fair and take-at (fair x1.2) in the Pick text. Show them in Tim's report and charts next to the game first-basket picks.
+- Every NBA slate: for each team, log the model's TOP 2 team-first-basket picks (Tim 11/8: 2 per team until the model proves above average at team level) (share of the team's first points, FT counts; team chain % since 12/24) as a Bets "Pick" row, labeled "Team first basket", with fair and take-at (fair x1.2) in the Pick text. Show them in Tim's report and charts next to the game first-basket picks.
 - Price check: BET only at take-at or longer, $0.20.
 - Caution (11/8 report): our team-level top-2 hit rate is about random (42% vs 40%), so lean only on teams where the first basket is concentrated and the model has been consistent (UTAH Markkanen, SA Wemby/Fox, MIL Jaquez, DEN, TOR); skip POR, CHA, CHI, DET, IND, LAC until that changes. Recheck weekly with analysis/reports/model_consistency_by_team.py.
 - FanDuel team first basket counts free throws (Tim confirmed 11/8): grade on the team's first points.
-- Recheck 12/24 (analysis/nba/team-fb-recheck-2026-12-24.md): the logged team FB % runs hot (501 graded, 22% hit vs 26%).
-  PROPOSED, NOT APPLIED (Tim approves "team FB: switch to the team chain %"): use the team chain share shrunk 0.1 to 1/5.
-  Until then log both: the build writes `team_share_tf` in fb_candidates.json; add "tf=<team_share_tf>" to each team FB
-  row's inputs in props_track. Team FB stays tracking only, no money.
+- MODEL SWITCH 12/24 (Tim approved, analysis/nba/team-fb-recheck-2026-12-24.md): team FB top 2, % and fair / take-at now use
+  the team chain share shrunk 0.1 to 1/5 (`team_share` in fb_candidates.json; `--team-fb old` rebuilds the old way). The old
+  number (game first chance / team scores-first chance, ran hot: 22% hit vs 26%) is kept as `team_share_old`. For a few
+  weeks add "old=<team_share_old>" to each team FB row's inputs in props_track so live results grade both. Team FB stays
+  tracking only, no money. Recheck at 150 live graded rows on the new %.
 
 ## NFL Week 18 rest rule (Tim approved 12/11, from analysis/nfl/playoff_motivation.md)
 - Week 18 only: for any team that has clinched with nothing left to gain (seed locked), do NOT pick its starters
