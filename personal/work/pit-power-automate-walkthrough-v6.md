@@ -389,6 +389,7 @@ function main(workbook: ExcelScript.Workbook): string[] {
 
 ```ts
 interface RowFn { (r: number): string; }
+interface StrFn { (h: string): string; }
 
 function main(workbook: ExcelScript.Workbook): string[] {
   // PIT Tracker: upgrade a LIVE v5 workbook to v6 in place (12/23/2026). Run ONCE by hand (Automate > New script >
@@ -808,8 +809,15 @@ function main(workbook: ExcelScript.Workbook): string[] {
   }
 
   // tracker references (final positions)
-  const tr = (h: string): string => colRange(T, h);
-  const X = (h: string, r: number): string => "$" + colLetter(T, h) + r;
+  // Positions are final from here, so column lookups are cached (each lookup is a read; doing one per row
+  // made the reply from Excel too big).
+  const memo = (fn: StrFn): StrFn => {
+    const cache: Map<string, string> = new Map<string, string>();
+    return (h: string): string => { if (!cache.has(h)) { cache.set(h, fn(h)); } return cache.get(h); };
+  };
+  const tr = memo((h: string): string => colRange(T, h));
+  const tL = memo((h: string): string => colLetter(T, h));
+  const X = (h: string, r: number): string => "$" + tL(h) + r;
   const TRB: ExcelScript.Range = T.getRangeBetweenHeaderAndTotal();
   const trLast: number = TRB.getRowIndex() + TRB.getRowCount();
 
@@ -884,7 +892,7 @@ function main(workbook: ExcelScript.Workbook): string[] {
     addCF(ws, "J2:J" + last, "AND(ISNUMBER(J2),J2>0)", "gray", false, "bottom", false);
     out.push("ATTENDANCE tab added (2,000 rows)");
   }
-  const at = (h: string): string => colRange(AT, h);
+  const at = memo((h: string): string => colRange(AT, h));
 
   // ================= 5. TTT CHECKLIST tab =================
   const STEPS: string[] = [
@@ -984,7 +992,7 @@ function main(workbook: ExcelScript.Workbook): string[] {
     addCF(ws, cp + r0 + ":" + cp + r1, cp + r0 + "=\"Pick TRACK\"", "ltred", true, "bottom", false);
     out.push("TTT CHECKLIST tab added (18 steps, 200 rows)");
   }
-  const tt = (h: string): string => colRange(TTb, h);
+  const tt = memo((h: string): string => colRange(TTb, h));
 
   // ================= 6. PIT TRACKER formulas (rewritten every run; same result each time) =================
   const ENDED: string[] = ["COMPLETED", "TERMINATED", "JOB CHANGED"];
@@ -1043,7 +1051,8 @@ function main(workbook: ExcelScript.Workbook): string[] {
 
   // ================= 7. CORRECTIONS LOG: time is reference only =================
   const GS: ExcelScript.Worksheet = G.getWorksheet();
-  const Y = (h: string, r: number): string => "$" + colLetter(G, h) + r;
+  const gL = memo((h: string): string => colLetter(G, h));
+  const Y = (h: string, r: number): string => "$" + gL(h) + r;
   if (KEEP_OLD_TIME_FAILS) {
     const gb: ExcelScript.Range = G.getRangeBetweenHeaderAndTotal();
     const gv: Row[] = gb.getValues();
@@ -1184,7 +1193,7 @@ function main(workbook: ExcelScript.Workbook): string[] {
     }
     const mh: number = findRow(D, "PIT TYPE", "TESTS LOGGED");
     if (mh > 0) {
-      const lg = (h: string): string => colRange(G, h);
+      const lg = memo((h: string): string => colRange(G, h));
       const mrow = (r: number, cl: string): string => {
         const p: string = lg("PIT TYPE") + ",$A" + r;
         const m: Map<string, string> = new Map<string, string>([
