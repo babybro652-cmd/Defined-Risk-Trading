@@ -138,47 +138,47 @@ date,game,scope,team,player,pos,model_pct,fair,take_at,fd_price,first_scorer,res
 2026-12-19,LAL@DEN,game,LAL,Austin Reaves,G,15.7,+535,+662,+460,Christian Braun,L
 2026-12-19,LAL@DEN,team,LAL,Austin Reaves,G,15.7,+535,+662,+190,Jake LaRavia (LAL first),L
 2026-12-19,LAL@DEN,team,DEN,Jamal Murray,G,10.6,+843,+1032,+240,Christian Braun (DEN first),L
-2026-12-23,CHA@ORL,game,ORL,Desmond Bane,G,13.0,+672,+826,+500,,
-2026-12-23,CHA@ORL,team,CHA,Grayson Allen,G,24.7,+305,+386,+410,,
-2026-12-23,CHA@ORL,team,ORL,Desmond Bane,G,23.6,+323,+407,+240,,
-2026-12-23,CHI@MIA,game,CHI,Norman Powell,G,13.1,+662,+814,+650,,
-2026-12-23,CHI@MIA,team,CHI,Norman Powell,G,28.4,+252,+323,+250,,
-2026-12-23,CHI@MIA,team,MIA,Klay Thompson,G,19.3,+419,+523,+450,,
-2026-12-23,CLE@WSH,game,CLE,Donovan Mitchell,G,10.6,+842,+1030,+950,,
-2026-12-23,CLE@WSH,team,CLE,Donovan Mitchell,G,19.7,+407,+509,+480,,
-2026-12-23,CLE@WSH,team,WSH,Trae Young,G,11.6,+762,+934,+350,,
-2026-12-23,DAL@SAC,game,SAC,Darius Acuff Jr.,G,7.9,+1163,+1415,+700,,
-2026-12-23,DAL@SAC,team,SAC,Darius Acuff Jr.,G,16.6,+501,+622,+290,,
-2026-12-23,DEN@LAL,game,LAL,Luka Doncic,G,21.4,+366,+460,+370,,
-2026-12-23,DEN@LAL,team,DEN,Jamal Murray,G,22.0,+354,+445,+230,,
-2026-12-23,DEN@LAL,team,LAL,Luka Doncic,G,40.3,+148,+198,+160,,
-2026-12-23,DET@ATL,game,ATL,Nickeil Alexander-Walker,G,11.1,+798,+978,+500,,
-2026-12-23,DET@ATL,team,DET,Ausar Thompson,G,19.1,+425,+530,+340,,
-2026-12-23,DET@ATL,team,ATL,Nickeil Alexander-Walker,G,22.3,+349,+438,+220,,
-2026-12-23,GS@LAC,game,LAC,Darius Garland,G,11.4,+776,+952,+600,,
-2026-12-23,GS@LAC,team,GS,Stephen Curry,G,24.5,+308,+390,+230,,
-2026-12-23,GS@LAC,team,LAC,Darius Garland,G,21.2,+371,+465,+300,,
-2026-12-23,HOU@PHI,game,PHI,Jaylen Brown,G,13.8,+623,+767,+700,,
-2026-12-23,HOU@PHI,team,HOU,Amen Thompson,G,18.9,+429,+534,+350,,
-2026-12-23,HOU@PHI,team,PHI,Jaylen Brown,G,30.7,+226,+291,+290,,
-2026-12-23,IND@PHX,game,PHX,Devin Booker,G,16.2,+519,+643,+470,,
-2026-12-23,IND@PHX,team,IND,Andrew Nembhard,G,21.9,+356,+447,+280,,
-2026-12-23,IND@PHX,team,PHX,Devin Booker,G,31.3,+220,+284,+200,,
-2026-12-23,MIN@MIL,game,MIL,Brayden Burries,G,11.9,+738,+906,+700,,
-2026-12-23,MIN@MIL,team,MIN,LaMelo Ball,G,22.5,+344,+433,+260,,
-2026-12-23,MIN@MIL,team,MIL,Brayden Burries,G,25.1,+298,+377,+260,,
-2026-12-23,OKC@NO,game,OKC,Shai Gilgeous-Alexander,G,12.3,+713,+876,+450,,
-2026-12-23,OKC@NO,team,OKC,Shai Gilgeous-Alexander,G,22.7,+341,+429,+195,,
-2026-12-23,OKC@NO,team,NO,Jeremiah Fears,G,23.2,+331,+417,+280,,
-2026-12-23,POR@BOS,game,POR,Jrue Holiday,G,12.6,+695,+854,,,
-2026-12-23,POR@BOS,team,POR,Jrue Holiday,G,24.1,+315,+398,,,
-2026-12-23,POR@BOS,team,BOS,Derrick White,G,15.0,+568,+701,+440,,
-2026-12-23,SA@BKN,game,SA,Devin Vassell,G,11.3,+781,+957,+700,,
-2026-12-23,SA@BKN,team,SA,Devin Vassell,G,18.9,+429,+535,+420,,
-2026-12-23,SA@BKN,team,BKN,Mikel Brown Jr.,G,21.1,+374,+468,+320,,
-2026-12-23,TOR@MEM,game,TOR,Immanuel Quickley,G,9.5,+956,+1167,+850,,
-2026-12-23,TOR@MEM,team,TOR,Immanuel Quickley,G,18.0,+455,+566,+320,,
-2026-12-23,TOR@MEM,team,MEM,Cam Spencer,G,13.3,+652,+803,+360,,
-2026-12-23,UTAH@NY,game,NY,Jalen Brunson,G,14.1,+607,+749,+500,,
-2026-12-23,UTAH@NY,team,UTAH,Ace Bailey,G,22.0,+355,+446,+390,,
-2026-12-23,UTAH@NY,team,NY,Jalen Brunson,G,29.2,+243,+311,+200,,
+2026-12-23,CHA@ORL,game,ORL,Desmond Bane,G,13.0,+672,+826,+500,Ryan Kalkbrenner,L
+2026-12-23,CHA@ORL,team,CHA,Grayson Allen,G,24.7,+305,+386,+410,Ryan Kalkbrenner,L
+2026-12-23,CHA@ORL,team,ORL,Desmond Bane,G,23.6,+323,+407,+240,Jalen Suggs,L
+2026-12-23,CHI@MIA,game,CHI,Norman Powell,G,13.1,+662,+814,+650,Isaac Okoro,L
+2026-12-23,CHI@MIA,team,CHI,Norman Powell,G,28.4,+252,+323,+250,Isaac Okoro,L
+2026-12-23,CHI@MIA,team,MIA,Klay Thompson,G,19.3,+419,+523,+450,Pelle Larsson,L
+2026-12-23,CLE@WSH,game,CLE,Donovan Mitchell,G,10.6,+842,+1030,+950,Jarrett Allen,L
+2026-12-23,CLE@WSH,team,CLE,Donovan Mitchell,G,19.7,+407,+509,+480,Jarrett Allen,L
+2026-12-23,CLE@WSH,team,WSH,Trae Young,G,11.6,+762,+934,+350,Kyshawn George,L
+2026-12-23,DAL@SAC,game,SAC,Darius Acuff Jr.,G,7.9,+1163,+1415,+700,Zaccharie Risacher,L
+2026-12-23,DAL@SAC,team,SAC,Darius Acuff Jr.,G,16.6,+501,+622,+290,Domantas Sabonis,L
+2026-12-23,DEN@LAL,game,LAL,Luka Doncic,G,21.4,+366,+460,+370,Austin Reaves,L
+2026-12-23,DEN@LAL,team,DEN,Jamal Murray,G,22.0,+354,+445,+230,Cameron Johnson,L
+2026-12-23,DEN@LAL,team,LAL,Luka Doncic,G,40.3,+148,+198,+160,Austin Reaves,L
+2026-12-23,DET@ATL,game,ATL,Nickeil Alexander-Walker,G,11.1,+798,+978,+500,Kingston Flemings,L
+2026-12-23,DET@ATL,team,DET,Ausar Thompson,G,19.1,+425,+530,+340,Duncan Robinson,L
+2026-12-23,DET@ATL,team,ATL,Nickeil Alexander-Walker,G,22.3,+349,+438,+220,Kingston Flemings,L
+2026-12-23,GS@LAC,game,LAC,Darius Garland,G,11.4,+776,+952,+600,Draymond Green,L
+2026-12-23,GS@LAC,team,GS,Stephen Curry,G,24.5,+308,+390,+230,Draymond Green,L
+2026-12-23,GS@LAC,team,LAC,Darius Garland,G,21.2,+371,+465,+300,Baba Miller,L
+2026-12-23,HOU@PHI,game,PHI,Jaylen Brown,G,13.8,+623,+767,+700,VJ Edgecombe,L
+2026-12-23,HOU@PHI,team,HOU,Amen Thompson,G,18.9,+429,+534,+350,Amen Thompson,W
+2026-12-23,HOU@PHI,team,PHI,Jaylen Brown,G,30.7,+226,+291,+290,VJ Edgecombe,L
+2026-12-23,IND@PHX,game,PHX,Devin Booker,G,16.2,+519,+643,+470,Devin Booker,W
+2026-12-23,IND@PHX,team,IND,Andrew Nembhard,G,21.9,+356,+447,+280,Andrew Nembhard,W
+2026-12-23,IND@PHX,team,PHX,Devin Booker,G,31.3,+220,+284,+200,Devin Booker,W
+2026-12-23,MIN@MIL,game,MIL,Brayden Burries,G,11.9,+738,+906,+700,Rudy Gobert,L
+2026-12-23,MIN@MIL,team,MIN,LaMelo Ball,G,22.5,+344,+433,+260,Rudy Gobert,L
+2026-12-23,MIN@MIL,team,MIL,Brayden Burries,G,25.1,+298,+377,+260,Pete Nance,L
+2026-12-23,OKC@NO,game,OKC,Shai Gilgeous-Alexander,G,12.3,+713,+876,+450,Bennett Stirtz,L
+2026-12-23,OKC@NO,team,OKC,Shai Gilgeous-Alexander,G,22.7,+341,+429,+195,Bennett Stirtz,L
+2026-12-23,OKC@NO,team,NO,Jeremiah Fears,G,23.2,+331,+417,+280,Michael Porter Jr.,L
+2026-12-23,POR@BOS,game,POR,Jrue Holiday,G,12.6,+695,+854,,Jayson Tatum,L
+2026-12-23,POR@BOS,team,POR,Jrue Holiday,G,24.1,+315,+398,,Toumani Camara,L
+2026-12-23,POR@BOS,team,BOS,Derrick White,G,15.0,+568,+701,+440,Jayson Tatum,L
+2026-12-23,SA@BKN,game,SA,Devin Vassell,G,11.3,+781,+957,+700,Danny Wolf,L
+2026-12-23,SA@BKN,team,SA,Devin Vassell,G,18.9,+429,+535,+420,Stephon Castle,L
+2026-12-23,SA@BKN,team,BKN,Mikel Brown Jr.,G,21.1,+374,+468,+320,Danny Wolf,L
+2026-12-23,TOR@MEM,game,TOR,Immanuel Quickley,G,9.5,+956,+1167,+850,Cam Spencer,L
+2026-12-23,TOR@MEM,team,TOR,Immanuel Quickley,G,18.0,+455,+566,+320,Collin Murray-Boyles,L
+2026-12-23,TOR@MEM,team,MEM,Cam Spencer,G,13.3,+652,+803,+360,Cam Spencer,W
+2026-12-23,UTAH@NY,game,NY,Jalen Brunson,G,14.1,+607,+749,+500,Mikal Bridges,L
+2026-12-23,UTAH@NY,team,UTAH,Ace Bailey,G,22.0,+355,+446,+390,Jaren Jackson Jr.,L
+2026-12-23,UTAH@NY,team,NY,Jalen Brunson,G,29.2,+243,+311,+200,Mikal Bridges,L

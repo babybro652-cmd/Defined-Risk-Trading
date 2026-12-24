@@ -87,3 +87,9 @@ plan and lineup rerun are what count). * = differs.
 
 Same #1: SA (Wembanyama), TOR @ MEM (Edey). Grade after tomorrow's 10:07 refresh fills top3_log for 12/23:
 `python3 analysis/nba/reports/cheatsheet_composite_test.py` (12/23 joins the backtest automatically).
+
+## Graded 12/24
+
+12/23: composite #1 0 of 15, top 2 2 of 15 (Allen, Booker both at #2). Ours #1 1 of 15 (Booker), top 2 2 of 15 (Booker, Allen).
+Composite listed Herro (OUT) and Holiday (did not start). Running, 102 games: composite #1 12 (12%), top 2 26 (25%); ours #1 17
+(17%), top 2 28 (27%). Composite minus ours, top 2: -2.0% (95% -9.8% to +5.9%). Still not better, still overconfident.
