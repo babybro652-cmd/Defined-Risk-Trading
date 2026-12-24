@@ -1,0 +1,55 @@
+## Bet links (NFL 2026-12-27, FanDuel via Gambly, tagged utm_campaign)
+
+Tap to load the bet on FanDuel. Check the price on the slip before placing: bet only at take-at or longer.
+
+- 2+ TDs: Travis Etienne Jr. | FD +650 | take-at +1264 | MKT HIGHER | https://www.gambly.com/deeplink/odds/2/30733338821/1.5?utm_campaign=timwilliams
+- 2+ TDs: Trey McBride | FD +1100 | take-at +2253 | MKT HIGHER | https://www.gambly.com/deeplink/odds/2/30733338830/1.5?utm_campaign=timwilliams
+- 2+ TDs: Chuba Hubbard | FD +340 | take-at +796 | MKT HIGHER | https://www.gambly.com/deeplink/odds/2/30306249149/1.5?utm_campaign=timwilliams
+- 2+ TDs: Jaylen Warren | FD +800 | take-at +2567 | MKT HIGHER | https://www.gambly.com/deeplink/odds/2/30306249142/1.5?utm_campaign=timwilliams
+- 2+ TDs: Derrick Henry | FD +550 | take-at +471 | DISAGREE | https://www.gambly.com/deeplink/odds/2/30733344065/1.5?utm_campaign=timwilliams
+- 2+ TDs: Quinshon Judkins | FD +1100 | take-at +1746 | MKT HIGHER | https://www.gambly.com/deeplink/odds/2/30733344074/1.5?utm_campaign=timwilliams
+- 2+ TDs: Bhayshul Tuten | FD +280 | take-at +528 | MKT HIGHER | https://www.gambly.com/deeplink/odds/2/30347831565/1.5?utm_campaign=timwilliams
+- 2+ TDs: Omarion Hampton | FD +600 | take-at +641 | AGREE | https://www.gambly.com/deeplink/odds/2/30549035462/1.5?utm_campaign=timwilliams
+- 2+ TDs: Breece Hall | FD +1200 | take-at +1500 | AGREE | https://www.gambly.com/deeplink/odds/2/30481476111/1.5?utm_campaign=timwilliams
+- 2+ TDs: Braelon Allen | FD +1100 | take-at +1590 | MKT HIGHER | https://www.gambly.com/deeplink/odds/2/30481476116/1.5?utm_campaign=timwilliams
+- 2+ TDs: Christian McCaffrey | FD +340 | take-at +277 | DISAGREE | https://www.gambly.com/deeplink/odds/2/30451795635/1.5?utm_campaign=timwilliams
+- 2+ TDs: Kenneth Walker III | FD +340 | take-at +582 | MKT HIGHER | https://www.gambly.com/deeplink/odds/2/30451794591/1.5?utm_campaign=timwilliams
+- 2+ TDs: Bijan Robinson | FD +400 | take-at +860 | MKT HIGHER | https://www.gambly.com/deeplink/odds/2/30582013713/1.5?utm_campaign=timwilliams
+- 2+ TDs: Sean Tucker | FD +430 | take-at +943 | MKT HIGHER | https://www.gambly.com/deeplink/odds/2/30582013674/1.5?utm_campaign=timwilliams
+- 2+ TDs: Ashton Jeanty | FD +320 | take-at +796 | MKT HIGHER | https://www.gambly.com/deeplink/odds/2/30494649101/1.5?utm_campaign=timwilliams
+- 2+ TDs: Tony Pollard | FD +260 | take-at +1312 | MKT HIGHER | https://www.gambly.com/deeplink/odds/2/30494649104/1.5?utm_campaign=timwilliams
+- Anytime TD: Devaughn Vele | FD +300 | take-at +273 | AGREE | https://www.gambly.com/deeplink/odds/2/30519912843/0.500?utm_campaign=timwilliams
+- Anytime TD: Trey McBride | FD +150 | take-at +260 | AGREE | https://www.gambly.com/deeplink/odds/2/30519912851/0.500?utm_campaign=timwilliams
+- Anytime TD: Chuba Hubbard | FD -170 | take-at +135 | MKT HIGHER | https://www.gambly.com/deeplink/odds/2/30305344537/0.500?utm_campaign=timwilliams
+- Anytime TD: Derrick Henry | FD -120 | take-at -112 | DISAGREE | https://www.gambly.com/deeplink/odds/2/30412878922/0.500?utm_campaign=timwilliams
+- Anytime TD: Bhayshul Tuten | FD -200 | take-at -102 | MKT HIGHER | https://www.gambly.com/deeplink/odds/2/30350965895/0.500?utm_campaign=timwilliams
+- Anytime TD: CeeDee Lamb | FD -115 | take-at +210 | MKT HIGHER | https://www.gambly.com/deeplink/odds/2/30350965853/0.500?utm_campaign=timwilliams
+- Anytime TD: George Pickens | FD +135 | take-at +253 | MKT HIGHER | https://www.gambly.com/deeplink/odds/2/30350965860/0.500?utm_campaign=timwilliams
+- Anytime TD: J.K. Dobbins | FD +260 | take-at +192 | DISAGREE | https://www.gambly.com/deeplink/odds/2/30350965881/0.500?utm_campaign=timwilliams
+- Anytime TD: Parker Washington | FD +115 | take-at +226 | MKT HIGHER | https://www.gambly.com/deeplink/odds/2/30350965885/0.500?utm_campaign=timwilliams
+- Anytime TD: Omarion Hampton | FD -110 | take-at +114 | AGREE | https://www.gambly.com/deeplink/odds/2/30549035357/0.500?utm_campaign=timwilliams
+- Anytime TD: Braelon Allen | FD +155 | take-at +221 | AGREE | https://www.gambly.com/deeplink/odds/2/30481476121/0.500?utm_campaign=timwilliams
+- Anytime TD: Christian McCaffrey | FD -175 | take-at -179 | AGREE | https://www.gambly.com/deeplink/odds/2/30451795393/0.500?utm_campaign=timwilliams
+- Anytime TD: George Kittle | FD +130 | take-at +202 | AGREE | https://www.gambly.com/deeplink/odds/2/30451795397/0.500?utm_campaign=timwilliams
+- Anytime TD: Kenneth Walker III | FD -175 | take-at +106 | AGREE | https://www.gambly.com/deeplink/odds/2/30451795381/0.500?utm_campaign=timwilliams
+- Anytime TD: Bijan Robinson | FD -150 | take-at +143 | MKT HIGHER | https://www.gambly.com/deeplink/odds/2/30582013583/0.500?utm_campaign=timwilliams
+- Anytime TD: Sean Tucker | FD -140 | take-at +153 | MKT HIGHER | https://www.gambly.com/deeplink/odds/2/30582013570/0.500?utm_campaign=timwilliams
+- Anytime TD: Ashton Jeanty | FD -185 | take-at +135 | MKT HIGHER | https://www.gambly.com/deeplink/odds/2/30494649389/0.500?utm_campaign=timwilliams
+- Anytime TD: Tony Pollard | FD -220 | take-at +194 | MKT HIGHER | https://www.gambly.com/deeplink/odds/2/30494649393/0.500?utm_campaign=timwilliams
+- First TD: Travis Etienne | FD +500 | take-at +1005 | MKT HIGHER | https://www.gambly.com/deeplink/odds/2/30619820803/_?utm_campaign=timwilliams
+- First TD: Trey McBride | FD +1000 | take-at +1146 | DISAGREE | https://www.gambly.com/deeplink/odds/2/30619820826/_?utm_campaign=timwilliams
+- First TD: Chuba Hubbard | FD +370 | take-at +558 | AGREE | https://www.gambly.com/deeplink/odds/2/30461833180/_?utm_campaign=timwilliams
+- First TD: Tetairoa McMillan | FD +700 | take-at +1228 | AGREE | https://www.gambly.com/deeplink/odds/2/30461833188/_?utm_campaign=timwilliams
+- First TD: Derrick Henry | FD +420 | take-at +584 | DISAGREE | https://www.gambly.com/deeplink/odds/2/30461852937/_?utm_campaign=timwilliams
+- First TD: Zay Flowers | FD +700 | take-at +1040 | DISAGREE | https://www.gambly.com/deeplink/odds/2/30461852941/_?utm_campaign=timwilliams
+- First TD: Bhayshul Tuten | FD +410 | take-at +1105 | MKT HIGHER | https://www.gambly.com/deeplink/odds/2/30350973135/_?utm_campaign=timwilliams
+- First TD: Omarion Hampton | FD +480 | take-at +773 | AGREE | https://www.gambly.com/deeplink/odds/2/30583282238/_?utm_campaign=timwilliams
+- First TD: Ollie Gordon II | FD +650 | take-at +1310 | MKT HIGHER | https://www.gambly.com/deeplink/odds/2/30583282242/_?utm_campaign=timwilliams
+- First TD: Rhamondre Stevenson | FD +450 | take-at +798 | AGREE | https://www.gambly.com/deeplink/odds/2/30584416843/_?utm_campaign=timwilliams
+- First TD: Breece Hall | FD +700 | take-at +1132 | AGREE | https://www.gambly.com/deeplink/odds/2/30584416829/_?utm_campaign=timwilliams
+- First TD: Christian McCaffrey | FD +400 | take-at +662 | AGREE | https://www.gambly.com/deeplink/odds/2/30452166960/_?utm_campaign=timwilliams
+- First TD: Kenneth Walker III | FD +440 | take-at +940 | MKT HIGHER | https://www.gambly.com/deeplink/odds/2/30452166944/_?utm_campaign=timwilliams
+- First TD: Sean Tucker | FD +420 | take-at +732 | AGREE | https://www.gambly.com/deeplink/odds/2/30582013850/_?utm_campaign=timwilliams
+- First TD: Bijan Robinson | FD +420 | take-at +829 | AGREE | https://www.gambly.com/deeplink/odds/2/30582013887/_?utm_campaign=timwilliams
+- First TD: Tony Pollard | FD +440 | take-at +684 | AGREE | https://www.gambly.com/deeplink/odds/2/30495966690/_?utm_campaign=timwilliams
+- First TD: Ashton Jeanty | FD +440 | take-at +846 | AGREE | https://www.gambly.com/deeplink/odds/2/30495966679/_?utm_campaign=timwilliams

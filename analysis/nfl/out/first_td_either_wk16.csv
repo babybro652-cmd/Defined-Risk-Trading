@@ -1,0 +1,81 @@
+Game,Kickoff,Slot,Pair,Teams,Combined chance,Fair,Take at,Status
+HOU @ PHI,Thursday 2026-12-24 20:15,Top-2 combo,Woody Marks or Nico Collins,HOU,27.6%,+262,+334,
+HOU @ PHI,Thursday 2026-12-24 20:15,Pair #2,Woody Marks or Tank Bigsby,HOU/PHI,26.5%,+278,+353,
+HOU @ PHI,Thursday 2026-12-24 20:15,Pair #3,Woody Marks or Xavier Hutchinson,HOU,24.7%,+305,+385,
+HOU @ PHI,Thursday 2026-12-24 20:15,Same team HOU,Woody Marks or Nico Collins,HOU,27.6%,+262,+334,
+HOU @ PHI,Thursday 2026-12-24 20:15,Same team PHI,Tank Bigsby or DeVonta Smith,PHI,13.1%,+663,+816,
+GB @ CHI,Friday 2026-12-25 13:00,Top-2 combo,D'Andre Swift or Josh Jacobs,CHI/GB,25.3%,+296,+375,
+GB @ CHI,Friday 2026-12-25 13:00,Pair #2,D'Andre Swift or Kyle Monangai,CHI,22.0%,+354,+444,
+GB @ CHI,Friday 2026-12-25 13:00,Pair #3,D'Andre Swift or Christian Watson,CHI/GB,21.1%,+373,+468,
+GB @ CHI,Friday 2026-12-25 13:00,Same team CHI,D'Andre Swift or Kyle Monangai,CHI,22.0%,+354,+444,
+GB @ CHI,Friday 2026-12-25 13:00,Same team GB,Josh Jacobs or Christian Watson,GB,18.9%,+429,+534,
+BUF @ DEN,Friday 2026-12-25 16:30,Top-2 combo,James Cook or Jonah Coleman,BUF/DEN,23.4%,+327,+413,
+BUF @ DEN,Friday 2026-12-25 16:30,Pair #2,James Cook or Josh Allen,BUF,21.2%,+371,+465,
+BUF @ DEN,Friday 2026-12-25 16:30,Pair #3,James Cook or DJ Moore,BUF,21.2%,+371,+465,
+BUF @ DEN,Friday 2026-12-25 16:30,Same team BUF,James Cook or Josh Allen,BUF,21.2%,+371,+465,
+BUF @ DEN,Friday 2026-12-25 16:30,Same team DEN,Jonah Coleman or RJ Harvey,DEN,15.8%,+531,+657,
+LA @ SEA,Friday 2026-12-25 20:15,Top-2 combo,Zach Charbonnet (Q) or Jaxon Smith-Njigba,SEA,23.7%,+322,+406,Q
+LA @ SEA,Friday 2026-12-25 20:15,Pair #2,Zach Charbonnet (Q) or Kyren Williams,SEA/LA,22.1%,+352,+442,Q
+LA @ SEA,Friday 2026-12-25 20:15,Pair #3,Jaxon Smith-Njigba or Kyren Williams,SEA/LA,21.3%,+369,+463,
+LA @ SEA,Friday 2026-12-25 20:15,Same team SEA,Zach Charbonnet (Q) or Jaxon Smith-Njigba,SEA,23.7%,+322,+406,Q
+LA @ SEA,Friday 2026-12-25 20:15,Same team LA,Kyren Williams or Blake Corum,LA,18.1%,+453,+564,
+CIN @ IND,Saturday 2026-12-26 16:30,Top-2 combo,Jonathan Taylor or Ja'Marr Chase,IND/CIN,26.3%,+280,+356,
+CIN @ IND,Saturday 2026-12-26 16:30,Pair #2,Jonathan Taylor or Chase Brown (Q),IND/CIN,25.9%,+286,+363,Q
+CIN @ IND,Saturday 2026-12-26 16:30,Pair #3,Ja'Marr Chase or Chase Brown (Q),CIN,24.3%,+311,+393,Q
+CIN @ IND,Saturday 2026-12-26 16:30,Same team CIN,Ja'Marr Chase or Chase Brown (Q),CIN,24.3%,+311,+393,Q
+CIN @ IND,Saturday 2026-12-26 16:30,Same team IND,Jonathan Taylor or Anthony Richardson,IND,19.4%,+415,+518,
+WAS @ MIN,Saturday 2026-12-26 20:00,Top-2 combo,Aaron Jones (Q) or Justin Jefferson,MIN,25.0%,+301,+381,Q
+WAS @ MIN,Saturday 2026-12-26 20:00,Pair #2,Aaron Jones (Q) or T.J. Hockenson,MIN,22.1%,+353,+444,Q
+WAS @ MIN,Saturday 2026-12-26 20:00,Pair #3,Aaron Jones (Q) or Jordan Mason,MIN,21.9%,+356,+447,Q
+WAS @ MIN,Saturday 2026-12-26 20:00,Same team MIN,Aaron Jones (Q) or Justin Jefferson,MIN,25.0%,+301,+381,Q
+WAS @ MIN,Saturday 2026-12-26 20:00,Same team WAS,Jacory Croskey-Merritt or Jayden Daniels,WAS,10.8%,+826,+1011,
+TB @ ATL,Sunday 2026-12-27 13:00,Top-2 combo,Sean Tucker or Bijan Robinson (Q),TB/ATL,27.3%,+266,+339,Q
+TB @ ATL,Sunday 2026-12-27 13:00,Pair #2,Sean Tucker or Emeka Egbuka,TB,21.9%,+357,+449,
+TB @ ATL,Sunday 2026-12-27 13:00,Pair #3,Sean Tucker or Cade Otton,TB,21.1%,+375,+470,
+TB @ ATL,Sunday 2026-12-27 13:00,Same team TB,Sean Tucker or Emeka Egbuka,TB,21.9%,+357,+449,
+TB @ ATL,Sunday 2026-12-27 13:00,Same team ATL,Bijan Robinson (Q) or Drake London (Q),ATL,19.2%,+421,+525,Q
+CLE @ BAL,Sunday 2026-12-27 13:00,Top-2 combo,Derrick Henry or Zay Flowers,BAL,28.1%,+256,+327,
+CLE @ BAL,Sunday 2026-12-27 13:00,Pair #2,Derrick Henry or Quinshon Judkins (Q),BAL/CLE,26.2%,+282,+359,Q
+CLE @ BAL,Sunday 2026-12-27 13:00,Pair #3,Derrick Henry or Mark Andrews,BAL,23.5%,+326,+411,
+CLE @ BAL,Sunday 2026-12-27 13:00,Same team BAL,Derrick Henry or Zay Flowers,BAL,28.1%,+256,+327,
+CLE @ BAL,Sunday 2026-12-27 13:00,Same team CLE,Quinshon Judkins (Q) or Harold Fannin Jr.,CLE,14.2%,+606,+747,Q
+LAC @ MIA,Sunday 2026-12-27 13:00,Top-2 combo,Omarion Hampton or Ollie Gordon II (Q),LAC/MIA,22.3%,+349,+439,Q
+LAC @ MIA,Sunday 2026-12-27 13:00,Pair #2,Omarion Hampton or Ladd McConkey,LAC,21.0%,+376,+471,
+LAC @ MIA,Sunday 2026-12-27 13:00,Pair #3,Omarion Hampton or Kimani Vidal (Q),LAC,19.8%,+405,+506,Q
+LAC @ MIA,Sunday 2026-12-27 13:00,Same team LAC,Omarion Hampton or Ladd McConkey,LAC,21.0%,+376,+471,
+LAC @ MIA,Sunday 2026-12-27 13:00,Same team MIA,Ollie Gordon II (Q) or Caleb Douglas,MIA,14.2%,+604,+745,Q
+ARI @ NO,Sunday 2026-12-27 13:00,Top-2 combo,Travis Etienne or Trey McBride,NO/ARI,20.5%,+388,+486,
+ARI @ NO,Sunday 2026-12-27 13:00,Pair #2,Travis Etienne or Tyler Allgeier,NO/ARI,18.8%,+433,+539,
+ARI @ NO,Sunday 2026-12-27 13:00,Pair #3,Travis Etienne or Chris Olave,NO,18.6%,+437,+544,
+ARI @ NO,Sunday 2026-12-27 13:00,Same team NO,Travis Etienne or Chris Olave,NO,18.6%,+437,+544,
+ARI @ NO,Sunday 2026-12-27 13:00,Same team ARI,Trey McBride or Tyler Allgeier,ARI,17.5%,+470,+584,
+NE @ NYJ,Sunday 2026-12-27 13:00,Top-2 combo,Rhamondre Stevenson (Q) or Breece Hall,NE/NYJ,23.1%,+333,+420,Q
+NE @ NYJ,Sunday 2026-12-27 13:00,Pair #2,Rhamondre Stevenson (Q) or Garrett Wilson,NE/NYJ,21.0%,+377,+472,Q
+NE @ NYJ,Sunday 2026-12-27 13:00,Pair #3,Rhamondre Stevenson (Q) or Braelon Allen,NE/NYJ,20.4%,+391,+489,Q
+NE @ NYJ,Sunday 2026-12-27 13:00,Same team NYJ,Breece Hall or Garrett Wilson,NYJ,17.3%,+477,+592,
+NE @ NYJ,Sunday 2026-12-27 13:00,Same team NE,Rhamondre Stevenson (Q) or Hunter Henry,NE,19.2%,+422,+526,Q
+CAR @ PIT,Sunday 2026-12-27 13:00,Top-2 combo,Chuba Hubbard or Tetairoa McMillan,CAR,27.3%,+267,+340,
+CAR @ PIT,Sunday 2026-12-27 13:00,Pair #2,Chuba Hubbard or Jaylen Warren,CAR/PIT,27.2%,+267,+340,
+CAR @ PIT,Sunday 2026-12-27 13:00,Pair #3,Chuba Hubbard or Rico Dowdle,CAR/PIT,24.8%,+303,+384,
+CAR @ PIT,Sunday 2026-12-27 13:00,Same team CAR,Chuba Hubbard or Tetairoa McMillan,CAR,27.3%,+267,+340,
+CAR @ PIT,Sunday 2026-12-27 13:00,Same team PIT,Jaylen Warren or Rico Dowdle,PIT,15.6%,+542,+670,
+TEN @ LV,Sunday 2026-12-27 16:05,Top-2 combo,Tony Pollard or Ashton Jeanty,TEN/LV,28.0%,+257,+329,
+TEN @ LV,Sunday 2026-12-27 16:05,Pair #2,Tony Pollard or Brock Bowers (Q),TEN/LV,24.3%,+311,+394,Q
+TEN @ LV,Sunday 2026-12-27 16:05,Pair #3,Ashton Jeanty or Brock Bowers (Q),LV,21.7%,+361,+453,Q
+TEN @ LV,Sunday 2026-12-27 16:05,Same team LV,Ashton Jeanty or Brock Bowers (Q),LV,21.7%,+361,+453,Q
+TEN @ LV,Sunday 2026-12-27 16:05,Same team TEN,Tony Pollard or Carnell Tate (Q),TEN,21.6%,+363,+456,Q
+SF @ KC,Sunday 2026-12-27 16:25,Top-2 combo,Christian McCaffrey or Kenneth Walker III,SF/KC,27.3%,+266,+340,
+SF @ KC,Sunday 2026-12-27 16:25,Pair #2,Christian McCaffrey or George Kittle,SF,23.3%,+330,+416,
+SF @ KC,Sunday 2026-12-27 16:25,Pair #3,Christian McCaffrey or Deebo Samuel Sr. (Q),SF,22.5%,+344,+433,Q
+SF @ KC,Sunday 2026-12-27 16:25,Same team SF,Christian McCaffrey or George Kittle,SF,23.3%,+330,+416,
+SF @ KC,Sunday 2026-12-27 16:25,Same team KC,Kenneth Walker III or Travis Kelce,KC,17.2%,+483,+600,
+JAX @ DAL,Sunday 2026-12-27 20:20,Top-2 combo,Javonte Williams or Bhayshul Tuten (Q),DAL/JAX,24.0%,+317,+401,Q
+JAX @ DAL,Sunday 2026-12-27 20:20,Pair #2,Javonte Williams or CeeDee Lamb,DAL,21.8%,+358,+449,
+JAX @ DAL,Sunday 2026-12-27 20:20,Pair #3,Javonte Williams or J.K. Dobbins,DAL/JAX,21.3%,+369,+463,
+JAX @ DAL,Sunday 2026-12-27 20:20,Same team JAX,Bhayshul Tuten (Q) or J.K. Dobbins,JAX,17.3%,+479,+595,Q
+JAX @ DAL,Sunday 2026-12-27 20:20,Same team DAL,Javonte Williams or CeeDee Lamb,DAL,21.8%,+358,+449,
+NYG @ DET,Monday 2026-12-28 20:15,Top-2 combo,Jahmyr Gibbs or Amon-Ra St. Brown (Q),DET,28.3%,+253,+324,Q
+NYG @ DET,Monday 2026-12-28 20:15,Pair #2,Jahmyr Gibbs or Cam Skattebo,DET/NYG,26.0%,+285,+362,
+NYG @ DET,Monday 2026-12-28 20:15,Pair #3,Jahmyr Gibbs or Jameson Williams,DET,25.7%,+290,+368,
+NYG @ DET,Monday 2026-12-28 20:15,Same team DET,Jahmyr Gibbs or Amon-Ra St. Brown (Q),DET,28.3%,+253,+324,Q
+NYG @ DET,Monday 2026-12-28 20:15,Same team NYG,Cam Skattebo or Isaiah Likely,NYG,13.4%,+649,+799,
