@@ -1,15 +1,15 @@
 Game,Player,Team,Pos,Anytime TD chance,2+ TD chance,Fair,Take at,Status
-HOU@PHI,Woody Marks,HOU,RB,38.3%,8.5%,+1076,+1311,
-HOU@PHI,Tank Bigsby,PHI,RB,37.8%,8.3%,+1110,+1352,
-GB@CHI,Josh Jacobs,GB,RB,55.6%,19.6%,+412,+514,
-GB@CHI,D'Andre Swift,CHI,RB,50.8%,15.9%,+529,+655,
+HOU@PHI,Tank Bigsby,PHI,RB,38.3%,8.5%,+1076,+1311,
+HOU@PHI,Woody Marks,HOU,RB,38.0%,8.4%,+1096,+1335,
+GB@CHI,Josh Jacobs,GB,RB,55.9%,19.8%,+405,+506,
+GB@CHI,D'Andre Swift,CHI,RB,50.6%,15.8%,+534,+661,
 BUF@DEN,James Cook III,BUF,RB,58.2%,21.7%,+360,+452,
 BUF@DEN,Jonah Coleman,DEN,RB,54.0%,18.3%,+447,+556,
-LA@SEA,Zach Charbonnet,SEA,RB,50.5%,15.7%,+537,+665,Questionable
 LA@SEA,Kyren Williams,LA,RB,37.8%,8.3%,+1110,+1352,
+LA@SEA,Emanuel Wilson,SEA,RB,35.9%,7.4%,+1253,+1523,
 CIN@IND,Jonathan Taylor,IND,RB,51.9%,16.7%,+499,+619,
 CIN@IND,Chase Brown,CIN,RB,41.9%,10.4%,+866,+1059,Questionable
-WAS@MIN,Aaron Jones Sr.,MIN,RB,37.1%,7.9%,+1160,+1412,Questionable
+WAS@MIN,Aaron Jones Sr.,MIN,RB,37.1%,7.9%,+1160,+1412,
 WAS@MIN,Jordan Mason,MIN,RB,35.0%,7.0%,+1329,+1615,
 TB@ATL,Bijan Robinson,ATL,RB,45.6%,12.5%,+701,+861,Questionable
 TB@ATL,Sean Tucker,TB,RB,44.0%,11.5%,+767,+941,

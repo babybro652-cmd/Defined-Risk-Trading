@@ -33,3 +33,25 @@ Small stake: Jacobs (Q), Charbonnet (Q), Irving (Q), Bijan (Q), Josh Allen 40% +
 First TD 5-25 (+$5.50 per $1 at FD prices): Monangai +1100 (12/19), Henry +460, Coleman +380, Tuten +650, Tucker +460.
 Either pairs 5-10. Anytime TD 19-18 (-$1.31). 2+ TD 4-24 (-$9.20): Hubbard, Gibbs, Sean Tucker, K. Walker.
 First TD combos 1-19 (Tucker + Coleman hit). Sunday 11:43 inactives rerun did not run (session paused).
+
+## TNF FINAL: HOU @ PHI (Thu 12/24 8:15 PM, run 6:55 PM ET, game-day inactives POSTED)
+QBs: HOU Stroud. PHI Tanner McKee (ESPN QB1; Hurts day-to-day, 3rd on depth; Milton IR). Barkley IR, Shipley Out: Bigsby lead back.
+Inactive: PHI Goedert, Calcaterra, Darius Cooper, Shipley. HOU Tank Dell, Kayshon Boutte, Marlin Klein. Hand check: Ertz (PHI TE5 on ESPN, TE room thin).
+FD board (Unabated, delayed 15 s+). Value tag: VALUE = at/past take-at, FAIR = past fair, BELOW FAIR = shorter than fair.
+
+| Market | Pick | Ours | Fair | Take-at | FD | Tag | Link |
+|---|---|---|---|---|---|---|---|
+| First TD | Woody Marks | 19.9% | +402 | +503 | +550 | TAKE VALUE (mkt DISAGREE) | https://www.gambly.com/deeplink/odds/2/30249755398/_?utm_campaign=timwilliams |
+| First TD | Nico Collins | 11.1% | +804 | +984 | +650 | SHORT BELOW FAIR | https://www.gambly.com/deeplink/odds/2/30249755399/_?utm_campaign=timwilliams |
+| First TD | Tank Bigsby | 9.2% | +989 | +1207 | +650 | SHORT BELOW FAIR | https://www.gambly.com/deeplink/odds/2/30249755428/_?utm_campaign=timwilliams |
+| First TD | DeVonta Smith | 6.1% | +1544 | +1873 | +1100 | SHORT BELOW FAIR | https://www.gambly.com/deeplink/odds/2/30249755393/_?utm_campaign=timwilliams |
+| First TD | Makai Lemon | 5.0% | +1881 | +2277 | +2700 | TAKE VALUE | https://www.gambly.com/deeplink/odds/2/30249755432/_?utm_campaign=timwilliams |
+| Anytime | Tank Bigsby | 38.3% | +161 | +194 | +180 | SHORT FAIR (model Skip: cold 1/6) | https://www.gambly.com/deeplink/odds/2/30239835579/0.500?utm_campaign=timwilliams |
+| Anytime | Woody Marks | 38.0% | +163 | +196 | +145 | SHORT BELOW FAIR (model Skip) | https://www.gambly.com/deeplink/odds/2/30239835553/0.500?utm_campaign=timwilliams |
+| Anytime | Nico Collins | 34.1% | +193 | +232 | +190 | SKIP (WR needs +250) | https://www.gambly.com/deeplink/odds/2/30239835554/0.500?utm_campaign=timwilliams |
+| 2+ TD | Tank Bigsby | 8.5% | +1076 | +1311 | +1400 | TAKE VALUE | https://www.gambly.com/deeplink/odds/2/30239836099/1.5?utm_campaign=timwilliams |
+| 2+ TD | Woody Marks | 8.4% | +1096 | +1335 | +1000 | SHORT BELOW FAIR | https://www.gambly.com/deeplink/odds/2/30239836083/1.5?utm_campaign=timwilliams |
+
+Either pairs (not on free feed, app price only): Marks or Collins 31.0% fair +223 take +287; Marks or Bigsby 29.1% +244/+312; Bigsby or Smith 15.3% +555/+686.
+Combos with a TNF leg: see out/ftd_combo_links_wk16.csv (all SHORT at FD product, all full_support). No 2+ TD combo has a TNF leg.
+Changes vs 3:23 PM prelim: Goedert, Dell, Boutte inactive. Marks first TD 18.6% -> 19.9%, Collins 9.0 -> 11.1, Bigsby 7.9 -> 9.2. Marks FD +500 -> +550 (now TAKE). Collins anytime +185 -> +190. Marks or Collins 27.6% -> 31.0%.
