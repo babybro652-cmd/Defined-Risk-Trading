@@ -79,3 +79,27 @@ Combos with a GB@CHI leg: out/ftd_combo_links_wk16.csv (Swift + CMC est +3150 SH
 ## Christmas PRELIM: BUF @ DEN (4:30) and LA @ SEA (8:15), inactives not posted
 - BUF@DEN first TD: Cook 13.7% fair +630 FD +400 (BELOW FAIR); J. Coleman 9.7% +932 FD +650; Allen 7.5% +1229 FD +550; Harvey 6.2% +1525 FD +2000 (TAKE). Anytime: Harvey 37% FD +220 TAKE (Tim's parlay leg, active); Cook -170, Coleman -125, Allen -140 all short. 2+ TD: Cook 21.7% +360 FD +350; Coleman 18.3% +447 FD +480.
 - LA@SEA: model has Joe Mixon SEA 18.4% first TD but FD +1200 first TD / +320 anytime, and he has no anytime row in the shortlist (no 2026 SEA usage). Market treats Wilson / JSN as the lead. Kyren 9.9% first TD FD +1400, anytime FD +270 (we 38%, DISAGREE), Corum FD +600 first TD / +130 anytime: market expects Corum to lead. Verify LAR backfield and Mixon role at the 7:05 final. Charbonnet Out.
+
+## Christmas FINAL: BUF @ DEN (Fri 12/25 4:30 PM, run 3:21 PM ET, game-day inactives POSTED)
+QBs: BUF Josh Allen, DEN Bo Nix. Skill inactives/out: BUF WR Skyler Bell (Out, inactive), TE Keleki Latu (Out, inactive), WR Josh Palmer (IR). DEN: no skill-player inactives (Humphrey, Krull practice squad). RJ Harvey ACTIVE (Tim's parlay leg stands). James Cook active, no tag (KYM alternate, not used).
+Kick: BUF scores first 54%, DEN 43%. FD board via Unabated 3:24 PM ET (delayed 15 s+).
+
+| Market | Pick | Ours | Fair | Take-at | FD | Tag | Link |
+|---|---|---|---|---|---|---|---|
+| Anytime | RJ Harvey (Small) | 37.5% | +167 | +200 | +220 | TAKE VALUE (mkt DISAGREE) | https://www.gambly.com/deeplink/odds/2/30242290851/0.500?utm_campaign=timwilliams |
+| First TD | James Cook | 14.0% | +617 | +760 | +400 | SHORT BELOW FAIR | https://www.gambly.com/deeplink/odds/2/30250162870/_?utm_campaign=timwilliams |
+| First TD | Jonah Coleman | 9.7% | +932 | +1138 | +650 | SHORT BELOW FAIR | https://www.gambly.com/deeplink/odds/2/30250162840/_?utm_campaign=timwilliams |
+| First TD | Josh Allen | 7.7% | +1205 | +1466 | +550 | SHORT BELOW FAIR | https://www.gambly.com/deeplink/odds/2/30250162873/_?utm_campaign=timwilliams |
+| First TD | DJ Moore | 7.7% | +1206 | +1467 | +900 | SHORT BELOW FAIR | https://www.gambly.com/deeplink/odds/2/30250162874/_?utm_campaign=timwilliams |
+| First TD | RJ Harvey | 6.2% | +1525 | +1849 | +1800 | SHORT FAIR | https://www.gambly.com/deeplink/odds/2/30250162847/_?utm_campaign=timwilliams |
+| Anytime | James Cook (Play) | 58.7% | -142 | -118 | -165 | SHORT BELOW FAIR | https://www.gambly.com/deeplink/odds/2/30242290872/0.500?utm_campaign=timwilliams |
+| Anytime | Jonah Coleman (Play) | 54.6% | -120 | -100 | -130 | SHORT BELOW FAIR | https://www.gambly.com/deeplink/odds/2/30242290850/0.500?utm_campaign=timwilliams |
+| Anytime | Josh Allen (Small) | 40.7% | +146 | +175 | -140 | SHORT BELOW FAIR (mkt higher) | https://www.gambly.com/deeplink/odds/2/30242290873/0.500?utm_campaign=timwilliams |
+| Anytime | DJ Moore | 32.9% | +204 | +245 | +155 | SKIP (WR needs +250) | https://www.gambly.com/deeplink/odds/2/30242290875/0.500?utm_campaign=timwilliams |
+| 2+ TD | Jonah Coleman | 18.7% | +433 | +540 | +470 | SHORT FAIR | https://www.gambly.com/deeplink/odds/2/30242291021/1.5?utm_campaign=timwilliams |
+| 2+ TD | James Cook | 22.2% | +351 | +441 | +340 | SHORT BELOW FAIR | https://www.gambly.com/deeplink/odds/2/30242291037/1.5?utm_campaign=timwilliams |
+
+Either pairs (not on free feed, app price only): Cook or Coleman 23.6% fair +323 take +407; Cook or Allen 21.6% +363/+455; Cook or Moore 21.6% +363/+455; Coleman or Harvey (DEN) 15.8% +531/+657.
+Combos: no week 16 combo (first TD or 2+ TD) has a BUF@DEN leg; none built.
+Changes vs prelim: Cook first TD 13.7% -> 14.0%, Allen 7.5 -> 7.7, Moore up to 7.7. Harvey first TD FD +2000 -> +1800 (now SHORT, still past fair). Cook 2+ TD FD +350 -> +340, Coleman +480 -> +470; Cook ATD -170 -> -165, Coleman -125 -> -130.
+Files: only BUF@DEN rows changed in first_td_wk16.csv, first_td_either_wk16.csv, td2_wk16.csv, nfl_track.csv, market_check.csv, bet_links_nfl_2026-12-25.md. Combos files left as they were.
