@@ -182,3 +182,18 @@ date,game,scope,team,player,pos,model_pct,fair,take_at,fd_price,first_scorer,res
 2026-12-23,UTAH@NY,game,NY,Jalen Brunson,G,14.1,+607,+749,+500,Mikal Bridges,L
 2026-12-23,UTAH@NY,team,UTAH,Ace Bailey,G,22.0,+355,+446,+390,Jaren Jackson Jr.,L
 2026-12-23,UTAH@NY,team,NY,Jalen Brunson,G,29.2,+243,+311,+200,Mikal Bridges,L
+2026-12-25,SA@NY,game,NY,Jalen Brunson,G,12.2,+722,+887,+650,,
+2026-12-25,SA@NY,team,SA,Devin Vassell,G,20.0,+401,+502,+460,,
+2026-12-25,SA@NY,team,NY,Jalen Brunson,G,28.4,+252,+323,+200,,
+2026-12-25,MIA@BOS,game,MIA,Klay Thompson,G,10.6,+840,+1028,+850,,
+2026-12-25,MIA@BOS,team,MIA,Klay Thompson,G,19.1,+423,+528,+450,,
+2026-12-25,MIA@BOS,team,BOS,Derrick White,G,15.4,+550,+680,+460,,
+2026-12-25,PHI@LAL,game,LAL,Austin Reaves,G,18.1,+454,+564,+410,,
+2026-12-25,PHI@LAL,team,PHI,Jaylen Brown,G,25.5,+292,+371,+340,,
+2026-12-25,PHI@LAL,team,LAL,Austin Reaves,G,31.7,+216,+279,+200,,
+2026-12-25,OKC@MIN,game,MIN,LaMelo Ball,G,12.0,+735,+903,+650,,
+2026-12-25,OKC@MIN,team,OKC,Shai Gilgeous-Alexander,G,25.0,+300,+380,+180,,
+2026-12-25,OKC@MIN,team,MIN,LaMelo Ball,G,23.2,+332,+418,+280,,
+2026-12-25,DEN@GS,game,DEN,Jamal Murray,G,12.5,+699,+858,+480,,
+2026-12-25,DEN@GS,team,DEN,Jamal Murray,G,22.5,+345,+434,+230,,
+2026-12-25,DEN@GS,team,GS,Stephen Curry,G,24.3,+311,+393,+230,,

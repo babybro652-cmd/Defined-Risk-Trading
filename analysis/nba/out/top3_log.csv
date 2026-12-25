@@ -872,3 +872,18 @@ date,game,rank,player,p,result,odds,pnl_1,tip_raw,tip_cal,team,p_raw,rule_pass,f
 2026-12-23,UTAH @ NY,1,Karl-Anthony Towns,0.1505,L,,-1.0,0.341,0.4184,NY,0.1406,N,700,Mikal Bridges,NY
 2026-12-23,UTAH @ NY,2,Jalen Brunson,0.1414,L,,-1.0,0.341,0.4184,NY,0.1338,N,500,Mikal Bridges,NY
 2026-12-23,UTAH @ NY,3,Lauri Markkanen,0.1215,L,,-1.0,0.659,0.5816,UTAH,0.128,N,700,Mikal Bridges,NY
+2026-12-25,DEN @ GS,1,Nikola Jokic,0.1903,,,,0.7811,0.6539,DEN,0.2077,Y,380,,
+2026-12-25,DEN @ GS,2,Jamal Murray,0.1252,,,,0.7811,0.6539,DEN,0.1347,Y,480,,
+2026-12-25,DEN @ GS,3,Cameron Johnson,0.105,,,,0.7811,0.6539,DEN,0.1129,Y,,,
+2026-12-25,MIA @ BOS,1,Bam Adebayo,0.2243,,,,0.7686,0.6457,MIA,0.2448,Y,500,,
+2026-12-25,MIA @ BOS,2,Giannis Antetokounmpo,0.134,,,,0.7686,0.6457,MIA,0.1439,Y,490,,
+2026-12-25,MIA @ BOS,3,Paul George,0.1224,,,,0.2314,0.3543,BOS,0.1098,Y,700,,
+2026-12-25,OKC @ MIN,1,LaMelo Ball,0.1197,,,,0.7421,0.6292,MIN,0.1287,N,650,,
+2026-12-25,OKC @ MIN,2,Jonathan Kuminga,0.1165,,,,0.7421,0.6292,MIN,0.1252,N,800,,
+2026-12-25,OKC @ MIN,3,Jaden McDaniels,0.1144,,,,0.7421,0.6292,MIN,0.123,N,800,,
+2026-12-25,PHI @ LAL,1,Austin Reaves,0.1806,,,,0.7652,0.6435,LAL,0.1949,Y,410,,
+2026-12-25,PHI @ LAL,2,Walker Kessler,0.1246,,,,0.7652,0.6435,LAL,0.1359,Y,700,,
+2026-12-25,PHI @ LAL,3,Jaylen Brown,0.1145,,,,0.2348,0.3565,PHI,0.1027,Y,900,,
+2026-12-25,SA @ NY,1,Victor Wembanyama,0.2311,,,,0.8669,0.7185,SA,0.2553,Y,320,,
+2026-12-25,SA @ NY,2,Karl-Anthony Towns,0.1254,,,,0.1331,0.2815,NY,0.1062,Y,800,,
+2026-12-25,SA @ NY,3,Jalen Brunson,0.1216,,,,0.1331,0.2815,NY,0.1066,Y,650,,

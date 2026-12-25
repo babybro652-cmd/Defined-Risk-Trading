@@ -1,0 +1,92 @@
+{
+ "SA": {
+  "five": [
+   "Stephon Castle",
+   "Julian Champagnie",
+   "Dylan Harper",
+   "Devin Vassell",
+   "Victor Wembanyama"
+  ]
+ },
+ "NY": {
+  "five": [
+   "Josh Hart",
+   "Mikal Bridges",
+   "Jalen Brunson",
+   "OG Anunoby",
+   "Karl-Anthony Towns"
+  ]
+ },
+ "MIA": {
+  "five": [
+   "Klay Thompson",
+   "Pelle Larsson",
+   "Davion Mitchell",
+   "Giannis Antetokounmpo",
+   "Bam Adebayo"
+  ]
+ },
+ "BOS": {
+  "five": [
+   "Jordan Walsh",
+   "Jayson Tatum",
+   "Derrick White",
+   "Paul George",
+   "Neemias Queta"
+  ]
+ },
+ "PHI": {
+  "five": [
+   "VJ Edgecombe",
+   "Jaylen Brown",
+   "Tyrese Maxey",
+   "LeBron James",
+   "Adem Bona"
+  ]
+ },
+ "LAL": {
+  "five": [
+   "Quentin Grimes",
+   "Matisse Thybulle",
+   "Austin Reaves",
+   "Jake LaRavia",
+   "Walker Kessler"
+  ]
+ },
+ "OKC": {
+  "five": [
+   "Jared McCain",
+   "Kenrich Williams",
+   "Shai Gilgeous-Alexander",
+   "Alex Caruso",
+   "Isaiah Hartenstein"
+  ]
+ },
+ "MIN": {
+  "five": [
+   "Ayo Dosunmu",
+   "Jonathan Kuminga",
+   "LaMelo Ball",
+   "Jaden McDaniels",
+   "Rudy Gobert"
+  ]
+ },
+ "DEN": {
+  "five": [
+   "Christian Braun",
+   "Cameron Johnson",
+   "Jamal Murray",
+   "Rui Hachimura",
+   "Nikola Jokic"
+  ]
+ },
+ "GS": {
+  "five": [
+   "Brandin Podziemski",
+   "Gui Santos",
+   "Stephen Curry",
+   "Yaxel Lendeborg",
+   "Draymond Green"
+  ]
+ }
+}

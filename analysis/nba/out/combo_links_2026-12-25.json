@@ -1,0 +1,655 @@
+[
+ {
+  "group": "main",
+  "section": "2-leg",
+  "legs": [
+   "Victor Wembanyama",
+   "Bam Adebayo"
+  ],
+  "games": [
+   "SA@NY",
+   "MIA@BOS"
+  ],
+  "p": 0.05183573,
+  "fair": "+1829",
+  "take": "+2215",
+  "fd_legs": [
+   "+320",
+   "+500"
+  ],
+  "fd_product": "+2420",
+  "vs_take": "TAKE",
+  "link": "https://www.gambly.com/deeplink/odds/2/30421486183,30418912650/_,_?utm_campaign=timwilliams",
+  "status": "full_support"
+ },
+ {
+  "group": "main",
+  "section": "2-leg",
+  "legs": [
+   "Victor Wembanyama",
+   "Giannis Antetokounmpo"
+  ],
+  "games": [
+   "SA@NY",
+   "MIA@BOS"
+  ],
+  "p": 0.030967400000000003,
+  "fair": "+3129",
+  "take": "+3775",
+  "fd_legs": [
+   "+320",
+   "+490"
+  ],
+  "fd_product": "+2378",
+  "vs_take": "SHORT",
+  "link": "https://www.gambly.com/deeplink/odds/2/30421486183,30418912649/_,_?utm_campaign=timwilliams",
+  "status": "full_support"
+ },
+ {
+  "group": "main",
+  "section": "2-leg",
+  "legs": [
+   "Devin Vassell",
+   "Bam Adebayo"
+  ],
+  "games": [
+   "SA@NY",
+   "MIA@BOS"
+  ],
+  "p": 0.02458328,
+  "fair": "+3968",
+  "take": "+4781",
+  "fd_legs": [
+   "+800",
+   "+500"
+  ],
+  "fd_product": "+5300",
+  "vs_take": "TAKE",
+  "link": "https://www.gambly.com/deeplink/odds/2/30421486189,30418912650/_,_?utm_campaign=timwilliams",
+  "status": "full_support"
+ },
+ {
+  "group": "main",
+  "section": "2-leg",
+  "legs": [
+   "Devin Vassell",
+   "Giannis Antetokounmpo"
+  ],
+  "games": [
+   "SA@NY",
+   "MIA@BOS"
+  ],
+  "p": 0.0146864,
+  "fair": "+6709",
+  "take": "+8071",
+  "fd_legs": [
+   "+800",
+   "+490"
+  ],
+  "fd_product": "+5210",
+  "vs_take": "SHORT",
+  "link": "https://www.gambly.com/deeplink/odds/2/30421486189,30418912649/_,_?utm_campaign=timwilliams",
+  "status": "full_support"
+ },
+ {
+  "group": "main",
+  "section": "3-leg",
+  "legs": [
+   "Victor Wembanyama",
+   "Bam Adebayo",
+   "Nikola Jokic"
+  ],
+  "games": [
+   "SA@NY",
+   "MIA@BOS",
+   "DEN@GS"
+  ],
+  "p": 0.009864339419,
+  "fair": "+10038",
+  "take": "+12065",
+  "fd_legs": [
+   "+320",
+   "+500",
+   "+370"
+  ],
+  "fd_product": "+11744",
+  "vs_take": "SHORT",
+  "link": "https://www.gambly.com/deeplink/odds/2/30421486183,30418912650,30422103589/_,_,_?utm_campaign=timwilliams",
+  "status": "full_support"
+ },
+ {
+  "group": "main",
+  "section": "3-leg",
+  "legs": [
+   "Victor Wembanyama",
+   "Bam Adebayo",
+   "Jamal Murray"
+  ],
+  "games": [
+   "SA@NY",
+   "MIA@BOS",
+   "DEN@GS"
+  ],
+  "p": 0.006489833396,
+  "fair": "+15309",
+  "take": "+18390",
+  "fd_legs": [
+   "+320",
+   "+500",
+   "+470"
+  ],
+  "fd_product": "+14264",
+  "vs_take": "SHORT",
+  "link": "https://www.gambly.com/deeplink/odds/2/30421486183,30418912650,30422103591/_,_,_?utm_campaign=timwilliams",
+  "status": "full_support"
+ },
+ {
+  "group": "main",
+  "section": "3-leg",
+  "legs": [
+   "Victor Wembanyama",
+   "Giannis Antetokounmpo",
+   "Nikola Jokic"
+  ],
+  "games": [
+   "SA@NY",
+   "MIA@BOS",
+   "DEN@GS"
+  ],
+  "p": 0.00589309622,
+  "fair": "+16869",
+  "take": "+20263",
+  "fd_legs": [
+   "+320",
+   "+490",
+   "+370"
+  ],
+  "fd_product": "+11547",
+  "vs_take": "SHORT",
+  "link": "https://www.gambly.com/deeplink/odds/2/30421486183,30418912649,30422103589/_,_,_?utm_campaign=timwilliams",
+  "status": "full_support"
+ },
+ {
+  "group": "main",
+  "section": "3-leg",
+  "legs": [
+   "Devin Vassell",
+   "Bam Adebayo",
+   "Nikola Jokic"
+  ],
+  "games": [
+   "SA@NY",
+   "MIA@BOS",
+   "DEN@GS"
+  ],
+  "p": 0.004678198184,
+  "fair": "+21276",
+  "take": "+25551",
+  "fd_legs": [
+   "+800",
+   "+500",
+   "+370"
+  ],
+  "fd_product": "+25280",
+  "vs_take": "SHORT",
+  "link": "https://www.gambly.com/deeplink/odds/2/30421486189,30418912650,30422103589/_,_,_?utm_campaign=timwilliams",
+  "status": "full_support"
+ },
+ {
+  "group": "main",
+  "section": "4-leg",
+  "legs": [
+   "Victor Wembanyama",
+   "Bam Adebayo",
+   "Nikola Jokic",
+   "Austin Reaves"
+  ],
+  "games": [
+   "SA@NY",
+   "MIA@BOS",
+   "DEN@GS",
+   "PHI@LAL"
+  ],
+  "p": 0.0017814996990714,
+  "fair": "+56032",
+  "take": "+67259",
+  "fd_legs": [
+   "+320",
+   "+500",
+   "+370",
+   "+410"
+  ],
+  "fd_product": "+60304",
+  "vs_take": "SHORT",
+  "link": "https://www.gambly.com/deeplink/odds/2/30421486183,30418912650,30422103589,30420839060/_,_,_,_?utm_campaign=timwilliams",
+  "status": "full_support"
+ },
+ {
+  "group": "main",
+  "section": "4-leg",
+  "legs": [
+   "Victor Wembanyama",
+   "Bam Adebayo",
+   "Nikola Jokic",
+   "Walker Kessler"
+  ],
+  "games": [
+   "SA@NY",
+   "MIA@BOS",
+   "DEN@GS",
+   "PHI@LAL"
+  ],
+  "p": 0.0012290966916073999,
+  "fair": "+81261",
+  "take": "+97533",
+  "fd_legs": [
+   "+320",
+   "+500",
+   "+370",
+   "+700"
+  ],
+  "fd_product": "+94652",
+  "vs_take": "SHORT",
+  "link": "https://www.gambly.com/deeplink/odds/2/30421486183,30418912650,30422103589,30420839061/_,_,_,_?utm_campaign=timwilliams",
+  "status": "full_support"
+ },
+ {
+  "group": "main",
+  "section": "4-leg",
+  "legs": [
+   "Victor Wembanyama",
+   "Bam Adebayo",
+   "Jamal Murray",
+   "Austin Reaves"
+  ],
+  "games": [
+   "SA@NY",
+   "MIA@BOS",
+   "DEN@GS",
+   "PHI@LAL"
+  ],
+  "p": 0.0011720639113176,
+  "fair": "+85220",
+  "take": "+102283",
+  "fd_legs": [
+   "+320",
+   "+500",
+   "+470",
+   "+410"
+  ],
+  "fd_product": "+73156",
+  "vs_take": "SHORT",
+  "link": "https://www.gambly.com/deeplink/odds/2/30421486183,30418912650,30422103591,30420839060/_,_,_,_?utm_campaign=timwilliams",
+  "status": "full_support"
+ },
+ {
+  "group": "main",
+  "section": "4-leg",
+  "legs": [
+   "Victor Wembanyama",
+   "Giannis Antetokounmpo",
+   "Nikola Jokic",
+   "Austin Reaves"
+  ],
+  "games": [
+   "SA@NY",
+   "MIA@BOS",
+   "DEN@GS",
+   "PHI@LAL"
+  ],
+  "p": 0.0010642931773320002,
+  "fair": "+93859",
+  "take": "+112651",
+  "fd_legs": [
+   "+320",
+   "+490",
+   "+370",
+   "+410"
+  ],
+  "fd_product": "+59298",
+  "vs_take": "SHORT",
+  "link": "https://www.gambly.com/deeplink/odds/2/30421486183,30418912649,30422103589,30420839060/_,_,_,_?utm_campaign=timwilliams",
+  "status": "full_support"
+ },
+ {
+  "group": "main",
+  "section": "4-leg",
+  "legs": [
+   "Devin Vassell",
+   "Bam Adebayo",
+   "Nikola Jokic",
+   "Austin Reaves"
+  ],
+  "games": [
+   "SA@NY",
+   "MIA@BOS",
+   "DEN@GS",
+   "PHI@LAL"
+  ],
+  "p": 0.0008448825920304,
+  "fair": "+118260",
+  "take": "+141932",
+  "fd_legs": [
+   "+800",
+   "+500",
+   "+370",
+   "+410"
+  ],
+  "fd_product": "+129338",
+  "vs_take": "SHORT",
+  "link": "https://www.gambly.com/deeplink/odds/2/30421486189,30418912650,30422103589,30420839060/_,_,_,_?utm_campaign=timwilliams",
+  "status": "full_support"
+ },
+ {
+  "group": "tip60",
+  "section": "Tip 60%+ test: 2-leg",
+  "legs": [
+   "Victor Wembanyama",
+   "Bam Adebayo"
+  ],
+  "games": [
+   "SA@NY",
+   "MIA@BOS"
+  ],
+  "p": 0.05183573,
+  "fair": "+1829",
+  "take": "+2215",
+  "fd_legs": [
+   "+320",
+   "+500"
+  ],
+  "fd_product": "+2420",
+  "vs_take": "TAKE",
+  "link": "https://www.gambly.com/deeplink/odds/2/30421486183,30418912650/_,_?utm_campaign=timwilliams",
+  "status": "full_support"
+ },
+ {
+  "group": "tip60",
+  "section": "Tip 60%+ test: 2-leg",
+  "legs": [
+   "Victor Wembanyama",
+   "Nikola Jokic"
+  ],
+  "games": [
+   "SA@NY",
+   "DEN@GS"
+  ],
+  "p": 0.043978329999999996,
+  "fair": "+2174",
+  "take": "+2629",
+  "fd_legs": [
+   "+320",
+   "+370"
+  ],
+  "fd_product": "+1874",
+  "vs_take": "SHORT",
+  "link": "https://www.gambly.com/deeplink/odds/2/30421486183,30422103589/_,_?utm_campaign=timwilliams",
+  "status": "full_support"
+ },
+ {
+  "group": "tip60",
+  "section": "Tip 60%+ test: 2-leg",
+  "legs": [
+   "Bam Adebayo",
+   "Austin Reaves"
+  ],
+  "games": [
+   "MIA@BOS",
+   "PHI@LAL"
+  ],
+  "p": 0.04050858,
+  "fair": "+2369",
+  "take": "+2862",
+  "fd_legs": [
+   "+500",
+   "+410"
+  ],
+  "fd_product": "+2960",
+  "vs_take": "TAKE",
+  "link": "https://www.gambly.com/deeplink/odds/2/30418912650,30420839060/_,_?utm_campaign=timwilliams",
+  "status": "full_support"
+ },
+ {
+  "group": "tip60",
+  "section": "Tip 60%+ test: 2-leg",
+  "legs": [
+   "Nikola Jokic",
+   "LaMelo Ball"
+  ],
+  "games": [
+   "DEN@GS",
+   "OKC@MIN"
+  ],
+  "p": 0.02277891,
+  "fair": "+4290",
+  "take": "+5168",
+  "fd_legs": [
+   "+370",
+   "+650"
+  ],
+  "fd_product": "+3425",
+  "vs_take": "SHORT",
+  "link": "https://www.gambly.com/deeplink/odds/2/30422103589,30423112455/_,_?utm_campaign=timwilliams",
+  "status": "full_support"
+ },
+ {
+  "group": "tip60",
+  "section": "Tip 60%+ test: 3-leg",
+  "legs": [
+   "Victor Wembanyama",
+   "Bam Adebayo",
+   "Nikola Jokic"
+  ],
+  "games": [
+   "SA@NY",
+   "MIA@BOS",
+   "DEN@GS"
+  ],
+  "p": 0.009864339419,
+  "fair": "+10038",
+  "take": "+12065",
+  "fd_legs": [
+   "+320",
+   "+500",
+   "+370"
+  ],
+  "fd_product": "+11744",
+  "vs_take": "SHORT",
+  "link": "https://www.gambly.com/deeplink/odds/2/30421486183,30418912650,30422103589/_,_,_?utm_campaign=timwilliams",
+  "status": "full_support"
+ },
+ {
+  "group": "tip60",
+  "section": "Tip 60%+ test: 3-leg",
+  "legs": [
+   "Victor Wembanyama",
+   "Bam Adebayo",
+   "Austin Reaves"
+  ],
+  "games": [
+   "SA@NY",
+   "MIA@BOS",
+   "PHI@LAL"
+  ],
+  "p": 0.009361532838,
+  "fair": "+10582",
+  "take": "+12718",
+  "fd_legs": [
+   "+320",
+   "+500",
+   "+410"
+  ],
+  "fd_product": "+12752",
+  "vs_take": "TAKE",
+  "link": "https://www.gambly.com/deeplink/odds/2/30421486183,30418912650,30420839060/_,_,_?utm_campaign=timwilliams",
+  "status": "full_support"
+ },
+ {
+  "group": "tip60",
+  "section": "Tip 60%+ test: 3-leg",
+  "legs": [
+   "Nikola Jokic",
+   "Austin Reaves",
+   "LaMelo Ball"
+  ],
+  "games": [
+   "DEN@GS",
+   "PHI@LAL",
+   "OKC@MIN"
+  ],
+  "p": 0.004113871146,
+  "fair": "+24208",
+  "take": "+29070",
+  "fd_legs": [
+   "+370",
+   "+410",
+   "+650"
+  ],
+  "fd_product": "+17877",
+  "vs_take": "SHORT",
+  "link": "https://www.gambly.com/deeplink/odds/2/30422103589,30420839060,30423112455/_,_,_?utm_campaign=timwilliams",
+  "status": "full_support"
+ },
+ {
+  "group": "tip60",
+  "section": "Tip 60%+ test: 3-leg",
+  "legs": [
+   "Giannis Antetokounmpo",
+   "Jamal Murray",
+   "Walker Kessler"
+  ],
+  "games": [
+   "MIA@BOS",
+   "DEN@GS",
+   "PHI@LAL"
+  ],
+  "p": 0.0020903892800000004,
+  "fair": "+47738",
+  "take": "+57306",
+  "fd_legs": [
+   "+490",
+   "+470",
+   "+700"
+  ],
+  "fd_product": "+26804",
+  "vs_take": "SHORT",
+  "link": "https://www.gambly.com/deeplink/odds/2/30418912649,30422103591,30420839061/_,_,_?utm_campaign=timwilliams",
+  "status": "full_support"
+ },
+ {
+  "group": "tip60",
+  "section": "Tip 60%+ test: 4-leg",
+  "legs": [
+   "Victor Wembanyama",
+   "Bam Adebayo",
+   "Nikola Jokic",
+   "Austin Reaves"
+  ],
+  "games": [
+   "SA@NY",
+   "MIA@BOS",
+   "DEN@GS",
+   "PHI@LAL"
+  ],
+  "p": 0.0017814996990714,
+  "fair": "+56032",
+  "take": "+67259",
+  "fd_legs": [
+   "+320",
+   "+500",
+   "+370",
+   "+410"
+  ],
+  "fd_product": "+60304",
+  "vs_take": "SHORT",
+  "link": "https://www.gambly.com/deeplink/odds/2/30421486183,30418912650,30422103589,30420839060/_,_,_,_?utm_campaign=timwilliams",
+  "status": "full_support"
+ },
+ {
+  "group": "tip60",
+  "section": "Tip 60%+ test: 4-leg",
+  "legs": [
+   "Victor Wembanyama",
+   "Bam Adebayo",
+   "Nikola Jokic",
+   "LaMelo Ball"
+  ],
+  "games": [
+   "SA@NY",
+   "MIA@BOS",
+   "DEN@GS",
+   "OKC@MIN"
+  ],
+  "p": 0.0011807614284543,
+  "fair": "+84591",
+  "take": "+101529",
+  "fd_legs": [
+   "+320",
+   "+500",
+   "+370",
+   "+650"
+  ],
+  "fd_product": "+88730",
+  "vs_take": "SHORT",
+  "link": "https://www.gambly.com/deeplink/odds/2/30421486183,30418912650,30422103589,30423112455/_,_,_,_?utm_campaign=timwilliams",
+  "status": "full_support"
+ },
+ {
+  "group": "tip60",
+  "section": "Tip 60%+ test: 4-leg",
+  "legs": [
+   "Giannis Antetokounmpo",
+   "Jamal Murray",
+   "Austin Reaves",
+   "LaMelo Ball"
+  ],
+  "games": [
+   "MIA@BOS",
+   "DEN@GS",
+   "PHI@LAL",
+   "OKC@MIN"
+  ],
+  "p": 0.00036267784257600007,
+  "fair": "+275627",
+  "take": "+330772",
+  "fd_legs": [
+   "+490",
+   "+470",
+   "+410",
+   "+650"
+  ],
+  "fd_product": "+128535",
+  "vs_take": "SHORT",
+  "link": "https://www.gambly.com/deeplink/odds/2/30418912649,30422103591,30420839060,30423112455/_,_,_,_?utm_campaign=timwilliams",
+  "status": "full_support"
+ },
+ {
+  "group": "tip60",
+  "section": "Tip 60%+ test: 4-leg",
+  "legs": [
+   "Giannis Antetokounmpo",
+   "Jamal Murray",
+   "Walker Kessler",
+   "Jonathan Kuminga"
+  ],
+  "games": [
+   "MIA@BOS",
+   "DEN@GS",
+   "PHI@LAL",
+   "OKC@MIN"
+  ],
+  "p": 0.00024353035112000007,
+  "fair": "+410526",
+  "take": "+492652",
+  "fd_legs": [
+   "+490",
+   "+470",
+   "+700",
+   "+800"
+  ],
+  "fd_product": "+242036",
+  "vs_take": "SHORT",
+  "link": "https://www.gambly.com/deeplink/odds/2/30418912649,30422103591,30420839061,30423112459/_,_,_,_?utm_campaign=timwilliams",
+  "status": "full_support"
+ }
+]
