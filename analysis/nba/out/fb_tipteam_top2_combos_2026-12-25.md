@@ -77,3 +77,6 @@
 - Wemby + Giannis + Kessler + Murray | 0.05% | fair +206658 | take +247990 | FD ~+114879 | SHORT | https://www.gambly.com/deeplink/odds/2/30421486183,30418912649,30420839061,30422103591/_,_,_,_?utm_campaign=timwilliams
 - Vassell + Giannis + Reaves + Murray | 0.03% | fair +299757 | take +359708 | FD ~+156970 | SHORT | https://www.gambly.com/deeplink/odds/2/30421486189,30418912649,30420839060,30422103591/_,_,_,_?utm_campaign=timwilliams
 - Wemby + Giannis + Reaves + Murray | 0.07% | fair +142689 | take +171227 | FD ~+73199 | SHORT | https://www.gambly.com/deeplink/odds/2/30421486183,30418912649,30420839060,30422103591/_,_,_,_?utm_campaign=timwilliams
+
+## PLACED (Tim ~11:33 AM 12/25: "Locked those in"): the 12 TAKE combos above, $0.10 each assumed (stake not stated). Grade tonight.
+Bam+Kessler; Vassell+Bam; Wemby+Bam; Bam+Reaves; Bam+Jokic; Vassell+Bam+Kessler; Wemby+Bam+Kessler; Vassell+Bam+Reaves; Bam+Kessler+Jokic; Vassell+Bam+Jokic; Wemby+Bam+Reaves; Vassell+Bam+Kessler+Jokic.
