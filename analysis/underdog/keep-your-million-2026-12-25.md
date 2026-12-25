@@ -59,3 +59,26 @@ Skipped: Kyren Williams (rush 20.5, role cut), Bo Nix pass 233.5 (5/14, model le
 
 ## Results
 (grade after the game)
+
+## UPDATE 12:05 PM: pick 6 SWITCHED to GB @ CHI (Tim asked for the first game)
+The Wilson night pick above is UNUSED. Balance $16,400, 15 picks left.
+
+**PICK: OVER. Sam Roush (CHI TE) receiving yards 7.5.**
+**Over box: $10,500. Under box: $5,900.**
+Double-check the Over box shows the bigger number before you lock it.
+
+Our chance about 64% (logs 8/11 over, 5 of last 6; role bump to TE1; model about 78%, pulled halfway to 50%).
+
+Why:
+- Official inactives (11:46): Loveland INACTIVE, Kmet OUT. Roush is the only healthy TE with a real role: he moves from TE3 to TE1 (every-down routes).
+- Even as the backup he went over 7.5 in 8 of 11 games (last 6: 23, 19, 31, 0, 28, 22), median 16. One catch usually clears it.
+- CHI 3.5-pt favorite vs a GB defense missing CBs Hadden and Cisse; Williams over 232.5 in 8 of 11, so volume is there.
+
+Risk: tiny line, a zero-catch game (1 of 11) loses it; CHI could use more 3-WR sets instead of the TE.
+
+Backup (same game): **PICK: OVER. Josh Jacobs rushing yards 55.5. Over box: $9,800. Under box: $6,600.**
+About 60%: last 3 as the lead back 69, 76, 82 on 18-22 carries; MarShawn Lloyd and Kaleb Johnson OUT, so no one to split with.
+
+Other looks (2026 logs W1-15): Burden rec 53.5 over 9/14 (56%, gains targets with Kmet/Loveland/Reed out),
+Love pass 266.5 over 9/14 (56%), Odunze 56.5 kept off (Tim's Streaks pick), Golden 72.5 and Watson 75.5 boom-bust,
+Savion Williams 35.5 under 7/9 (but Reed out raises his role), Loveland 27.5 skipped (inactive).
