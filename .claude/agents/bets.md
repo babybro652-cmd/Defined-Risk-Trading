@@ -84,6 +84,13 @@ chats, so read the files below that the task touches before acting.
     Murray; every one of those players appears in at least one combo per size). Run method_longshots.py first.
     Method combos: the 2 best method bets per game (2 different players, same as the fb cards), 6 two-leg combos from
     the top 3 games with every player covered; add --method3 only when every leg's edge is really strong.
+  - "Build 2, 3, 4 leg parlays for first basket" (Tim 12/25, definition): use the TOP 2 players of the TIP-WINNING
+    team per game (team our model favors on calibrated tip %), one leg per game, legs from different games. Build
+    EVERY combination at each size (e.g. 4 play-list games = 24 two-leg, 32 three-leg, 16 four-leg), each with combined
+    %, fair, take-at, FD product, TAKE/SHORT and ONE full Gambly parlay link. Default games = the play list (tip 60%+
+    AND #1 16%+); 12/25 example: SA Wemby/Vassell, MIA Bam/Giannis, LAL Reaves/Kessler, DEN Jokic/Murray
+    (out/fb_tipteam_top2_combos_2026-12-25.md). In chat show the TAKE ones; send the full list as a file. Tim may then
+    ask for "variations including X": list every combo containing X.
   - Combo TEST, tip split (Tim 12/24, after analysis/nba/tip-calibration-check-2026-12-24.md): "the tip favored combo as a
     test, keep main for now." MAIN combos above stay exactly as they are and stay the default. Every night ALSO build two
     SEPARATE test lists that never mix legs: "Tip 60%+ combos" (legs only from tip-favored teams at 60%+ calibrated tip, as

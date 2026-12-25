@@ -129,6 +129,8 @@ Run in this order (D = today):
 
 ## Combos
 
+**"Build 2, 3, 4 leg parlays for first basket" (Tim 12/25) = top 2 players of the TIP-WINNING team per play-list game, every combination per size, one full parlay link each** (bets.md, under "Combo variations").
+
 **Source of truth: bets.md "Combo variations" and "Parlay bet links".** Do not copy the leg rules here; they are
 changing (12/24: main combos unchanged, plus a TEST split into "Tip 60%+ combos" and "Lower-tip combos", tracked
 separately, never mixing legs). Read the current bets.md section and the `make_combo_chart.py` header each run.
