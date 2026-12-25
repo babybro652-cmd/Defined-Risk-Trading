@@ -45,3 +45,5 @@ Ertz / Moore / Stowers (one catch decides it).
 
 ## Results
 (grade after the game)
+
+## Result pick 5 (12/25): WIN. M. Harrison Jr. OVER 28.5 rec yds hit with 66.0 (HOU 17, PHI 13 final). Balance $16,400, 15 picks remain, ends in 42 days.
