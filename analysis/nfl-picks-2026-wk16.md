@@ -55,3 +55,27 @@ FD board (Unabated, delayed 15 s+). Value tag: VALUE = at/past take-at, FAIR = p
 Either pairs (not on free feed, app price only): Marks or Collins 31.0% fair +223 take +287; Marks or Bigsby 29.1% +244/+312; Bigsby or Smith 15.3% +555/+686.
 Combos with a TNF leg: see out/ftd_combo_links_wk16.csv (all SHORT at FD product, all full_support). No 2+ TD combo has a TNF leg.
 Changes vs 3:23 PM prelim: Goedert, Dell, Boutte inactive. Marks first TD 18.6% -> 19.9%, Collins 9.0 -> 11.1, Bigsby 7.9 -> 9.2. Marks FD +500 -> +550 (now TAKE). Collins anytime +185 -> +190. Marks or Collins 27.6% -> 31.0%.
+
+## Christmas FINAL: GB @ CHI (Fri 12/25 1:00 PM, run 11:46 AM ET, game-day inactives POSTED)
+Inactive/out: CHI TE Colston Loveland (inactive), Kmet (reserve), Salvon Ahmed. GB Tucker Kraft (IR), Jayden Reed, Musgrave, MarShawn Lloyd, Kaleb Johnson. Jacobs (finger/illness) no designation, active. Odunze active (Tim's Underdog OVER 56.5 rec yds stands).
+
+| Market | Pick | Ours | Fair | Take-at | FD | Tag | Link |
+|---|---|---|---|---|---|---|---|
+| First TD | D'Andre Swift | 16.2% | +519 | +643 | +550 | SHORT FAIR | https://www.gambly.com/deeplink/odds/2/30241384141/_?utm_campaign=timwilliams |
+| First TD | Josh Jacobs | 12.2% | +721 | +886 | +550 | SHORT BELOW FAIR | https://www.gambly.com/deeplink/odds/2/30241384171/_?utm_campaign=timwilliams |
+| First TD | Kyle Monangai | 9.8% | +925 | +1131 | +750 | SHORT BELOW FAIR | https://www.gambly.com/deeplink/odds/2/30241384152/_?utm_campaign=timwilliams |
+| First TD | Rome Odunze | 8.1% | +1140 | +1388 | +1000 | SHORT BELOW FAIR | https://www.gambly.com/deeplink/odds/2/30241384159/_?utm_campaign=timwilliams |
+| First TD | Christian Watson | 7.8% | +1181 | +1437 | +850 | SHORT BELOW FAIR | https://www.gambly.com/deeplink/odds/2/30241384175/_?utm_campaign=timwilliams |
+| Anytime | Josh Jacobs (Play) | 60.5% | -153 | -128 | -135 | SHORT FAIR | https://www.gambly.com/deeplink/odds/2/30241335586/0.500?utm_campaign=timwilliams |
+| Anytime | D'Andre Swift (Play) | 50.3% | -101 | +119 | -105 | SHORT BELOW FAIR | https://www.gambly.com/deeplink/odds/2/30241335579/0.500?utm_campaign=timwilliams |
+| Anytime | Kyle Monangai (Small) | 39.4% | +154 | +185 | +120 | SHORT BELOW FAIR | https://www.gambly.com/deeplink/odds/2/30241335580/0.500?utm_campaign=timwilliams |
+| Anytime | Christian Watson | 32.4% | +208 | +250 | +120 | SKIP (WR needs +250; mkt higher) | https://www.gambly.com/deeplink/odds/2/30241335587/0.500?utm_campaign=timwilliams |
+| 2+ TD | Josh Jacobs | 23.8% | +320 | +404 | +470 | TAKE VALUE (mkt DISAGREE) | https://www.gambly.com/deeplink/odds/2/30241335801/1.5?utm_campaign=timwilliams |
+| 2+ TD | D'Andre Swift | 15.6% | +543 | +672 | +600 | SHORT FAIR | https://www.gambly.com/deeplink/odds/2/30241335800/1.5?utm_campaign=timwilliams |
+
+Either pairs (app price only): Swift or Jacobs 28.3% fair +253 take +324; Swift or Monangai 25.9% +286/+363; Jacobs or Watson 20.0% +400/+501.
+Combos with a GB@CHI leg: out/ftd_combo_links_wk16.csv (Swift + CMC est +3150 SHORT; Jacobs + K. Walker +3410 SHORT; Henry + Swift + CMC +18100 SHORT; Mixon + Gibbs + Hubbard + Swift +160288 TAKE).
+
+## Christmas PRELIM: BUF @ DEN (4:30) and LA @ SEA (8:15), inactives not posted
+- BUF@DEN first TD: Cook 13.7% fair +630 FD +400 (BELOW FAIR); J. Coleman 9.7% +932 FD +650; Allen 7.5% +1229 FD +550; Harvey 6.2% +1525 FD +2000 (TAKE). Anytime: Harvey 37% FD +220 TAKE (Tim's parlay leg, active); Cook -170, Coleman -125, Allen -140 all short. 2+ TD: Cook 21.7% +360 FD +350; Coleman 18.3% +447 FD +480.
+- LA@SEA: model has Joe Mixon SEA 18.4% first TD but FD +1200 first TD / +320 anytime, and he has no anytime row in the shortlist (no 2026 SEA usage). Market treats Wilson / JSN as the lead. Kyren 9.9% first TD FD +1400, anytime FD +270 (we 38%, DISAGREE), Corum FD +600 first TD / +130 anytime: market expects Corum to lead. Verify LAR backfield and Mixon role at the 7:05 final. Charbonnet Out.
