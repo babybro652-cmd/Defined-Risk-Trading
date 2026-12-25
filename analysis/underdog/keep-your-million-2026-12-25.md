@@ -82,3 +82,6 @@ About 60%: last 3 as the lead back 69, 76, 82 on 18-22 carries; MarShawn Lloyd a
 Other looks (2026 logs W1-15): Burden rec 53.5 over 9/14 (56%, gains targets with Kmet/Loveland/Reed out),
 Love pass 266.5 over 9/14 (56%), Odunze 56.5 kept off (Tim's Streaks pick), Golden 72.5 and Watson 75.5 boom-bust,
 Savion Williams 35.5 under 7/9 (but Reed out raises his role), Loveland 27.5 skipped (inactive).
+
+## Result pick 6: WIN. Roush OVER 7.5 rec yds (GB@CHI). Balance $10,500 (Tim 12/25 ~4:35 PM).
+## Pick 7: OVER James Cook rush yds 92.5 (BUF@DEN 4:30). ~58% -> Over $6,100 / Under $4,400 of $10,500.
