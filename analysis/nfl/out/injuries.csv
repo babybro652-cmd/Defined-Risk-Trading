@@ -1,11 +1,11 @@
 Player,Team,Pos,Status,Injury,Last updated,Est. return,Note
-Amon-Ra St. Brown,DET,WR,Questionable,Ribs Fracture,2026-12-25,2026-12-28,St. Brown (ribs) was listed as limited on Friday's practice estimate.
+Amon-Ra St. Brown,DET,WR,Questionable,Ribs Fracture,2026-12-26,2026-12-28,"Head coach Dan Cambpell told reporters that St. Brown (ribs) will participate in Saturday's walkthrough practice, Nolan Bianchi of The Detroit News reports."
 Bijan Robinson,ATL,RB,Out,Knee,2026-12-25,2027-01-03,"Robinson (knee) has been ruled out for Sunday's game against the Buccaneers, Will McFadden of the Falcons' official site reports."
 Bucky Irving,TB,RB,Out,Personal,2026-12-25,2027-01-03,"Irving (personal/ankle) has been ruled out for Sunday's game in Atlanta, Scott Smith of the Buccaneers' official site reports."
 Carnell Tate,TEN,WR,Out,Ankle Sprain,2026-12-25,2027-01-03,"Tate (ankle) has been ruled out for Sunday's game against the Raiders, Jim Wyatt of the Titans' official site reports."
 Case Keenum,CHI,QB,Out (inactive),Coach's Decision,2026-12-25,2027-01-03,Keenum (coach's decision) is inactive but will serve as the Bears' emergency third quarterback against the Packers on Friday.
-Chase Brown,CIN,RB,Questionable,Left Ankle Sprain,2026-12-24,2026-12-26,Brown (ankle) is listed as questionable for Saturday's game against the Colts.
-Colbie Young,CIN,WR,Questionable,Ribs,2026-12-24,2026-12-26,Young (ribs) is listed as questionable for Saturday's game against the Colts.
+Chase Brown,CIN,RB,Out,Left Ankle Sprain,2026-12-26,2026-12-31,"Brown (ankle) is inactive for Saturday's game against the Colts, Mike Petraglia of CLNSCincy.com reports."
+Colbie Young,CIN,WR,Out,Ribs,2026-12-26,2026-12-26,inactive
 DJ Moore,BUF,WR,Questionable,Left Knee,2026-12-26,2027-01-03,"Moore said after Friday's 24-20 win at Denver that the Bills will ""get more detail"" on the left knee injury that he suffered during that contest, Terrin Waack o"
 Dalton Kincaid,BUF,TE,Questionable,Leg,2026-12-26,2027-01-03,questionable
 Darius Cooper,PHI,WR,Out,Knee,2026-12-24,2027-01-03,inactive
@@ -29,7 +29,7 @@ Marlin Klein,HOU,TE,Out,Concussion Concussion,2026-12-24,2027-01-04,Klein (concu
 Mason Rudolph,PIT,QB,Out,Right Hamstring Strain,2026-12-23,2027-01-16,"The Steelers are expecting Rudolph (hamstring) to miss the remainder of the regular season, Ian Rapoport of NFL Network reports."
 Michael Mayer,LV,TE,Out,Knee,2026-12-25,2027-01-03,"Head coach Klint Kubiak ruled out Mayer (knee) for Sunday's contest against the Titans, Heidi Fang of the Las Vegas Review-Journal reports."
 Mike Evans,SF,WR,Out,Achilles Tendinitis,2026-12-25,2027-01-03,"Evans (Achilles) has been ruled out for Sunday's game at Kansas City, Matt Maiocco of NBC Sports Bay Area reports."
-Pat Freiermuth,PIT,TE,Questionable,Knee,2026-12-25,2026-12-27,Freiermuth (knee/hamstring) is listed as questionable for Sunday's game against the Panthers after missing practice all week.
+Pat Freiermuth,PIT,TE,Out,Knee,2026-12-26,2027-01-03,"Freiermuth (knee/hamstring) has been downgraded from questionable to out for Sunday's game against the Panthers, Burt Lauten of the Steelers' official site repo"
 Puka Nacua,LAR,WR,IR,Right Knee - MCL Surgery,2026-12-14,2027-02-15,"Nacua (knee/toe) had his three-game suspension lifted Monday and remains on injured reserve, Aaron Wilson of KPRC 2 Houston reports."
 Rashod Bateman,BAL,WR,Out,Personal,2026-12-21,2027-02-15,"Bateman was indicted Friday by a Georgia grand jury in a domestic case stemming from a June incident, Jamison Hensley of ESPN.com reports."
 Rhamondre Stevenson,NE,RB,Questionable,Knee,2026-12-25,2026-12-27,Stevenson (knee) is listed as questionable for Sunday's contest against the Jets.
@@ -113,7 +113,7 @@ Dalton Schultz,HOU,TE,Active,,,,
 Dameon Pierce,PHI,RB,Active,,,,
 Daniel Bellinger,TEN,TE,Active,,,,
 Daniel Jones,IND,QB,Active,,,,
-Darnell Washington,PIT,TE,Active,,,,
+Darnell Washington,PIT,TE,Active,,2026-12-26,,"Washington will be the Steelers' top tight end against the Panthers on Sunday due to the absence of Pat Freiermuth (knee/hamstring), Chris Halicke of DKPittsbur"
 David Montgomery,HOU,RB,Active,,,,
 Davis Allen,LAR,TE,Active,,,,
 Dawson Knox,BUF,TE,Active,,,,
@@ -165,7 +165,7 @@ Jacoby Brissett,BAL,QB,Active,,,,
 Jacory Croskey-Merritt,WSH,RB,Active,,,,
 Jadarian Price,SEA,RB,Active,,,,
 Jahan Dotson,ATL,WR,Active,,2026-12-25,,Dotson and the rest of the Falcons' pass catchers will operate in elevated roles against the Buccaneers on Sunday due to the absence of Drake London (concussion
-Jahdae Walker,CHI,WR,Active,,2026-12-23,,Walker finished with one reception (one target) for 39 yards in Saturday's 34-28 loss to the Bills.
+Jahdae Walker,CHI,WR,Active,,,,
 Jahmyr Gibbs,DET,RB,Active,,2026-12-21,,Gibbs (ankle) rushed 26 times for 133 yards and two touchdowns in Sunday's 27-24 win over the Vikings. He added three catches for 19 yards on four targets.
 Jakobi Meyers,JAX,WR,Active,,,,
 Jaleel McLaughlin,CLE,RB,Active,,,,

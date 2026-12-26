@@ -1,21 +1,21 @@
 Type,Legs,Combo,Games,Hit,Fair,Take at,Stake
-First TD,2,Joe Mixon SEA + Jahmyr Gibbs DET,LA@SEA / NYG@DET,3.36%,+2878,+3473,0.10
-First TD,2,Chuba Hubbard CAR + Derrick Henry BAL,CAR@PIT / CLE@BAL,3.20%,+3025,+3650,0.10
-First TD,2,D'Andre Swift CHI + Christian McCaffrey SF,GB@CHI / SF@KC,2.54%,+3830,+4616,0.10
-First TD,2,Josh Jacobs GB + Kenneth Walker III KC,GB@CHI / SF@KC,1.40%,+7019,+8443,0.10
-First TD,2,Amon-Ra St. Brown DET (Q) + Zay Flowers BAL,NYG@DET / CLE@BAL,1.06%,+9367,+11261,0.10
-First TD,2,Kyren Williams LA + Tetairoa McMillan CAR,LA@SEA / CAR@PIT,0.89%,+11103,+13343,0.10
-First TD,3,Joe Mixon SEA + Jahmyr Gibbs DET + Chuba Hubbard CAR,LA@SEA / NYG@DET / CAR@PIT,0.61%,+16226,+19491,0.10
-First TD,3,Derrick Henry BAL + D'Andre Swift CHI + Christian McCaffrey SF,CLE@BAL / GB@CHI / SF@KC,0.45%,+22295,+26774,0.10
-First TD,3,Zay Flowers BAL + Josh Jacobs GB + Kenneth Walker III KC,CLE@BAL / GB@CHI / SF@KC,0.15%,+67541,+81069,0.10
-First TD,3,Kyren Williams LA + Amon-Ra St. Brown DET (Q) + Tetairoa McMillan CAR,LA@SEA / NYG@DET / CAR@PIT,0.09%,+111521,+133845,0.10
-First TD,4,Joe Mixon SEA + Jahmyr Gibbs DET + Chuba Hubbard CAR + Derrick Henry BAL,LA@SEA / NYG@DET / CAR@PIT / CLE@BAL,0.11%,+92938,+111545,0.10
-First TD,4,Joe Mixon SEA + Jahmyr Gibbs DET + Chuba Hubbard CAR + D'Andre Swift CHI,LA@SEA / NYG@DET / CAR@PIT / GB@CHI,0.10%,+100978,+121193,0.10
-First TD,4,Amon-Ra St. Brown DET (Q) + Zay Flowers BAL + D'Andre Swift CHI + Christian McCaffrey SF,NYG@DET / CLE@BAL / GB@CHI / SF@KC,0.03%,+371946,+446356,0.10
-First TD,4,Kyren Williams LA + Tetairoa McMillan CAR + Josh Jacobs GB + Kenneth Walker III KC,LA@SEA / CAR@PIT / GB@CHI / SF@KC,0.01%,+797403,+956903,0.10
-2+ TDs,2,Christian McCaffrey 2+ TDs + Jahmyr Gibbs 2+ TDs,SF@KC / NYG@DET,9.45%,+958,+1170,0.10
-2+ TDs,2,Christian McCaffrey 2+ TDs + Javonte Williams 2+ TDs,SF@KC / JAX@DAL,7.95%,+1157,+1409,0.10
-2+ TDs,2,Jahmyr Gibbs 2+ TDs + Javonte Williams 2+ TDs,NYG@DET / JAX@DAL,7.45%,+1242,+1511,0.10
-2+ TDs,2,Christian McCaffrey 2+ TDs + Bhayshul Tuten 2+ TDs (Q),SF@KC / JAX@DAL,6.06%,+1551,+1881,0.10
-2+ TDs,2,Kenneth Walker III 2+ TDs + Javonte Williams 2+ TDs,SF@KC / JAX@DAL,4.40%,+2171,+2625,0.10
-2+ TDs,2,Cam Skattebo 2+ TDs + Bhayshul Tuten 2+ TDs (Q),NYG@DET / JAX@DAL,2.38%,+4102,+4943,0.10
+First TD,2,Jahmyr Gibbs DET + Chuba Hubbard CAR,NYG@DET / CAR@PIT,3.30%,+2931,+3537,0.10
+First TD,2,Derrick Henry BAL + Christian McCaffrey SF,CLE@BAL / SF@KC,2.86%,+3394,+4093,0.10
+First TD,2,Ja'Marr Chase CIN + Tony Pollard TEN,CIN@IND / TEN@LV,2.37%,+4111,+4953,0.10
+First TD,2,Jonathan Taylor IND + Ashton Jeanty LV,CIN@IND / TEN@LV,1.79%,+5487,+6605,0.10
+First TD,2,Zay Flowers BAL + Kenneth Walker III KC,CLE@BAL / SF@KC,1.24%,+7985,+9602,0.10
+First TD,2,Amon-Ra St. Brown DET (Q) + Tetairoa McMillan CAR,NYG@DET / CAR@PIT,0.99%,+9963,+11975,0.10
+First TD,3,Jahmyr Gibbs DET + Chuba Hubbard CAR + Derrick Henry BAL,NYG@DET / CAR@PIT / CLE@BAL,0.58%,+17162,+20615,0.10
+First TD,3,Christian McCaffrey SF + Ja'Marr Chase CIN + Tony Pollard TEN,SF@KC / CIN@IND / TEN@LV,0.39%,+25732,+30899,0.10
+First TD,3,Kenneth Walker III KC + Jonathan Taylor IND + Ashton Jeanty LV,SF@KC / CIN@IND / TEN@LV,0.21%,+47304,+56785,0.10
+First TD,3,Amon-Ra St. Brown DET (Q) + Tetairoa McMillan CAR + Zay Flowers BAL,NYG@DET / CAR@PIT / CLE@BAL,0.10%,+95797,+114977,0.10
+First TD,4,Jahmyr Gibbs DET + Chuba Hubbard CAR + Derrick Henry BAL + Christian McCaffrey SF,NYG@DET / CAR@PIT / CLE@BAL / SF@KC,0.09%,+105808,+126989,0.10
+First TD,4,Jahmyr Gibbs DET + Chuba Hubbard CAR + Derrick Henry BAL + Ja'Marr Chase CIN,NYG@DET / CAR@PIT / CLE@BAL / CIN@IND,0.09%,+111706,+134067,0.10
+First TD,4,Zay Flowers BAL + Kenneth Walker III KC + Ja'Marr Chase CIN + Tony Pollard TEN,CLE@BAL / SF@KC / CIN@IND / TEN@LV,0.03%,+340334,+408421,0.10
+First TD,4,Amon-Ra St. Brown DET (Q) + Tetairoa McMillan CAR + Jonathan Taylor IND + Ashton Jeanty LV,NYG@DET / CAR@PIT / CIN@IND / TEN@LV,0.02%,+562152,+674602,0.10
+2+ TDs,2,Christian McCaffrey 2+ TDs + Jahmyr Gibbs 2+ TDs,SF@KC / NYG@DET,9.22%,+985,+1202,0.10
+2+ TDs,2,Christian McCaffrey 2+ TDs + Javonte Williams 2+ TDs,SF@KC / JAX@DAL,7.64%,+1209,+1471,0.10
+2+ TDs,2,Jahmyr Gibbs 2+ TDs + Javonte Williams 2+ TDs,NYG@DET / JAX@DAL,7.34%,+1263,+1536,0.10
+2+ TDs,2,Christian McCaffrey 2+ TDs + Bhayshul Tuten 2+ TDs,SF@KC / JAX@DAL,6.26%,+1498,+1817,0.10
+2+ TDs,2,Kenneth Walker III 2+ TDs + Javonte Williams 2+ TDs,SF@KC / JAX@DAL,4.28%,+2236,+2703,0.10
+2+ TDs,2,Cam Skattebo 2+ TDs + Bhayshul Tuten 2+ TDs,NYG@DET / JAX@DAL,2.52%,+3865,+4658,0.10

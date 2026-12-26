@@ -147,3 +147,30 @@ Runs: `build_tracker.py --week 15 --slate 16 --injuries-only` (Injuries, Week Sh
 - Receptions (track only, all SHORT except Chase Brown o3.5 +112 TAKE, est 58%): Diggs o3.5 -158 est 65%, Jefferson o6.5 -148 est 49%.
 - Tim's live bets: KYM pick 8 Diggs OVER 39.5 rec yds: Diggs Active, no designation; Burks Out adds WR targets; MIN is stingy vs WR catches (rank 28 of 32, #1 = softest). Our model: 4.5 rec avg, 65% for 4+ catches.
   Streaks Odunze Higher 56.5 rec yds: L (2 rec, 16 yds, 1 TD). Value parlays: Harvey and Kyren ATD both L; only #5 (CMC + Dobbins + Vele) alive.
+
+## FINAL: CIN @ IND (Sat 12/26 4:30 PM), built ~3:30 PM ET after inactives (game-day roster posted)
+
+Inactives / out: CIN Chase Brown (ankle, Perine starts), Colbie Young (ribs), Mitchell Tinsley; IND Alec Pierce (IR),
+Drew Ogletree, DJ Giddens. Burrow ACTIVE, starting (not on the inactive list, no designation). IND QB: Anthony Richardson.
+
+First TD (our %, fair / take-at, FD, tag):
+- Jonathan Taylor 13.5% +639/+786, FD +800 TAKE (VALUE), mkt DISAGREE (books +883). https://www.gambly.com/deeplink/odds/2/30319806363/_?utm_campaign=timwilliams
+- Tyler Warren (TE) 5.4% +1739/+2107, FD +2200 TAKE (VALUE). https://www.gambly.com/deeplink/odds/2/30319806369/_?utm_campaign=timwilliams
+- Ja'Marr Chase 15.4% +548/+677, FD +430 SHORT (BELOW FAIR). https://www.gambly.com/deeplink/odds/2/30319806379/_?utm_campaign=timwilliams
+- Tee Higgins 11.5% +771/+946, FD +600 SHORT (BELOW FAIR). https://www.gambly.com/deeplink/odds/2/30319806378/_?utm_campaign=timwilliams
+- Samaje Perine 11.3% +783/+960, FD +430 SHORT (BELOW FAIR). https://www.gambly.com/deeplink/odds/2/30319806374/_?utm_campaign=timwilliams
+
+Anytime TD:
+- Mike Gesicki (TE) 31.6% +216/+260, FD +270 TAKE (VALUE). https://www.gambly.com/deeplink/odds/2/30319113868/0.500?utm_campaign=timwilliams
+- Jonathan Taylor (Play) 53.9% -117/+103, FD -130 SHORT (BELOW FAIR). https://www.gambly.com/deeplink/odds/2/30319113858/0.500?utm_campaign=timwilliams
+- Samaje Perine 39.0% +156/+188, FD -195 SHORT (BELOW FAIR, mkt 58%). https://www.gambly.com/deeplink/odds/2/30319113869/0.500?utm_campaign=timwilliams
+- Higgins -125 / Chase -200 / Warren +220: WR/TE under +250, skip.
+
+2+ TDs: Taylor 18.2% +449/+559, FD +480 FAIR. https://www.gambly.com/deeplink/odds/2/30319114066/1.5?utm_campaign=timwilliams
+Chase 11.1% +801, FD +290 BELOW FAIR (skip).
+
+Either pairs (app price only): Chase or Taylor 29.0% +245/+314; Chase or Higgins 26.9% +272/+346; Taylor or Warren 19.0% +427/+532.
+
+Boost SGP leg check: Brown out and Burrow active change nothing in the legs. Recent form: game 7+ TDs CIN 1 of last 5 / 4 of 10,
+IND 1 of 5 / 2 of 10 (cold). Taylor 50+ rush: last 5 (old to new) 83, 21, 133, 107, 16 = 3/5; last 10 6/10 (2 misses in last 5).
+Warren rec last 5 (old to new) 2, 1, 6, 3, 8 = under 4.5 3/5; last 10 played 5/10.
