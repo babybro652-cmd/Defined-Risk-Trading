@@ -299,6 +299,14 @@
    "note": "104 starts"
   },
   {
+   "player": "Derrick Jones Jr.",
+   "team": "DEN",
+   "game": "DEN @ GS",
+   "market": "3+ threes",
+   "p": 0.222,
+   "note": "69 starts"
+  },
+  {
    "player": "Nikola Jokic",
    "team": "DEN",
    "game": "DEN @ GS",
@@ -337,6 +345,14 @@
    "market": "3+ threes",
    "p": 0.2,
    "note": "30 starts"
+  },
+  {
+   "player": "Draymond Green",
+   "team": "GS",
+   "game": "DEN @ GS",
+   "market": "3+ threes",
+   "p": 0.119,
+   "note": "90 starts"
   }
  ]
 }

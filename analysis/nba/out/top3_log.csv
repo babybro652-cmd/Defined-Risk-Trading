@@ -872,9 +872,9 @@ date,game,rank,player,p,result,odds,pnl_1,tip_raw,tip_cal,team,p_raw,rule_pass,f
 2026-12-23,UTAH @ NY,1,Karl-Anthony Towns,0.1505,L,,-1.0,0.341,0.4184,NY,0.1406,N,700,Mikal Bridges,NY
 2026-12-23,UTAH @ NY,2,Jalen Brunson,0.1414,L,,-1.0,0.341,0.4184,NY,0.1338,N,500,Mikal Bridges,NY
 2026-12-23,UTAH @ NY,3,Lauri Markkanen,0.1215,L,,-1.0,0.659,0.5816,UTAH,0.128,N,700,Mikal Bridges,NY
-2026-12-25,DEN @ GS,1,Nikola Jokic,0.1903,,,,0.7811,0.6539,DEN,0.2077,Y,380,,
-2026-12-25,DEN @ GS,2,Jamal Murray,0.1252,,,,0.7811,0.6539,DEN,0.1347,Y,450,,
-2026-12-25,DEN @ GS,3,Cameron Johnson,0.105,,,,0.7811,0.6539,DEN,0.1129,Y,900,,
+2026-12-25,DEN @ GS,1,Nikola Jokic,0.1939,,,,0.7811,0.6539,DEN,0.2117,Y,380,,
+2026-12-25,DEN @ GS,2,Jamal Murray,0.1295,,,,0.7811,0.6539,DEN,0.1392,Y,470,,
+2026-12-25,DEN @ GS,3,Cameron Johnson,0.1079,,,,0.7811,0.6539,DEN,0.116,Y,950,,
 2026-12-25,MIA @ BOS,1,Bam Adebayo,0.2243,,,,0.7686,0.6457,MIA,0.2448,Y,500,,
 2026-12-25,MIA @ BOS,2,Giannis Antetokounmpo,0.134,,,,0.7686,0.6457,MIA,0.1439,Y,440,,
 2026-12-25,MIA @ BOS,3,Paul George,0.1224,,,,0.2314,0.3543,BOS,0.1098,Y,700,,
