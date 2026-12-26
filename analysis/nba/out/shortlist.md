@@ -2,7 +2,6 @@
 
 Tip winner scores first 66% (25-26).
 
-- **First basket: Anthony Davis** (WSH vs POR 1:00). Est 17% (fair +490; old model 12%; tip jumper x1.2 if his team wins the tip; chain model): WSH scores first 50%; first pts 5/20 and first shot 7/20 starts 25-26, 9/26 26-27, first 3 FGA 0.89 per start, FG 52%; POR vs F x1.10; Day-To-Day
 - **First basket: Devin Booker** (PHX @ DAL 8:00). Est 16% (fair +521; old model 14%; chain model): PHX scores first 51%; first pts 19/67 and first shot 12/67 starts 25-26, 9/30 26-27, first 3 FGA 0.80 per start, FG 45%; DAL vs G x0.96
 - **First basket: Zach Edey** (MEM @ LAC 10:30). Est 16% (fair +525; old model 13%; tip jumper x1.2 if his team wins the tip; chain model): MEM scores first 52%; first pts 1/11 and first shot 1/11 starts 25-26, 8/26 26-27, first 3 FGA 0.51 per start, FG 57%; LAC vs C x0.88
 - **First basket: Norman Powell** (CHI vs DET 8:00). Est 15% (fair +572; old model 11%; chain model): CHI scores first 54%; first pts 13/52 and first shot 16/52 starts 25-26, 3/20 26-27, first 3 FGA 0.76 per start, FG 45%; DET vs G x0.93; Jalen Smith out (26% share spread to the rest)
@@ -10,10 +9,11 @@ Tip winner scores first 66% (25-26).
 - **First basket: Cedric Coward** (MEM @ LAC 10:30). Est 14% (fair +618; old model 11%; chain model): MEM scores first 52%; first pts 10/47 and first shot 15/47 starts 25-26, 7/31 26-27, first 3 FGA 0.69 per start, FG 47%; LAC vs F x1.13
 - **First basket: Julius Randle** (BKN vs NO 6:00). Est 14% (fair +619; old model 11%; chain model): BKN scores first 52%; first pts 14/79 and first shot 22/79 starts 25-26, 7/30 26-27, first 3 FGA 0.79 per start, FG 48%; NO vs F x1.05
 - **First basket: Ivica Zubac** (IND @ UTAH 5:00). Est 14% (fair +625; old model 13%; tip jumper x1.2 if his team wins the tip; chain model): IND scores first 48%; first pts 17/47 and first shot 12/47 starts 25-26, 6/25 26-27, first 3 FGA 0.65 per start, FG 57%; UTAH vs C x1.02
+- **First basket: Jakob Poeltl** (TOR @ ORL 7:00). Est 13% (fair +646; old model 8%; tip jumper x1.2 if his team wins the tip; chain model): TOR scores first 50%; first pts 9/44 and first shot 5/44 starts 25-26, 4/22 26-27, first 3 FGA 0.44 per start, FG 61%; ORL vs C x1.04; Scottie Barnes out (25% share spread to the rest); Out
 - **Team first basket: Devin Booker** (PHX @ DAL). Model share of PHX's first points 30% (old 27%); raw 25-26 19/67, first shot 12/67, FG 45%
-- **Team first basket: Anthony Davis** (WSH vs POR). Model share of WSH's first points 30% (old 24%); raw 25-26 5/20, first shot 7/20, FG 52%
 - **Team first basket: Cooper Flagg** (DAL vs PHX). Model share of DAL's first points 28% (old 24%); raw 25-26 17/70, first shot 16/70, FG 48%; Kyrie Irving out (29% share spread to the rest)
 - **Team first basket: Norman Powell** (CHI vs DET). Model share of CHI's first points 27% (old 20%); raw 25-26 13/52, first shot 16/52, FG 45%; Jalen Smith out (26% share spread to the rest)
+- **Team first basket: Zach Edey** (MEM @ LAC). Model share of MEM's first points 27% (old 24%); raw 25-26 1/11, first shot 1/11, FG 57%
 - **Over 19.5 points: Devin Booker** (PHX @ DAL). Over 19.5 in 80% of starts (blend); last 5 starts 25-26: 37 31 30 22 34; fair -406 is shorter than -300, so take over 24.5 instead (55%, fair -124); singles only, never in a parlay
 - **Over 19.5 points: Deni Avdija** (POR @ WSH). Over 19.5 in 78% of starts (blend); last 5 starts 25-26: 25 35 29 26 26; fair -347 is shorter than -300, so take over 24.5 instead (49%, fair +103); singles only, never in a parlay
 - **Over 19.5 points: Pascal Siakam** (IND @ UTAH). Over 19.5 in 75% of starts (blend); last 5 starts 25-26: 30 25 30 11 20; singles only, never in a parlay
@@ -25,9 +25,9 @@ Tip winner scores first 66% (25-26).
 
 1st-shot pick = most likely to take and make (or draw FTs on) his team's first shot. 2nd-chance pick = most likely to score his team's first points after a miss (rebound, putback, FTs). Fair = his chance to score the GAME's first points (FanDuel first basket, FT included).
 
-- POR @ WSH 1:00: tip POR 50% (Donovan Clingan vs Anthony Davis); POR scores first 50%
-  - POR: 1st-shot pick Deni Avdija 12% (fair +761; scores on POR's first shot 11%); 2nd-chance pick Donovan Clingan 12% (fair +704; after a miss 15%)
-  - WSH: 1st-shot pick Anthony Davis 17% (fair +490; scores on WSH's first shot 14%); 2nd-chance pick Alex Sarr 10% (fair +902; after a miss 12%)
+- POR @ WSH 1:00: tip POR 56% (Donovan Clingan vs Alex Sarr); POR scores first 53%
+  - POR: 1st-shot pick Deni Avdija 12% (fair +709; scores on POR's first shot 11%); 2nd-chance pick Donovan Clingan 13% (fair +652; after a miss 15%)
+  - WSH: 1st-shot pick Alex Sarr 13% (fair +699; scores on WSH's first shot 10%); 2nd-chance pick AJ Dybantsa 11% (fair +831; after a miss 14%)
 - CHA @ ATL 3:30: tip CHA 51% (Ryan Kalkbrenner vs Onyeka Okongwu); CHA scores first 50%
   - CHA: 1st-shot pick Grayson Allen 13% (fair +694; scores on CHA's first shot 12%); 2nd-chance pick Brandon Miller 11% (fair +820; after a miss 13%)
   - ATL: 1st-shot pick Kingston Flemings 10% (fair +864; scores on ATL's first shot 11%); 2nd-chance pick Onyeka Okongwu 13% (fair +690; after a miss 14%)
@@ -54,7 +54,7 @@ Tip winner scores first 66% (25-26).
 
 Dunk/layup includes tip-ins and putbacks; 2pt jumper includes floaters and hooks (book rules vary). First points counts free throws; first basket is the first made FG (FanDuel). Sample: 1235 games 25-26, 458 games 26-27.
 
-- POR @ WSH 1:00: first points Dunk/layup 33% (+201), 2pt jumper 25% (+298), 3-pointer 27% (+269), Free throw 15% (+588); first basket Dunk/layup 39% (+155), 2pt jumper 29% (+250), 3-pointer 32% (+210)
+- POR @ WSH 1:00: first points Dunk/layup 34% (+197), 2pt jumper 25% (+304), 3-pointer 27% (+267), Free throw 14% (+598); first basket Dunk/layup 39% (+154), 2pt jumper 28% (+256), 3-pointer 33% (+208)
 - CHA @ ATL 3:30: first points Dunk/layup 43% (+134), 2pt jumper 22% (+358), 3-pointer 27% (+268), Free throw 8% (+1122); first basket Dunk/layup 46% (+118), 2pt jumper 24% (+317), 3-pointer 30% (+232)
 - IND @ UTAH 5:00: first points Dunk/layup 37% (+168), 2pt jumper 32% (+216), 3-pointer 24% (+319), Free throw 7% (+1283); first basket Dunk/layup 40% (+153), 2pt jumper 33% (+207), 3-pointer 28% (+260)
 - NO @ BKN 6:00: first points Dunk/layup 41% (+145), 2pt jumper 24% (+324), 3-pointer 26% (+287), Free throw 10% (+922); first basket Dunk/layup 43% (+132), 2pt jumper 25% (+302), 3-pointer 32% (+212)
@@ -71,8 +71,8 @@ Best player + method (fair price; bet only if the book pays more):
 - **Zach Edey first basket: Dunk/layup** (MEM @ LAC 10:30). Est 9.0% (fair +1005) = FB 16% x 57% if he scores first; his first-FG sample 22, made FGs 326
 - **Nic Claxton first basket: Dunk/layup** (CHI vs DET 8:00). Est 8.7% (fair +1052) = FB 13% x 68% if he scores first; his first-FG sample 18, made FGs 537
 - **Jakob Poeltl first basket: Dunk/layup** (TOR @ ORL 7:00). Est 8.6% (fair +1058) = FB 13% x 64% if he scores first; his first-FG sample 17, made FGs 556
+- **Donovan Clingan first basket: Dunk/layup** (POR @ WSH 1:00). Est 8.5% (fair +1079) = FB 13% x 64% if he scores first; his first-FG sample 29, made FGs 764
 - **Daniel Gafford first basket: Dunk/layup** (DAL vs PHX 8:00). Est 8.3% (fair +1102) = FB 11% x 78% if he scores first; his first-FG sample 32, made FGs 579
-- **Anthony Davis first basket: 2pt jumper** (WSH vs POR 1:00). Est 8.0% (fair +1158) = FB 17% x 47% if he scores first; his first-FG sample 24, made FGs 889
 
 ## StarTool check (side by side, no blend)
 
@@ -80,7 +80,7 @@ Best player + method (fair price; bet only if the book pays more):
 
 ## Tip-off
 
-- POR @ WSH 1:00 ET: Donovan Clingan vs Anthony Davis; away wins tip 50%, away scores first 50%; raw tip 50% (before the 12/13 calibration)
+- POR @ WSH 1:00 ET: Donovan Clingan vs Alex Sarr; away wins tip 56%, away scores first 53%; raw tip 62% (before the 12/13 calibration)
 - CHA @ ATL 3:30 ET: Ryan Kalkbrenner vs Onyeka Okongwu; away wins tip 51%, away scores first 50%; raw tip 52% (before the 12/13 calibration)
 - IND @ UTAH 5:00 ET: Ivica Zubac vs Jusuf Nurkic; away wins tip 43%, away scores first 48%; raw tip 36% (before the 12/13 calibration)
 - NO @ BKN 6:00 ET: Yves Missi vs Day'Ron Sharpe; away wins tip 44%, away scores first 48%; raw tip 38% (before the 12/13 calibration)

@@ -1258,7 +1258,7 @@ date,sport,model,game,market,pick,line,rank,inputs,model_p,fair,take_at,book_pri
 2026-12-26,NBA,nba_method,NO @ BKN,Method of first basket,Zion Williamson - Layup,,2,,0.0473,+2016,+2439,,,Pick,,,,live
 2026-12-26,NBA,nba_method,PHX @ DAL,Method of first basket,Devin Booker - Other,,1,,0.0914,+994,+1213,,,Pick,,,,live
 2026-12-26,NBA,nba_method,PHX @ DAL,Method of first basket,Cooper Flagg - Other,,2,,0.0582,+1619,+1963,,,Pick,,,,live
-2026-12-26,NBA,nba_method,POR @ WSH,Method of first basket,Anthony Davis - Other,,1,,0.0629,+1489,+1807,,,Pick,,,,live
+2026-12-26,NBA,nba_method,POR @ WSH,Method of first basket,Anthony Davis - Other,,1,Davis OUT 12:30 STEP 2,0.0629,+1489,+1807,,0,Dropped,Void,,,live
 2026-12-26,NBA,nba_method,POR @ WSH,Method of first basket,Deni Avdija - Layup,,2,,0.0540,+1750,+2120,,,Pick,,,,live
 2026-12-26,NBA,nba_method,TOR @ ORL,Method of first basket,Jakob Poeltl - Layup,,1,,0.0732,+1266,+1539,,,Pick,,,,live
 2026-12-26,NBA,nba_method,TOR @ ORL,Method of first basket,Desmond Bane - Three Point Field Goal,,2,,0.0578,+1629,+1975,,,Pick,,,,live
@@ -1293,9 +1293,9 @@ date,sport,model,game,market,pick,line,rank,inputs,model_p,fair,take_at,book_pri
 2026-12-26,NBA,nba_team_fb,PHX @ DAL,Team first basket,"#1: Devin Booker team first basket (PHX), 8:00 PM ET (fair +231, take +297; FT counts)",,1,team_share=0.302; old=0.313; inj=-,0.3022,+231,+297,+195,,Pick,,,,live
 2026-12-26,NBA,nba_team_fb,PHX @ DAL,Team first basket,"#2: Daniel Gafford team first basket (DAL), 8:00 PM ET (fair +381, take +477; FT counts)",,2,team_share=0.208; old=0.220; inj=-,0.2080,+381,+477,+280,,Pick,,,,live
 2026-12-26,NBA,nba_team_fb,PHX @ DAL,Team first basket,"#2: Miles Bridges team first basket (PHX), 8:00 PM ET (fair +417, take +521; FT counts)",,2,team_share=0.193; old=0.187; inj=-,0.1933,+417,+521,+320,,Pick,,,,live
-2026-12-26,NBA,nba_team_fb,POR @ WSH,Team first basket,"#1: Anthony Davis team first basket (WSH), 1:00 PM ET (fair +235, take +302; FT counts)",,1,team_share=0.298; old=0.338; inj=Day-To-Day,0.2984,+235,+302,+220,,Pick,,,,live
+2026-12-26,NBA,nba_team_fb,POR @ WSH,Team first basket,"#1: Anthony Davis team first basket (WSH), 1:00 PM ET (fair +235, take +302; FT counts)",,1,team_share=0.298; old=0.338; inj=Day-To-Day; Davis OUT 12:30 STEP 2,0.2984,+235,+302,+220,0,Dropped,Void,,,live
 2026-12-26,NBA,nba_team_fb,POR @ WSH,Team first basket,"#1: Ja Morant team first basket (POR), 1:00 PM ET (fair +326, take +411; FT counts)",,1,team_share=0.235; old=0.231; inj=-,0.2350,+326,+411,+240,,Pick,,,,live
-2026-12-26,NBA,nba_team_fb,POR @ WSH,Team first basket,"#2: Alex Sarr team first basket (WSH), 1:00 PM ET (fair +382, take +479; FT counts)",,2,team_share=0.207; old=0.199; inj=-,0.2073,+382,+479,+360,,Pick,,,,live
+2026-12-26,NBA,nba_team_fb,POR @ WSH,Team first basket,"#1: Alex Sarr team first basket (WSH), 1:00 PM ET (fair +310, take +392; FT counts)",,1,team_share=0.244; old=0.267; STEP 2 Davis out,0.2439,+310,+392,+310,,Pick,,,,live
 2026-12-26,NBA,nba_team_fb,POR @ WSH,Team first basket,"#2: Donovan Clingan team first basket (POR), 1:00 PM ET (fair +327, take +412; FT counts)",,2,team_share=0.234; old=0.250; inj=-,0.2344,+327,+412,+330,,Pick,,,,live
 2026-12-26,NBA,nba_team_fb,TOR @ ORL,Team first basket,"#1: Desmond Bane team first basket (ORL), 7:00 PM ET (fair +343, take +432; FT counts)",,1,team_share=0.226; old=0.234; inj=-,0.2257,+343,+432,+230,,Pick,,,,live
 2026-12-26,NBA,nba_team_fb,TOR @ ORL,Team first basket,"#1: RJ Barrett team first basket (TOR), 7:00 PM ET (fair +318, take +402; FT counts)",,1,team_share=0.239; old=0.247; inj=-,0.2392,+318,+402,+270,,Pick,,,,live
@@ -1305,3 +1305,4 @@ date,sport,model,game,market,pick,line,rank,inputs,model_p,fair,take_at,book_pri
 2026-12-26,NBA,nba_threes,DET @ CHI,Threes,Duncan Robinson 3+ threes (shortlist 63%),2.5,3,"shortlist blend; last10 old->new=1,1,3,3,1,3,3,5,5,2 (6/10); last5=3,3,5,5,2 (4/5, avg 3.6); season 15/23",0.6300,-170,-111,-132,,Pick,,,,live
 2026-12-26,NBA,nba_threes,IND @ UTAH,Threes,Lauri Markkanen 3+ threes (shortlist 62%; Q calf),2.5,4,"shortlist blend; last10 old->new=4,5,8,3,0,4,3,3,3,7 (9/10); last5=4,3,3,3,7 (5/5, avg 4.0); season 11/15",0.6200,-163,-107,-196,,Pick,,,,live
 2026-12-26,NBA,nba_threes,TOR @ ORL,Threes,Desmond Bane 3+ threes (shortlist 60%),2.5,5,"shortlist blend; last10 old->new=7,3,5,4,4,7,2,5,7,4 (9/10); last5=7,2,5,7,4 (4/5, avg 5.0); season 24/28",0.6000,-150,+100,-235,,Pick,,,,live
+2026-12-26,NBA,nba_team_fb,POR @ WSH,Team first basket,"#2: AJ Dybantsa team first basket (WSH), 1:00 PM ET (fair +326, take +411; FT counts)",,2,team_share=0.235; old=0.229; STEP 2 Davis out,0.2350,+326,+411,+280,,Pick,,,,live

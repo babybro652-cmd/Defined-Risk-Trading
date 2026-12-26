@@ -1,18 +1,146 @@
 {
-  "POR": {"five": ["Ja Morant", "Jayson Kent", "Toumani Camara", "Deni Avdija", "Donovan Clingan"]},
-  "WSH": {"five": ["Trae Young", "Kyshawn George", "AJ Dybantsa", "Anthony Davis", "Alex Sarr"]},
-  "CHA": {"five": ["Christian Anderson", "Grayson Allen", "Brandon Miller", "Naz Reid", "Ryan Kalkbrenner"]},
-  "ATL": {"five": ["Kingston Flemings", "Nickeil Alexander-Walker", "Dyson Daniels", "Luguentz Dort", "Onyeka Okongwu"]},
-  "IND": {"five": ["Andrew Nembhard", "Aaron Nesmith", "Jalen Slawson", "Pascal Siakam", "Ivica Zubac"]},
-  "UTAH": {"five": ["Keyonte George", "Ace Bailey", "Lauri Markkanen", "Jaren Jackson Jr.", "Jusuf Nurkic"]},
-  "NO": {"five": ["Jeremiah Fears", "Jalen Green", "Michael Porter Jr.", "Zion Williamson", "Yves Missi"]},
-  "BKN": {"five": ["Mikel Brown Jr.", "Trey Murphy III", "Danny Wolf", "Julius Randle", "Day'Ron Sharpe"]},
-  "TOR": {"five": ["Immanuel Quickley", "Jamal Shead", "RJ Barrett", "Allen Graves", "Jakob Poeltl"]},
-  "ORL": {"five": ["Jalen Suggs", "Desmond Bane", "Tristan da Silva", "Wendell Carter Jr.", "Nikola Vucevic"]},
-  "DET": {"five": ["Daniss Jenkins", "Isaiah Joe", "Duncan Robinson", "Ausar Thompson", "John Collins"]},
-  "CHI": {"five": ["Josh Giddey", "Norman Powell", "Isaac Okoro", "Matas Buzelis", "Nic Claxton"]},
-  "PHX": {"five": ["Dejounte Murray", "Devin Booker", "Ryan Dunn", "Miles Bridges", "Khaman Maluach"]},
-  "DAL": {"five": ["Cooper Flagg", "Caleb Martin", "Zaccharie Risacher", "Morez Johnson Jr.", "Daniel Gafford"]},
-  "MEM": {"five": ["Cam Spencer", "Cedric Coward", "Jaylen Wells", "Kris Murray", "Zach Edey"]},
-  "LAC": {"five": ["Keaton Wagler", "Brandon Ingram", "Kobe Sanders", "Aaron Gordon", "Brook Lopez"]}
+ "POR": {
+  "five": [
+   "Ja Morant",
+   "Jayson Kent",
+   "Toumani Camara",
+   "Deni Avdija",
+   "Donovan Clingan"
+  ]
+ },
+ "WSH": {
+  "five": [
+   "Trae Young",
+   "Bilal Coulibaly",
+   "AJ Dybantsa",
+   "Will Riley",
+   "Alex Sarr"
+  ]
+ },
+ "CHA": {
+  "five": [
+   "Christian Anderson",
+   "Grayson Allen",
+   "Brandon Miller",
+   "Naz Reid",
+   "Ryan Kalkbrenner"
+  ]
+ },
+ "ATL": {
+  "five": [
+   "Kingston Flemings",
+   "Nickeil Alexander-Walker",
+   "Dyson Daniels",
+   "Luguentz Dort",
+   "Onyeka Okongwu"
+  ]
+ },
+ "IND": {
+  "five": [
+   "Andrew Nembhard",
+   "Aaron Nesmith",
+   "Jalen Slawson",
+   "Pascal Siakam",
+   "Ivica Zubac"
+  ]
+ },
+ "UTAH": {
+  "five": [
+   "Keyonte George",
+   "Ace Bailey",
+   "Lauri Markkanen",
+   "Jaren Jackson Jr.",
+   "Jusuf Nurkic"
+  ]
+ },
+ "NO": {
+  "five": [
+   "Jeremiah Fears",
+   "Jalen Green",
+   "Michael Porter Jr.",
+   "Zion Williamson",
+   "Yves Missi"
+  ]
+ },
+ "BKN": {
+  "five": [
+   "Mikel Brown Jr.",
+   "Trey Murphy III",
+   "Danny Wolf",
+   "Julius Randle",
+   "Day'Ron Sharpe"
+  ]
+ },
+ "TOR": {
+  "five": [
+   "Immanuel Quickley",
+   "Jamal Shead",
+   "RJ Barrett",
+   "Allen Graves",
+   "Jakob Poeltl"
+  ]
+ },
+ "ORL": {
+  "five": [
+   "Jalen Suggs",
+   "Desmond Bane",
+   "Tristan da Silva",
+   "Wendell Carter Jr.",
+   "Nikola Vucevic"
+  ]
+ },
+ "DET": {
+  "five": [
+   "Daniss Jenkins",
+   "Isaiah Joe",
+   "Duncan Robinson",
+   "Ausar Thompson",
+   "John Collins"
+  ]
+ },
+ "CHI": {
+  "five": [
+   "Josh Giddey",
+   "Norman Powell",
+   "Isaac Okoro",
+   "Matas Buzelis",
+   "Nic Claxton"
+  ]
+ },
+ "PHX": {
+  "five": [
+   "Dejounte Murray",
+   "Devin Booker",
+   "Ryan Dunn",
+   "Miles Bridges",
+   "Khaman Maluach"
+  ]
+ },
+ "DAL": {
+  "five": [
+   "Cooper Flagg",
+   "Caleb Martin",
+   "Zaccharie Risacher",
+   "Morez Johnson Jr.",
+   "Daniel Gafford"
+  ]
+ },
+ "MEM": {
+  "five": [
+   "Cam Spencer",
+   "Cedric Coward",
+   "Jaylen Wells",
+   "Kris Murray",
+   "Zach Edey"
+  ]
+ },
+ "LAC": {
+  "five": [
+   "Keaton Wagler",
+   "Brandon Ingram",
+   "Kobe Sanders",
+   "Aaron Gordon",
+   "Brook Lopez"
+  ]
+ }
 }
