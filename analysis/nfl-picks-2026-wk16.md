@@ -103,3 +103,30 @@ Either pairs (not on free feed, app price only): Cook or Coleman 23.6% fair +323
 Combos: no week 16 combo (first TD or 2+ TD) has a BUF@DEN leg; none built.
 Changes vs prelim: Cook first TD 13.7% -> 14.0%, Allen 7.5 -> 7.7, Moore up to 7.7. Harvey first TD FD +2000 -> +1800 (now SHORT, still past fair). Cook 2+ TD FD +350 -> +340, Coleman +480 -> +470; Cook ATD -170 -> -165, Coleman -125 -> -130.
 Files: only BUF@DEN rows changed in first_td_wk16.csv, first_td_either_wk16.csv, td2_wk16.csv, nfl_track.csv, market_check.csv, bet_links_nfl_2026-12-25.md. Combos files left as they were.
+
+## Christmas FINAL: LA @ SEA (Fri 12/25 8:15 PM, run 7:10 PM ET, game-day inactives POSTED)
+QBs: LA Matthew Stafford, SEA Sam Darnold. Skill inactives/out: SEA RB Zach Charbonnet (Out, inactive), WR Irv Charles (inactive), RB Jadarian Price / George Holani (reserve), TE Elijah Arroyo (reserve), WR Jake Bobo (reserve). LA: WR Puka Nacua (IR), WR Davante Adams (IR), WR Brennan Presley (inactive), TEs Davis Allen / Terrance Ferguson (reserve), WR Jordan Whittington (reserve). Kyren Williams ACTIVE.
+SEA backfield (ESPN depth, game roster): RB1 Emanuel Wilson (active), RB2 Joe Mixon (active, no snaps since 2024 HOU), RB3 Velus Jones Jr. Wilson as lead back in 2026: 92, 81, 61, 52, 100 rush yds (4 of 5 over 48.5); as Charbonnet's backup wks 13-15: 87, 72, 49.
+LA backfield: Corum lead (27 car wk15, 11, 19, 32), Kyren 6, 6, 4 car the last 3 weeks. Market prices Corum ATD +135 vs Kyren +280.
+HAND CHECK: the model gave Mixon 18.5% first TD off his 2024 HOU usage (stale). Final rows rebuilt with --out "Joe Mixon" (his share spread to the team). Official model rows kept in scratch only. Our LA split (Kyren > Corum) uses season-long usage and lags the last 4 weeks: treat Kyren TAKE prices as small-stake leans.
+KYM pick 7 (locked): Wilson OVER 48.5 rush. Wilson active and RB1. Risk: Mixon active, could take early-down work.
+
+| Market | Pick | Ours | Fair | Take-at | FD | Tag | Link |
+|---|---|---|---|---|---|---|---|
+| First TD | Kyren Williams | 10.0% | +903 | +1104 | +1300 | TAKE VALUE (mkt DISAGREE) | https://www.gambly.com/deeplink/odds/2/30248448597/_?utm_campaign=timwilliams |
+| Anytime | Kyren Williams (Small) | 37.8% | +164 | +197 | +280 | TAKE VALUE (mkt DISAGREE) | https://www.gambly.com/deeplink/odds/2/30248420527/0.500?utm_campaign=timwilliams |
+| 2+ TD | Kyren Williams | 8.3% | +1105 | +1346 | +2700 | TAKE VALUE (mkt DISAGREE) | https://www.gambly.com/deeplink/odds/2/30248420868/1.5?utm_campaign=timwilliams |
+| First TD | Jaxon Smith-Njigba | 13.9% | +620 | +764 | +450 | SHORT BELOW FAIR | https://www.gambly.com/deeplink/odds/2/30248448574/_?utm_campaign=timwilliams |
+| First TD | Emanuel Wilson | 12.0% | +730 | +897 | +650 | SHORT BELOW FAIR | https://www.gambly.com/deeplink/odds/2/30248448577/_?utm_campaign=timwilliams |
+| First TD | AJ Barner | 9.8% | +921 | +1125 | +900 | SHORT BELOW FAIR | https://www.gambly.com/deeplink/odds/2/30248448580/_?utm_campaign=timwilliams |
+| First TD | Blake Corum | 8.3% | +1110 | +1352 | +550 | SHORT BELOW FAIR | https://www.gambly.com/deeplink/odds/2/30248448604/_?utm_campaign=timwilliams |
+| First TD | Joe Mixon (stale data) | 18.5% official | +441 | +549 | +1500 | NO BET (hand check) | https://www.gambly.com/deeplink/odds/2/30634331373/_?utm_campaign=timwilliams |
+| Anytime | Emanuel Wilson (Small) | 39.4% | +154 | +184 | +150 | SHORT BELOW FAIR | https://www.gambly.com/deeplink/odds/2/30248420505/0.500?utm_campaign=timwilliams |
+| Anytime | Blake Corum | 26.7% | +275 | +330 | +135 | SHORT BELOW FAIR (mkt higher) | https://www.gambly.com/deeplink/odds/2/30248420529/0.500?utm_campaign=timwilliams |
+| Anytime | Jaxon Smith-Njigba | 35.1% | +185 | +222 | +100 | SKIP (WR needs +250) | https://www.gambly.com/deeplink/odds/2/30248420500/0.500?utm_campaign=timwilliams |
+| Anytime | AJ Barner | 22.8% | +339 | +406 | +210 | SKIP (TE needs +250) | https://www.gambly.com/deeplink/odds/2/30248420506/0.500?utm_campaign=timwilliams |
+| 2+ TD | Emanuel Wilson | 9.0% | +1011 | +1233 | +1100 | SHORT FAIR | https://www.gambly.com/deeplink/odds/2/30248420861/1.5?utm_campaign=timwilliams |
+
+Either pairs (app price only): JSN or Wilson 25.9% fair +286 take +363; JSN or Kyren 23.8% +319/+403; JSN or Barner 23.7% +322/+407; Kyren or Corum (LA) 18.2% +449/+558.
+Combos: the week 16 combos with a Joe Mixon leg (Mixon + Gibbs; + Hubbard; + Henry / + Swift) rest on the stale Mixon number: skip. Kyren + McMillan +11100 SHORT. Combo files not rebuilt.
+Files: only LA@SEA rows changed in first_td_wk16.csv/json, first_td_either_wk16.csv, first_td_status_wk16.csv, anytime_status_wk16.csv, td2_wk16.csv, nfl_track.csv, market_check.csv, bet_links_nfl_2026-12-25.md.

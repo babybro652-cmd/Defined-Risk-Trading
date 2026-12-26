@@ -721,120 +721,138 @@
    "p_home_recv": 0.5352136236771334,
    "top": [
     {
-     "name": "Joe Mixon",
-     "team": "SEA",
-     "pos": "RB",
-     "share": 0.3350905859461775,
-     "p": 0.18367527878208695,
-     "status": ""
-    },
-    {
-     "name": "Kyren Williams",
-     "team": "LA",
-     "pos": "RB",
-     "share": 0.24935194804049451,
-     "p": 0.0988184991461963,
-     "status": ""
-    },
-    {
      "name": "Jaxon Smith-Njigba",
      "team": "SEA",
      "pos": "WR",
-     "share": 0.16671459267194103,
-     "p": 0.09138230248873437,
-     "status": ""
-    },
-    {
-     "name": "Blake Corum",
-     "team": "LA",
-     "pos": "RB",
-     "share": 0.2067597614044305,
-     "p": 0.0819391605574839,
+     "share": 0.2532630708839924,
+     "p": 0.13882265602441166,
      "status": ""
     },
     {
      "name": "Emanuel Wilson",
      "team": "SEA",
      "pos": "RB",
-     "share": 0.14461044725376834,
-     "p": 0.07926622032409017,
+     "share": 0.2196837443346438,
+     "p": 0.12041661173686191,
+     "status": ""
+    },
+    {
+     "name": "Kyren Williams",
+     "team": "LA",
+     "pos": "RB",
+     "share": 0.2514576910946089,
+     "p": 0.09965300783895101,
      "status": ""
     },
     {
      "name": "AJ Barner",
      "team": "SEA",
      "pos": "TE",
-     "share": 0.11766012012265484,
-     "p": 0.06449377055472899,
+     "share": 0.17874238160711603,
+     "p": 0.0979751689506863,
+     "status": ""
+    },
+    {
+     "name": "Blake Corum",
+     "team": "LA",
+     "pos": "RB",
+     "share": 0.20850581927511946,
+     "p": 0.08263112554736987,
+     "status": ""
+    },
+    {
+     "name": "Cooper Kupp",
+     "team": "SEA",
+     "pos": "WR",
+     "share": 0.12707308831395384,
+     "p": 0.06965335912335999,
      "status": ""
     }
    ],
    "team_top": {
     "SEA": [
      {
-      "name": "Joe Mixon",
-      "share": 0.3350905859461775
-     },
-     {
       "name": "Jaxon Smith-Njigba",
-      "share": 0.16671459267194103
+      "share": 0.2532630708839924
      },
      {
       "name": "Emanuel Wilson",
-      "share": 0.14461044725376834
+      "share": 0.2196837443346438
+     },
+     {
+      "name": "AJ Barner",
+      "share": 0.17874238160711603
      }
     ],
     "LA": [
      {
       "name": "Kyren Williams",
-      "share": 0.24935194804049451
+      "share": 0.2514576910946089
      },
      {
       "name": "Blake Corum",
-      "share": 0.2067597614044305
+      "share": 0.20850581927511946
      },
      {
       "name": "Colby Parkinson",
-      "share": 0.14008236159423193
+      "share": 0.14126533795454932
      }
     ]
    },
    "excluded": [
     {
      "team": "SEA",
-     "player": "Jacardia Wright",
-     "pos": "RB",
-     "reason": "not on SEA depth chart at RB; roster: practice squad (P02)"
-    },
-    {
-     "team": "SEA",
-     "player": "Jadarian Price",
-     "pos": "RB",
-     "reason": "depth chart RB6 (top 3 only); roster: reserve list (R01)"
-    },
-    {
-     "team": "SEA",
-     "player": "Elijah Arroyo",
-     "pos": "TE",
-     "reason": "depth chart TE4 (top 3 only); roster: reserve list (R01)"
-    },
-    {
-     "team": "SEA",
-     "player": "Jake Bobo",
-     "pos": "WR",
-     "reason": "depth chart WR6 (top 5 only); roster: reserve list (R01)"
-    },
-    {
-     "team": "SEA",
      "player": "Zach Charbonnet",
      "pos": "RB",
-     "reason": "injury report: Out"
+     "reason": "injury report: Out; inactive (game-day list)"
+    },
+    {
+     "team": "SEA",
+     "player": "Joe Mixon",
+     "pos": "RB",
+     "reason": "manual --out"
     },
     {
      "team": "SEA",
      "player": "Ricky White III",
      "pos": "WR",
-     "reason": "not on SEA depth chart at WR; roster: practice squad (P01)"
+     "reason": "not on game-day roster; not on SEA depth chart at WR; roster: practice squad (P01)"
+    },
+    {
+     "team": "SEA",
+     "player": "Elijah Arroyo",
+     "pos": "TE",
+     "reason": "not on game-day roster; depth chart TE4 (top 3 only); roster: reserve list (R01)"
+    },
+    {
+     "team": "SEA",
+     "player": "Jacardia Wright",
+     "pos": "RB",
+     "reason": "not on game-day roster; not on SEA depth chart at RB; roster: practice squad (P02)"
+    },
+    {
+     "team": "SEA",
+     "player": "Jadarian Price",
+     "pos": "RB",
+     "reason": "not on game-day roster; depth chart RB6 (top 3 only); roster: reserve list (R01)"
+    },
+    {
+     "team": "SEA",
+     "player": "George Holani",
+     "pos": "RB",
+     "reason": "injury report: Injured Reserve; not on game-day roster; depth chart RB5 (top 3 only); roster: reserve list (R01)"
+    },
+    {
+     "team": "SEA",
+     "player": "Robbie Ouzts",
+     "pos": "RB",
+     "reason": "not on game-day roster; depth chart RB8 (top 3 only); roster: reserve list (R01)"
+    },
+    {
+     "team": "SEA",
+     "player": "Jake Bobo",
+     "pos": "WR",
+     "reason": "not on game-day roster; depth chart WR6 (top 5 only); roster: reserve list (R01)"
     },
     {
      "team": "SEA",
@@ -843,40 +861,22 @@
      "reason": "depth chart RB7 (top 3 only)"
     },
     {
-     "team": "SEA",
-     "player": "George Holani",
-     "pos": "RB",
-     "reason": "injury report: Injured Reserve; depth chart RB5 (top 3 only); roster: reserve list (R01)"
-    },
-    {
-     "team": "SEA",
-     "player": "Robbie Ouzts",
-     "pos": "RB",
-     "reason": "depth chart RB8 (top 3 only); roster: reserve list (R01)"
-    },
-    {
      "team": "LA",
      "player": "Terrance Ferguson",
      "pos": "TE",
-     "reason": "depth chart TE6 (top 3 only); roster: reserve list (R01)"
+     "reason": "not on game-day roster; depth chart TE6 (top 3 only); roster: reserve list (R01)"
     },
     {
      "team": "LA",
-     "player": "Jordan Whittington",
+     "player": "Davante Adams",
      "pos": "WR",
-     "reason": "depth chart WR7 (top 5 only); roster: reserve list (R01)"
+     "reason": "injury report: Injured Reserve; not on game-day roster; depth chart WR6 (top 5 only); roster: reserve list (R01)"
     },
     {
      "team": "LA",
      "player": "Davis Allen",
      "pos": "TE",
-     "reason": "depth chart TE5 (top 3 only); roster: reserve list (R01)"
-    },
-    {
-     "team": "LA",
-     "player": "Alex Bachman",
-     "pos": "WR",
-     "reason": "not on LA depth chart at WR; roster: practice squad (P07)"
+     "reason": "not on game-day roster; depth chart TE5 (top 3 only); roster: reserve list (R01)"
     },
     {
      "team": "LA",
@@ -886,15 +886,21 @@
     },
     {
      "team": "LA",
-     "player": "Puka Nacua",
+     "player": "Alex Bachman",
      "pos": "WR",
-     "reason": "injury report: Injured Reserve; depth chart WR8 (top 5 only); roster: reserve list (R01)"
+     "reason": "not on game-day roster; not on LA depth chart at WR; roster: practice squad (P07)"
     },
     {
      "team": "LA",
-     "player": "Davante Adams",
+     "player": "Jordan Whittington",
      "pos": "WR",
-     "reason": "injury report: Injured Reserve; depth chart WR6 (top 5 only); roster: reserve list (R01)"
+     "reason": "not on game-day roster; depth chart WR7 (top 5 only); roster: reserve list (R01)"
+    },
+    {
+     "team": "LA",
+     "player": "Puka Nacua",
+     "pos": "WR",
+     "reason": "injury report: Injured Reserve; not on game-day roster; depth chart WR8 (top 5 only); roster: reserve list (R01)"
     }
    ],
    "vacancy": [
@@ -903,45 +909,45 @@
    "either": {
     "top_pairs": [
      {
-      "pair": "Joe Mixon or Kyren Williams",
-      "teams": "SEA/LA",
-      "p": 0.28249377792828323,
-      "fair": "+254",
-      "take_at": "+325",
-      "status": ""
-     },
-     {
-      "pair": "Joe Mixon or Jaxon Smith-Njigba",
+      "pair": "Jaxon Smith-Njigba or Emanuel Wilson",
       "teams": "SEA",
-      "p": 0.2750575812708213,
-      "fair": "+264",
-      "take_at": "+336",
+      "p": 0.2592392677612736,
+      "fair": "+286",
+      "take_at": "+363",
       "status": ""
      },
      {
-      "pair": "Joe Mixon or Blake Corum",
+      "pair": "Jaxon Smith-Njigba or Kyren Williams",
       "teams": "SEA/LA",
-      "p": 0.26561443933957085,
-      "fair": "+276",
-      "take_at": "+352",
+      "p": 0.23847566386336266,
+      "fair": "+319",
+      "take_at": "+403",
+      "status": ""
+     },
+     {
+      "pair": "Jaxon Smith-Njigba or AJ Barner",
+      "teams": "SEA",
+      "p": 0.23679782497509794,
+      "fair": "+322",
+      "take_at": "+407",
       "status": ""
      }
     ],
     "same_team": {
      "SEA": {
-      "pair": "Joe Mixon or Jaxon Smith-Njigba",
+      "pair": "Jaxon Smith-Njigba or Emanuel Wilson",
       "teams": "SEA",
-      "p": 0.2750575812708213,
-      "fair": "+264",
-      "take_at": "+336",
+      "p": 0.2592392677612736,
+      "fair": "+286",
+      "take_at": "+363",
       "status": ""
      },
      "LA": {
       "pair": "Kyren Williams or Blake Corum",
       "teams": "LA",
-      "p": 0.18075765970368018,
-      "fair": "+453",
-      "take_at": "+564",
+      "p": 0.18228413338632088,
+      "fair": "+449",
+      "take_at": "+558",
       "status": ""
      }
     }
@@ -3489,5 +3495,6 @@
     }
    }
   }
- ]
+ ],
+ "built_la_sea": "2026-12-26T00:08"
 }
