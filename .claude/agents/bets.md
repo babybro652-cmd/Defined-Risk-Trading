@@ -91,6 +91,12 @@ chats, so read the files below that the task touches before acting.
     AND #1 16%+); 12/25 example: SA Wemby/Vassell, MIA Bam/Giannis, LAL Reaves/Kessler, DEN Jokic/Murray
     (out/fb_tipteam_top2_combos_2026-12-25.md). In chat show the TAKE ones; send the full list as a file. Tim may then
     ask for "variations including X": list every combo containing X.
+    TRACK IT (Tim 12/25 "keep tracking the tip team rule"): every NBA night log the tip-team build as paper in
+    out/tipteam_track.csv (date, game, tip-favored team, tip won Y/N, which team scored first, whether either of the
+    2 tip-team legs scored first, and the paper result of every combo at $0.10), plus the same for the "top 2 per game
+    overall" build as a comparison. STEP 0 grades both and reports one line: tip-team legs hit X of N games, combos
+    W-L and paper P&L, vs top-2-overall. Recheck at about 30 nights. Start 12/25 (0 of 4 play-list games: SA, MIA,
+    LAL, DEN legs all missed; MIA and DEN won the tip but the other team scored first).
   - Combo TEST, tip split (Tim 12/24, after analysis/nba/tip-calibration-check-2026-12-24.md): "the tip favored combo as a
     test, keep main for now." MAIN combos above stay exactly as they are and stay the default. Every night ALSO build two
     SEPARATE test lists that never mix legs: "Tip 60%+ combos" (legs only from tip-favored teams at 60%+ calibrated tip, as
