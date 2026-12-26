@@ -36,6 +36,13 @@
 
 Only categories that beat their price season to date: NBA 3+ threes, NHL 3+ SOG, NFL receptions, soccer 1+ shot on target. No points overs, no first basket / first goal / anytime goal legs. Fair = product of the leg chances (no correlation boost). Take only at the minimum price or longer (fair with a 10% cushion). Legs from the same game are correlated and marked.
 
+### NBA
+- **2-leg #1:** Michael Porter Jr. 3+ threes (67%, NO @ BKN) + Duncan Robinson 3+ threes (63%, DET @ CHI). Fair +137 (42%); take +161 or longer.
+- **2-leg #2:** Michael Porter Jr. 3+ threes (67%, NO @ BKN) + Lauri Markkanen 3+ threes (62%, IND @ UTAH). Fair +141 (42%); take +165 or longer.
+- **2-leg #3:** Duncan Robinson 3+ threes (63%, DET @ CHI) + Lauri Markkanen 3+ threes (62%, IND @ UTAH). Fair +156 (39%); take +181 or longer.
+- **3-leg #4:** Nickeil Alexander-Walker 3+ threes (61%, CHA @ ATL) + Desmond Bane 3+ threes (60%, TOR @ ORL) + Isaiah Joe 3+ threes (60%, DET @ CHI). Fair +359 (22%); take +405 or longer.
+- **3-leg #5:** Nickeil Alexander-Walker 3+ threes (61%, CHA @ ATL) + Desmond Bane 3+ threes (60%, TOR @ ORL) + Trey Murphy III 3+ threes (57%, NO @ BKN). Fair +378 (21%); take +426 or longer.
+
 ### NHL
 - **2-leg #1:** Alex DeBrincat 3+ SOG (71%, DET @ NSH) + David Pastrnak 3+ SOG (69%, NYI @ BOS). Fair +105 (49%); take +125 or longer.
 - **2-leg #2:** Alex DeBrincat 3+ SOG (71%, DET @ NSH) + Brady Tkachuk 3+ SOG (68%, TBL @ FLA). Fair +106 (49%); take +127 or longer.
