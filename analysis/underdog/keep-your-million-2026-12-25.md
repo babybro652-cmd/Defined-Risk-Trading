@@ -86,3 +86,5 @@ Savion Williams 35.5 under 7/9 (but Reed out raises his role), Loveland 27.5 ski
 ## Result pick 6: WIN. Roush OVER 7.5 rec yds (GB@CHI). Balance $10,500 (Tim 12/25 ~4:35 PM).
 ## Pick 7: OVER James Cook rush yds 92.5 (BUF@DEN 4:30). ~58% -> Over $6,100 / Under $4,400 of $10,500.
 ## Pick 7 CHANGED (BUF@DEN kicked off before lock): OVER Emanuel Wilson rush yds 48.5 (LAR@SEA 8:15). LOCKED by Tim ~4:36 PM, before inactives. Suggested Over $6,300 / Under $4,200 of $10,500 (actual split not confirmed).
+
+## Result pick 7 (12/26): WIN. Emanuel Wilson OVER 48.5 rush yds hit with 63. Balance $6,300, 13 picks remain, ends in 41 days.
