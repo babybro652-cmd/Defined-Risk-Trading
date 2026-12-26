@@ -872,18 +872,18 @@ date,game,rank,player,p,result,odds,pnl_1,tip_raw,tip_cal,team,p_raw,rule_pass,f
 2026-12-23,UTAH @ NY,1,Karl-Anthony Towns,0.1505,L,,-1.0,0.341,0.4184,NY,0.1406,N,700,Mikal Bridges,NY
 2026-12-23,UTAH @ NY,2,Jalen Brunson,0.1414,L,,-1.0,0.341,0.4184,NY,0.1338,N,500,Mikal Bridges,NY
 2026-12-23,UTAH @ NY,3,Lauri Markkanen,0.1215,L,,-1.0,0.659,0.5816,UTAH,0.128,N,700,Mikal Bridges,NY
-2026-12-25,DEN @ GS,1,Nikola Jokic,0.1939,,,,0.7811,0.6539,DEN,0.2117,Y,380,,
-2026-12-25,DEN @ GS,2,Jamal Murray,0.1295,,,,0.7811,0.6539,DEN,0.1392,Y,470,,
-2026-12-25,DEN @ GS,3,Cameron Johnson,0.1079,,,,0.7811,0.6539,DEN,0.116,Y,950,,
-2026-12-25,MIA @ BOS,1,Bam Adebayo,0.2243,,,,0.7686,0.6457,MIA,0.2448,Y,500,,
-2026-12-25,MIA @ BOS,2,Giannis Antetokounmpo,0.134,,,,0.7686,0.6457,MIA,0.1439,Y,440,,
-2026-12-25,MIA @ BOS,3,Paul George,0.1224,,,,0.2314,0.3543,BOS,0.1098,Y,700,,
-2026-12-25,OKC @ MIN,1,LaMelo Ball,0.1238,,,,0.7421,0.6292,MIN,0.133,N,600,,
-2026-12-25,OKC @ MIN,2,Jaden McDaniels,0.1182,,,,0.7421,0.6292,MIN,0.127,N,700,,
-2026-12-25,OKC @ MIN,3,Shai Gilgeous-Alexander,0.1131,,,,0.2579,0.3708,OKC,0.1036,N,460,,
-2026-12-25,PHI @ LAL,1,Austin Reaves,0.1806,,,,0.7652,0.6435,LAL,0.1949,Y,420,,
-2026-12-25,PHI @ LAL,2,Walker Kessler,0.1246,,,,0.7652,0.6435,LAL,0.1359,Y,700,,
-2026-12-25,PHI @ LAL,3,Jaylen Brown,0.1145,,,,0.2348,0.3565,PHI,0.1027,Y,950,,
-2026-12-25,SA @ NY,1,Victor Wembanyama,0.2311,,,,0.8669,0.7185,SA,0.2553,Y,320,,
-2026-12-25,SA @ NY,2,Karl-Anthony Towns,0.1254,,,,0.1331,0.2815,NY,0.1062,Y,800,,
-2026-12-25,SA @ NY,3,Jalen Brunson,0.1216,,,,0.1331,0.2815,NY,0.1066,Y,650,,
+2026-12-25,DEN @ GS,1,Nikola Jokic,0.1939,L,,-1.0,0.7811,0.6539,DEN,0.2117,Y,380,Gui Santos,DEN
+2026-12-25,DEN @ GS,2,Jamal Murray,0.1295,L,,-1.0,0.7811,0.6539,DEN,0.1392,Y,470,Gui Santos,DEN
+2026-12-25,DEN @ GS,3,Cameron Johnson,0.1079,L,,-1.0,0.7811,0.6539,DEN,0.116,Y,950,Gui Santos,DEN
+2026-12-25,MIA @ BOS,1,Bam Adebayo,0.2243,L,,-1.0,0.7686,0.6457,MIA,0.2448,Y,500,Paul George,MIA
+2026-12-25,MIA @ BOS,2,Giannis Antetokounmpo,0.134,L,,-1.0,0.7686,0.6457,MIA,0.1439,Y,440,Paul George,MIA
+2026-12-25,MIA @ BOS,3,Paul George,0.1224,W,,7.0,0.2314,0.3543,BOS,0.1098,Y,700,Paul George,MIA
+2026-12-25,OKC @ MIN,1,LaMelo Ball,0.1238,L,,-1.0,0.7421,0.6292,MIN,0.133,N,600,Shai Gilgeous-Alexander,MIN
+2026-12-25,OKC @ MIN,2,Jaden McDaniels,0.1182,L,,-1.0,0.7421,0.6292,MIN,0.127,N,700,Shai Gilgeous-Alexander,MIN
+2026-12-25,OKC @ MIN,3,Shai Gilgeous-Alexander,0.1131,W,,4.6,0.2579,0.3708,OKC,0.1036,N,460,Shai Gilgeous-Alexander,MIN
+2026-12-25,PHI @ LAL,1,Austin Reaves,0.1806,L,,-1.0,0.7652,0.6435,LAL,0.1949,Y,420,Quentin Grimes,PHI
+2026-12-25,PHI @ LAL,2,Walker Kessler,0.1246,L,,-1.0,0.7652,0.6435,LAL,0.1359,Y,700,Quentin Grimes,PHI
+2026-12-25,PHI @ LAL,3,Jaylen Brown,0.1145,L,,-1.0,0.2348,0.3565,PHI,0.1027,Y,950,Quentin Grimes,PHI
+2026-12-25,SA @ NY,1,Victor Wembanyama,0.2311,L,,-1.0,0.8669,0.7185,SA,0.2553,Y,320,Karl-Anthony Towns,NY
+2026-12-25,SA @ NY,2,Karl-Anthony Towns,0.1254,W,,8.0,0.1331,0.2815,NY,0.1062,Y,800,Karl-Anthony Towns,NY
+2026-12-25,SA @ NY,3,Jalen Brunson,0.1216,L,,-1.0,0.1331,0.2815,NY,0.1066,Y,650,Karl-Anthony Towns,NY

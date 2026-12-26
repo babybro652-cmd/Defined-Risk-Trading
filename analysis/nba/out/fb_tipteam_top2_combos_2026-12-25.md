@@ -80,3 +80,5 @@
 
 ## PLACED (Tim ~11:33 AM 12/25: "Locked those in"): the 12 TAKE combos above, $0.10 each assumed (stake not stated). Grade tonight.
 Bam+Kessler; Vassell+Bam; Wemby+Bam; Bam+Reaves; Bam+Jokic; Vassell+Bam+Kessler; Wemby+Bam+Kessler; Vassell+Bam+Reaves; Bam+Kessler+Jokic; Vassell+Bam+Jokic; Wemby+Bam+Reaves; Vassell+Bam+Kessler+Jokic.
+
+## GRADED 12/26: all 12 placed combos L (no leg scored first: Towns NY, George BOS, Grimes LAL, SGA OKC, Gui Santos GS). Tim -$1.20.
