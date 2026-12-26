@@ -42,3 +42,31 @@ https://www.gambly.com/deeplink/odds/2/30451795393,30412878922,30438835702,30350
 - Gesicki and Taylor play today 4:30: place before kickoff. Recheck Sunday inactives for Dobbins (Tuten was Q, now active).
 
 ## PLACED (Tim ~3:20 PM 12/26): 5-leg RB core (CMC, Henry, Hampton, Skattebo, Dobbins ATD), $1. NOTE: boost applies only to CIN@IND, so this slip is likely UNBOOSTED (~+3843).
+
+## CIN @ IND same-game parlay for the boost (built ~3:15 PM; boost is CIN@IND only), $1
+FD prices from the Unabated feed (~3:10 PM). Our % = anytime TD model / receptions model (nfl_track.csv); "mkt" = no model,
+FanDuel no-vig estimate. CIN player yardage props (Burrow pass yds, Chase/Higgins yds) are OFF the FanDuel feed right now
+(Burrow Q, ribs), so the Burrow UNDER lean is not used. Chase Brown (Q) not used; Perine has a 31% ATD row if Brown sits.
+Story: CIN scores, IND leans on Taylor with Richardson at QB, game goes over 6.5 TDs. Legs pull the same way (more TDs helps every ATD leg; Taylor yards and Taylor TD go together).
+
+### Recommended 5-leg
+| Leg | FD | Our % |
+|---|---|---|
+| Jonathan Taylor ATD | -135 | 52% |
+| Tee Higgins ATD | -125 | 42% |
+| Mike Gesicki ATD (TE) | +270 | 30% (value) |
+| Over 6.5 total game TDs | +104 | ~50% (mkt) |
+| Jonathan Taylor 50+ rush yds (alt 49.5) | -174 | ~60% (mkt) |
+
+Hit ~2% independent (correlation lifts it, maybe 2.5-3%) | product +3624 | boosted +4530 | EV about -9% on the independent number.
+Link (full_support): https://www.gambly.com/deeplink/odds/2/30319113858,30319113873,30319113868,30319112042,30319874541/0.5,0.5,0.5,6.5,49.5?utm_campaign=timwilliams
+
+### 6-leg version: add Tyler Warren UNDER 4.5 receptions +112 (our 53%)
+Hit ~1.0% | product +7795 | boosted +9744 | EV about +3% (independent). Warren under leans slightly against the TD over.
+Link (full_support): https://www.gambly.com/deeplink/odds/2/30319113858,30319113873,30319113868,30319112042,30319874541,30319113377/0.5,0.5,0.5,6.5,49.5,4.5?utm_campaign=timwilliams
+Not used: Chase ATD -210 (our 42%, far below fair; drops the 6-leg EV to -43%). Warren OVER 4.5 is -148 vs our 47%.
+
+### Notes
+- Same game: FanDuel reprices SGPs for correlation, so the slip price will be SHORTER than the product. Check the real SGP price and that the 25% boost shows before placing.
+- Over-2-leg TD parlays ran 3-17 for Tim. $1 boost play only; hit chance is about 1 in 40 to 1 in 100.
+- Place before 4:30 kickoff.
