@@ -29,8 +29,8 @@ Tip winner scores first 66% (25-26).
   - POR: 1st-shot pick Deni Avdija 12% (fair +709; scores on POR's first shot 11%); 2nd-chance pick Donovan Clingan 13% (fair +652; after a miss 15%)
   - WSH: 1st-shot pick Alex Sarr 13% (fair +699; scores on WSH's first shot 10%); 2nd-chance pick AJ Dybantsa 11% (fair +831; after a miss 14%)
 - CHA @ ATL 3:30: tip CHA 51% (Ryan Kalkbrenner vs Onyeka Okongwu); CHA scores first 50%
-  - CHA: 1st-shot pick Grayson Allen 13% (fair +694; scores on CHA's first shot 12%); 2nd-chance pick Brandon Miller 11% (fair +820; after a miss 13%)
-  - ATL: 1st-shot pick Kingston Flemings 10% (fair +864; scores on ATL's first shot 11%); 2nd-chance pick Onyeka Okongwu 13% (fair +690; after a miss 14%)
+  - CHA: 1st-shot pick Brandon Miller 12% (fair +717; scores on CHA's first shot 11%); 2nd-chance pick Naz Reid 11% (fair +812; after a miss 14%)
+  - ATL: 1st-shot pick Kingston Flemings 10% (fair +863; scores on ATL's first shot 11%); 2nd-chance pick Onyeka Okongwu 13% (fair +689; after a miss 14%)
 - IND @ UTAH 5:00: tip UTAH 57% (Ivica Zubac vs Jusuf Nurkic); IND scores first 48%
   - UTAH: 1st-shot pick Jaren Jackson Jr. 12% (fair +710; scores on UTAH's first shot 11%); 2nd-chance pick Lauri Markkanen 12% (fair +725; after a miss 13%)
   - IND: 1st-shot pick Andrew Nembhard 11% (fair +811; scores on IND's first shot 12%); 2nd-chance pick Ivica Zubac 14% (fair +625; after a miss 15%)
@@ -66,8 +66,8 @@ Dunk/layup includes tip-ins and putbacks; 2pt jumper includes floaters and hooks
 Best player + method (fair price; bet only if the book pays more):
 
 - **Devin Booker first basket: 2pt jumper** (PHX @ DAL 8:00). Est 11.1% (fair +799) = FB 16% x 69% if he scores first; his first-FG sample 43, made FGs 1328
+- **Ryan Kalkbrenner first basket: Dunk/layup** (CHA @ ATL 3:30). Est 10.2% (fair +881) = FB 11% x 93% if he scores first; his first-FG sample 12, made FGs 393
 - **Day'Ron Sharpe first basket: Dunk/layup** (BKN vs NO 6:00). Est 9.6% (fair +943) = FB 13% x 74% if he scores first; his first-FG sample 18, made FGs 514
-- **Ryan Kalkbrenner first basket: Dunk/layup** (CHA @ ATL 3:30). Est 9.2% (fair +992) = FB 10% x 93% if he scores first; his first-FG sample 12, made FGs 393
 - **Zach Edey first basket: Dunk/layup** (MEM @ LAC 10:30). Est 9.0% (fair +1005) = FB 16% x 57% if he scores first; his first-FG sample 22, made FGs 326
 - **Nic Claxton first basket: Dunk/layup** (CHI vs DET 8:00). Est 8.7% (fair +1052) = FB 13% x 68% if he scores first; his first-FG sample 18, made FGs 537
 - **Jakob Poeltl first basket: Dunk/layup** (TOR @ ORL 7:00). Est 8.6% (fair +1058) = FB 13% x 64% if he scores first; his first-FG sample 17, made FGs 556
