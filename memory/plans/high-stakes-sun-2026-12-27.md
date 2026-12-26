@@ -1,8 +1,9 @@
 # Sun 12/27 "high stakes" day (Tim 12/26): first basket (NBA) + first TD (NFL)
-- Budget: $50 total for the day (Tim's answer).
-- Rule: TOP PICK PER GAME (our model's #1 first basket / first TD in every game), even if SHORT. One-day exception to the usual sizing; next day back to normal.
-- Slate: 13 NFL Sunday games (6 at 1:00, TEN@LV 4:05, SF@KC 4:25, JAX@DAL 8:20) + 12 NBA games (OKC@HOU 3:30 first tip ... PHI@LAC/MEM@LAL 9:00).
-- Split: $2 per game x 25 games = $50 (13 NFL first TD = $26, 12 NBA first basket = $24).
-- Bet from FINAL runs only (NFL after inactives ~90 min pre-kick; NBA after STEP 2 lineups). If a top pick is out, use the new #1.
-- Every pick: FD price, our %, take-at, TAKE/SHORT shown, full Gambly link. No pick at -300 or shorter (n/a for FB/FTD).
-- Grade Monday; report the day's P&L separately.
+- Budget: up to $50 total for the day.
+- UPDATED (Tim 12/26 evening): do NOT bet every game. Only games that FIT OUR MODEL:
+  - NBA first basket: play-list games only (calibrated tip 60%+ AND #1 pick 16%+), bet our #1 pick.
+  - NFL first TD: games where our #1 first TD pick is at or past take-at (TAKE / VALUE), from the final run after inactives.
+- Sizing: split the $50 across the qualifying picks, max $10 per bet (e.g. 5 picks = $10 each, 8 picks = about $6 each). Fewer qualifying picks = less spent; leftover is NOT forced into other games.
+- Bet from FINAL runs only (NFL after inactives ~90 min pre-kick; NBA after STEP 2 lineups). If a pick is out, recheck whether the game still qualifies.
+- Every pick: FD price, our %, take-at, TAKE/SHORT, full Gambly link.
+- Grade Monday; report the day's P&L separately. Back to normal sizing after Sunday.
