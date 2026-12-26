@@ -36,3 +36,13 @@ TikTok DRT 140 chars, personal 143. Each ends with its own question. Day-by-day 
 Tonight Fri 12/25: FB 7:30 PM, TikTok DRT 8:00 PM, IG 8:15 PM, personal TikTok 8:45 PM ET (Christmas FB 5:02 PM is the only queued post).
 If Tim approves after ~7:15 PM: Sat 12/26 FB 10:00, TikTok DRT 10:30, IG 11:00, personal TikTok 11:30 AM ET.
 Trending-audio draft flow not used this week; offered for the DRT TikTok.
+
+## Scheduled (Tim: "Yes post it", Fri 12/25 ~8:15 PM ET via Jarvis, after the 7:15 cutoff -> Saturday slots). No edits.
+| Time (ET) Sat 12/26 | Platform | Submission id | Schedule id | Status |
+|---|---|---|---|---|
+| 10:00 AM | Facebook 50185 / page 993318963868124 (reel) | 1f5f0159-0f20-4889-b495-4ed3bc4d8f7a | 9222705 | scheduled, confirmed |
+| 10:30 AM | TikTok DRT 58063 (PUBLIC_TO_EVERYONE, isAiGenerated true) | 1f4d8d89-23dc-4fab-aa29-e92e266ac7a2 | 9222714 | scheduled, confirmed |
+| 11:00 AM | Instagram reel 68887 | fd2828f5-2798-4508-b7c9-4c3579f573e2 | 9222716 | scheduled, confirmed |
+| 11:30 AM | TikTok personal 59764 (PUBLIC_TO_EVERYONE, isAiGenerated true) | e5f4a594-6d81-40e6-9dd1-65f2b8fbcf5a | 9222718 | scheduled, confirmed |
+Captions = captions.json, unchanged; paper and eval totals separate. All use the music version (eba89a22...); Blotato re-hosted copies md5-checked.
+Also queued Sat (daily run): TikTok DRT 9:00 AM (9222738), 90 min before the recap TikTok.
