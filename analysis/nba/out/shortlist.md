@@ -4,16 +4,16 @@ Tip winner scores first 66% (25-26).
 
 - **First basket: Devin Booker** (PHX @ DAL 8:00). Est 16% (fair +521; old model 14%; chain model): PHX scores first 51%; first pts 19/67 and first shot 12/67 starts 25-26, 9/30 26-27, first 3 FGA 0.80 per start, FG 45%; DAL vs G x0.96
 - **First basket: Zach Edey** (MEM @ LAC 10:30). Est 16% (fair +525; old model 13%; tip jumper x1.2 if his team wins the tip; chain model): MEM scores first 52%; first pts 1/11 and first shot 1/11 starts 25-26, 8/26 26-27, first 3 FGA 0.51 per start, FG 57%; LAC vs C x0.88
+- **First basket: Collin Murray-Boyles** (TOR @ ORL 7:00). Est 16% (fair +540; old model 17%; tip jumper x1.2 if his team wins the tip; chain model): TOR scores first 46%; first pts 4/22 and first shot 6/22 starts 25-26, 6/11 26-27, first 3 FGA 0.64 per start, FG 51%; ORL vs F x0.90; Scottie Barnes out (25% share spread to the rest)
 - **First basket: Ivica Zubac** (IND @ UTAH 5:00). Est 15% (fair +562; old model 14%; tip jumper x1.2 if his team wins the tip; chain model): IND scores first 52%; first pts 17/47 and first shot 12/47 starts 25-26, 6/25 26-27, first 3 FGA 0.65 per start, FG 57%; UTAH vs C x1.02
 - **First basket: Norman Powell** (CHI vs DET 8:00). Est 15% (fair +572; old model 11%; chain model): CHI scores first 54%; first pts 13/52 and first shot 16/52 starts 25-26, 3/20 26-27, first 3 FGA 0.76 per start, FG 45%; DET vs G x0.93; Jalen Smith out (26% share spread to the rest)
 - **First basket: Cooper Flagg** (DAL vs PHX 8:00). Est 14% (fair +594; old model 12%; chain model): DAL scores first 49%; first pts 17/70 and first shot 16/70 starts 25-26, 9/28 26-27, first 3 FGA 0.71 per start, FG 48%; PHX vs F x0.98; Kyrie Irving out (29% share spread to the rest)
 - **First basket: Cedric Coward** (MEM @ LAC 10:30). Est 14% (fair +618; old model 11%; chain model): MEM scores first 52%; first pts 10/47 and first shot 15/47 starts 25-26, 7/31 26-27, first 3 FGA 0.69 per start, FG 47%; LAC vs F x1.13
 - **First basket: Julius Randle** (BKN vs NO 6:00). Est 14% (fair +619; old model 11%; chain model): BKN scores first 52%; first pts 14/79 and first shot 22/79 starts 25-26, 7/30 26-27, first 3 FGA 0.79 per start, FG 48%; NO vs F x1.05
-- **First basket: Jakob Poeltl** (TOR @ ORL 7:00). Est 13% (fair +646; old model 8%; tip jumper x1.2 if his team wins the tip; chain model): TOR scores first 50%; first pts 9/44 and first shot 5/44 starts 25-26, 4/22 26-27, first 3 FGA 0.44 per start, FG 61%; ORL vs C x1.04; Scottie Barnes out (25% share spread to the rest); Out
 - **Team first basket: Devin Booker** (PHX @ DAL). Model share of PHX's first points 30% (old 27%); raw 25-26 19/67, first shot 12/67, FG 45%
+- **Team first basket: Collin Murray-Boyles** (TOR @ ORL). Model share of TOR's first points 29% (old 37%); raw 25-26 4/22, first shot 6/22, FG 51%; Scottie Barnes out (25% share spread to the rest)
 - **Team first basket: Cooper Flagg** (DAL vs PHX). Model share of DAL's first points 28% (old 24%); raw 25-26 17/70, first shot 16/70, FG 48%; Kyrie Irving out (29% share spread to the rest)
 - **Team first basket: Norman Powell** (CHI vs DET). Model share of CHI's first points 27% (old 20%); raw 25-26 13/52, first shot 16/52, FG 45%; Jalen Smith out (26% share spread to the rest)
-- **Team first basket: Zach Edey** (MEM @ LAC). Model share of MEM's first points 27% (old 24%); raw 25-26 1/11, first shot 1/11, FG 57%
 - **Over 19.5 points: Devin Booker** (PHX @ DAL). Over 19.5 in 80% of starts (blend); last 5 starts 25-26: 37 31 30 22 34; fair -406 is shorter than -300, so take over 24.5 instead (55%, fair -124); singles only, never in a parlay
 - **Over 19.5 points: Deni Avdija** (POR @ WSH). Over 19.5 in 78% of starts (blend); last 5 starts 25-26: 25 35 29 26 26; fair -347 is shorter than -300, so take over 24.5 instead (49%, fair +103); singles only, never in a parlay
 - **Over 19.5 points: Pascal Siakam** (IND @ UTAH). Over 19.5 in 75% of starts (blend); last 5 starts 25-26: 30 25 30 11 20; singles only, never in a parlay
@@ -37,9 +37,9 @@ Tip winner scores first 66% (25-26).
 - NO @ BKN 6:00: tip BKN 56% (Yves Missi vs Day'Ron Sharpe); NO scores first 48%
   - BKN: 1st-shot pick Julius Randle 14% (fair +619; scores on BKN's first shot 13%); 2nd-chance pick Day'Ron Sharpe 13% (fair +675; after a miss 14%)
   - NO: 1st-shot pick Jeremiah Fears 10% (fair +855; scores on NO's first shot 11%); 2nd-chance pick Michael Porter Jr. 10% (fair +919; after a miss 12%)
-- TOR @ ORL 7:00: tip ORL 54% (Jakob Poeltl vs Wendell Carter Jr.); TOR scores first 50%
-  - ORL: 1st-shot pick Desmond Bane 12% (fair +747; scores on ORL's first shot 12%); 2nd-chance pick Wendell Carter Jr. 12% (fair +739; after a miss 14%)
-  - TOR: 1st-shot pick RJ Barrett 12% (fair +715; scores on TOR's first shot 13%); 2nd-chance pick Jakob Poeltl 13% (fair +646; after a miss 14%)
+- TOR @ ORL 7:00: tip ORL 64% (Collin Murray-Boyles vs Wendell Carter Jr.); TOR scores first 46%
+  - ORL: 1st-shot pick Desmond Bane 13% (fair +692; scores on ORL's first shot 12%); 2nd-chance pick Wendell Carter Jr. 13% (fair +677; after a miss 14%)
+  - TOR: 1st-shot pick Collin Murray-Boyles 16% (fair +540; scores on TOR's first shot 16%); 2nd-chance pick RJ Barrett 10% (fair +882; after a miss 12%)
 - DET @ CHI 8:00: tip CHI 63% (John Collins vs Nic Claxton); DET scores first 46%
   - CHI: 1st-shot pick Norman Powell 15% (fair +572; scores on CHI's first shot 14%); 2nd-chance pick Nic Claxton 13% (fair +678; after a miss 12%)
   - DET: 1st-shot pick Isaiah Joe 10% (fair +948; scores on DET's first shot 11%); 2nd-chance pick John Collins 12% (fair +726; after a miss 15%)
@@ -58,19 +58,19 @@ Dunk/layup includes tip-ins and putbacks; 2pt jumper includes floaters and hooks
 - CHA @ ATL 3:30: first points Dunk/layup 43% (+134), 2pt jumper 22% (+358), 3-pointer 27% (+268), Free throw 8% (+1122); first basket Dunk/layup 46% (+118), 2pt jumper 24% (+317), 3-pointer 30% (+232)
 - IND @ UTAH 5:00: first points Dunk/layup 37% (+169), 2pt jumper 32% (+215), 3-pointer 24% (+322), Free throw 7% (+1251); first basket Dunk/layup 40% (+153), 2pt jumper 33% (+207), 3-pointer 28% (+259)
 - NO @ BKN 6:00: first points Dunk/layup 41% (+145), 2pt jumper 24% (+324), 3-pointer 26% (+287), Free throw 10% (+922); first basket Dunk/layup 43% (+132), 2pt jumper 25% (+302), 3-pointer 32% (+212)
-- TOR @ ORL 7:00: first points Dunk/layup 37% (+169), 2pt jumper 28% (+257), 3-pointer 24% (+320), Free throw 11% (+802); first basket Dunk/layup 41% (+146), 2pt jumper 31% (+223), 3-pointer 28% (+253)
+- TOR @ ORL 7:00: first points Dunk/layup 37% (+169), 2pt jumper 27% (+266), 3-pointer 24% (+319), Free throw 12% (+760); first basket Dunk/layup 41% (+144), 2pt jumper 30% (+229), 3-pointer 29% (+249)
 - DET @ CHI 8:00: first points Dunk/layup 43% (+130), 2pt jumper 16% (+507), 3-pointer 27% (+266), Free throw 13% (+681); first basket Dunk/layup 49% (+103), 2pt jumper 19% (+423), 3-pointer 32% (+216)
 - PHX @ DAL 8:00: first points Dunk/layup 33% (+201), 2pt jumper 30% (+228), 3-pointer 25% (+295), Free throw 11% (+808); first basket Dunk/layup 38% (+162), 2pt jumper 35% (+183), 3-pointer 27% (+277)
 - MEM @ LAC 10:30: first points Dunk/layup 32% (+211), 2pt jumper 33% (+201), 3-pointer 25% (+301), Free throw 10% (+930); first basket Dunk/layup 35% (+188), 2pt jumper 36% (+175), 3-pointer 29% (+246)
 
 Best player + method (fair price; bet only if the book pays more):
 
+- **Collin Murray-Boyles first basket: Dunk/layup** (TOR @ ORL 7:00). Est 11.3% (fair +786) = FB 16% x 72% if he scores first; his first-FG sample 22, made FGs 489
 - **Devin Booker first basket: 2pt jumper** (PHX @ DAL 8:00). Est 11.1% (fair +799) = FB 16% x 69% if he scores first; his first-FG sample 43, made FGs 1328
 - **Ryan Kalkbrenner first basket: Dunk/layup** (CHA @ ATL 3:30). Est 10.2% (fair +881) = FB 11% x 93% if he scores first; his first-FG sample 12, made FGs 393
 - **Day'Ron Sharpe first basket: Dunk/layup** (BKN vs NO 6:00). Est 9.6% (fair +943) = FB 13% x 74% if he scores first; his first-FG sample 18, made FGs 514
 - **Zach Edey first basket: Dunk/layup** (MEM @ LAC 10:30). Est 9.0% (fair +1005) = FB 16% x 57% if he scores first; his first-FG sample 22, made FGs 326
 - **Nic Claxton first basket: Dunk/layup** (CHI vs DET 8:00). Est 8.7% (fair +1052) = FB 13% x 68% if he scores first; his first-FG sample 18, made FGs 537
-- **Jakob Poeltl first basket: Dunk/layup** (TOR @ ORL 7:00). Est 8.6% (fair +1058) = FB 13% x 64% if he scores first; his first-FG sample 17, made FGs 556
 - **Ivica Zubac first basket: Dunk/layup** (IND @ UTAH 5:00). Est 8.5% (fair +1075) = FB 15% x 56% if he scores first; his first-FG sample 33, made FGs 657
 - **Donovan Clingan first basket: Dunk/layup** (POR @ WSH 1:00). Est 8.5% (fair +1079) = FB 13% x 64% if he scores first; his first-FG sample 29, made FGs 764
 
@@ -84,7 +84,7 @@ Best player + method (fair price; bet only if the book pays more):
 - CHA @ ATL 3:30 ET: Ryan Kalkbrenner vs Onyeka Okongwu; away wins tip 51%, away scores first 50%; raw tip 52% (before the 12/13 calibration)
 - IND @ UTAH 5:00 ET: Ivica Zubac vs Jaren Jackson Jr.; away wins tip 53%, away scores first 52%; raw tip 56% (before the 12/13 calibration)
 - NO @ BKN 6:00 ET: Yves Missi vs Day'Ron Sharpe; away wins tip 44%, away scores first 48%; raw tip 38% (before the 12/13 calibration)
-- TOR @ ORL 7:00 ET: Jakob Poeltl vs Wendell Carter Jr.; away wins tip 46%, away scores first 50%; raw tip 41% (before the 12/13 calibration)
+- TOR @ ORL 7:00 ET: Collin Murray-Boyles vs Wendell Carter Jr.; away wins tip 36%, away scores first 46%; raw tip 25% (before the 12/13 calibration)
 - DET @ CHI 8:00 ET: John Collins vs Nic Claxton; away wins tip 37%, away scores first 46%; raw tip 26% (before the 12/13 calibration)
 - PHX @ DAL 8:00 ET: Khaman Maluach vs Daniel Gafford; away wins tip 57%, away scores first 51%; raw tip 64% (before the 12/13 calibration)
 - MEM @ LAC 10:30 ET: Zach Edey vs Brook Lopez; away wins tip 46%, away scores first 52%; raw tip 43% (before the 12/13 calibration)
