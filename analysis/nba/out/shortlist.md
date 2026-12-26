@@ -34,9 +34,9 @@ Tip winner scores first 66% (25-26).
 - PHI @ LAL 5:00: tip LAL 64% (Adem Bona vs Walker Kessler); PHI scores first 44%
   - LAL: 1st-shot pick Austin Reaves 18% (fair +454; scores on LAL's first shot 16%); 2nd-chance pick Walker Kessler 12% (fair +702; after a miss 12%)
   - PHI: 1st-shot pick Jaylen Brown 11% (fair +773; scores on PHI's first shot 13%); 2nd-chance pick LeBron James 10% (fair +935; after a miss 11%)
-- OKC @ MIN 8:00: tip MIN 63% (Isaiah Hartenstein vs Rudy Gobert); OKC scores first 46%
-  - MIN: 1st-shot pick Jonathan Kuminga 12% (fair +759; scores on MIN's first shot 11%); 2nd-chance pick LaMelo Ball 12% (fair +735; after a miss 14%)
-  - OKC: 1st-shot pick Shai Gilgeous-Alexander 11% (fair +802; scores on OKC's first shot 11%); 2nd-chance pick Isaiah Hartenstein 10% (fair +898; after a miss 11%)
+- OKC @ MIN 8:00: tip MIN 63% (Isaiah Hartenstein vs Rudy Gobert); OKC scores first 47%
+  - MIN: 1st-shot pick Jaden McDaniels 12% (fair +746; scores on MIN's first shot 10%); 2nd-chance pick LaMelo Ball 12% (fair +708; after a miss 14%)
+  - OKC: 1st-shot pick Shai Gilgeous-Alexander 11% (fair +784; scores on OKC's first shot 11%); 2nd-chance pick Isaiah Hartenstein 10% (fair +881; after a miss 11%)
 - DEN @ GS 10:30: tip DEN 65% (Nikola Jokic vs Draymond Green); DEN scores first 57%
   - DEN: 1st-shot pick Nikola Jokic 19% (fair +425; scores on DEN's first shot 14%); 2nd-chance pick Jamal Murray 13% (fair +699; after a miss 11%)
   - GS: 1st-shot pick Stephen Curry 10% (fair +869; scores on GS's first shot 11%); 2nd-chance pick Yaxel Lendeborg 9% (fair +1065; after a miss 12%)
@@ -48,7 +48,7 @@ Dunk/layup includes tip-ins and putbacks; 2pt jumper includes floaters and hooks
 - SA @ NY 12:00: first points Dunk/layup 33% (+206), 2pt jumper 24% (+317), 3-pointer 30% (+233), Free throw 13% (+652); first basket Dunk/layup 37% (+168), 2pt jumper 27% (+269), 3-pointer 36% (+182)
 - MIA @ BOS 2:30: first points Dunk/layup 29% (+249), 2pt jumper 23% (+326), 3-pointer 36% (+180), Free throw 12% (+725); first basket Dunk/layup 32% (+210), 2pt jumper 27% (+266), 3-pointer 40% (+147)
 - PHI @ LAL 5:00: first points Dunk/layup 38% (+165), 2pt jumper 27% (+267), 3-pointer 25% (+296), Free throw 10% (+923); first basket Dunk/layup 43% (+134), 2pt jumper 28% (+256), 3-pointer 29% (+243)
-- OKC @ MIN 8:00: first points Dunk/layup 26% (+288), 2pt jumper 32% (+213), 3-pointer 31% (+226), Free throw 12% (+759); first basket Dunk/layup 30% (+232), 2pt jumper 35% (+184), 3-pointer 35% (+188)
+- OKC @ MIN 8:00: first points Dunk/layup 26% (+287), 2pt jumper 32% (+214), 3-pointer 31% (+226), Free throw 12% (+757); first basket Dunk/layup 30% (+232), 2pt jumper 35% (+185), 3-pointer 35% (+188)
 - DEN @ GS 10:30: first points Dunk/layup 31% (+223), 2pt jumper 19% (+425), 3-pointer 42% (+140), Free throw 8% (+1096); first basket Dunk/layup 36% (+182), 2pt jumper 21% (+371), 3-pointer 43% (+131)
 
 Best player + method (fair price; bet only if the book pays more):
@@ -56,8 +56,8 @@ Best player + method (fair price; bet only if the book pays more):
 - **Victor Wembanyama first basket: Dunk/layup** (SA @ NY 12:00). Est 13.8% (fair +626) = FB 23% x 60% if he scores first; his first-FG sample 57, made FGs 1602
 - **Bam Adebayo first basket: 2pt jumper** (MIA @ BOS 2:30). Est 11.6% (fair +761) = FB 22% x 52% if he scores first; his first-FG sample 50, made FGs 1103
 - **Walker Kessler first basket: Dunk/layup** (LAL vs PHI 5:00). Est 11.6% (fair +763) = FB 12% x 93% if he scores first; his first-FG sample 10, made FGs 482
+- **Rudy Gobert first basket: Dunk/layup** (MIN vs OKC 8:00). Est 10.3% (fair +872) = FB 11% x 97% if he scores first; his first-FG sample 35, made FGs 641
 - **Giannis Antetokounmpo first basket: Dunk/layup** (MIA @ BOS 2:30). Est 10.1% (fair +892) = FB 13% x 75% if he scores first; his first-FG sample 27, made FGs 1264
-- **Rudy Gobert first basket: Dunk/layup** (MIN vs OKC 8:00). Est 9.8% (fair +924) = FB 10% x 97% if he scores first; his first-FG sample 35, made FGs 641
 - **Nikola Jokic first basket: 2pt jumper** (DEN @ GS 10:30). Est 8.7% (fair +1053) = FB 19% x 46% if he scores first; his first-FG sample 44, made FGs 1392
 - **Klay Thompson first basket: 3-pointer** (MIA @ BOS 2:30). Est 8.2% (fair +1126) = FB 11% x 77% if he scores first; his first-FG sample 19, made FGs 700
 - **Jalen Brunson first basket: 2pt jumper** (NY vs SA 12:00). Est 7.4% (fair +1251) = FB 12% x 61% if he scores first; his first-FG sample 45, made FGs 1488
@@ -71,7 +71,7 @@ Best player + method (fair price; bet only if the book pays more):
 - SA @ NY 12:00 ET: Victor Wembanyama vs Karl-Anthony Towns; away wins tip 72%, away scores first 58%; raw tip 87% (before the 12/13 calibration)
 - MIA @ BOS 2:30 ET: Bam Adebayo vs Neemias Queta; away wins tip 65%, away scores first 57%; raw tip 77% (before the 12/13 calibration)
 - PHI @ LAL 5:00 ET: Adem Bona vs Walker Kessler; away wins tip 36%, away scores first 44%; raw tip 23% (before the 12/13 calibration)
-- OKC @ MIN 8:00 ET: Isaiah Hartenstein vs Rudy Gobert; away wins tip 37%, away scores first 46%; raw tip 26% (before the 12/13 calibration)
+- OKC @ MIN 8:00 ET: Isaiah Hartenstein vs Rudy Gobert; away wins tip 37%, away scores first 47%; raw tip 26% (before the 12/13 calibration)
 - DEN @ GS 10:30 ET: Nikola Jokic vs Draymond Green; away wins tip 65%, away scores first 57%; raw tip 78% (before the 12/13 calibration)
 
 <!-- parlays:begin -->
