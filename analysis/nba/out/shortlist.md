@@ -1,66 +1,78 @@
-# NBA shortlist 2026-12-25 (not guaranteed)
+# NBA shortlist 2026-12-26 (not guaranteed)
 
 Tip winner scores first 66% (25-26).
 
-- **First basket: Victor Wembanyama** (SA @ NY 12:00). Est 23% (fair +333; old model 22%; tip jumper x1.2 if his team wins the tip; chain model): SA scores first 58%; first pts 24/57 and first shot 22/57 starts 25-26, 10/30 26-27, first 3 FGA 0.99 per start, FG 52%; NY vs F x1.04; De'Aaron Fox out (26% share spread to the rest)
-- **First basket: Bam Adebayo** (MIA @ BOS 2:30). Est 22% (fair +346; old model 17%; tip jumper x1.2 if his team wins the tip; chain model): MIA scores first 57%; first pts 23/73 and first shot 33/73 starts 25-26, 9/30 26-27, first 3 FGA 1.01 per start, FG 48%; BOS vs C x0.96
-- **First basket: Nikola Jokic** (DEN @ GS 10:30). Est 19% (fair +416; old model 17%; tip jumper x1.2 if his team wins the tip; chain model): DEN scores first 58%; first pts 20/66 and first shot 18/66 starts 25-26, 8/28 26-27, first 3 FGA 0.68 per start, FG 54%; GS vs C x0.95
-- **First basket: Austin Reaves** (LAL vs PHI 5:00). Est 18% (fair +454; old model 14%; chain model): LAL scores first 56%; first pts 10/45 and first shot 7/45 starts 25-26, 7/24 26-27, first 3 FGA 0.74 per start, FG 48%; PHI vs G x0.93; Luka Doncic out (37% share spread to the rest)
-- **First basket: Giannis Antetokounmpo** (MIA @ BOS 2:30). Est 13% (fair +646; old model 13%; chain model): MIA scores first 57%; first pts 11/36 and first shot 5/36 starts 25-26, 7/27 26-27, first 3 FGA 0.63 per start, FG 60%; BOS vs F x1.10
-- **First basket: Jamal Murray** (DEN @ GS 10:30). Est 13% (fair +672; old model 11%; chain model): DEN scores first 58%; first pts 23/77 and first shot 21/77 starts 25-26, 3/27 26-27, first 3 FGA 0.75 per start, FG 49%; GS vs G x0.99
-- **First basket: Karl-Anthony Towns** (NY vs SA 12:00). Est 13% (fair +698; old model 9%; tip jumper x1.2 if his team wins the tip; chain model): NY scores first 42%; first pts 17/77 and first shot 15/77 starts 25-26, 5/28 26-27, first 3 FGA 0.59 per start, FG 53%; SA vs C x1.15
-- **First basket: Walker Kessler** (LAL vs PHI 5:00). Est 12% (fair +702; old model 7%; tip jumper x1.2 if his team wins the tip; chain model): LAL scores first 56%; first pts 1/5 and first shot 1/5 starts 25-26, 2/29 26-27, first 3 FGA 0.21 per start, FG 64%; PHI vs C x1.15; Luka Doncic out (37% share spread to the rest)
-- **Team first basket: Victor Wembanyama** (SA @ NY). Model share of SA's first points 34% (old 38%); raw 25-26 24/57, first shot 22/57, FG 52%; De'Aaron Fox out (26% share spread to the rest)
-- **Team first basket: Bam Adebayo** (MIA @ BOS). Model share of MIA's first points 33% (old 30%); raw 25-26 23/73, first shot 33/73, FG 48%
-- **Team first basket: Austin Reaves** (LAL vs PHI). Model share of LAL's first points 32% (old 24%); raw 25-26 10/45, first shot 7/45, FG 48%; Luka Doncic out (37% share spread to the rest)
-- **Team first basket: Nikola Jokic** (DEN @ GS). Model share of DEN's first points 29% (old 29%); raw 25-26 20/66, first shot 18/66, FG 54%
-- **Over 2.5 threes: Stephen Curry** (GS vs DEN). Over 2.5 in 79% of starts (blend); last 5 starts 25-26: 4 2 4 4 3; fair -384 is shorter than -300, so take over 3.5 instead (65%, fair -188)
-- **Over 24.5 points: Shai Gilgeous-Alexander** (OKC @ MIN). Over 24.5 in 83% of starts (blend); last 5 starts 25-26: 20 25 20 28 47; singles only, never in a parlay
-- **Over 24.5 points: Victor Wembanyama** (SA @ NY). Over 24.5 in 75% of starts (blend); last 5 starts 25-26: 40 17 34 41 41; singles only, never in a parlay
-- **Over 19.5 points: Giannis Antetokounmpo** (MIA @ BOS). Over 19.5 in 91% of starts (blend); last 5 starts 25-26: 31 31 22 27 24; fair -1070 is shorter than -300, so take over 24.5 instead (67%, fair -200); singles only, never in a parlay
-- **Over 19.5 points: Jayson Tatum** (BOS vs MIA). Over 19.5 in 84% of starts (blend); last 5 starts 25-26: 24 23 23 23 25; fair -525 is shorter than -300, so take over 24.5 instead (48%, fair +108); singles only, never in a parlay
-- **Over 19.5 points: Jalen Brunson** (NY vs SA). Over 19.5 in 80% of starts (blend); last 5 starts 25-26: 29 25 30 17 12; fair -400 is shorter than -300, so take over 24.5 instead (56%, fair -129); singles only, never in a parlay
+- **First basket: Anthony Davis** (WSH vs POR 1:00). Est 17% (fair +490; old model 12%; tip jumper x1.2 if his team wins the tip; chain model): WSH scores first 50%; first pts 5/20 and first shot 7/20 starts 25-26, 9/26 26-27, first 3 FGA 0.89 per start, FG 52%; POR vs F x1.10; Day-To-Day
+- **First basket: Devin Booker** (PHX @ DAL 8:00). Est 16% (fair +521; old model 14%; chain model): PHX scores first 51%; first pts 19/67 and first shot 12/67 starts 25-26, 9/30 26-27, first 3 FGA 0.80 per start, FG 45%; DAL vs G x0.96
+- **First basket: Zach Edey** (MEM @ LAC 10:30). Est 16% (fair +525; old model 13%; tip jumper x1.2 if his team wins the tip; chain model): MEM scores first 52%; first pts 1/11 and first shot 1/11 starts 25-26, 8/26 26-27, first 3 FGA 0.51 per start, FG 57%; LAC vs C x0.88
+- **First basket: Norman Powell** (CHI vs DET 8:00). Est 15% (fair +572; old model 11%; chain model): CHI scores first 54%; first pts 13/52 and first shot 16/52 starts 25-26, 3/20 26-27, first 3 FGA 0.76 per start, FG 45%; DET vs G x0.93; Jalen Smith out (26% share spread to the rest)
+- **First basket: Cooper Flagg** (DAL vs PHX 8:00). Est 14% (fair +594; old model 12%; chain model): DAL scores first 49%; first pts 17/70 and first shot 16/70 starts 25-26, 9/28 26-27, first 3 FGA 0.71 per start, FG 48%; PHX vs F x0.98; Kyrie Irving out (29% share spread to the rest)
+- **First basket: Cedric Coward** (MEM @ LAC 10:30). Est 14% (fair +618; old model 11%; chain model): MEM scores first 52%; first pts 10/47 and first shot 15/47 starts 25-26, 7/31 26-27, first 3 FGA 0.69 per start, FG 47%; LAC vs F x1.13
+- **First basket: Julius Randle** (BKN vs NO 6:00). Est 14% (fair +619; old model 11%; chain model): BKN scores first 52%; first pts 14/79 and first shot 22/79 starts 25-26, 7/30 26-27, first 3 FGA 0.79 per start, FG 48%; NO vs F x1.05
+- **First basket: Ivica Zubac** (IND @ UTAH 5:00). Est 14% (fair +625; old model 13%; tip jumper x1.2 if his team wins the tip; chain model): IND scores first 48%; first pts 17/47 and first shot 12/47 starts 25-26, 6/25 26-27, first 3 FGA 0.65 per start, FG 57%; UTAH vs C x1.02
+- **Team first basket: Devin Booker** (PHX @ DAL). Model share of PHX's first points 30% (old 27%); raw 25-26 19/67, first shot 12/67, FG 45%
+- **Team first basket: Anthony Davis** (WSH vs POR). Model share of WSH's first points 30% (old 24%); raw 25-26 5/20, first shot 7/20, FG 52%
+- **Team first basket: Cooper Flagg** (DAL vs PHX). Model share of DAL's first points 28% (old 24%); raw 25-26 17/70, first shot 16/70, FG 48%; Kyrie Irving out (29% share spread to the rest)
+- **Team first basket: Norman Powell** (CHI vs DET). Model share of CHI's first points 27% (old 20%); raw 25-26 13/52, first shot 16/52, FG 45%; Jalen Smith out (26% share spread to the rest)
+- **Over 19.5 points: Devin Booker** (PHX @ DAL). Over 19.5 in 80% of starts (blend); last 5 starts 25-26: 37 31 30 22 34; fair -406 is shorter than -300, so take over 24.5 instead (55%, fair -124); singles only, never in a parlay
+- **Over 19.5 points: Deni Avdija** (POR @ WSH). Over 19.5 in 78% of starts (blend); last 5 starts 25-26: 25 35 29 26 26; fair -347 is shorter than -300, so take over 24.5 instead (49%, fair +103); singles only, never in a parlay
+- **Over 19.5 points: Pascal Siakam** (IND @ UTAH). Over 19.5 in 75% of starts (blend); last 5 starts 25-26: 30 25 30 11 20; singles only, never in a parlay
+- **Over 19.5 points: Zion Williamson** (NO @ BKN). Over 19.5 in 71% of starts (blend); last 5 starts 25-26: 17 13 15 18 22; singles only, never in a parlay
+- **Over 1.5 threes: Nickeil Alexander-Walker** (ATL vs CHA). Over 1.5 in 84% of starts (blend); last 5 starts 25-26: 3 4 7 4 5; fair -532 is shorter than -300, so take over 2.5 instead (61%, fair -155)
+- **Over 1.5 threes: Duncan Robinson** (DET @ CHI). Over 1.5 in 82% of starts (blend); last 5 starts 25-26: 1 3 4 3 3; fair -462 is shorter than -300, so take over 2.5 instead (63%, fair -170)
 
 ## First basket two-slot picks (chain model)
 
 1st-shot pick = most likely to take and make (or draw FTs on) his team's first shot. 2nd-chance pick = most likely to score his team's first points after a miss (rebound, putback, FTs). Fair = his chance to score the GAME's first points (FanDuel first basket, FT included).
 
-- SA @ NY 12:00: tip SA 72% (Victor Wembanyama vs Karl-Anthony Towns); SA scores first 58%
-  - SA: 1st-shot pick Victor Wembanyama 23% (fair +333; scores on SA's first shot 16%); 2nd-chance pick Devin Vassell 11% (fair +812; after a miss 10%)
-  - NY: 1st-shot pick Jalen Brunson 12% (fair +722; scores on NY's first shot 15%); 2nd-chance pick Karl-Anthony Towns 13% (fair +698; after a miss 16%)
-- MIA @ BOS 2:30: tip MIA 65% (Bam Adebayo vs Neemias Queta); MIA scores first 57%
-  - MIA: 1st-shot pick Bam Adebayo 22% (fair +346; scores on MIA's first shot 18%); 2nd-chance pick Giannis Antetokounmpo 13% (fair +646; after a miss 17%)
-  - BOS: 1st-shot pick Paul George 12% (fair +717; scores on BOS's first shot 14%); 2nd-chance pick Neemias Queta 8% (fair +1130; after a miss 14%)
-- PHI @ LAL 5:00: tip LAL 64% (Adem Bona vs Walker Kessler); PHI scores first 44%
-  - LAL: 1st-shot pick Austin Reaves 18% (fair +454; scores on LAL's first shot 16%); 2nd-chance pick Walker Kessler 12% (fair +702; after a miss 12%)
-  - PHI: 1st-shot pick Jaylen Brown 11% (fair +773; scores on PHI's first shot 13%); 2nd-chance pick LeBron James 10% (fair +935; after a miss 11%)
-- OKC @ MIN 8:00: tip MIN 63% (Isaiah Hartenstein vs Rudy Gobert); OKC scores first 47%
-  - MIN: 1st-shot pick Jaden McDaniels 12% (fair +746; scores on MIN's first shot 10%); 2nd-chance pick LaMelo Ball 12% (fair +708; after a miss 14%)
-  - OKC: 1st-shot pick Shai Gilgeous-Alexander 11% (fair +784; scores on OKC's first shot 11%); 2nd-chance pick Isaiah Hartenstein 10% (fair +881; after a miss 11%)
-- DEN @ GS 10:30: tip DEN 65% (Nikola Jokic vs Draymond Green); DEN scores first 58%
-  - DEN: 1st-shot pick Nikola Jokic 19% (fair +416; scores on DEN's first shot 14%); 2nd-chance pick Jamal Murray 13% (fair +672; after a miss 12%)
-  - GS: 1st-shot pick Stephen Curry 10% (fair +880; scores on GS's first shot 11%); 2nd-chance pick Yaxel Lendeborg 8% (fair +1078; after a miss 12%)
+- POR @ WSH 1:00: tip POR 50% (Donovan Clingan vs Anthony Davis); POR scores first 50%
+  - POR: 1st-shot pick Deni Avdija 12% (fair +761; scores on POR's first shot 11%); 2nd-chance pick Donovan Clingan 12% (fair +704; after a miss 15%)
+  - WSH: 1st-shot pick Anthony Davis 17% (fair +490; scores on WSH's first shot 14%); 2nd-chance pick Alex Sarr 10% (fair +902; after a miss 12%)
+- CHA @ ATL 3:30: tip CHA 51% (Ryan Kalkbrenner vs Onyeka Okongwu); CHA scores first 50%
+  - CHA: 1st-shot pick Grayson Allen 13% (fair +694; scores on CHA's first shot 12%); 2nd-chance pick Brandon Miller 11% (fair +820; after a miss 13%)
+  - ATL: 1st-shot pick Kingston Flemings 10% (fair +864; scores on ATL's first shot 11%); 2nd-chance pick Onyeka Okongwu 13% (fair +690; after a miss 14%)
+- IND @ UTAH 5:00: tip UTAH 57% (Ivica Zubac vs Jusuf Nurkic); IND scores first 48%
+  - UTAH: 1st-shot pick Jaren Jackson Jr. 12% (fair +710; scores on UTAH's first shot 11%); 2nd-chance pick Lauri Markkanen 12% (fair +725; after a miss 13%)
+  - IND: 1st-shot pick Andrew Nembhard 11% (fair +811; scores on IND's first shot 12%); 2nd-chance pick Ivica Zubac 14% (fair +625; after a miss 15%)
+- NO @ BKN 6:00: tip BKN 56% (Yves Missi vs Day'Ron Sharpe); NO scores first 48%
+  - BKN: 1st-shot pick Julius Randle 14% (fair +619; scores on BKN's first shot 13%); 2nd-chance pick Day'Ron Sharpe 13% (fair +675; after a miss 14%)
+  - NO: 1st-shot pick Jeremiah Fears 10% (fair +855; scores on NO's first shot 11%); 2nd-chance pick Michael Porter Jr. 10% (fair +919; after a miss 12%)
+- TOR @ ORL 7:00: tip ORL 54% (Jakob Poeltl vs Wendell Carter Jr.); TOR scores first 50%
+  - ORL: 1st-shot pick Desmond Bane 12% (fair +747; scores on ORL's first shot 12%); 2nd-chance pick Wendell Carter Jr. 12% (fair +739; after a miss 14%)
+  - TOR: 1st-shot pick RJ Barrett 12% (fair +715; scores on TOR's first shot 13%); 2nd-chance pick Jakob Poeltl 13% (fair +646; after a miss 14%)
+- DET @ CHI 8:00: tip CHI 63% (John Collins vs Nic Claxton); DET scores first 46%
+  - CHI: 1st-shot pick Norman Powell 15% (fair +572; scores on CHI's first shot 14%); 2nd-chance pick Nic Claxton 13% (fair +678; after a miss 12%)
+  - DET: 1st-shot pick Isaiah Joe 10% (fair +948; scores on DET's first shot 11%); 2nd-chance pick John Collins 12% (fair +726; after a miss 15%)
+- PHX @ DAL 8:00: tip PHX 57% (Khaman Maluach vs Daniel Gafford); PHX scores first 51%
+  - PHX: 1st-shot pick Devin Booker 16% (fair +521; scores on PHX's first shot 16%); 2nd-chance pick Khaman Maluach 8% (fair +1095; after a miss 11%)
+  - DAL: 1st-shot pick Cooper Flagg 14% (fair +594; scores on DAL's first shot 16%); 2nd-chance pick Daniel Gafford 11% (fair +836; after a miss 12%)
+- MEM @ LAC 10:30: tip LAC 54% (Zach Edey vs Brook Lopez); MEM scores first 52%
+  - LAC: 1st-shot pick Brandon Ingram 11% (fair +800; scores on LAC's first shot 11%); 2nd-chance pick Aaron Gordon 9% (fair +1017; after a miss 13%)
+  - MEM: 1st-shot pick Cedric Coward 14% (fair +618; scores on MEM's first shot 14%); 2nd-chance pick Zach Edey 16% (fair +525; after a miss 14%)
 
 ## First basket method
 
-Dunk/layup includes tip-ins and putbacks; 2pt jumper includes floaters and hooks (book rules vary). First points counts free throws; first basket is the first made FG (FanDuel). Sample: 1235 games 25-26, 453 games 26-27.
+Dunk/layup includes tip-ins and putbacks; 2pt jumper includes floaters and hooks (book rules vary). First points counts free throws; first basket is the first made FG (FanDuel). Sample: 1235 games 25-26, 458 games 26-27.
 
-- SA @ NY 12:00: first points Dunk/layup 33% (+206), 2pt jumper 24% (+317), 3-pointer 30% (+233), Free throw 13% (+652); first basket Dunk/layup 37% (+168), 2pt jumper 27% (+269), 3-pointer 36% (+182)
-- MIA @ BOS 2:30: first points Dunk/layup 29% (+249), 2pt jumper 23% (+326), 3-pointer 36% (+180), Free throw 12% (+725); first basket Dunk/layup 32% (+210), 2pt jumper 27% (+266), 3-pointer 40% (+147)
-- PHI @ LAL 5:00: first points Dunk/layup 38% (+165), 2pt jumper 27% (+267), 3-pointer 25% (+296), Free throw 10% (+923); first basket Dunk/layup 43% (+134), 2pt jumper 28% (+256), 3-pointer 29% (+243)
-- OKC @ MIN 8:00: first points Dunk/layup 26% (+287), 2pt jumper 32% (+214), 3-pointer 31% (+226), Free throw 12% (+757); first basket Dunk/layup 30% (+232), 2pt jumper 35% (+185), 3-pointer 35% (+188)
-- DEN @ GS 10:30: first points Dunk/layup 31% (+223), 2pt jumper 19% (+424), 3-pointer 42% (+141), Free throw 8% (+1094); first basket Dunk/layup 36% (+181), 2pt jumper 21% (+370), 3-pointer 43% (+132)
+- POR @ WSH 1:00: first points Dunk/layup 33% (+201), 2pt jumper 25% (+298), 3-pointer 27% (+269), Free throw 15% (+588); first basket Dunk/layup 39% (+155), 2pt jumper 29% (+250), 3-pointer 32% (+210)
+- CHA @ ATL 3:30: first points Dunk/layup 43% (+134), 2pt jumper 22% (+358), 3-pointer 27% (+268), Free throw 8% (+1122); first basket Dunk/layup 46% (+118), 2pt jumper 24% (+317), 3-pointer 30% (+232)
+- IND @ UTAH 5:00: first points Dunk/layup 37% (+168), 2pt jumper 32% (+216), 3-pointer 24% (+319), Free throw 7% (+1283); first basket Dunk/layup 40% (+153), 2pt jumper 33% (+207), 3-pointer 28% (+260)
+- NO @ BKN 6:00: first points Dunk/layup 41% (+145), 2pt jumper 24% (+324), 3-pointer 26% (+287), Free throw 10% (+922); first basket Dunk/layup 43% (+132), 2pt jumper 25% (+302), 3-pointer 32% (+212)
+- TOR @ ORL 7:00: first points Dunk/layup 37% (+169), 2pt jumper 28% (+257), 3-pointer 24% (+320), Free throw 11% (+802); first basket Dunk/layup 41% (+146), 2pt jumper 31% (+223), 3-pointer 28% (+253)
+- DET @ CHI 8:00: first points Dunk/layup 43% (+130), 2pt jumper 16% (+507), 3-pointer 27% (+266), Free throw 13% (+681); first basket Dunk/layup 49% (+103), 2pt jumper 19% (+423), 3-pointer 32% (+216)
+- PHX @ DAL 8:00: first points Dunk/layup 33% (+201), 2pt jumper 30% (+228), 3-pointer 25% (+295), Free throw 11% (+808); first basket Dunk/layup 38% (+162), 2pt jumper 35% (+183), 3-pointer 27% (+277)
+- MEM @ LAC 10:30: first points Dunk/layup 32% (+211), 2pt jumper 33% (+201), 3-pointer 25% (+301), Free throw 10% (+930); first basket Dunk/layup 35% (+188), 2pt jumper 36% (+175), 3-pointer 29% (+246)
 
 Best player + method (fair price; bet only if the book pays more):
 
-- **Victor Wembanyama first basket: Dunk/layup** (SA @ NY 12:00). Est 13.8% (fair +626) = FB 23% x 60% if he scores first; his first-FG sample 57, made FGs 1602
-- **Bam Adebayo first basket: 2pt jumper** (MIA @ BOS 2:30). Est 11.6% (fair +761) = FB 22% x 52% if he scores first; his first-FG sample 50, made FGs 1103
-- **Walker Kessler first basket: Dunk/layup** (LAL vs PHI 5:00). Est 11.6% (fair +763) = FB 12% x 93% if he scores first; his first-FG sample 10, made FGs 482
-- **Rudy Gobert first basket: Dunk/layup** (MIN vs OKC 8:00). Est 10.3% (fair +872) = FB 11% x 97% if he scores first; his first-FG sample 35, made FGs 641
-- **Giannis Antetokounmpo first basket: Dunk/layup** (MIA @ BOS 2:30). Est 10.1% (fair +892) = FB 13% x 75% if he scores first; his first-FG sample 27, made FGs 1264
-- **Nikola Jokic first basket: 2pt jumper** (DEN @ GS 10:30). Est 8.8% (fair +1031) = FB 19% x 46% if he scores first; his first-FG sample 44, made FGs 1392
-- **Klay Thompson first basket: 3-pointer** (MIA @ BOS 2:30). Est 8.2% (fair +1126) = FB 11% x 77% if he scores first; his first-FG sample 19, made FGs 700
-- **Jalen Brunson first basket: 2pt jumper** (NY vs SA 12:00). Est 7.4% (fair +1251) = FB 12% x 61% if he scores first; his first-FG sample 45, made FGs 1488
+- **Devin Booker first basket: 2pt jumper** (PHX @ DAL 8:00). Est 11.1% (fair +799) = FB 16% x 69% if he scores first; his first-FG sample 43, made FGs 1328
+- **Day'Ron Sharpe first basket: Dunk/layup** (BKN vs NO 6:00). Est 9.6% (fair +943) = FB 13% x 74% if he scores first; his first-FG sample 18, made FGs 514
+- **Ryan Kalkbrenner first basket: Dunk/layup** (CHA @ ATL 3:30). Est 9.2% (fair +992) = FB 10% x 93% if he scores first; his first-FG sample 12, made FGs 393
+- **Zach Edey first basket: Dunk/layup** (MEM @ LAC 10:30). Est 9.0% (fair +1005) = FB 16% x 57% if he scores first; his first-FG sample 22, made FGs 326
+- **Nic Claxton first basket: Dunk/layup** (CHI vs DET 8:00). Est 8.7% (fair +1052) = FB 13% x 68% if he scores first; his first-FG sample 18, made FGs 537
+- **Jakob Poeltl first basket: Dunk/layup** (TOR @ ORL 7:00). Est 8.6% (fair +1058) = FB 13% x 64% if he scores first; his first-FG sample 17, made FGs 556
+- **Daniel Gafford first basket: Dunk/layup** (DAL vs PHX 8:00). Est 8.3% (fair +1102) = FB 11% x 78% if he scores first; his first-FG sample 32, made FGs 579
+- **Anthony Davis first basket: 2pt jumper** (WSH vs POR 1:00). Est 8.0% (fair +1158) = FB 17% x 47% if he scores first; his first-FG sample 24, made FGs 889
 
 ## StarTool check (side by side, no blend)
 
@@ -68,20 +80,32 @@ Best player + method (fair price; bet only if the book pays more):
 
 ## Tip-off
 
-- SA @ NY 12:00 ET: Victor Wembanyama vs Karl-Anthony Towns; away wins tip 72%, away scores first 58%; raw tip 87% (before the 12/13 calibration)
-- MIA @ BOS 2:30 ET: Bam Adebayo vs Neemias Queta; away wins tip 65%, away scores first 57%; raw tip 77% (before the 12/13 calibration)
-- PHI @ LAL 5:00 ET: Adem Bona vs Walker Kessler; away wins tip 36%, away scores first 44%; raw tip 23% (before the 12/13 calibration)
-- OKC @ MIN 8:00 ET: Isaiah Hartenstein vs Rudy Gobert; away wins tip 37%, away scores first 47%; raw tip 26% (before the 12/13 calibration)
-- DEN @ GS 10:30 ET: Nikola Jokic vs Draymond Green; away wins tip 65%, away scores first 58%; raw tip 78% (before the 12/13 calibration)
+- POR @ WSH 1:00 ET: Donovan Clingan vs Anthony Davis; away wins tip 50%, away scores first 50%; raw tip 50% (before the 12/13 calibration)
+- CHA @ ATL 3:30 ET: Ryan Kalkbrenner vs Onyeka Okongwu; away wins tip 51%, away scores first 50%; raw tip 52% (before the 12/13 calibration)
+- IND @ UTAH 5:00 ET: Ivica Zubac vs Jusuf Nurkic; away wins tip 43%, away scores first 48%; raw tip 36% (before the 12/13 calibration)
+- NO @ BKN 6:00 ET: Yves Missi vs Day'Ron Sharpe; away wins tip 44%, away scores first 48%; raw tip 38% (before the 12/13 calibration)
+- TOR @ ORL 7:00 ET: Jakob Poeltl vs Wendell Carter Jr.; away wins tip 46%, away scores first 50%; raw tip 41% (before the 12/13 calibration)
+- DET @ CHI 8:00 ET: John Collins vs Nic Claxton; away wins tip 37%, away scores first 46%; raw tip 26% (before the 12/13 calibration)
+- PHX @ DAL 8:00 ET: Khaman Maluach vs Daniel Gafford; away wins tip 57%, away scores first 51%; raw tip 64% (before the 12/13 calibration)
+- MEM @ LAC 10:30 ET: Zach Edey vs Brook Lopez; away wins tip 46%, away scores first 52%; raw tip 43% (before the 12/13 calibration)
 
 <!-- parlays:begin -->
-## Parlays 2026-12-25 (2-3 legs, $0.10 to $0.20)
+## Parlays 2026-12-26 (2-3 legs, $0.10 to $0.20)
 
 Only categories that beat their price season to date: NBA 3+ threes, NHL 3+ SOG, NFL receptions, soccer 1+ shot on target. No points overs, no first basket / first goal / anytime goal legs. Fair = product of the leg chances (no correlation boost). Take only at the minimum price or longer (fair with a 10% cushion). Legs from the same game are correlated and marked.
 
 ### NBA
-- **2-leg #1:** Stephen Curry 3+ threes (79%, DEN @ GS) + Klay Thompson 3+ threes (68%, MIA @ BOS). Fair -119 (54%); take +103 or longer.
-- **2-leg #2:** Stephen Curry 3+ threes (79%, DEN @ GS) + LaMelo Ball 3+ threes (65%, OKC @ MIN). Fair -107 (52%); take +113 or longer.
-- **2-leg #3:** Klay Thompson 3+ threes (68%, MIA @ BOS) + LaMelo Ball 3+ threes (65%, OKC @ MIN). Fair +124 (45%); take +147 or longer.
+- **2-leg #1:** Michael Porter Jr. 3+ threes (67%, NO @ BKN) + Duncan Robinson 3+ threes (63%, DET @ CHI). Fair +137 (42%); take +161 or longer.
+- **2-leg #2:** Michael Porter Jr. 3+ threes (67%, NO @ BKN) + Lauri Markkanen 3+ threes (62%, IND @ UTAH). Fair +141 (42%); take +165 or longer.
+- **2-leg #3:** Duncan Robinson 3+ threes (63%, DET @ CHI) + Lauri Markkanen 3+ threes (62%, IND @ UTAH). Fair +156 (39%); take +181 or longer.
+- **3-leg #4:** Nickeil Alexander-Walker 3+ threes (61%, CHA @ ATL) + Desmond Bane 3+ threes (60%, TOR @ ORL) + Isaiah Joe 3+ threes (60%, DET @ CHI). Fair +359 (22%); take +405 or longer.
+- **3-leg #5:** Nickeil Alexander-Walker 3+ threes (61%, CHA @ ATL) + Desmond Bane 3+ threes (60%, TOR @ ORL) + Trey Murphy III 3+ threes (57%, NO @ BKN). Fair +378 (21%); take +426 or longer.
+
+### NHL
+- **2-leg #1:** Alex DeBrincat 3+ SOG (71%, DET @ NSH) + David Pastrnak 3+ SOG (69%, NYI @ BOS). Fair +105 (49%); take +125 or longer.
+- **2-leg #2:** Alex DeBrincat 3+ SOG (71%, DET @ NSH) + Brady Tkachuk 3+ SOG (68%, TBL @ FLA). Fair +106 (49%); take +127 or longer.
+- **2-leg #3:** David Pastrnak 3+ SOG (69%, NYI @ BOS) + Brady Tkachuk 3+ SOG (68%, TBL @ FLA). Fair +112 (47%); take +134 or longer.
+- **3-leg #4:** Matt Boldy 3+ SOG (68%, WPG @ MIN) + Jack Hughes 3+ SOG (68%, NJD @ BUF) + Macklin Celebrini 3+ SOG (65%, VGK @ SJS). Fair +232 (30%); take +265 or longer.
+- **3-leg #5:** Matt Boldy 3+ SOG (68%, WPG @ MIN) + Jack Hughes 3+ SOG (68%, NJD @ BUF) + Zach Werenski 3+ SOG (64%, CBJ @ WSH). Fair +233 (30%); take +267 or longer.
 
 <!-- parlays:end -->

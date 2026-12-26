@@ -1,0 +1,903 @@
+{
+ "combos_fb_2026-12-26": [
+  {
+   "section": "2-leg",
+   "legs": [
+    {
+     "label": "Norman Powell",
+     "game": "DET@CHI",
+     "p": 0.1488,
+     "tm": "CHI",
+     "tip": 63
+    },
+    {
+     "label": "Devin Booker",
+     "game": "PHX@DAL",
+     "p": 0.161,
+     "tm": "PHX",
+     "tip": 57
+    }
+   ],
+   "p": 0.0239568,
+   "fair": "+4074",
+   "take": "+4909",
+   "group": "main"
+  },
+  {
+   "section": "2-leg",
+   "legs": [
+    {
+     "label": "Nic Claxton",
+     "game": "DET@CHI",
+     "p": 0.1285,
+     "tm": "CHI",
+     "tip": 63
+    },
+    {
+     "label": "Devin Booker",
+     "game": "PHX@DAL",
+     "p": 0.161,
+     "tm": "PHX",
+     "tip": 57
+    }
+   ],
+   "p": 0.020688500000000002,
+   "fair": "+4734",
+   "take": "+5700",
+   "group": "main"
+  },
+  {
+   "section": "2-leg",
+   "legs": [
+    {
+     "label": "Norman Powell",
+     "game": "DET@CHI",
+     "p": 0.1488,
+     "tm": "CHI",
+     "tip": 63
+    },
+    {
+     "label": "Miles Bridges",
+     "game": "PHX@DAL",
+     "p": 0.0962,
+     "tm": "PHX",
+     "tip": 57
+    }
+   ],
+   "p": 0.014314559999999999,
+   "fair": "+6886",
+   "take": "+8283",
+   "group": "main"
+  },
+  {
+   "section": "2-leg",
+   "legs": [
+    {
+     "label": "Nic Claxton",
+     "game": "DET@CHI",
+     "p": 0.1285,
+     "tm": "CHI",
+     "tip": 63
+    },
+    {
+     "label": "Miles Bridges",
+     "game": "PHX@DAL",
+     "p": 0.0962,
+     "tm": "PHX",
+     "tip": 57
+    }
+   ],
+   "p": 0.0123617,
+   "fair": "+7990",
+   "take": "+9607",
+   "group": "main"
+  },
+  {
+   "section": "3-leg",
+   "legs": [
+    {
+     "label": "Norman Powell",
+     "game": "DET@CHI",
+     "p": 0.1488,
+     "tm": "CHI",
+     "tip": 63
+    },
+    {
+     "label": "Devin Booker",
+     "game": "PHX@DAL",
+     "p": 0.161,
+     "tm": "PHX",
+     "tip": 57
+    },
+    {
+     "label": "Julius Randle",
+     "game": "NO@BKN",
+     "p": 0.139,
+     "tm": "BKN",
+     "tip": 56
+    }
+   ],
+   "p": 0.0033299952,
+   "fair": "+29930",
+   "take": "+35936",
+   "group": "main"
+  },
+  {
+   "section": "3-leg",
+   "legs": [
+    {
+     "label": "Norman Powell",
+     "game": "DET@CHI",
+     "p": 0.1488,
+     "tm": "CHI",
+     "tip": 63
+    },
+    {
+     "label": "Devin Booker",
+     "game": "PHX@DAL",
+     "p": 0.161,
+     "tm": "PHX",
+     "tip": 57
+    },
+    {
+     "label": "Day'Ron Sharpe",
+     "game": "NO@BKN",
+     "p": 0.1291,
+     "tm": "BKN",
+     "tip": 56
+    }
+   ],
+   "p": 0.00309282288,
+   "fair": "+32233",
+   "take": "+38700",
+   "group": "main"
+  },
+  {
+   "section": "3-leg",
+   "legs": [
+    {
+     "label": "Nic Claxton",
+     "game": "DET@CHI",
+     "p": 0.1285,
+     "tm": "CHI",
+     "tip": 63
+    },
+    {
+     "label": "Devin Booker",
+     "game": "PHX@DAL",
+     "p": 0.161,
+     "tm": "PHX",
+     "tip": 57
+    },
+    {
+     "label": "Julius Randle",
+     "game": "NO@BKN",
+     "p": 0.139,
+     "tm": "BKN",
+     "tip": 56
+    }
+   ],
+   "p": 0.0028757015000000006,
+   "fair": "+34674",
+   "take": "+41629",
+   "group": "main"
+  },
+  {
+   "section": "3-leg",
+   "legs": [
+    {
+     "label": "Norman Powell",
+     "game": "DET@CHI",
+     "p": 0.1488,
+     "tm": "CHI",
+     "tip": 63
+    },
+    {
+     "label": "Miles Bridges",
+     "game": "PHX@DAL",
+     "p": 0.0962,
+     "tm": "PHX",
+     "tip": 57
+    },
+    {
+     "label": "Julius Randle",
+     "game": "NO@BKN",
+     "p": 0.139,
+     "tm": "BKN",
+     "tip": 56
+    }
+   ],
+   "p": 0.00198972384,
+   "fair": "+50158",
+   "take": "+60210",
+   "group": "main"
+  },
+  {
+   "section": "4-leg",
+   "legs": [
+    {
+     "label": "Norman Powell",
+     "game": "DET@CHI",
+     "p": 0.1488,
+     "tm": "CHI",
+     "tip": 63
+    },
+    {
+     "label": "Devin Booker",
+     "game": "PHX@DAL",
+     "p": 0.161,
+     "tm": "PHX",
+     "tip": 57
+    },
+    {
+     "label": "Julius Randle",
+     "game": "NO@BKN",
+     "p": 0.139,
+     "tm": "BKN",
+     "tip": 56
+    },
+    {
+     "label": "Grayson Allen",
+     "game": "CHA@ATL",
+     "p": 0.1259,
+     "tm": "CHA",
+     "tip": 51
+    }
+   ],
+   "p": 0.00041924639568000007,
+   "fair": "+238423",
+   "take": "+286128",
+   "group": "main"
+  },
+  {
+   "section": "4-leg",
+   "legs": [
+    {
+     "label": "Norman Powell",
+     "game": "DET@CHI",
+     "p": 0.1488,
+     "tm": "CHI",
+     "tip": 63
+    },
+    {
+     "label": "Devin Booker",
+     "game": "PHX@DAL",
+     "p": 0.161,
+     "tm": "PHX",
+     "tip": 57
+    },
+    {
+     "label": "Day'Ron Sharpe",
+     "game": "NO@BKN",
+     "p": 0.1291,
+     "tm": "BKN",
+     "tip": 56
+    },
+    {
+     "label": "Grayson Allen",
+     "game": "CHA@ATL",
+     "p": 0.1259,
+     "tm": "CHA",
+     "tip": 51
+    }
+   ],
+   "p": 0.00038938640059200003,
+   "fair": "+256714",
+   "take": "+308077",
+   "group": "main"
+  },
+  {
+   "section": "4-leg",
+   "legs": [
+    {
+     "label": "Nic Claxton",
+     "game": "DET@CHI",
+     "p": 0.1285,
+     "tm": "CHI",
+     "tip": 63
+    },
+    {
+     "label": "Devin Booker",
+     "game": "PHX@DAL",
+     "p": 0.161,
+     "tm": "PHX",
+     "tip": 57
+    },
+    {
+     "label": "Julius Randle",
+     "game": "NO@BKN",
+     "p": 0.139,
+     "tm": "BKN",
+     "tip": 56
+    },
+    {
+     "label": "Grayson Allen",
+     "game": "CHA@ATL",
+     "p": 0.1259,
+     "tm": "CHA",
+     "tip": 51
+    }
+   ],
+   "p": 0.0003620508188500001,
+   "fair": "+276104",
+   "take": "+331345",
+   "group": "main"
+  },
+  {
+   "section": "4-leg",
+   "legs": [
+    {
+     "label": "Norman Powell",
+     "game": "DET@CHI",
+     "p": 0.1488,
+     "tm": "CHI",
+     "tip": 63
+    },
+    {
+     "label": "Devin Booker",
+     "game": "PHX@DAL",
+     "p": 0.161,
+     "tm": "PHX",
+     "tip": 57
+    },
+    {
+     "label": "Julius Randle",
+     "game": "NO@BKN",
+     "p": 0.139,
+     "tm": "BKN",
+     "tip": 56
+    },
+    {
+     "label": "Brandon Miller",
+     "game": "CHA@ATL",
+     "p": 0.1087,
+     "tm": "CHA",
+     "tip": 51
+    }
+   ],
+   "p": 0.00036197047824000004,
+   "fair": "+276166",
+   "take": "+331419",
+   "group": "main"
+  },
+  {
+   "section": "4-leg",
+   "legs": [
+    {
+     "label": "Norman Powell",
+     "game": "DET@CHI",
+     "p": 0.1488,
+     "tm": "CHI",
+     "tip": 63
+    },
+    {
+     "label": "Miles Bridges",
+     "game": "PHX@DAL",
+     "p": 0.0962,
+     "tm": "PHX",
+     "tip": 57
+    },
+    {
+     "label": "Julius Randle",
+     "game": "NO@BKN",
+     "p": 0.139,
+     "tm": "BKN",
+     "tip": 56
+    },
+    {
+     "label": "Grayson Allen",
+     "game": "CHA@ATL",
+     "p": 0.1259,
+     "tm": "CHA",
+     "tip": 51
+    }
+   ],
+   "p": 0.00025050623145600004,
+   "fair": "+399092",
+   "take": "+478930",
+   "group": "main"
+  }
+ ],
+ "combos_method_2026-12-26": [
+  {
+   "section": "2-leg",
+   "legs": [
+    {
+     "label": "Devin Booker - Other",
+     "game": "PHX@DAL",
+     "p": 0.0914016645788772,
+     "tm": null,
+     "tip": null
+    },
+    {
+     "label": "Jakob Poeltl - Layup",
+     "game": "TOR@ORL",
+     "p": 0.0732259431990809,
+     "tm": null,
+     "tip": null
+    }
+   ],
+   "p": 0.006692973098754307,
+   "fair": "+14841",
+   "take": "+17829",
+   "group": "method"
+  },
+  {
+   "section": "2-leg",
+   "legs": [
+    {
+     "label": "Devin Booker - Other",
+     "game": "PHX@DAL",
+     "p": 0.0914016645788772,
+     "tm": null,
+     "tip": null
+    },
+    {
+     "label": "Grayson Allen - Three Point FG",
+     "game": "CHA@ATL",
+     "p": 0.072232926116204,
+     "tm": null,
+     "tip": null
+    }
+   ],
+   "p": 0.006602209684424097,
+   "fair": "+15046",
+   "take": "+18076",
+   "group": "method"
+  },
+  {
+   "section": "2-leg",
+   "legs": [
+    {
+     "label": "Jakob Poeltl - Layup",
+     "game": "TOR@ORL",
+     "p": 0.0732259431990809,
+     "tm": null,
+     "tip": null
+    },
+    {
+     "label": "Grayson Allen - Three Point FG",
+     "game": "CHA@ATL",
+     "p": 0.072232926116204,
+     "tm": null,
+     "tip": null
+    }
+   ],
+   "p": 0.005289324144888561,
+   "fair": "+18806",
+   "take": "+22587",
+   "group": "method"
+  },
+  {
+   "section": "2-leg",
+   "legs": [
+    {
+     "label": "Devin Booker - Other",
+     "game": "PHX@DAL",
+     "p": 0.0914016645788772,
+     "tm": null,
+     "tip": null
+    },
+    {
+     "label": "Desmond Bane - Three Point FG",
+     "game": "TOR@ORL",
+     "p": 0.05784394150988266,
+     "tm": null,
+     "tip": null
+    }
+   ],
+   "p": 0.0052870325398064865,
+   "fair": "+18814",
+   "take": "+22597",
+   "group": "method"
+  },
+  {
+   "section": "2-leg",
+   "legs": [
+    {
+     "label": "Devin Booker - Other",
+     "game": "PHX@DAL",
+     "p": 0.0914016645788772,
+     "tm": null,
+     "tip": null
+    },
+    {
+     "label": "Nickeil Alexander-Walker - Three Point FG",
+     "game": "CHA@ATL",
+     "p": 0.04946808218593862,
+     "tm": null,
+     "tip": null
+    }
+   ],
+   "p": 0.004521465055319493,
+   "fair": "+22017",
+   "take": "+26440",
+   "group": "method"
+  },
+  {
+   "section": "2-leg",
+   "legs": [
+    {
+     "label": "Cooper Flagg - Other",
+     "game": "PHX@DAL",
+     "p": 0.05817239520716757,
+     "tm": null,
+     "tip": null
+    },
+    {
+     "label": "Jakob Poeltl - Layup",
+     "game": "TOR@ORL",
+     "p": 0.0732259431990809,
+     "tm": null,
+     "tip": null
+    }
+   ],
+   "p": 0.004259728507194539,
+   "fair": "+23376",
+   "take": "+28071",
+   "group": "method"
+  }
+ ],
+ "combos_fbtest_2026-12-26": [
+  {
+   "section": "Lower-tip test: 2-leg",
+   "legs": [
+    {
+     "label": "Devin Booker",
+     "game": "PHX@DAL",
+     "p": 0.161,
+     "tm": "PHX",
+     "tip": 57
+    },
+    {
+     "label": "Julius Randle",
+     "game": "NO@BKN",
+     "p": 0.139,
+     "tm": "BKN",
+     "tip": 56
+    }
+   ],
+   "p": 0.022379000000000003,
+   "fair": "+4368",
+   "take": "+5262",
+   "group": "lowtip"
+  },
+  {
+   "section": "Lower-tip test: 2-leg",
+   "legs": [
+    {
+     "label": "Devin Booker",
+     "game": "PHX@DAL",
+     "p": 0.161,
+     "tm": "PHX",
+     "tip": 57
+    },
+    {
+     "label": "Grayson Allen",
+     "game": "CHA@ATL",
+     "p": 0.1259,
+     "tm": "CHA",
+     "tip": 51
+    }
+   ],
+   "p": 0.020269900000000004,
+   "fair": "+4833",
+   "take": "+5820",
+   "group": "lowtip"
+  },
+  {
+   "section": "Lower-tip test: 2-leg",
+   "legs": [
+    {
+     "label": "Julius Randle",
+     "game": "NO@BKN",
+     "p": 0.139,
+     "tm": "BKN",
+     "tip": 56
+    },
+    {
+     "label": "Donovan Clingan",
+     "game": "POR@WSH",
+     "p": 0.1243,
+     "tm": "POR",
+     "tip": 50
+    }
+   ],
+   "p": 0.0172777,
+   "fair": "+5688",
+   "take": "+6845",
+   "group": "lowtip"
+  },
+  {
+   "section": "Lower-tip test: 2-leg",
+   "legs": [
+    {
+     "label": "Day'Ron Sharpe",
+     "game": "NO@BKN",
+     "p": 0.1291,
+     "tm": "BKN",
+     "tip": 56
+    },
+    {
+     "label": "Jaren Jackson Jr.",
+     "game": "IND@UTAH",
+     "p": 0.1235,
+     "tm": "UTAH",
+     "tip": 57
+    }
+   ],
+   "p": 0.01594385,
+   "fair": "+6172",
+   "take": "+7426",
+   "group": "lowtip"
+  },
+  {
+   "section": "Lower-tip test: 3-leg",
+   "legs": [
+    {
+     "label": "Devin Booker",
+     "game": "PHX@DAL",
+     "p": 0.161,
+     "tm": "PHX",
+     "tip": 57
+    },
+    {
+     "label": "Julius Randle",
+     "game": "NO@BKN",
+     "p": 0.139,
+     "tm": "BKN",
+     "tip": 56
+    },
+    {
+     "label": "Grayson Allen",
+     "game": "CHA@ATL",
+     "p": 0.1259,
+     "tm": "CHA",
+     "tip": 51
+    }
+   ],
+   "p": 0.002817516100000001,
+   "fair": "+35392",
+   "take": "+42491",
+   "group": "lowtip"
+  },
+  {
+   "section": "Lower-tip test: 3-leg",
+   "legs": [
+    {
+     "label": "Devin Booker",
+     "game": "PHX@DAL",
+     "p": 0.161,
+     "tm": "PHX",
+     "tip": 57
+    },
+    {
+     "label": "Julius Randle",
+     "game": "NO@BKN",
+     "p": 0.139,
+     "tm": "BKN",
+     "tip": 56
+    },
+    {
+     "label": "Donovan Clingan",
+     "game": "POR@WSH",
+     "p": 0.1243,
+     "tm": "POR",
+     "tip": 50
+    }
+   ],
+   "p": 0.0027817097,
+   "fair": "+35849",
+   "take": "+43039",
+   "group": "lowtip"
+  },
+  {
+   "section": "Lower-tip test: 3-leg",
+   "legs": [
+    {
+     "label": "Day'Ron Sharpe",
+     "game": "NO@BKN",
+     "p": 0.1291,
+     "tm": "BKN",
+     "tip": 56
+    },
+    {
+     "label": "Grayson Allen",
+     "game": "CHA@ATL",
+     "p": 0.1259,
+     "tm": "CHA",
+     "tip": 51
+    },
+    {
+     "label": "Jaren Jackson Jr.",
+     "game": "IND@UTAH",
+     "p": 0.1235,
+     "tm": "UTAH",
+     "tip": 57
+    }
+   ],
+   "p": 0.002007330715,
+   "fair": "+49717",
+   "take": "+59681",
+   "group": "lowtip"
+  },
+  {
+   "section": "Lower-tip test: 3-leg",
+   "legs": [
+    {
+     "label": "Day'Ron Sharpe",
+     "game": "NO@BKN",
+     "p": 0.1291,
+     "tm": "BKN",
+     "tip": 56
+    },
+    {
+     "label": "Donovan Clingan",
+     "game": "POR@WSH",
+     "p": 0.1243,
+     "tm": "POR",
+     "tip": 50
+    },
+    {
+     "label": "Brook Lopez",
+     "game": "MEM@LAC",
+     "p": 0.1196,
+     "tm": "LAC",
+     "tip": 54
+    }
+   ],
+   "p": 0.001919236748,
+   "fair": "+52004",
+   "take": "+62425",
+   "group": "lowtip"
+  },
+  {
+   "section": "Lower-tip test: 4-leg",
+   "legs": [
+    {
+     "label": "Devin Booker",
+     "game": "PHX@DAL",
+     "p": 0.161,
+     "tm": "PHX",
+     "tip": 57
+    },
+    {
+     "label": "Julius Randle",
+     "game": "NO@BKN",
+     "p": 0.139,
+     "tm": "BKN",
+     "tip": 56
+    },
+    {
+     "label": "Grayson Allen",
+     "game": "CHA@ATL",
+     "p": 0.1259,
+     "tm": "CHA",
+     "tip": 51
+    },
+    {
+     "label": "Donovan Clingan",
+     "game": "POR@WSH",
+     "p": 0.1243,
+     "tm": "POR",
+     "tip": 50
+    }
+   ],
+   "p": 0.00035021725123000007,
+   "fair": "+285437",
+   "take": "+342544",
+   "group": "lowtip"
+  },
+  {
+   "section": "Lower-tip test: 4-leg",
+   "legs": [
+    {
+     "label": "Devin Booker",
+     "game": "PHX@DAL",
+     "p": 0.161,
+     "tm": "PHX",
+     "tip": 57
+    },
+    {
+     "label": "Julius Randle",
+     "game": "NO@BKN",
+     "p": 0.139,
+     "tm": "BKN",
+     "tip": 56
+    },
+    {
+     "label": "Grayson Allen",
+     "game": "CHA@ATL",
+     "p": 0.1259,
+     "tm": "CHA",
+     "tip": 51
+    },
+    {
+     "label": "Jaren Jackson Jr.",
+     "game": "IND@UTAH",
+     "p": 0.1235,
+     "tm": "UTAH",
+     "tip": 57
+    }
+   ],
+   "p": 0.0003479632383500001,
+   "fair": "+287287",
+   "take": "+344764",
+   "group": "lowtip"
+  },
+  {
+   "section": "Lower-tip test: 4-leg",
+   "legs": [
+    {
+     "label": "Day'Ron Sharpe",
+     "game": "NO@BKN",
+     "p": 0.1291,
+     "tm": "BKN",
+     "tip": 56
+    },
+    {
+     "label": "Donovan Clingan",
+     "game": "POR@WSH",
+     "p": 0.1243,
+     "tm": "POR",
+     "tip": 50
+    },
+    {
+     "label": "Jaren Jackson Jr.",
+     "game": "IND@UTAH",
+     "p": 0.1235,
+     "tm": "UTAH",
+     "tip": 57
+    },
+    {
+     "label": "Brook Lopez",
+     "game": "MEM@LAC",
+     "p": 0.1196,
+     "tm": "LAC",
+     "tip": 54
+    }
+   ],
+   "p": 0.000237025738378,
+   "fair": "+421795",
+   "take": "+506174",
+   "group": "lowtip"
+  },
+  {
+   "section": "Lower-tip test: 4-leg",
+   "legs": [
+    {
+     "label": "Day'Ron Sharpe",
+     "game": "NO@BKN",
+     "p": 0.1291,
+     "tm": "BKN",
+     "tip": 56
+    },
+    {
+     "label": "Lauri Markkanen",
+     "game": "IND@UTAH",
+     "p": 0.1213,
+     "tm": "UTAH",
+     "tip": 57
+    },
+    {
+     "label": "Brook Lopez",
+     "game": "MEM@LAC",
+     "p": 0.1196,
+     "tm": "LAC",
+     "tip": 54
+    },
+    {
+     "label": "Wendell Carter Jr.",
+     "game": "TOR@ORL",
+     "p": 0.1191,
+     "tm": "ORL",
+     "tip": 54
+    }
+   ],
+   "p": 0.00022306425605879998,
+   "fair": "+448201",
+   "take": "+537862",
+   "group": "lowtip"
+  }
+ ]
+}

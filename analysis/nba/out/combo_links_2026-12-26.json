@@ -1,0 +1,655 @@
+[
+ {
+  "group": "main",
+  "section": "2-leg",
+  "legs": [
+   "Norman Powell",
+   "Devin Booker"
+  ],
+  "games": [
+   "DET@CHI",
+   "PHX@DAL"
+  ],
+  "p": 0.0239568,
+  "fair": "+4074",
+  "take": "+4909",
+  "fd_legs": [
+   "+500",
+   "+450"
+  ],
+  "fd_product": "+3200",
+  "vs_take": "SHORT",
+  "link": "https://www.gambly.com/deeplink/odds/2/30912674144,30901343936/_,_?utm_campaign=timwilliams",
+  "status": "full_support"
+ },
+ {
+  "group": "main",
+  "section": "2-leg",
+  "legs": [
+   "Nic Claxton",
+   "Devin Booker"
+  ],
+  "games": [
+   "DET@CHI",
+   "PHX@DAL"
+  ],
+  "p": 0.020688500000000002,
+  "fair": "+4734",
+  "take": "+5700",
+  "fd_legs": [
+   "+750",
+   "+450"
+  ],
+  "fd_product": "+4575",
+  "vs_take": "SHORT",
+  "link": "https://www.gambly.com/deeplink/odds/2/30912674145,30901343936/_,_?utm_campaign=timwilliams",
+  "status": "full_support"
+ },
+ {
+  "group": "main",
+  "section": "2-leg",
+  "legs": [
+   "Norman Powell",
+   "Miles Bridges"
+  ],
+  "games": [
+   "DET@CHI",
+   "PHX@DAL"
+  ],
+  "p": 0.014314559999999999,
+  "fair": "+6886",
+  "take": "+8283",
+  "fd_legs": [
+   "+500",
+   "+650"
+  ],
+  "fd_product": "+4400",
+  "vs_take": "SHORT",
+  "link": "https://www.gambly.com/deeplink/odds/2/30912674144,30901343938/_,_?utm_campaign=timwilliams",
+  "status": "full_support"
+ },
+ {
+  "group": "main",
+  "section": "2-leg",
+  "legs": [
+   "Nic Claxton",
+   "Miles Bridges"
+  ],
+  "games": [
+   "DET@CHI",
+   "PHX@DAL"
+  ],
+  "p": 0.0123617,
+  "fair": "+7990",
+  "take": "+9607",
+  "fd_legs": [
+   "+750",
+   "+650"
+  ],
+  "fd_product": "+6275",
+  "vs_take": "SHORT",
+  "link": "https://www.gambly.com/deeplink/odds/2/30912674145,30901343938/_,_?utm_campaign=timwilliams",
+  "status": "full_support"
+ },
+ {
+  "group": "main",
+  "section": "3-leg",
+  "legs": [
+   "Norman Powell",
+   "Devin Booker",
+   "Julius Randle"
+  ],
+  "games": [
+   "DET@CHI",
+   "PHX@DAL",
+   "NO@BKN"
+  ],
+  "p": 0.0033299952,
+  "fair": "+29930",
+  "take": "+35936",
+  "fd_legs": [
+   "+500",
+   "+450",
+   "+550"
+  ],
+  "fd_product": "+21350",
+  "vs_take": "SHORT",
+  "link": "https://www.gambly.com/deeplink/odds/2/30912674144,30901343936,30912230310/_,_,_?utm_campaign=timwilliams",
+  "status": "full_support"
+ },
+ {
+  "group": "main",
+  "section": "3-leg",
+  "legs": [
+   "Norman Powell",
+   "Devin Booker",
+   "Day'Ron Sharpe"
+  ],
+  "games": [
+   "DET@CHI",
+   "PHX@DAL",
+   "NO@BKN"
+  ],
+  "p": 0.00309282288,
+  "fair": "+32233",
+  "take": "+38700",
+  "fd_legs": [
+   "+500",
+   "+450",
+   "+700"
+  ],
+  "fd_product": "+26300",
+  "vs_take": "SHORT",
+  "link": "https://www.gambly.com/deeplink/odds/2/30912674144,30901343936,30912230307/_,_,_?utm_campaign=timwilliams",
+  "status": "full_support"
+ },
+ {
+  "group": "main",
+  "section": "3-leg",
+  "legs": [
+   "Nic Claxton",
+   "Devin Booker",
+   "Julius Randle"
+  ],
+  "games": [
+   "DET@CHI",
+   "PHX@DAL",
+   "NO@BKN"
+  ],
+  "p": 0.0028757015000000006,
+  "fair": "+34674",
+  "take": "+41629",
+  "fd_legs": [
+   "+750",
+   "+450",
+   "+550"
+  ],
+  "fd_product": "+30288",
+  "vs_take": "SHORT",
+  "link": "https://www.gambly.com/deeplink/odds/2/30912674145,30901343936,30912230310/_,_,_?utm_campaign=timwilliams",
+  "status": "full_support"
+ },
+ {
+  "group": "main",
+  "section": "3-leg",
+  "legs": [
+   "Norman Powell",
+   "Miles Bridges",
+   "Julius Randle"
+  ],
+  "games": [
+   "DET@CHI",
+   "PHX@DAL",
+   "NO@BKN"
+  ],
+  "p": 0.00198972384,
+  "fair": "+50158",
+  "take": "+60210",
+  "fd_legs": [
+   "+500",
+   "+650",
+   "+550"
+  ],
+  "fd_product": "+29150",
+  "vs_take": "SHORT",
+  "link": "https://www.gambly.com/deeplink/odds/2/30912674144,30901343938,30912230310/_,_,_?utm_campaign=timwilliams",
+  "status": "full_support"
+ },
+ {
+  "group": "main",
+  "section": "4-leg",
+  "legs": [
+   "Norman Powell",
+   "Devin Booker",
+   "Julius Randle",
+   "Grayson Allen"
+  ],
+  "games": [
+   "DET@CHI",
+   "PHX@DAL",
+   "NO@BKN",
+   "CHA@ATL"
+  ],
+  "p": 0.00041924639568000007,
+  "fair": "+238423",
+  "take": "+286128",
+  "fd_legs": [
+   "+500",
+   "+450",
+   "+550",
+   "+750"
+  ],
+  "fd_product": "+182225",
+  "vs_take": "SHORT",
+  "link": "https://www.gambly.com/deeplink/odds/2/30912674144,30901343936,30912230310,30892467470/_,_,_,_?utm_campaign=timwilliams",
+  "status": "full_support"
+ },
+ {
+  "group": "main",
+  "section": "4-leg",
+  "legs": [
+   "Norman Powell",
+   "Devin Booker",
+   "Day'Ron Sharpe",
+   "Grayson Allen"
+  ],
+  "games": [
+   "DET@CHI",
+   "PHX@DAL",
+   "NO@BKN",
+   "CHA@ATL"
+  ],
+  "p": 0.00038938640059200003,
+  "fair": "+256714",
+  "take": "+308077",
+  "fd_legs": [
+   "+500",
+   "+450",
+   "+700",
+   "+750"
+  ],
+  "fd_product": "+224300",
+  "vs_take": "SHORT",
+  "link": "https://www.gambly.com/deeplink/odds/2/30912674144,30901343936,30912230307,30892467470/_,_,_,_?utm_campaign=timwilliams",
+  "status": "full_support"
+ },
+ {
+  "group": "main",
+  "section": "4-leg",
+  "legs": [
+   "Nic Claxton",
+   "Devin Booker",
+   "Julius Randle",
+   "Grayson Allen"
+  ],
+  "games": [
+   "DET@CHI",
+   "PHX@DAL",
+   "NO@BKN",
+   "CHA@ATL"
+  ],
+  "p": 0.0003620508188500001,
+  "fair": "+276104",
+  "take": "+331345",
+  "fd_legs": [
+   "+750",
+   "+450",
+   "+550",
+   "+750"
+  ],
+  "fd_product": "+258194",
+  "vs_take": "SHORT",
+  "link": "https://www.gambly.com/deeplink/odds/2/30912674145,30901343936,30912230310,30892467470/_,_,_,_?utm_campaign=timwilliams",
+  "status": "full_support"
+ },
+ {
+  "group": "main",
+  "section": "4-leg",
+  "legs": [
+   "Norman Powell",
+   "Devin Booker",
+   "Julius Randle",
+   "Brandon Miller"
+  ],
+  "games": [
+   "DET@CHI",
+   "PHX@DAL",
+   "NO@BKN",
+   "CHA@ATL"
+  ],
+  "p": 0.00036197047824000004,
+  "fair": "+276166",
+  "take": "+331419",
+  "fd_legs": [
+   "+500",
+   "+450",
+   "+550",
+   "+550"
+  ],
+  "fd_product": "+139325",
+  "vs_take": "SHORT",
+  "link": "https://www.gambly.com/deeplink/odds/2/30912674144,30901343936,30912230310,30892467466/_,_,_,_?utm_campaign=timwilliams",
+  "status": "full_support"
+ },
+ {
+  "group": "main",
+  "section": "4-leg",
+  "legs": [
+   "Norman Powell",
+   "Miles Bridges",
+   "Julius Randle",
+   "Grayson Allen"
+  ],
+  "games": [
+   "DET@CHI",
+   "PHX@DAL",
+   "NO@BKN",
+   "CHA@ATL"
+  ],
+  "p": 0.00025050623145600004,
+  "fair": "+399092",
+  "take": "+478930",
+  "fd_legs": [
+   "+500",
+   "+650",
+   "+550",
+   "+750"
+  ],
+  "fd_product": "+248525",
+  "vs_take": "SHORT",
+  "link": "https://www.gambly.com/deeplink/odds/2/30912674144,30901343938,30912230310,30892467470/_,_,_,_?utm_campaign=timwilliams",
+  "status": "full_support"
+ },
+ {
+  "group": "lowtip",
+  "section": "Lower-tip test: 2-leg",
+  "legs": [
+   "Devin Booker",
+   "Julius Randle"
+  ],
+  "games": [
+   "PHX@DAL",
+   "NO@BKN"
+  ],
+  "p": 0.022379000000000003,
+  "fair": "+4368",
+  "take": "+5262",
+  "fd_legs": [
+   "+450",
+   "+550"
+  ],
+  "fd_product": "+3475",
+  "vs_take": "SHORT",
+  "link": "https://www.gambly.com/deeplink/odds/2/30901343936,30912230310/_,_?utm_campaign=timwilliams",
+  "status": "full_support"
+ },
+ {
+  "group": "lowtip",
+  "section": "Lower-tip test: 2-leg",
+  "legs": [
+   "Devin Booker",
+   "Grayson Allen"
+  ],
+  "games": [
+   "PHX@DAL",
+   "CHA@ATL"
+  ],
+  "p": 0.020269900000000004,
+  "fair": "+4833",
+  "take": "+5820",
+  "fd_legs": [
+   "+450",
+   "+750"
+  ],
+  "fd_product": "+4575",
+  "vs_take": "SHORT",
+  "link": "https://www.gambly.com/deeplink/odds/2/30901343936,30892467470/_,_?utm_campaign=timwilliams",
+  "status": "full_support"
+ },
+ {
+  "group": "lowtip",
+  "section": "Lower-tip test: 2-leg",
+  "legs": [
+   "Julius Randle",
+   "Donovan Clingan"
+  ],
+  "games": [
+   "NO@BKN",
+   "POR@WSH"
+  ],
+  "p": 0.0172777,
+  "fair": "+5688",
+  "take": "+6845",
+  "fd_legs": [
+   "+550",
+   "+750"
+  ],
+  "fd_product": "+5425",
+  "vs_take": "SHORT",
+  "link": "https://www.gambly.com/deeplink/odds/2/30912230310,30888824707/_,_?utm_campaign=timwilliams",
+  "status": "full_support"
+ },
+ {
+  "group": "lowtip",
+  "section": "Lower-tip test: 2-leg",
+  "legs": [
+   "Day'Ron Sharpe",
+   "Jaren Jackson Jr."
+  ],
+  "games": [
+   "NO@BKN",
+   "IND@UTAH"
+  ],
+  "p": 0.01594385,
+  "fair": "+6172",
+  "take": "+7426",
+  "fd_legs": [
+   "+700",
+   "+550"
+  ],
+  "fd_product": "+5100",
+  "vs_take": "SHORT",
+  "link": "https://www.gambly.com/deeplink/odds/2/30912230307,30912078077/_,_?utm_campaign=timwilliams",
+  "status": "full_support"
+ },
+ {
+  "group": "lowtip",
+  "section": "Lower-tip test: 3-leg",
+  "legs": [
+   "Devin Booker",
+   "Julius Randle",
+   "Grayson Allen"
+  ],
+  "games": [
+   "PHX@DAL",
+   "NO@BKN",
+   "CHA@ATL"
+  ],
+  "p": 0.002817516100000001,
+  "fair": "+35392",
+  "take": "+42491",
+  "fd_legs": [
+   "+450",
+   "+550",
+   "+750"
+  ],
+  "fd_product": "+30288",
+  "vs_take": "SHORT",
+  "link": "https://www.gambly.com/deeplink/odds/2/30901343936,30912230310,30892467470/_,_,_?utm_campaign=timwilliams",
+  "status": "full_support"
+ },
+ {
+  "group": "lowtip",
+  "section": "Lower-tip test: 3-leg",
+  "legs": [
+   "Devin Booker",
+   "Julius Randle",
+   "Donovan Clingan"
+  ],
+  "games": [
+   "PHX@DAL",
+   "NO@BKN",
+   "POR@WSH"
+  ],
+  "p": 0.0027817097,
+  "fair": "+35849",
+  "take": "+43039",
+  "fd_legs": [
+   "+450",
+   "+550",
+   "+750"
+  ],
+  "fd_product": "+30288",
+  "vs_take": "SHORT",
+  "link": "https://www.gambly.com/deeplink/odds/2/30901343936,30912230310,30888824707/_,_,_?utm_campaign=timwilliams",
+  "status": "full_support"
+ },
+ {
+  "group": "lowtip",
+  "section": "Lower-tip test: 3-leg",
+  "legs": [
+   "Day'Ron Sharpe",
+   "Grayson Allen",
+   "Jaren Jackson Jr."
+  ],
+  "games": [
+   "NO@BKN",
+   "CHA@ATL",
+   "IND@UTAH"
+  ],
+  "p": 0.002007330715,
+  "fair": "+49717",
+  "take": "+59681",
+  "fd_legs": [
+   "+700",
+   "+750",
+   "+550"
+  ],
+  "fd_product": "+44100",
+  "vs_take": "SHORT",
+  "link": "https://www.gambly.com/deeplink/odds/2/30912230307,30892467470,30912078077/_,_,_?utm_campaign=timwilliams",
+  "status": "full_support"
+ },
+ {
+  "group": "lowtip",
+  "section": "Lower-tip test: 3-leg",
+  "legs": [
+   "Day'Ron Sharpe",
+   "Donovan Clingan",
+   "Brook Lopez"
+  ],
+  "games": [
+   "NO@BKN",
+   "POR@WSH",
+   "MEM@LAC"
+  ],
+  "p": 0.001919236748,
+  "fair": "+52004",
+  "take": "+62425",
+  "fd_legs": [
+   "+700",
+   "+750",
+   ""
+  ],
+  "fd_product": "",
+  "vs_take": "",
+  "link": "",
+  "status": "missing legs: Brook Lopez"
+ },
+ {
+  "group": "lowtip",
+  "section": "Lower-tip test: 4-leg",
+  "legs": [
+   "Devin Booker",
+   "Julius Randle",
+   "Grayson Allen",
+   "Donovan Clingan"
+  ],
+  "games": [
+   "PHX@DAL",
+   "NO@BKN",
+   "CHA@ATL",
+   "POR@WSH"
+  ],
+  "p": 0.00035021725123000007,
+  "fair": "+285437",
+  "take": "+342544",
+  "fd_legs": [
+   "+450",
+   "+550",
+   "+750",
+   "+750"
+  ],
+  "fd_product": "+258194",
+  "vs_take": "SHORT",
+  "link": "https://www.gambly.com/deeplink/odds/2/30901343936,30912230310,30892467470,30888824707/_,_,_,_?utm_campaign=timwilliams",
+  "status": "full_support"
+ },
+ {
+  "group": "lowtip",
+  "section": "Lower-tip test: 4-leg",
+  "legs": [
+   "Devin Booker",
+   "Julius Randle",
+   "Grayson Allen",
+   "Jaren Jackson Jr."
+  ],
+  "games": [
+   "PHX@DAL",
+   "NO@BKN",
+   "CHA@ATL",
+   "IND@UTAH"
+  ],
+  "p": 0.0003479632383500001,
+  "fair": "+287287",
+  "take": "+344764",
+  "fd_legs": [
+   "+450",
+   "+550",
+   "+750",
+   "+550"
+  ],
+  "fd_product": "+197419",
+  "vs_take": "SHORT",
+  "link": "https://www.gambly.com/deeplink/odds/2/30901343936,30912230310,30892467470,30912078077/_,_,_,_?utm_campaign=timwilliams",
+  "status": "full_support"
+ },
+ {
+  "group": "lowtip",
+  "section": "Lower-tip test: 4-leg",
+  "legs": [
+   "Day'Ron Sharpe",
+   "Donovan Clingan",
+   "Jaren Jackson Jr.",
+   "Brook Lopez"
+  ],
+  "games": [
+   "NO@BKN",
+   "POR@WSH",
+   "IND@UTAH",
+   "MEM@LAC"
+  ],
+  "p": 0.000237025738378,
+  "fair": "+421795",
+  "take": "+506174",
+  "fd_legs": [
+   "+700",
+   "+750",
+   "+550",
+   ""
+  ],
+  "fd_product": "",
+  "vs_take": "",
+  "link": "",
+  "status": "missing legs: Brook Lopez"
+ },
+ {
+  "group": "lowtip",
+  "section": "Lower-tip test: 4-leg",
+  "legs": [
+   "Day'Ron Sharpe",
+   "Lauri Markkanen",
+   "Brook Lopez",
+   "Wendell Carter Jr."
+  ],
+  "games": [
+   "NO@BKN",
+   "IND@UTAH",
+   "MEM@LAC",
+   "TOR@ORL"
+  ],
+  "p": 0.00022306425605879998,
+  "fair": "+448201",
+  "take": "+537862",
+  "fd_legs": [
+   "+700",
+   "+700",
+   "",
+   "+750"
+  ],
+  "fd_product": "",
+  "vs_take": "",
+  "link": "",
+  "status": "missing legs: Brook Lopez"
+ }
+]
