@@ -174,3 +174,42 @@ Either pairs (app price only): Chase or Taylor 29.0% +245/+314; Chase or Higgins
 Boost SGP leg check: Brown out and Burrow active change nothing in the legs. Recent form: game 7+ TDs CIN 1 of last 5 / 4 of 10,
 IND 1 of 5 / 2 of 10 (cold). Taylor 50+ rush: last 5 (old to new) 83, 21, 133, 107, 16 = 3/5; last 10 6/10 (2 misses in last 5).
 Warren rec last 5 (old to new) 2, 1, 6, 3, 8 = under 4.5 3/5; last 10 played 5/10.
+
+## FINAL: WSH @ MIN (Sat 12/26 8:00 PM), run ~6:40 PM ET after inactives (game-day roster posted)
+
+QBs: MIN Kirk Cousins (starter; Wentz, Kyler Murray, Brosmer inactive), WSH Jayden Daniels (Mariota active backup).
+Skill inactives / out: WSH WR Treylon Burks (Out), RB Robert Henry Jr., QB Kaliakmanis; McLaurin, Dyami Brown, Luke McCaffrey,
+McNichols on reserve. MIN WR Jeshaun Jones; TEs Josh Oliver, Gavin Bartholomew (IR). No skill-player changes vs the preliminary
+run: model numbers for this game unchanged. Aaron Jones Sr. ACTIVE and listed starter (no designation).
+MIN backfield split: carries last 5 (wk 11-15, old to new) Jones 8, 9, 11, 10, 8; Mason 11, 12, 14, 12, 8. Mason TDs wks 12-14;
+Jones TDs wks 10-13. Model ranks Jones higher on season share; recent carries lean Mason.
+KYM pick 8 (locked) Diggs OVER 39.5 rec yds: Diggs ACTIVE (not flagged an ESPN starter, but McLaurin, Burks, D. Brown all out:
+he is WR1 by default). Rec yds last 10 (wk 4-15, old to new): 35, 44, 38, 51, 83, 45, 66, 30, 48, 74 = 7/10 over. Last 5:
+45, 66, 30, 48, 74 = 4/5, avg 52.6. Season 9/13, avg 50.0. No cold flag. MIN stingy vs WRs (rank 29 of 32). FD o3.5 rec -172, o4.5 +136.
+
+| Market | Pick | Ours | Fair | Take-at | FD | Tag | Link |
+|---|---|---|---|---|---|---|---|
+| First TD | Aaron Jones | 13.1% | +666 | +819 | +750 | SHORT FAIR (mkt DISAGREE, books +960) | https://www.gambly.com/deeplink/odds/2/30315414137/_?utm_campaign=timwilliams |
+| First TD | Justin Jefferson | 11.9% | +742 | +910 | +450 | SHORT BELOW FAIR | https://www.gambly.com/deeplink/odds/2/30315414143/_?utm_campaign=timwilliams |
+| First TD | T.J. Hockenson | 9.1% | +1005 | +1226 | +750 | SHORT BELOW FAIR | https://www.gambly.com/deeplink/odds/2/30315414140/_?utm_campaign=timwilliams |
+| First TD | Jordan Mason | 8.8% | +1039 | +1266 | +800 | SHORT BELOW FAIR | https://www.gambly.com/deeplink/odds/2/30315414144/_?utm_campaign=timwilliams |
+| First TD | Jordan Addison | 8.7% | +1056 | +1287 | +950 | SHORT BELOW FAIR | https://www.gambly.com/deeplink/odds/2/30315414145/_?utm_campaign=timwilliams |
+| First TD | Jacory Croskey-Merritt | 5.7% | +1668 | +2022 | +700 | SHORT BELOW FAIR | https://www.gambly.com/deeplink/odds/2/30315414170/_?utm_campaign=timwilliams |
+| First TD | Jayden Daniels | 5.1% | +1856 | +2247 | +2200 | SHORT FAIR | https://www.gambly.com/deeplink/odds/2/30315414166/_?utm_campaign=timwilliams |
+| First TD | Stefon Diggs | 3.7% | +2630 | +3175 | +1800 | SHORT BELOW FAIR | https://www.gambly.com/deeplink/odds/2/30315414158/_?utm_campaign=timwilliams |
+| Anytime | Aaron Jones (Small) | 36.6% | +173 | +208 | +160 | SHORT BELOW FAIR (AGREE) | https://www.gambly.com/deeplink/odds/2/30315338714/0.500?utm_campaign=timwilliams |
+| Anytime | Jordan Mason (Small) | 34.5% | +190 | +228 | +170 | SHORT BELOW FAIR (AGREE) | https://www.gambly.com/deeplink/odds/2/30315338723/0.500?utm_campaign=timwilliams |
+| Anytime | Jacory Croskey-Merritt (Small) | 31.4% | +218 | +262 | +130 | SHORT BELOW FAIR (mkt higher) | https://www.gambly.com/deeplink/odds/2/30315338748/0.500?utm_campaign=timwilliams |
+| Anytime | Stefon Diggs (WR) | 26.1% | +283 | +339 | +290 | SHORT FAIR, WR +250 ok | https://www.gambly.com/deeplink/odds/2/30315338737/0.500?utm_campaign=timwilliams |
+| Anytime | Justin Jefferson | 31.9% | +214 | +257 | -125 | SKIP (WR needs +250) | https://www.gambly.com/deeplink/odds/2/30315338722/0.500?utm_campaign=timwilliams |
+| Anytime | T.J. Hockenson | 28.6% | +250 | +299 | +170 | SKIP (TE needs +250) | https://www.gambly.com/deeplink/odds/2/30315338718/0.500?utm_campaign=timwilliams |
+| Anytime | Jordan Addison | 26.1% | +283 | +340 | +210 | SKIP (WR needs +250) | https://www.gambly.com/deeplink/odds/2/30315338725/0.500?utm_campaign=timwilliams |
+| 2+ TD | Aaron Jones | 7.7% | +1197 | +1457 | +1100 | SHORT BELOW FAIR | https://www.gambly.com/deeplink/odds/2/30315338787/1.5?utm_campaign=timwilliams |
+| 2+ TD | Jordan Mason | 6.8% | +1374 | +1668 | +1200 | SHORT BELOW FAIR | https://www.gambly.com/deeplink/odds/2/30315338792/1.5?utm_campaign=timwilliams |
+
+Either pairs (app price only): Jones or Jefferson 24.9% fair +301 take +381; Jones or Hockenson 22.1% +352/+443;
+Jones or Mason 21.8% +358/+449; WSH: Croskey-Merritt or Daniels 10.8% +829/+1014.
+Combos: no week 16 combo has a WSH@MIN leg. Not rebuilt (Sunday inactives run rebuilds combos and links).
+Files: game-day roster check only (first_td_status_wk16.csv, anytime_status_wk16.csv, injuries/notes/week_shortlist,
+market_check.csv). nfl_track and the other week 16 outputs left as committed (a full rerun would have overwritten the
+hand-fixed LA@SEA and live CIN@IND rows).
