@@ -49,3 +49,5 @@ T. Warren 44.5 (4/12 but Pierce out; volatile), Richardson lines (3 starts only)
 
 ## Results
 (grade after the game)
+
+## LOCKED (Tim ~9:45 AM 12/26, before inactives): OVER Stefon Diggs rec yds 39.5 (WAS@MIN 8:00 PM). Suggested Over $3,800 / Under $2,500.
