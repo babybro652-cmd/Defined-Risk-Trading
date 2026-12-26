@@ -40,3 +40,5 @@ https://www.gambly.com/deeplink/odds/2/30451795393,30412878922,30438835702,30350
 - Vele and Gesicki are WR/TE TDs: both priced +250 or longer, as the rule asks.
 - Over-2-leg TD parlays ran 3-17 for Tim; this is a $1 boost play only. Check the slip shows the boost before placing.
 - Gesicki and Taylor play today 4:30: place before kickoff. Recheck Sunday inactives for Dobbins (Tuten was Q, now active).
+
+## PLACED (Tim ~3:20 PM 12/26): 5-leg RB core (CMC, Henry, Hampton, Skattebo, Dobbins ATD), $1. NOTE: boost applies only to CIN@IND, so this slip is likely UNBOOSTED (~+3843).
