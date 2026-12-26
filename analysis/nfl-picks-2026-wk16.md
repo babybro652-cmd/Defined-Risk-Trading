@@ -130,3 +130,20 @@ KYM pick 7 (locked): Wilson OVER 48.5 rush. Wilson active and RB1. Risk: Mixon a
 Either pairs (app price only): JSN or Wilson 25.9% fair +286 take +363; JSN or Kyren 23.8% +319/+403; JSN or Barner 23.7% +322/+407; Kyren or Corum (LA) 18.2% +449/+558.
 Combos: the week 16 combos with a Joe Mixon leg (Mixon + Gibbs; + Hubbard; + Henry / + Swift) rest on the stale Mixon number: skip. Kyren + McMillan +11100 SHORT. Combo files not rebuilt.
 Files: only LA@SEA rows changed in first_td_wk16.csv/json, first_td_either_wk16.csv, first_td_status_wk16.csv, anytime_status_wk16.csv, td2_wk16.csv, nfl_track.csv, market_check.csv, bet_links_nfl_2026-12-25.md.
+
+## SATURDAY injury recheck (Sat 12/26 10:48 AM ET)
+Runs: `build_tracker.py --week 15 --slate 16 --injuries-only` (Injuries, Week Shortlist, Notes pushed to NFL Scorer Tracker 2026),
+`rec_shortlist.py --week 16` (receptions, track only; 20 rows to nfl_track). Bets tab not touched.
+- Status changes since the Christmas runs: Bhayshul Tuten Questionable -> Active (no designation, ankle/foot). DJ Moore and
+  Kincaid now Questionable (BUF, already played). Everything else as of Friday.
+- Out for Sunday/Monday: Bijan Robinson, Drake London (ATL); Bucky Irving (TB, Sean Tucker RB1); Deebo Samuel, Mike Evans (SF);
+  Carnell Tate (TEN, Ayomanor WR1); Michael Mayer (LV); Shough (NO); Maye (NE, DeVito); Waller Doubtful (CAR). Treylon Burks Out (WSH, today).
+- Questionable: Chase Brown, Colbie Young (CIN, today 4:30); St. Brown (ribs, limited Fri; MNF); Stevenson (NE), Vidal (LAC),
+  Freiermuth (PIT), Coker (CAR), Travis Hunter (JAX), Ruckert (NYJ, expected to play).
+- Backup QBs: IND Richardson, ARI Carson Beck, NE DeVito, PIT backup, LV Mendoza (model cuts these teams).
+- Play list now (unplayed games): CMC 67%, Gibbs 66%, Javonte 62%, Henry 57%, Tuten 56%, K. Walker 53%, J. Taylor 51% (backup QB),
+  Hampton 51%, Jeanty 47% (backup QB), Hubbard 47%, Skattebo 46%. No drops from the Wed list among unplayed games; Irving and
+  Bijan (small stake, Q) are now Out.
+- Receptions (track only, all SHORT except Chase Brown o3.5 +112 TAKE, est 58%): Diggs o3.5 -158 est 65%, Jefferson o6.5 -148 est 49%.
+- Tim's live bets: KYM pick 8 Diggs OVER 39.5 rec yds: Diggs Active, no designation; Burks Out adds WR targets; MIN is stingy vs WR catches (rank 28 of 32, #1 = softest). Our model: 4.5 rec avg, 65% for 4+ catches.
+  Streaks Odunze Higher 56.5 rec yds: L (2 rec, 16 yds, 1 TD). Value parlays: Harvey and Kyren ATD both L; only #5 (CMC + Dobbins + Vele) alive.
