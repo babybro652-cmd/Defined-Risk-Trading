@@ -53,3 +53,8 @@ date,sport,model,game,market,pick,line,rank,inputs,model_p,fair,take_at,book_pri
 2026-12-19,NCAAF,cfb_td,Texas Tech @ Miami,Anytime TD,J'Koby Williams anytime TD,,,TD 11 of 13; TTU implied 27.5,0.6000,-150,-125,-130,,Pick,L,0 TD,-1.00,live
 2026-12-19,NCAAF,cfb_td,Texas Tech @ Miami,Anytime TD,Javian Mallory anytime TD,,,"TD 7 of 13; MIA implied 35; carries 4,4 last 2",0.4200,+138,+166,200,0.50,Pick,L,0 TD,-1.00,live
 2026-12-19,NCAAF,cfb_td,Texas Tech @ Miami,Anytime TD,Mark Fletcher Jr. anytime TD,,,"15 TD, 9 of 13; MIA implied 35",0.6600,-194,-162,-230,,Pick,W,1-yd rush TD,0.43,live
+2026-12-26,NCAAF,cfb_td,Illinois @ North Carolina,Anytime TD,Benjamin Hall anytime TD,,,"TD 5 of 11, 3 of last 4; 7-10 car; UNC implied 27.5; committee x0.9",0.4300,+133,+159,195,,Pick,,,,live
+2026-12-26,NCAAF,cfb_td,James Madison @ Pittsburgh,Anytime TD,JC Evans anytime TD,,,"QB rush TD 4 of 8, 7 in last 4; JMU implied 29; QB trim x0.9",0.4800,+108,+130,-135,,Pick,,,,live
+2026-12-26,NCAAF,cfb_td,Marshall @ Central Michigan,Anytime TD,Nick Woodford anytime TD,,,TD 5 of 11; 21-25 car lead back; CMU 3rd-string QB; CMU implied 20.5,0.4000,+150,+180,-105,,Pick,,,,live
+2026-12-26,NCAAF,cfb_td,Marshall @ Central Michigan,Anytime TD,TJ Lester anytime TD,,,"TD 6 of 12; car 3,3,16 last 3; MRSH implied 24; role x0.85",0.4100,+144,+173,175,,Pick,,,,live
+2026-12-26,NCAAF,cfb_td,Virginia @ Northwestern,Anytime TD,Nicco Marchiol anytime TD,,,QB rush TD 3 straight starts; 8-23 car; NU implied 23; QB trim x0.9,0.4200,+138,+166,145,,Pick,,,,live
