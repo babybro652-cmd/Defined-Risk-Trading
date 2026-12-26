@@ -261,6 +261,8 @@ Anytime TD singles 18-22 (placed 8-6). RB/QB 16-10; WR/TE 2-12. Favorites (minus
 Rule from here (Tim to confirm): TD bets on RBs/goal-line QBs only; WR/TE TDs only at +250 or longer and small stake; no TD parlays over 2 legs. Javonte Williams 3-0, McCaffrey 2-0; Henry 2-3 and slowing (BAL QB issues).
 
 ## Underdog Streaks 2 (Tim, 12/3)
+- RECENT FORM CHECK (Tim 12/26, all Over/Under picks: Streaks, KYM, props): always show last 5 AND last 10 results vs the line (oldest to newest, say which), hit count for each, and flag a cold stretch (2+ misses in the last 5, or the last 5 average on the wrong side of the line). Prefer picks whose last 5 agree with the season; if recent form disagrees with the model, say so and lower the chance or pass.
+
 Underdog Streaks starts with 2 picks, player props only, any sport (we skip esports: no model).
 Every NBA STEP 1 plan adds a "Streaks 2" section: our 2 strongest NBA player props that night
 (points, threes, rebounds, assists, PRA), Higher or Lower, where our projection sits furthest
