@@ -10,3 +10,5 @@
 - Grade Monday; report the day's P&L separately. Back to normal sizing after Sunday.
 
 ## HIGH-STAKES PLACED (Tim ~12:55 PM 12/27): Henry first TD +380 $2, Hampton first TD +450 $2 (not $8). Day total so far $4 of $50.
+- Henry FTD LOST, Hampton FTD LOST (per 2:41 PM check).
+- PLACED (Tim ~3:35 PM 12/27, SF@KC 4:25): CMC anytime TD -165 $2, CMC 2+ TD +350 $2 (TAKE value plays, not the FTD rule). Day total $8 of $50, $42 left for NBA (MIN@GS, PHI@LAC 65%+ tip games).
