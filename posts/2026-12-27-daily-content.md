@@ -6,7 +6,7 @@ Renderers: posts/media/2026-12-27-daily/make_cards.py (TikTok), make_reels.py (I
 
 | Time (ET) | Platform | Theme | Hook | Media | Music | Status |
 |---|---|---|---|---|---|---|
-| 9:00 AM | TikTok 58063 text card (Sunday slot) | A: mark the last close before the break, see where the 6 PM first print lands (gap) | number first | reopen-music.mp4 (17.4 s) | one_cool_minute | NOT POSTED: slot passed before scheduling (422 "in the past"), skipped per Rule 10. Built + QA passed, unused. |
+| 9:00 AM | TikTok 58063 text card (Sunday slot) | A: mark the last close before the break, see where the 6 PM first print lands (gap) | number first | reopen-music.mp4 (17.4 s) | one_cool_minute | 9 AM slot missed (422 "in the past"); Tim approved posting late. PUBLISHED ~11:35 AM ET, submission d2e5b202-6c67-4af9-811c-2752a9c3a0f3, https://www.tiktok.com/@definedrisktrading/video/7724006573823085854 (isAiGenerated true; caption unchanged, still reads right before the 6 PM reopen). |
 | 12:30 PM | Instagram 68887 reel | D: the week around a full-time job | audience callout | week-music.mp4 (20.4 s) | old_key | Scheduled 9278350, confirmed |
 | 5:00 PM | Facebook 50185 / page 993318963868124 reel | D: 3-piece how-to, trading around the job | speed how-to | week-music.mp4 | old_key | Scheduled 9278364, confirmed |
 
