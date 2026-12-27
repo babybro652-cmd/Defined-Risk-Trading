@@ -1,159 +1,130 @@
-# NBA 2026-12-27 FB parlays: two sets, every 3-leg and 4-leg variation ($0.10 each)
+# NBA 2026-12-27 FB parlays v2 (official/expected fives, live FD board): open legs only, $0.10 each
 
-Games (calibrated tip favorite): MIN@GS (MIN 65.6%), PHI@LAC (LAC 65.6%), CHA@MIA (MIA 62.7%), MEM@LAL (LAL 60.9%).
-SET 1 "top 2 fav" = top 2 of the tip-favored team. SET 2 "top 2 best" = top 2 in the game by our model, either team.
-Hit % = product of our legs (different games). Fair = 1/hit. Take = fair x1.2. FD = product of FanDuel straight prices (the app parlay price can differ). One Gambly parlay link per combo (full_support = all legs on the slip).
-A leg with no FanDuel line is marked "no FD line"; the line under it swaps in that team's next man WITH a line.
+FanDuel board updated 1798410438280. Every combo below has ALL legs open on FanDuel and a full_support Gambly parlay link. Combos with any suspended / missing leg were dropped.
+Hit % = product of our legs (different games). Fair = 1/hit. Take = fair x1.2. FD = product of FanDuel straight prices (the app parlay price can differ).
+Changes since v1: LAC Ingram and Garland OUT (LAC tip team top 2 now Niederhauser / Baba Miller (Miller day-to-day); PHI LeBron and Embiid OUT, Jaylen Brown is the PHI@LAC #1). MIN Kuminga day-to-day.
 
-FanDuel first basket prices (live pull): Bam +500; Giannis +550; Reaves +460; Kessler +800; Edey +700 (suspended now); LaMelo +500; Kuminga +700; Ingram +550 (suspended now); Garland no line; Niederhauser no line; Miller no line; Gordon +550
+Leg status: Bam (CHA@MIA) +550 OPEN; Giannis (CHA@MIA) +550 OPEN; Reaves (MEM@LAL) +460 OPEN; Kessler (MEM@LAL) +800 OPEN; Edey (MEM@LAL) +700 SUSPENDED; LaMelo (MIN@GS) +500 OPEN; Kuminga (MIN@GS) +700 OPEN; Niederhauser (PHI@LAC) - NO LINE; B.Miller (PHI@LAC) - NO LINE; J.Brown (PHI@LAC) +700 OPEN; Clingan (POR@DET) +650 OPEN; Avdija (POR@DET) +500 OPEN; Reed (POR@DET) +700 OPEN
+
+Total: 88 listed, 72 unique slips (16 set 2 combos repeat set 1) = $7.20 at $0.10. Kuminga is day-to-day (MIN@GS 8:30): if he sits, those legs void or lose per FanDuel rules.
 
 ## SET 1: top 2 of the tip-favored team
-Legs: MIN@GS LaMelo / Kuminga; PHI@LAC Ingram / Garland; CHA@MIA Bam / Giannis; MEM@LAL Reaves / Kessler
 
-### 3-leg (32 variations; 32 with a full link incl. swaps; TAKE 2)
-- LaMelo + Bam + Reaves | 0.48% | fair +20684 | take +24841 | FD +500 / +500 / +460 -> +20060 | SHORT | https://www.gambly.com/deeplink/odds/2/31049319160,31063035360,31047271763/_,_,_?utm_campaign=timwilliams
-- Ingram + Bam + Reaves | 0.45% | fair +21915 | take +26319 | FD +550 / +500 / +460 -> +21740 | SHORT | SUSP: Brandon Ingram | https://www.gambly.com/deeplink/odds/2/31077987134,31063035360,31047271763/_,_,_?utm_campaign=timwilliams
-- Kuminga + Bam + Reaves | 0.45% | fair +22006 | take +26428 | FD +700 / +500 / +460 -> +26780 | TAKE | https://www.gambly.com/deeplink/odds/2/31049319163,31063035360,31047271763/_,_,_?utm_campaign=timwilliams
-- Garland + Bam + Reaves | 0.44% | fair +22530 | take +27056 | FD n/a / +500 / +460 | no FD line: Darius Garland
-  - swap: Gordon + Bam + Reaves | 0.37% | fair +27139 | take +32587 | FD +550 / +500 / +460 -> +21740 | SHORT | https://www.gambly.com/deeplink/odds/2/31077987131,31063035360,31047271763/_,_,_?utm_campaign=timwilliams
-- LaMelo + Ingram + Bam | 0.34% | fair +28929 | take +34735 | FD +500 / +550 / +500 -> +23300 | SHORT | SUSP: Brandon Ingram | https://www.gambly.com/deeplink/odds/2/31049319160,31077987134,31063035360/_,_,_?utm_campaign=timwilliams
-- LaMelo + Garland + Bam | 0.34% | fair +29739 | take +35707 | FD +500 / n/a / +500 | no FD line: Darius Garland
-  - swap: LaMelo + Gordon + Bam | 0.28% | fair +35817 | take +43000 | FD +500 / +550 / +500 -> +23300 | SHORT | https://www.gambly.com/deeplink/odds/2/31049319160,31077987131,31063035360/_,_,_?utm_campaign=timwilliams
-- LaMelo + Bam + Kessler | 0.33% | fair +29968 | take +35982 | FD +500 / +500 / +800 -> +32300 | SHORT | https://www.gambly.com/deeplink/odds/2/31049319160,31063035360,31047271766/_,_,_?utm_campaign=timwilliams
-- Kuminga + Ingram + Bam | 0.32% | fair +30776 | take +36951 | FD +700 / +550 / +500 -> +31100 | SHORT | SUSP: Brandon Ingram | https://www.gambly.com/deeplink/odds/2/31049319163,31077987134,31063035360/_,_,_?utm_campaign=timwilliams
-- Kuminga + Garland + Bam | 0.32% | fair +31638 | take +37986 | FD +700 / n/a / +500 | no FD line: Darius Garland
-  - swap: Kuminga + Gordon + Bam | 0.26% | fair +38102 | take +45743 | FD +700 / +550 / +500 -> +31100 | SHORT | https://www.gambly.com/deeplink/odds/2/31049319163,31077987131,31063035360/_,_,_?utm_campaign=timwilliams
-- Ingram + Bam + Kessler | 0.31% | fair +31750 | take +38120 | FD +550 / +500 / +800 -> +35000 | SHORT | SUSP: Brandon Ingram | https://www.gambly.com/deeplink/odds/2/31077987134,31063035360,31047271766/_,_,_?utm_campaign=timwilliams
-- Kuminga + Bam + Kessler | 0.31% | fair +31882 | take +38278 | FD +700 / +500 / +800 -> +43100 | TAKE | https://www.gambly.com/deeplink/odds/2/31049319163,31063035360,31047271766/_,_,_?utm_campaign=timwilliams
-- Garland + Bam + Kessler | 0.31% | fair +32639 | take +39187 | FD n/a / +500 / +800 | no FD line: Darius Garland
-  - swap: Gordon + Bam + Kessler | 0.25% | fair +39307 | take +47189 | FD +550 / +500 / +800 -> +35000 | SHORT | https://www.gambly.com/deeplink/odds/2/31077987131,31063035360,31047271766/_,_,_?utm_campaign=timwilliams
+### 3-leg (8 open; TAKE 2)
+- LaMelo + Bam + Reaves | 0.48% | fair +20684 | take +24841 | FD +500 / +550 / +460 -> +21740 | SHORT | https://www.gambly.com/deeplink/odds/2/31049319160,31063035360,31047271763/_,_,_?utm_campaign=timwilliams
+- Kuminga + Bam + Reaves | 0.45% | fair +22006 | take +26428 | FD +700 / +550 / +460 -> +29020 | TAKE | https://www.gambly.com/deeplink/odds/2/31049319163,31063035360,31047271763/_,_,_?utm_campaign=timwilliams
+- LaMelo + Bam + Kessler | 0.33% | fair +29968 | take +35982 | FD +500 / +550 / +800 -> +35000 | SHORT | https://www.gambly.com/deeplink/odds/2/31049319160,31063035360,31047271766/_,_,_?utm_campaign=timwilliams
+- Kuminga + Bam + Kessler | 0.31% | fair +31882 | take +38278 | FD +700 / +550 / +800 -> +46700 | TAKE | https://www.gambly.com/deeplink/odds/2/31049319163,31063035360,31047271766/_,_,_?utm_campaign=timwilliams
 - LaMelo + Giannis + Reaves | 0.29% | fair +34587 | take +41524 | FD +500 / +550 / +460 -> +21740 | SHORT | https://www.gambly.com/deeplink/odds/2/31049319160,31063035357,31047271763/_,_,_?utm_campaign=timwilliams
-- Ingram + Giannis + Reaves | 0.27% | fair +36642 | take +43991 | FD +550 / +550 / +460 -> +23560 | SHORT | SUSP: Brandon Ingram | https://www.gambly.com/deeplink/odds/2/31077987134,31063035357,31047271763/_,_,_?utm_campaign=timwilliams
 - Kuminga + Giannis + Reaves | 0.27% | fair +36794 | take +44173 | FD +700 / +550 / +460 -> +29020 | SHORT | https://www.gambly.com/deeplink/odds/2/31049319163,31063035357,31047271763/_,_,_?utm_campaign=timwilliams
-- LaMelo + Ingram + Reaves | 0.27% | fair +37585 | take +45121 | FD +500 / +550 / +460 -> +21740 | SHORT | SUSP: Brandon Ingram | https://www.gambly.com/deeplink/odds/2/31049319160,31077987134,31047271763/_,_,_?utm_campaign=timwilliams
-- Garland + Giannis + Reaves | 0.26% | fair +37668 | take +45222 | FD n/a / +550 / +460 | no FD line: Darius Garland
-  - swap: Gordon + Giannis + Reaves | 0.22% | fair +45360 | take +54452 | FD +550 / +550 / +460 -> +23560 | SHORT | https://www.gambly.com/deeplink/odds/2/31077987131,31063035357,31047271763/_,_,_?utm_campaign=timwilliams
-- LaMelo + Garland + Reaves | 0.26% | fair +38637 | take +46384 | FD +500 / n/a / +460 | no FD line: Darius Garland
-  - swap: LaMelo + Gordon + Reaves | 0.21% | fair +46526 | take +55851 | FD +500 / +550 / +460 -> +21740 | SHORT | https://www.gambly.com/deeplink/odds/2/31049319160,31077987131,31047271763/_,_,_?utm_campaign=timwilliams
-- Kuminga + Ingram + Reaves | 0.25% | fair +39983 | take +47999 | FD +700 / +550 / +460 -> +29020 | SHORT | SUSP: Brandon Ingram | https://www.gambly.com/deeplink/odds/2/31049319163,31077987134,31047271763/_,_,_?utm_campaign=timwilliams
-- Kuminga + Garland + Reaves | 0.24% | fair +41102 | take +49342 | FD +700 / n/a / +460 | no FD line: Darius Garland
-  - swap: Kuminga + Gordon + Reaves | 0.20% | fair +49493 | take +59412 | FD +700 / +550 / +460 -> +29020 | SHORT | https://www.gambly.com/deeplink/odds/2/31049319163,31077987131,31047271763/_,_,_?utm_campaign=timwilliams
-- LaMelo + Ingram + Giannis | 0.21% | fair +48347 | take +58037 | FD +500 / +550 / +550 -> +25250 | SHORT | SUSP: Brandon Ingram | https://www.gambly.com/deeplink/odds/2/31049319160,31077987134,31063035357/_,_,_?utm_campaign=timwilliams
-- LaMelo + Garland + Giannis | 0.20% | fair +49700 | take +59660 | FD +500 / n/a / +550 | no FD line: Darius Garland
-  - swap: LaMelo + Gordon + Giannis | 0.17% | fair +59843 | take +71831 | FD +500 / +550 / +550 -> +25250 | SHORT | https://www.gambly.com/deeplink/odds/2/31049319160,31077987131,31063035357/_,_,_?utm_campaign=timwilliams
 - LaMelo + Giannis + Kessler | 0.20% | fair +50082 | take +60119 | FD +500 / +550 / +800 -> +35000 | SHORT | https://www.gambly.com/deeplink/odds/2/31049319160,31063035357,31047271766/_,_,_?utm_campaign=timwilliams
-- Kuminga + Ingram + Giannis | 0.19% | fair +51431 | take +61737 | FD +700 / +550 / +550 -> +33700 | SHORT | SUSP: Brandon Ingram | https://www.gambly.com/deeplink/odds/2/31049319163,31077987134,31063035357/_,_,_?utm_campaign=timwilliams
-- Kuminga + Garland + Giannis | 0.19% | fair +52869 | take +63463 | FD +700 / n/a / +550 | no FD line: Darius Garland
-  - swap: Kuminga + Gordon + Giannis | 0.16% | fair +63657 | take +76409 | FD +700 / +550 / +550 -> +33700 | SHORT | https://www.gambly.com/deeplink/odds/2/31049319163,31077987131,31063035357/_,_,_?utm_campaign=timwilliams
-- Ingram + Giannis + Kessler | 0.19% | fair +53056 | take +63687 | FD +550 / +550 / +800 -> +37925 | SHORT | SUSP: Brandon Ingram | https://www.gambly.com/deeplink/odds/2/31077987134,31063035357,31047271766/_,_,_?utm_campaign=timwilliams
 - Kuminga + Giannis + Kessler | 0.19% | fair +53276 | take +63951 | FD +700 / +550 / +800 -> +46700 | SHORT | https://www.gambly.com/deeplink/odds/2/31049319163,31063035357,31047271766/_,_,_?utm_campaign=timwilliams
-- LaMelo + Ingram + Kessler | 0.18% | fair +54419 | take +65323 | FD +500 / +550 / +800 -> +35000 | SHORT | SUSP: Brandon Ingram | https://www.gambly.com/deeplink/odds/2/31049319160,31077987134,31047271766/_,_,_?utm_campaign=timwilliams
-- Garland + Giannis + Kessler | 0.18% | fair +54540 | take +65468 | FD n/a / +550 / +800 | no FD line: Darius Garland
-  - swap: Gordon + Giannis + Kessler | 0.15% | fair +65668 | take +78822 | FD +550 / +550 / +800 -> +37925 | SHORT | https://www.gambly.com/deeplink/odds/2/31077987131,31063035357,31047271766/_,_,_?utm_campaign=timwilliams
-- LaMelo + Garland + Kessler | 0.18% | fair +55941 | take +67149 | FD +500 / n/a / +800 | no FD line: Darius Garland
-  - swap: LaMelo + Gordon + Kessler | 0.15% | fair +67355 | take +80846 | FD +500 / +550 / +800 -> +35000 | SHORT | https://www.gambly.com/deeplink/odds/2/31049319160,31077987131,31047271766/_,_,_?utm_campaign=timwilliams
-- Kuminga + Ingram + Kessler | 0.17% | fair +57888 | take +69486 | FD +700 / +550 / +800 -> +46700 | SHORT | SUSP: Brandon Ingram | https://www.gambly.com/deeplink/odds/2/31049319163,31077987134,31047271766/_,_,_?utm_campaign=timwilliams
-- Kuminga + Garland + Kessler | 0.17% | fair +59507 | take +71429 | FD +700 / n/a / +800 | no FD line: Darius Garland
-  - swap: Kuminga + Gordon + Kessler | 0.14% | fair +71647 | take +85997 | FD +700 / +550 / +800 -> +46700 | SHORT | https://www.gambly.com/deeplink/odds/2/31049319163,31077987131,31047271766/_,_,_?utm_campaign=timwilliams
 
-### 4-leg (16 variations; 16 with a full link incl. swaps; TAKE 0)
-- LaMelo + Ingram + Bam + Reaves | 0.06% | fair +170960 | take +205172 | FD +500 / +550 / +500 / +460 -> +130940 | SHORT | SUSP: Brandon Ingram | https://www.gambly.com/deeplink/odds/2/31049319160,31077987134,31063035360,31047271763/_,_,_,_?utm_campaign=timwilliams
-- LaMelo + Garland + Bam + Reaves | 0.06% | fair +175736 | take +210903 | FD +500 / n/a / +500 / +460 | no FD line: Darius Garland
-  - swap: LaMelo + Gordon + Bam + Reaves | 0.05% | fair +211548 | take +253877 | FD +500 / +550 / +500 / +460 -> +130940 | SHORT | https://www.gambly.com/deeplink/odds/2/31049319160,31077987131,31063035360,31047271763/_,_,_,_?utm_campaign=timwilliams
-- Kuminga + Ingram + Bam + Reaves | 0.06% | fair +181846 | take +218235 | FD +700 / +550 / +500 / +460 -> +174620 | SHORT | SUSP: Brandon Ingram | https://www.gambly.com/deeplink/odds/2/31049319163,31077987134,31063035360,31047271763/_,_,_,_?utm_campaign=timwilliams
-- Kuminga + Garland + Bam + Reaves | 0.05% | fair +186925 | take +224331 | FD +700 / n/a / +500 / +460 | no FD line: Darius Garland
-  - swap: Kuminga + Gordon + Bam + Reaves | 0.04% | fair +225016 | take +270039 | FD +700 / +550 / +500 / +460 -> +174620 | SHORT | https://www.gambly.com/deeplink/odds/2/31049319163,31077987131,31063035360,31047271763/_,_,_,_?utm_campaign=timwilliams
-- LaMelo + Ingram + Bam + Kessler | 0.04% | fair +247376 | take +296871 | FD +500 / +550 / +500 / +800 -> +210500 | SHORT | SUSP: Brandon Ingram | https://www.gambly.com/deeplink/odds/2/31049319160,31077987134,31063035360,31047271766/_,_,_,_?utm_campaign=timwilliams
-- LaMelo + Garland + Bam + Kessler | 0.04% | fair +254285 | take +305162 | FD +500 / n/a / +500 / +800 | no FD line: Darius Garland
-  - swap: LaMelo + Gordon + Bam + Kessler | 0.03% | fair +306095 | take +367333 | FD +500 / +550 / +500 / +800 -> +210500 | SHORT | https://www.gambly.com/deeplink/odds/2/31049319160,31077987131,31063035360,31047271766/_,_,_,_?utm_campaign=timwilliams
-- Kuminga + Ingram + Bam + Kessler | 0.04% | fair +263124 | take +315769 | FD +700 / +550 / +500 / +800 -> +280700 | SHORT | SUSP: Brandon Ingram | https://www.gambly.com/deeplink/odds/2/31049319163,31077987134,31063035360,31047271766/_,_,_,_?utm_campaign=timwilliams
-- Kuminga + Garland + Bam + Kessler | 0.04% | fair +270473 | take +324588 | FD +700 / n/a / +500 / +800 | no FD line: Darius Garland
-  - swap: Kuminga + Gordon + Bam + Kessler | 0.03% | fair +325580 | take +390716 | FD +700 / +550 / +500 / +800 -> +280700 | SHORT | https://www.gambly.com/deeplink/odds/2/31049319163,31077987131,31063035360,31047271766/_,_,_,_?utm_campaign=timwilliams
-- LaMelo + Ingram + Giannis + Reaves | 0.03% | fair +285389 | take +342487 | FD +500 / +550 / +550 / +460 -> +141860 | SHORT | SUSP: Brandon Ingram | https://www.gambly.com/deeplink/odds/2/31049319160,31077987134,31063035357,31047271763/_,_,_,_?utm_campaign=timwilliams
-- LaMelo + Garland + Giannis + Reaves | 0.03% | fair +293360 | take +352051 | FD +500 / n/a / +550 / +460 | no FD line: Darius Garland
-  - swap: LaMelo + Gordon + Giannis + Reaves | 0.03% | fair +353127 | take +423773 | FD +500 / +550 / +550 / +460 -> +141860 | SHORT | https://www.gambly.com/deeplink/odds/2/31049319160,31077987131,31063035357,31047271763/_,_,_,_?utm_campaign=timwilliams
-- Kuminga + Ingram + Giannis + Reaves | 0.03% | fair +303556 | take +364288 | FD +700 / +550 / +550 / +460 -> +189180 | SHORT | SUSP: Brandon Ingram | https://www.gambly.com/deeplink/odds/2/31049319163,31077987134,31063035357,31047271763/_,_,_,_?utm_campaign=timwilliams
-- Kuminga + Garland + Giannis + Reaves | 0.03% | fair +312034 | take +374461 | FD +700 / n/a / +550 / +460 | no FD line: Darius Garland
-  - swap: Kuminga + Gordon + Giannis + Reaves | 0.03% | fair +375605 | take +450746 | FD +700 / +550 / +550 / +460 -> +189180 | SHORT | https://www.gambly.com/deeplink/odds/2/31049319163,31077987131,31063035357,31047271763/_,_,_,_?utm_campaign=timwilliams
-- LaMelo + Ingram + Giannis + Kessler | 0.02% | fair +412922 | take +495526 | FD +500 / +550 / +550 / +800 -> +228050 | SHORT | SUSP: Brandon Ingram | https://www.gambly.com/deeplink/odds/2/31049319160,31077987134,31063035357,31047271766/_,_,_,_?utm_campaign=timwilliams
-- LaMelo + Garland + Giannis + Kessler | 0.02% | fair +424453 | take +509364 | FD +500 / n/a / +550 / +800 | no FD line: Darius Garland
-  - swap: LaMelo + Gordon + Giannis + Kessler | 0.02% | fair +510920 | take +613124 | FD +500 / +550 / +550 / +800 -> +228050 | SHORT | https://www.gambly.com/deeplink/odds/2/31049319160,31077987131,31063035357,31047271766/_,_,_,_?utm_campaign=timwilliams
-- Kuminga + Ingram + Giannis + Kessler | 0.02% | fair +439205 | take +527066 | FD +700 / +550 / +550 / +800 -> +304100 | SHORT | SUSP: Brandon Ingram | https://www.gambly.com/deeplink/odds/2/31049319163,31077987134,31063035357,31047271766/_,_,_,_?utm_campaign=timwilliams
-- Kuminga + Garland + Giannis + Kessler | 0.02% | fair +451470 | take +541784 | FD +700 / n/a / +550 / +800 | no FD line: Darius Garland
-  - swap: Kuminga + Gordon + Giannis + Kessler | 0.02% | fair +543440 | take +652148 | FD +700 / +550 / +550 / +800 -> +304100 | SHORT | https://www.gambly.com/deeplink/odds/2/31049319163,31077987131,31063035357,31047271766/_,_,_,_?utm_campaign=timwilliams
+### 4-leg (0 open; TAKE 0)
+
+Dropped (a leg closed or link not full): 40
 
 ## SET 2: top 2 best by our model
-Legs: MIN@GS LaMelo / Kuminga; PHI@LAC Ingram / Garland; CHA@MIA Bam / Giannis; MEM@LAL Reaves / Edey
 
-### 3-leg (32 variations; 32 with a full link incl. swaps; TAKE 2)
-- LaMelo + Bam + Reaves | 0.48% | fair +20684 | take +24841 | FD +500 / +500 / +460 -> +20060 | SHORT | https://www.gambly.com/deeplink/odds/2/31049319160,31063035360,31047271763/_,_,_?utm_campaign=timwilliams (same as set 1)
-- Ingram + Bam + Reaves | 0.45% | fair +21915 | take +26319 | FD +550 / +500 / +460 -> +21740 | SHORT | SUSP: Brandon Ingram | https://www.gambly.com/deeplink/odds/2/31077987134,31063035360,31047271763/_,_,_?utm_campaign=timwilliams (same as set 1)
-- Kuminga + Bam + Reaves | 0.45% | fair +22006 | take +26428 | FD +700 / +500 / +460 -> +26780 | TAKE | https://www.gambly.com/deeplink/odds/2/31049319163,31063035360,31047271763/_,_,_?utm_campaign=timwilliams (same as set 1)
-- Garland + Bam + Reaves | 0.44% | fair +22530 | take +27056 | FD n/a / +500 / +460 | no FD line: Darius Garland (same as set 1)
-  - swap: Gordon + Bam + Reaves | 0.37% | fair +27139 | take +32587 | FD +550 / +500 / +460 -> +21740 | SHORT | https://www.gambly.com/deeplink/odds/2/31077987131,31063035360,31047271763/_,_,_?utm_campaign=timwilliams (same as set 1)
-- LaMelo + Bam + Edey | 0.39% | fair +25551 | take +30681 | FD +500 / +500 / +700 -> +28700 | SHORT | SUSP: Zach Edey | https://www.gambly.com/deeplink/odds/2/31049319160,31063035360,31047781427/_,_,_?utm_campaign=timwilliams
-- Ingram + Bam + Edey | 0.37% | fair +27071 | take +32505 | FD +550 / +500 / +700 -> +31100 | SHORT | SUSP: Brandon Ingram, Zach Edey | https://www.gambly.com/deeplink/odds/2/31077987134,31063035360,31047781427/_,_,_?utm_campaign=timwilliams
-- Kuminga + Bam + Edey | 0.37% | fair +27183 | take +32640 | FD +700 / +500 / +700 -> +38300 | TAKE | SUSP: Zach Edey | https://www.gambly.com/deeplink/odds/2/31049319163,31063035360,31047781427/_,_,_?utm_campaign=timwilliams
-- Garland + Bam + Edey | 0.36% | fair +27830 | take +33416 | FD n/a / +500 / +700 | no FD line: Darius Garland
-  - swap: Gordon + Bam + Edey | 0.30% | fair +33518 | take +40242 | FD +550 / +500 / +700 -> +31100 | SHORT | SUSP: Zach Edey | https://www.gambly.com/deeplink/odds/2/31077987131,31063035360,31047781427/_,_,_?utm_campaign=timwilliams
-- LaMelo + Ingram + Bam | 0.34% | fair +28929 | take +34735 | FD +500 / +550 / +500 -> +23300 | SHORT | SUSP: Brandon Ingram | https://www.gambly.com/deeplink/odds/2/31049319160,31077987134,31063035360/_,_,_?utm_campaign=timwilliams (same as set 1)
-- LaMelo + Garland + Bam | 0.34% | fair +29739 | take +35707 | FD +500 / n/a / +500 | no FD line: Darius Garland (same as set 1)
-  - swap: LaMelo + Gordon + Bam | 0.28% | fair +35817 | take +43000 | FD +500 / +550 / +500 -> +23300 | SHORT | https://www.gambly.com/deeplink/odds/2/31049319160,31077987131,31063035360/_,_,_?utm_campaign=timwilliams (same as set 1)
-- Kuminga + Ingram + Bam | 0.32% | fair +30776 | take +36951 | FD +700 / +550 / +500 -> +31100 | SHORT | SUSP: Brandon Ingram | https://www.gambly.com/deeplink/odds/2/31049319163,31077987134,31063035360/_,_,_?utm_campaign=timwilliams (same as set 1)
-- Kuminga + Garland + Bam | 0.32% | fair +31638 | take +37986 | FD +700 / n/a / +500 | no FD line: Darius Garland (same as set 1)
-  - swap: Kuminga + Gordon + Bam | 0.26% | fair +38102 | take +45743 | FD +700 / +550 / +500 -> +31100 | SHORT | https://www.gambly.com/deeplink/odds/2/31049319163,31077987131,31063035360/_,_,_?utm_campaign=timwilliams (same as set 1)
-- LaMelo + Giannis + Reaves | 0.29% | fair +34587 | take +41524 | FD +500 / +550 / +460 -> +21740 | SHORT | https://www.gambly.com/deeplink/odds/2/31049319160,31063035357,31047271763/_,_,_?utm_campaign=timwilliams (same as set 1)
-- Ingram + Giannis + Reaves | 0.27% | fair +36642 | take +43991 | FD +550 / +550 / +460 -> +23560 | SHORT | SUSP: Brandon Ingram | https://www.gambly.com/deeplink/odds/2/31077987134,31063035357,31047271763/_,_,_?utm_campaign=timwilliams (same as set 1)
-- Kuminga + Giannis + Reaves | 0.27% | fair +36794 | take +44173 | FD +700 / +550 / +460 -> +29020 | SHORT | https://www.gambly.com/deeplink/odds/2/31049319163,31063035357,31047271763/_,_,_?utm_campaign=timwilliams (same as set 1)
-- LaMelo + Ingram + Reaves | 0.27% | fair +37585 | take +45121 | FD +500 / +550 / +460 -> +21740 | SHORT | SUSP: Brandon Ingram | https://www.gambly.com/deeplink/odds/2/31049319160,31077987134,31047271763/_,_,_?utm_campaign=timwilliams (same as set 1)
-- Garland + Giannis + Reaves | 0.26% | fair +37668 | take +45222 | FD n/a / +550 / +460 | no FD line: Darius Garland (same as set 1)
-  - swap: Gordon + Giannis + Reaves | 0.22% | fair +45360 | take +54452 | FD +550 / +550 / +460 -> +23560 | SHORT | https://www.gambly.com/deeplink/odds/2/31077987131,31063035357,31047271763/_,_,_?utm_campaign=timwilliams (same as set 1)
-- LaMelo + Garland + Reaves | 0.26% | fair +38637 | take +46384 | FD +500 / n/a / +460 | no FD line: Darius Garland (same as set 1)
-  - swap: LaMelo + Gordon + Reaves | 0.21% | fair +46526 | take +55851 | FD +500 / +550 / +460 -> +21740 | SHORT | https://www.gambly.com/deeplink/odds/2/31049319160,31077987131,31047271763/_,_,_?utm_campaign=timwilliams (same as set 1)
-- Kuminga + Ingram + Reaves | 0.25% | fair +39983 | take +47999 | FD +700 / +550 / +460 -> +29020 | SHORT | SUSP: Brandon Ingram | https://www.gambly.com/deeplink/odds/2/31049319163,31077987134,31047271763/_,_,_?utm_campaign=timwilliams (same as set 1)
-- Kuminga + Garland + Reaves | 0.24% | fair +41102 | take +49342 | FD +700 / n/a / +460 | no FD line: Darius Garland (same as set 1)
-  - swap: Kuminga + Gordon + Reaves | 0.20% | fair +49493 | take +59412 | FD +700 / +550 / +460 -> +29020 | SHORT | https://www.gambly.com/deeplink/odds/2/31049319163,31077987131,31047271763/_,_,_?utm_campaign=timwilliams (same as set 1)
-- LaMelo + Giannis + Edey | 0.23% | fair +42710 | take +51272 | FD +500 / +550 / +700 -> +31100 | SHORT | SUSP: Zach Edey | https://www.gambly.com/deeplink/odds/2/31049319160,31063035357,31047781427/_,_,_?utm_campaign=timwilliams
-- Ingram + Giannis + Edey | 0.22% | fair +45247 | take +54316 | FD +550 / +550 / +700 -> +33700 | SHORT | SUSP: Brandon Ingram, Zach Edey | https://www.gambly.com/deeplink/odds/2/31077987134,31063035357,31047781427/_,_,_?utm_campaign=timwilliams
-- Kuminga + Giannis + Edey | 0.22% | fair +45434 | take +54541 | FD +700 / +550 / +700 -> +41500 | SHORT | SUSP: Zach Edey | https://www.gambly.com/deeplink/odds/2/31049319163,31063035357,31047781427/_,_,_?utm_campaign=timwilliams
-- LaMelo + Ingram + Edey | 0.21% | fair +46410 | take +55712 | FD +500 / +550 / +700 -> +31100 | SHORT | SUSP: Brandon Ingram, Zach Edey | https://www.gambly.com/deeplink/odds/2/31049319160,31077987134,31047781427/_,_,_?utm_campaign=timwilliams
-- Garland + Giannis + Edey | 0.21% | fair +46513 | take +55835 | FD n/a / +550 / +700 | no FD line: Darius Garland
-  - swap: Gordon + Giannis + Edey | 0.18% | fair +56006 | take +67228 | FD +550 / +550 / +700 -> +33700 | SHORT | SUSP: Zach Edey | https://www.gambly.com/deeplink/odds/2/31077987131,31063035357,31047781427/_,_,_?utm_campaign=timwilliams
-- LaMelo + Garland + Edey | 0.21% | fair +47708 | take +57270 | FD +500 / n/a / +700 | no FD line: Darius Garland
-  - swap: LaMelo + Gordon + Edey | 0.17% | fair +57445 | take +68954 | FD +500 / +550 / +700 -> +31100 | SHORT | SUSP: Zach Edey | https://www.gambly.com/deeplink/odds/2/31049319160,31077987131,31047781427/_,_,_?utm_campaign=timwilliams
-- LaMelo + Ingram + Giannis | 0.21% | fair +48347 | take +58037 | FD +500 / +550 / +550 -> +25250 | SHORT | SUSP: Brandon Ingram | https://www.gambly.com/deeplink/odds/2/31049319160,31077987134,31063035357/_,_,_?utm_campaign=timwilliams (same as set 1)
-- Kuminga + Ingram + Edey | 0.20% | fair +49369 | take +59263 | FD +700 / +550 / +700 -> +41500 | SHORT | SUSP: Brandon Ingram, Zach Edey | https://www.gambly.com/deeplink/odds/2/31049319163,31077987134,31047781427/_,_,_?utm_campaign=timwilliams
-- LaMelo + Garland + Giannis | 0.20% | fair +49700 | take +59660 | FD +500 / n/a / +550 | no FD line: Darius Garland (same as set 1)
-  - swap: LaMelo + Gordon + Giannis | 0.17% | fair +59843 | take +71831 | FD +500 / +550 / +550 -> +25250 | SHORT | https://www.gambly.com/deeplink/odds/2/31049319160,31077987131,31063035357/_,_,_?utm_campaign=timwilliams (same as set 1)
-- Kuminga + Garland + Edey | 0.20% | fair +50750 | take +60920 | FD +700 / n/a / +700 | no FD line: Darius Garland
-  - swap: Kuminga + Gordon + Edey | 0.16% | fair +61107 | take +73348 | FD +700 / +550 / +700 -> +41500 | SHORT | SUSP: Zach Edey | https://www.gambly.com/deeplink/odds/2/31049319163,31077987131,31047781427/_,_,_?utm_campaign=timwilliams
-- Kuminga + Ingram + Giannis | 0.19% | fair +51431 | take +61737 | FD +700 / +550 / +550 -> +33700 | SHORT | SUSP: Brandon Ingram | https://www.gambly.com/deeplink/odds/2/31049319163,31077987134,31063035357/_,_,_?utm_campaign=timwilliams (same as set 1)
-- Kuminga + Garland + Giannis | 0.19% | fair +52869 | take +63463 | FD +700 / n/a / +550 | no FD line: Darius Garland (same as set 1)
-  - swap: Kuminga + Gordon + Giannis | 0.16% | fair +63657 | take +76409 | FD +700 / +550 / +550 -> +33700 | SHORT | https://www.gambly.com/deeplink/odds/2/31049319163,31077987131,31063035357/_,_,_?utm_campaign=timwilliams (same as set 1)
+### 3-leg (12 open; TAKE 3)
+- J.Brown + Bam + Reaves | 0.50% | fair +19982 | take +23998 | FD +700 / +550 / +460 -> +29020 | TAKE | https://www.gambly.com/deeplink/odds/2/31077586755,31063035360,31047271763/_,_,_?utm_campaign=timwilliams
+- LaMelo + Bam + Reaves | 0.48% | fair +20684 | take +24841 | FD +500 / +550 / +460 -> +21740 | SHORT | https://www.gambly.com/deeplink/odds/2/31049319160,31063035360,31047271763/_,_,_?utm_campaign=timwilliams
+- Kuminga + Bam + Reaves | 0.45% | fair +22006 | take +26428 | FD +700 / +550 / +460 -> +29020 | TAKE | https://www.gambly.com/deeplink/odds/2/31049319163,31063035360,31047271763/_,_,_?utm_campaign=timwilliams
+- LaMelo + J.Brown + Bam | 0.38% | fair +26379 | take +31675 | FD +500 / +700 / +550 -> +31100 | SHORT | https://www.gambly.com/deeplink/odds/2/31049319160,31077586755,31063035360/_,_,_?utm_campaign=timwilliams
+- Kuminga + J.Brown + Bam | 0.36% | fair +28064 | take +33697 | FD +700 / +700 / +550 -> +41500 | TAKE | https://www.gambly.com/deeplink/odds/2/31049319163,31077586755,31063035360/_,_,_?utm_campaign=timwilliams
+- J.Brown + Giannis + Reaves | 0.30% | fair +33415 | take +40118 | FD +700 / +550 / +460 -> +29020 | SHORT | https://www.gambly.com/deeplink/odds/2/31077586755,31063035357,31047271763/_,_,_?utm_campaign=timwilliams
+- LaMelo + J.Brown + Reaves | 0.29% | fair +34274 | take +41149 | FD +500 / +700 / +460 -> +26780 | SHORT | https://www.gambly.com/deeplink/odds/2/31049319160,31077586755,31047271763/_,_,_?utm_campaign=timwilliams
+- LaMelo + Giannis + Reaves | 0.29% | fair +34587 | take +41524 | FD +500 / +550 / +460 -> +21740 | SHORT | https://www.gambly.com/deeplink/odds/2/31049319160,31063035357,31047271763/_,_,_?utm_campaign=timwilliams
+- Kuminga + J.Brown + Reaves | 0.27% | fair +36462 | take +43774 | FD +700 / +700 / +460 -> +35740 | SHORT | https://www.gambly.com/deeplink/odds/2/31049319163,31077586755,31047271763/_,_,_?utm_campaign=timwilliams
+- Kuminga + Giannis + Reaves | 0.27% | fair +36794 | take +44173 | FD +700 / +550 / +460 -> +29020 | SHORT | https://www.gambly.com/deeplink/odds/2/31049319163,31063035357,31047271763/_,_,_?utm_campaign=timwilliams
+- LaMelo + J.Brown + Giannis | 0.23% | fair +44092 | take +52930 | FD +500 / +700 / +550 -> +31100 | SHORT | https://www.gambly.com/deeplink/odds/2/31049319160,31077586755,31063035357/_,_,_?utm_campaign=timwilliams
+- Kuminga + J.Brown + Giannis | 0.21% | fair +46904 | take +56305 | FD +700 / +700 / +550 -> +41500 | SHORT | https://www.gambly.com/deeplink/odds/2/31049319163,31077586755,31063035357/_,_,_?utm_campaign=timwilliams
 
-### 4-leg (16 variations; 16 with a full link incl. swaps; TAKE 0)
-- LaMelo + Ingram + Bam + Reaves | 0.06% | fair +170960 | take +205172 | FD +500 / +550 / +500 / +460 -> +130940 | SHORT | SUSP: Brandon Ingram | https://www.gambly.com/deeplink/odds/2/31049319160,31077987134,31063035360,31047271763/_,_,_,_?utm_campaign=timwilliams (same as set 1)
-- LaMelo + Garland + Bam + Reaves | 0.06% | fair +175736 | take +210903 | FD +500 / n/a / +500 / +460 | no FD line: Darius Garland (same as set 1)
-  - swap: LaMelo + Gordon + Bam + Reaves | 0.05% | fair +211548 | take +253877 | FD +500 / +550 / +500 / +460 -> +130940 | SHORT | https://www.gambly.com/deeplink/odds/2/31049319160,31077987131,31063035360,31047271763/_,_,_,_?utm_campaign=timwilliams (same as set 1)
-- Kuminga + Ingram + Bam + Reaves | 0.06% | fair +181846 | take +218235 | FD +700 / +550 / +500 / +460 -> +174620 | SHORT | SUSP: Brandon Ingram | https://www.gambly.com/deeplink/odds/2/31049319163,31077987134,31063035360,31047271763/_,_,_,_?utm_campaign=timwilliams (same as set 1)
-- Kuminga + Garland + Bam + Reaves | 0.05% | fair +186925 | take +224331 | FD +700 / n/a / +500 / +460 | no FD line: Darius Garland (same as set 1)
-  - swap: Kuminga + Gordon + Bam + Reaves | 0.04% | fair +225016 | take +270039 | FD +700 / +550 / +500 / +460 -> +174620 | SHORT | https://www.gambly.com/deeplink/odds/2/31049319163,31077987131,31063035360,31047271763/_,_,_,_?utm_campaign=timwilliams (same as set 1)
-- LaMelo + Ingram + Bam + Edey | 0.05% | fair +211019 | take +253243 | FD +500 / +550 / +500 / +700 -> +187100 | SHORT | SUSP: Brandon Ingram, Zach Edey | https://www.gambly.com/deeplink/odds/2/31049319160,31077987134,31063035360,31047781427/_,_,_,_?utm_campaign=timwilliams
-- LaMelo + Garland + Bam + Edey | 0.05% | fair +216914 | take +260316 | FD +500 / n/a / +500 / +700 | no FD line: Darius Garland
-  - swap: LaMelo + Gordon + Bam + Edey | 0.04% | fair +261112 | take +313354 | FD +500 / +550 / +500 / +700 -> +187100 | SHORT | SUSP: Zach Edey | https://www.gambly.com/deeplink/odds/2/31049319160,31077987131,31063035360,31047781427/_,_,_,_?utm_campaign=timwilliams
-- Kuminga + Ingram + Bam + Edey | 0.04% | fair +224454 | take +269365 | FD +700 / +550 / +500 / +700 -> +249500 | SHORT | SUSP: Brandon Ingram, Zach Edey | https://www.gambly.com/deeplink/odds/2/31049319163,31077987134,31063035360,31047781427/_,_,_,_?utm_campaign=timwilliams
-- Kuminga + Garland + Bam + Edey | 0.04% | fair +230723 | take +276888 | FD +700 / n/a / +500 / +700 | no FD line: Darius Garland
-  - swap: Kuminga + Gordon + Bam + Edey | 0.04% | fair +277734 | take +333301 | FD +700 / +550 / +500 / +700 -> +249500 | SHORT | SUSP: Zach Edey | https://www.gambly.com/deeplink/odds/2/31049319163,31077987131,31063035360,31047781427/_,_,_,_?utm_campaign=timwilliams
-- LaMelo + Ingram + Giannis + Reaves | 0.03% | fair +285389 | take +342487 | FD +500 / +550 / +550 / +460 -> +141860 | SHORT | SUSP: Brandon Ingram | https://www.gambly.com/deeplink/odds/2/31049319160,31077987134,31063035357,31047271763/_,_,_,_?utm_campaign=timwilliams (same as set 1)
-- LaMelo + Garland + Giannis + Reaves | 0.03% | fair +293360 | take +352051 | FD +500 / n/a / +550 / +460 | no FD line: Darius Garland (same as set 1)
-  - swap: LaMelo + Gordon + Giannis + Reaves | 0.03% | fair +353127 | take +423773 | FD +500 / +550 / +550 / +460 -> +141860 | SHORT | https://www.gambly.com/deeplink/odds/2/31049319160,31077987131,31063035357,31047271763/_,_,_,_?utm_campaign=timwilliams (same as set 1)
-- Kuminga + Ingram + Giannis + Reaves | 0.03% | fair +303556 | take +364288 | FD +700 / +550 / +550 / +460 -> +189180 | SHORT | SUSP: Brandon Ingram | https://www.gambly.com/deeplink/odds/2/31049319163,31077987134,31063035357,31047271763/_,_,_,_?utm_campaign=timwilliams (same as set 1)
-- Kuminga + Garland + Giannis + Reaves | 0.03% | fair +312034 | take +374461 | FD +700 / n/a / +550 / +460 | no FD line: Darius Garland (same as set 1)
-  - swap: Kuminga + Gordon + Giannis + Reaves | 0.03% | fair +375605 | take +450746 | FD +700 / +550 / +550 / +460 -> +189180 | SHORT | https://www.gambly.com/deeplink/odds/2/31049319163,31077987131,31063035357,31047271763/_,_,_,_?utm_campaign=timwilliams (same as set 1)
-- LaMelo + Ingram + Giannis + Edey | 0.03% | fair +352245 | take +422714 | FD +500 / +550 / +550 / +700 -> +202700 | SHORT | SUSP: Brandon Ingram, Zach Edey | https://www.gambly.com/deeplink/odds/2/31049319160,31077987134,31063035357,31047781427/_,_,_,_?utm_campaign=timwilliams
-- LaMelo + Garland + Giannis + Edey | 0.03% | fair +362082 | take +434519 | FD +500 / n/a / +550 / +700 | no FD line: Darius Garland
-  - swap: LaMelo + Gordon + Giannis + Edey | 0.02% | fair +435847 | take +523036 | FD +500 / +550 / +550 / +700 -> +202700 | SHORT | SUSP: Zach Edey | https://www.gambly.com/deeplink/odds/2/31049319160,31077987131,31063035357,31047781427/_,_,_,_?utm_campaign=timwilliams
-- Kuminga + Ingram + Giannis + Edey | 0.03% | fair +374667 | take +449621 | FD +700 / +550 / +550 / +700 -> +270300 | SHORT | SUSP: Brandon Ingram, Zach Edey | https://www.gambly.com/deeplink/odds/2/31049319163,31077987134,31063035357,31047781427/_,_,_,_?utm_campaign=timwilliams
-- Kuminga + Garland + Giannis + Edey | 0.03% | fair +385130 | take +462176 | FD +700 / n/a / +550 / +700 | no FD line: Darius Garland
-  - swap: Kuminga + Gordon + Giannis + Edey | 0.02% | fair +463589 | take +556326 | FD +700 / +550 / +550 / +700 -> +270300 | SHORT | SUSP: Zach Edey | https://www.gambly.com/deeplink/odds/2/31049319163,31077987131,31063035357,31047781427/_,_,_,_?utm_campaign=timwilliams
+### 4-leg (4 open; TAKE 1)
+- LaMelo + J.Brown + Bam + Reaves | 0.06% | fair +155935 | take +187142 | FD +500 / +700 / +550 / +460 -> +174620 | SHORT | https://www.gambly.com/deeplink/odds/2/31049319160,31077586755,31063035360,31047271763/_,_,_,_?utm_campaign=timwilliams
+- Kuminga + J.Brown + Bam + Reaves | 0.06% | fair +165864 | take +199057 | FD +700 / +700 / +550 / +460 -> +232860 | TAKE | https://www.gambly.com/deeplink/odds/2/31049319163,31077586755,31063035360,31047271763/_,_,_,_?utm_campaign=timwilliams
+- LaMelo + J.Brown + Giannis + Reaves | 0.04% | fair +260312 | take +312395 | FD +500 / +700 / +550 / +460 -> +174620 | SHORT | https://www.gambly.com/deeplink/odds/2/31049319160,31077586755,31063035357,31047271763/_,_,_,_?utm_campaign=timwilliams
+- Kuminga + J.Brown + Giannis + Reaves | 0.04% | fair +276884 | take +332281 | FD +700 / +700 / +550 / +460 -> +232860 | SHORT | https://www.gambly.com/deeplink/odds/2/31049319163,31077586755,31063035357,31047271763/_,_,_,_?utm_campaign=timwilliams
+
+Dropped (a leg closed or link not full): 32
+
+## SET 1 ALT: POR@DET (POR 57.4% tip) in place of PHI@LAC (only combos with POR@DET)
+
+### 3-leg (24 open; TAKE 3)
+- Bam + Reaves + Clingan | 0.51% | fair +19641 | take +23589 | FD +550 / +460 / +650 -> +27200 | TAKE | https://www.gambly.com/deeplink/odds/2/31063035360,31047271763,31080249795/_,_,_?utm_campaign=timwilliams
+- Bam + Reaves + Avdija | 0.44% | fair +22801 | take +27382 | FD +550 / +460 / +500 -> +21740 | SHORT | https://www.gambly.com/deeplink/odds/2/31063035360,31047271763,31080249786/_,_,_?utm_campaign=timwilliams
+- LaMelo + Bam + Clingan | 0.38% | fair +25930 | take +31136 | FD +500 / +550 / +650 -> +29150 | SHORT | https://www.gambly.com/deeplink/odds/2/31049319160,31063035360,31080249795/_,_,_?utm_campaign=timwilliams
+- Kuminga + Bam + Clingan | 0.36% | fair +27586 | take +33123 | FD +700 / +550 / +650 -> +38900 | TAKE | https://www.gambly.com/deeplink/odds/2/31049319163,31063035360,31080249795/_,_,_?utm_campaign=timwilliams
+- Bam + Kessler + Clingan | 0.35% | fair +28459 | take +34171 | FD +550 / +800 / +650 -> +43775 | TAKE | https://www.gambly.com/deeplink/odds/2/31063035360,31047271766,31080249795/_,_,_?utm_campaign=timwilliams
+- LaMelo + Bam + Avdija | 0.33% | fair +30097 | take +36136 | FD +500 / +550 / +500 -> +23300 | SHORT | https://www.gambly.com/deeplink/odds/2/31049319160,31063035360,31080249786/_,_,_?utm_campaign=timwilliams
+- Kuminga + Bam + Avdija | 0.31% | fair +32019 | take +38442 | FD +700 / +550 / +500 -> +31100 | SHORT | https://www.gambly.com/deeplink/odds/2/31049319163,31063035360,31080249786/_,_,_?utm_campaign=timwilliams
+- Giannis + Reaves + Clingan | 0.30% | fair +32846 | take +39435 | FD +550 / +460 / +650 -> +27200 | SHORT | https://www.gambly.com/deeplink/odds/2/31063035357,31047271763,31080249795/_,_,_?utm_campaign=timwilliams
+- Bam + Kessler + Avdija | 0.30% | fair +33032 | take +39658 | FD +550 / +800 / +500 -> +35000 | SHORT | https://www.gambly.com/deeplink/odds/2/31063035360,31047271766,31080249786/_,_,_?utm_campaign=timwilliams
+- LaMelo + Reaves + Clingan | 0.30% | fair +33691 | take +40449 | FD +500 / +460 / +650 -> +25100 | SHORT | https://www.gambly.com/deeplink/odds/2/31049319160,31047271763,31080249795/_,_,_?utm_campaign=timwilliams
+- Kuminga + Reaves + Clingan | 0.28% | fair +35841 | take +43030 | FD +700 / +460 / +650 -> +33500 | SHORT | https://www.gambly.com/deeplink/odds/2/31049319163,31047271763,31080249795/_,_,_?utm_campaign=timwilliams
+- Giannis + Reaves + Avdija | 0.26% | fair +38121 | take +45765 | FD +550 / +460 / +500 -> +21740 | SHORT | https://www.gambly.com/deeplink/odds/2/31063035357,31047271763,31080249786/_,_,_?utm_campaign=timwilliams
+- LaMelo + Reaves + Avdija | 0.26% | fair +39101 | take +46941 | FD +500 / +460 / +500 -> +20060 | SHORT | https://www.gambly.com/deeplink/odds/2/31049319160,31047271763,31080249786/_,_,_?utm_campaign=timwilliams
+- Kuminga + Reaves + Avdija | 0.24% | fair +41596 | take +49935 | FD +700 / +460 / +500 -> +26780 | SHORT | https://www.gambly.com/deeplink/odds/2/31049319163,31047271763,31080249786/_,_,_?utm_campaign=timwilliams
+- LaMelo + Giannis + Clingan | 0.23% | fair +43342 | take +52030 | FD +500 / +550 / +650 -> +29150 | SHORT | https://www.gambly.com/deeplink/odds/2/31049319160,31063035357,31080249795/_,_,_?utm_campaign=timwilliams
+- Kuminga + Giannis + Clingan | 0.22% | fair +46106 | take +55348 | FD +700 / +550 / +650 -> +38900 | SHORT | https://www.gambly.com/deeplink/odds/2/31049319163,31063035357,31080249795/_,_,_?utm_campaign=timwilliams
+- Giannis + Kessler + Clingan | 0.21% | fair +47564 | take +57097 | FD +550 / +800 / +650 -> +43775 | SHORT | https://www.gambly.com/deeplink/odds/2/31063035357,31047271766,31080249795/_,_,_?utm_campaign=timwilliams
+- LaMelo + Kessler + Clingan | 0.20% | fair +48786 | take +58563 | FD +500 / +800 / +650 -> +40400 | SHORT | https://www.gambly.com/deeplink/odds/2/31049319160,31047271766,31080249795/_,_,_?utm_campaign=timwilliams
+- LaMelo + Giannis + Avdija | 0.20% | fair +50297 | take +60376 | FD +500 / +550 / +500 -> +23300 | SHORT | https://www.gambly.com/deeplink/odds/2/31049319160,31063035357,31080249786/_,_,_?utm_campaign=timwilliams
+- Kuminga + Kessler + Clingan | 0.19% | fair +51897 | take +62296 | FD +700 / +800 / +650 -> +53900 | SHORT | https://www.gambly.com/deeplink/odds/2/31049319163,31047271766,31080249795/_,_,_?utm_campaign=timwilliams
+- Kuminga + Giannis + Avdija | 0.19% | fair +53504 | take +64225 | FD +700 / +550 / +500 -> +31100 | SHORT | https://www.gambly.com/deeplink/odds/2/31049319163,31063035357,31080249786/_,_,_?utm_campaign=timwilliams
+- Giannis + Kessler + Avdija | 0.18% | fair +55195 | take +66254 | FD +550 / +800 / +500 -> +35000 | SHORT | https://www.gambly.com/deeplink/odds/2/31063035357,31047271766,31080249786/_,_,_?utm_campaign=timwilliams
+- LaMelo + Kessler + Avdija | 0.18% | fair +56613 | take +67955 | FD +500 / +800 / +500 -> +32300 | SHORT | https://www.gambly.com/deeplink/odds/2/31049319160,31047271766,31080249786/_,_,_?utm_campaign=timwilliams
+- Kuminga + Kessler + Avdija | 0.17% | fair +60222 | take +72286 | FD +700 / +800 / +500 -> +43100 | SHORT | https://www.gambly.com/deeplink/odds/2/31049319163,31047271766,31080249786/_,_,_?utm_campaign=timwilliams
+
+### 4-leg (16 open; TAKE 2)
+- LaMelo + Bam + Reaves + Clingan | 0.07% | fair +153286 | take +183963 | FD +500 / +550 / +460 / +650 -> +163700 | SHORT | https://www.gambly.com/deeplink/odds/2/31049319160,31063035360,31047271763,31080249795/_,_,_,_?utm_campaign=timwilliams
+- Kuminga + Bam + Reaves + Clingan | 0.06% | fair +163047 | take +195676 | FD +700 / +550 / +460 / +650 -> +218300 | TAKE | https://www.gambly.com/deeplink/odds/2/31049319163,31063035360,31047271763,31080249795/_,_,_,_?utm_campaign=timwilliams
+- LaMelo + Bam + Reaves + Avdija | 0.06% | fair +177844 | take +213432 | FD +500 / +550 / +460 / +500 -> +130940 | SHORT | https://www.gambly.com/deeplink/odds/2/31049319160,31063035360,31047271763,31080249786/_,_,_,_?utm_campaign=timwilliams
+- Kuminga + Bam + Reaves + Avdija | 0.05% | fair +189167 | take +227021 | FD +700 / +550 / +460 / +500 -> +174620 | SHORT | https://www.gambly.com/deeplink/odds/2/31049319163,31063035360,31047271763,31080249786/_,_,_,_?utm_campaign=timwilliams
+- LaMelo + Bam + Kessler + Clingan | 0.05% | fair +221806 | take +266188 | FD +500 / +550 / +800 / +650 -> +263150 | SHORT | https://www.gambly.com/deeplink/odds/2/31049319160,31063035360,31047271766,31080249795/_,_,_,_?utm_campaign=timwilliams
+- Kuminga + Bam + Kessler + Clingan | 0.04% | fair +235928 | take +283133 | FD +700 / +550 / +800 / +650 -> +350900 | TAKE | https://www.gambly.com/deeplink/odds/2/31049319163,31063035360,31047271766,31080249795/_,_,_,_?utm_campaign=timwilliams
+- LaMelo + Giannis + Reaves + Clingan | 0.04% | fair +255892 | take +307090 | FD +500 / +550 / +460 / +650 -> +163700 | SHORT | https://www.gambly.com/deeplink/odds/2/31049319160,31063035357,31047271763,31080249795/_,_,_,_?utm_campaign=timwilliams
+- LaMelo + Bam + Kessler + Avdija | 0.04% | fair +257334 | take +308821 | FD +500 / +550 / +800 / +500 -> +210500 | SHORT | https://www.gambly.com/deeplink/odds/2/31049319160,31063035360,31047271766,31080249786/_,_,_,_?utm_campaign=timwilliams
+- Kuminga + Giannis + Reaves + Clingan | 0.04% | fair +272182 | take +326639 | FD +700 / +550 / +460 / +650 -> +218300 | SHORT | https://www.gambly.com/deeplink/odds/2/31049319163,31063035357,31047271763,31080249795/_,_,_,_?utm_campaign=timwilliams
+- Kuminga + Bam + Kessler + Avdija | 0.04% | fair +273716 | take +328480 | FD +700 / +550 / +800 / +500 -> +280700 | SHORT | https://www.gambly.com/deeplink/odds/2/31049319163,31063035360,31047271766,31080249786/_,_,_,_?utm_campaign=timwilliams
+- LaMelo + Giannis + Reaves + Avdija | 0.03% | fair +296877 | take +356272 | FD +500 / +550 / +460 / +500 -> +130940 | SHORT | https://www.gambly.com/deeplink/odds/2/31049319160,31063035357,31047271763,31080249786/_,_,_,_?utm_campaign=timwilliams
+- Kuminga + Giannis + Reaves + Avdija | 0.03% | fair +315776 | take +378951 | FD +700 / +550 / +460 / +500 -> +174620 | SHORT | https://www.gambly.com/deeplink/odds/2/31049319163,31063035357,31047271763,31080249786/_,_,_,_?utm_campaign=timwilliams
+- LaMelo + Giannis + Kessler + Clingan | 0.03% | fair +370248 | take +444318 | FD +500 / +550 / +800 / +650 -> +263150 | SHORT | https://www.gambly.com/deeplink/odds/2/31049319160,31063035357,31047271766,31080249795/_,_,_,_?utm_campaign=timwilliams
+- Kuminga + Giannis + Kessler + Clingan | 0.03% | fair +393816 | take +472599 | FD +700 / +550 / +800 / +650 -> +350900 | SHORT | https://www.gambly.com/deeplink/odds/2/31049319163,31063035357,31047271766,31080249795/_,_,_,_?utm_campaign=timwilliams
+- LaMelo + Giannis + Kessler + Avdija | 0.02% | fair +429542 | take +515470 | FD +500 / +550 / +800 / +500 -> +210500 | SHORT | https://www.gambly.com/deeplink/odds/2/31049319160,31063035357,31047271766,31080249786/_,_,_,_?utm_campaign=timwilliams
+- Kuminga + Giannis + Kessler + Avdija | 0.02% | fair +456883 | take +548279 | FD +700 / +550 / +800 / +500 -> +280700 | SHORT | https://www.gambly.com/deeplink/odds/2/31049319163,31063035357,31047271766,31080249786/_,_,_,_?utm_campaign=timwilliams
+
+Dropped (a leg closed or link not full): 0
+
+## SET 2 ALT: POR@DET in place of PHI@LAC (only combos with POR@DET)
+
+### 3-leg (16 open; TAKE 4)
+- Bam + Reaves + Clingan | 0.51% | fair +19641 | take +23589 | FD +550 / +460 / +650 -> +27200 | TAKE | https://www.gambly.com/deeplink/odds/2/31063035360,31047271763,31080249795/_,_,_?utm_campaign=timwilliams
+- Bam + Reaves + Reed | 0.49% | fair +20272 | take +24347 | FD +550 / +460 / +700 -> +29020 | TAKE | https://www.gambly.com/deeplink/odds/2/31063035360,31047271763,31132038248/_,_,_?utm_campaign=timwilliams
+- LaMelo + Bam + Clingan | 0.38% | fair +25930 | take +31136 | FD +500 / +550 / +650 -> +29150 | SHORT | https://www.gambly.com/deeplink/odds/2/31049319160,31063035360,31080249795/_,_,_?utm_campaign=timwilliams
+- LaMelo + Bam + Reed | 0.37% | fair +26762 | take +32135 | FD +500 / +550 / +700 -> +31100 | SHORT | https://www.gambly.com/deeplink/odds/2/31049319160,31063035360,31132038248/_,_,_?utm_campaign=timwilliams
+- Kuminga + Bam + Clingan | 0.36% | fair +27586 | take +33123 | FD +700 / +550 / +650 -> +38900 | TAKE | https://www.gambly.com/deeplink/odds/2/31049319163,31063035360,31080249795/_,_,_?utm_campaign=timwilliams
+- Kuminga + Bam + Reed | 0.35% | fair +28472 | take +34186 | FD +700 / +550 / +700 -> +41500 | TAKE | https://www.gambly.com/deeplink/odds/2/31049319163,31063035360,31132038248/_,_,_?utm_campaign=timwilliams
+- Giannis + Reaves + Clingan | 0.30% | fair +32846 | take +39435 | FD +550 / +460 / +650 -> +27200 | SHORT | https://www.gambly.com/deeplink/odds/2/31063035357,31047271763,31080249795/_,_,_?utm_campaign=timwilliams
+- LaMelo + Reaves + Clingan | 0.30% | fair +33691 | take +40449 | FD +500 / +460 / +650 -> +25100 | SHORT | https://www.gambly.com/deeplink/odds/2/31049319160,31047271763,31080249795/_,_,_?utm_campaign=timwilliams
+- Giannis + Reaves + Reed | 0.29% | fair +33900 | take +40700 | FD +550 / +460 / +700 -> +29020 | SHORT | https://www.gambly.com/deeplink/odds/2/31063035357,31047271763,31132038248/_,_,_?utm_campaign=timwilliams
+- LaMelo + Reaves + Reed | 0.29% | fair +34772 | take +41746 | FD +500 / +460 / +700 -> +26780 | SHORT | https://www.gambly.com/deeplink/odds/2/31049319160,31047271763,31132038248/_,_,_?utm_campaign=timwilliams
+- Kuminga + Reaves + Clingan | 0.28% | fair +35841 | take +43030 | FD +700 / +460 / +650 -> +33500 | SHORT | https://www.gambly.com/deeplink/odds/2/31049319163,31047271763,31080249795/_,_,_?utm_campaign=timwilliams
+- Kuminga + Reaves + Reed | 0.27% | fair +36991 | take +44409 | FD +700 / +460 / +700 -> +35740 | SHORT | https://www.gambly.com/deeplink/odds/2/31049319163,31047271763,31132038248/_,_,_?utm_campaign=timwilliams
+- LaMelo + Giannis + Clingan | 0.23% | fair +43342 | take +52030 | FD +500 / +550 / +650 -> +29150 | SHORT | https://www.gambly.com/deeplink/odds/2/31049319160,31063035357,31080249795/_,_,_?utm_campaign=timwilliams
+- LaMelo + Giannis + Reed | 0.22% | fair +44731 | take +53698 | FD +500 / +550 / +700 -> +31100 | SHORT | https://www.gambly.com/deeplink/odds/2/31049319160,31063035357,31132038248/_,_,_?utm_campaign=timwilliams
+- Kuminga + Giannis + Clingan | 0.22% | fair +46106 | take +55348 | FD +700 / +550 / +650 -> +38900 | SHORT | https://www.gambly.com/deeplink/odds/2/31049319163,31063035357,31080249795/_,_,_?utm_campaign=timwilliams
+- Kuminga + Giannis + Reed | 0.21% | fair +47584 | take +57121 | FD +700 / +550 / +700 -> +41500 | SHORT | https://www.gambly.com/deeplink/odds/2/31049319163,31063035357,31132038248/_,_,_?utm_campaign=timwilliams
+
+### 4-leg (8 open; TAKE 2)
+- LaMelo + Bam + Reaves + Clingan | 0.07% | fair +153286 | take +183963 | FD +500 / +550 / +460 / +650 -> +163700 | SHORT | https://www.gambly.com/deeplink/odds/2/31049319160,31063035360,31047271763,31080249795/_,_,_,_?utm_campaign=timwilliams
+- LaMelo + Bam + Reaves + Reed | 0.06% | fair +158193 | take +189851 | FD +500 / +550 / +460 / +700 -> +174620 | SHORT | https://www.gambly.com/deeplink/odds/2/31049319160,31063035360,31047271763,31132038248/_,_,_,_?utm_campaign=timwilliams
+- Kuminga + Bam + Reaves + Clingan | 0.06% | fair +163047 | take +195676 | FD +700 / +550 / +460 / +650 -> +218300 | TAKE | https://www.gambly.com/deeplink/odds/2/31049319163,31063035360,31047271763,31080249795/_,_,_,_?utm_campaign=timwilliams
+- Kuminga + Bam + Reaves + Reed | 0.06% | fair +168266 | take +201939 | FD +700 / +550 / +460 / +700 -> +232860 | TAKE | https://www.gambly.com/deeplink/odds/2/31049319163,31063035360,31047271763,31132038248/_,_,_,_?utm_campaign=timwilliams
+- LaMelo + Giannis + Reaves + Clingan | 0.04% | fair +255892 | take +307090 | FD +500 / +550 / +460 / +650 -> +163700 | SHORT | https://www.gambly.com/deeplink/odds/2/31049319160,31063035357,31047271763,31080249795/_,_,_,_?utm_campaign=timwilliams
+- LaMelo + Giannis + Reaves + Reed | 0.04% | fair +264081 | take +316917 | FD +500 / +550 / +460 / +700 -> +174620 | SHORT | https://www.gambly.com/deeplink/odds/2/31049319160,31063035357,31047271763,31132038248/_,_,_,_?utm_campaign=timwilliams
+- Kuminga + Giannis + Reaves + Clingan | 0.04% | fair +272182 | take +326639 | FD +700 / +550 / +460 / +650 -> +218300 | SHORT | https://www.gambly.com/deeplink/odds/2/31049319163,31063035357,31047271763,31080249795/_,_,_,_?utm_campaign=timwilliams
+- Kuminga + Giannis + Reaves + Reed | 0.04% | fair +280892 | take +337091 | FD +700 / +550 / +460 / +700 -> +232860 | SHORT | https://www.gambly.com/deeplink/odds/2/31049319163,31063035357,31047271763,31132038248/_,_,_,_?utm_campaign=timwilliams
+
+Dropped (a leg closed or link not full): 16
 

@@ -11,6 +11,14 @@
    "note": "24 starts"
   },
   {
+   "player": "Nique Clifford",
+   "team": "OKC",
+   "game": "OKC @ HOU",
+   "market": "3+ threes",
+   "p": 0.179,
+   "note": "28 starts"
+  },
+  {
    "player": "Fred VanVleet",
    "team": "HOU",
    "game": "OKC @ HOU",
@@ -507,22 +515,6 @@
    "note": "84 starts"
   },
   {
-   "player": "Aaron Nesmith",
-   "team": "IND",
-   "game": "IND @ DEN",
-   "market": "3+ threes",
-   "p": 0.415,
-   "note": "69 starts"
-  },
-  {
-   "player": "Pascal Siakam",
-   "team": "IND",
-   "game": "IND @ DEN",
-   "market": "3+ threes",
-   "p": 0.268,
-   "note": "93 starts"
-  },
-  {
    "player": "Jamal Murray",
    "team": "DEN",
    "game": "IND @ DEN",
@@ -659,28 +651,20 @@
    "note": "94 starts"
   },
   {
-   "player": "LeBron James",
+   "player": "Dean Wade",
    "team": "PHI",
    "game": "PHI @ LAC",
    "market": "3+ threes",
-   "p": 0.222,
-   "note": "87 starts"
+   "p": 0.102,
+   "note": "45 starts"
   },
   {
-   "player": "Darius Garland",
+   "player": "Kobe Sanders",
    "team": "LAC",
    "game": "PHI @ LAC",
    "market": "3+ threes",
-   "p": 0.457,
-   "note": "71 starts"
-  },
-  {
-   "player": "Brandon Ingram",
-   "team": "LAC",
-   "game": "PHI @ LAC",
-   "market": "3+ threes",
-   "p": 0.252,
-   "note": "91 starts"
+   "p": 0.147,
+   "note": "22 starts"
   },
   {
    "player": "Aaron Gordon",
