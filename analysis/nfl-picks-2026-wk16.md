@@ -232,3 +232,45 @@ Spend: $16 of $50. Keep about $34 for any late-game qualifier after the 4 PM ina
 - KYM Tim Jeanty OVER 35.5 rec yds: active (TEN @ LV inactives not posted yet). Last 5 46, 90, 66, 29, 86 = 4/5; last 10 8/10; season 11/14, avg 49.1. LV backup QB Mendoza.
 - RB parlay (CMC, Henry, Hampton, Skattebo, Dobbins ATD): all active. Henry, Hampton today 1 PM; CMC 4:25; Dobbins SNF; Skattebo MNF.
 - Value parlay #5 (CMC + Dobbins + Vele ATD): all active; Vele 1 PM (NO).
+
+## SUNDAY 12/27 FINAL: TEN @ LV (4:05) and SF @ KC (4:25), ESPN inactives posted, built 2:46 PM ET
+
+### High-stakes rule (team 55%+ first TD AND #1 pick 15%+): NEITHER qualifies. $0 high-stakes on these games.
+- SF @ KC: SF 54.1% to score first TD (misses 55% by 0.9), CMC 16.3% (passes). No.
+- TEN @ LV: LV 49.2%, TEN 47.3%. Pollard 15.4% passes, team fails. No.
+- Day stays $4 of $50 (Henry + Hampton FTD). Next high-stakes check: NBA 65%+ tip games, MNF NYG @ DET.
+
+Inactives / outs. SF: Mike Evans, Deebo Samuel (Out), Pearsall, Kirk, Stribling (reserve), Guerendo (Out), Cooks and Cowing
+inactive; CMC, Kittle, Keenan Allen, Jordan Watkins active. KC: Walker, Kelce, Rice, Downs active. TEN: Carnell Tate (Out,
+inactive), Wan'Dale Robinson (IR), Spears; Pollard RB1. LV: TE Michael Mayer (Out), WR Jack Bech, Dont'e Thornton inactive.
+LV QB: rookie Fernando Mendoza starts. Model numbers unchanged vs the 11:45 run.
+
+| Market | Pick | Ours | Fair | Take-at | FD | Tag | Link |
+|---|---|---|---|---|---|---|---|
+| First TD | Christian McCaffrey | 16.3% | +514 | +636 | +410 | SHORT BELOW FAIR (AGREE) | https://www.gambly.com/deeplink/odds/2/30452166960/_?utm_campaign=timwilliams |
+| First TD | Kenneth Walker III | 11.8% | +748 | +918 | +420 | SHORT BELOW FAIR (mkt higher) | https://www.gambly.com/deeplink/odds/2/30452166944/_?utm_campaign=timwilliams |
+| First TD | Tony Pollard | 15.4% | +550 | +680 | +430 | SHORT BELOW FAIR (AGREE) | https://www.gambly.com/deeplink/odds/2/30495966690/_?utm_campaign=timwilliams |
+| First TD | Ashton Jeanty | 13.3% | +651 | +801 | +440 | SHORT BELOW FAIR (AGREE) | https://www.gambly.com/deeplink/odds/2/30495966679/_?utm_campaign=timwilliams |
+| Anytime | Christian McCaffrey (Play) | 68.0% | -212 | -177 | -165 | TAKE VALUE (AGREE) | https://www.gambly.com/deeplink/odds/2/30451795393/0.500?utm_campaign=timwilliams |
+| Anytime | Kenneth Walker III (Play) | 53.4% | -115 | +105 | -180 | SHORT BELOW FAIR (mkt higher) | https://www.gambly.com/deeplink/odds/2/30451795381/0.500?utm_campaign=timwilliams |
+| Anytime | Ashton Jeanty (Play) | 47.5% | +111 | +133 | -175 | SHORT BELOW FAIR (mkt higher) | https://www.gambly.com/deeplink/odds/2/30494649389/0.500?utm_campaign=timwilliams |
+| Anytime | Tony Pollard (Small) | 38.7% | +158 | +190 | -220 | SHORT BELOW FAIR (mkt much higher) | https://www.gambly.com/deeplink/odds/2/30494649393/0.500?utm_campaign=timwilliams |
+| Anytime | George Kittle (TE) | 41.4% | +141 | +170 | +125 | SKIP (TE needs +250) | https://www.gambly.com/deeplink/odds/2/30451795397/0.500?utm_campaign=timwilliams |
+| Anytime | Brock Bowers (TE) | 39.2% | +155 | +186 | -120 | SKIP (TE needs +250) | https://www.gambly.com/deeplink/odds/2/30495542783/0.500?utm_campaign=timwilliams |
+| 2+ TD | Christian McCaffrey | 31.5% | +217 | +280 | +350 | TAKE VALUE (mkt DISAGREE) | https://www.gambly.com/deeplink/odds/2/30451795635/1.5?utm_campaign=timwilliams |
+| 2+ TD | Kenneth Walker III | 17.8% | +462 | +573 | +320 | SHORT BELOW FAIR | https://www.gambly.com/deeplink/odds/2/30451794591/1.5?utm_campaign=timwilliams |
+| 2+ TD | Ashton Jeanty | 13.7% | +631 | +778 | +320 | SHORT BELOW FAIR | https://www.gambly.com/deeplink/odds/2/30494649101/1.5?utm_campaign=timwilliams |
+| 2+ TD | Tony Pollard | 8.7% | +1049 | +1279 | +260 | SHORT BELOW FAIR | https://www.gambly.com/deeplink/odds/2/30494649104/1.5?utm_campaign=timwilliams |
+Either pairs (app price only): CMC or Walker 28.1% fair +256 take +327; CMC or Kittle 27.1% +269/+343;
+Pollard or Jeanty 28.7% +248/+318; Jeanty or Bowers 25.0% +301/+381.
+Pollard: market has him about 62% anytime vs our 39% (Spears out, Tate out); we stay with the model, small only.
+
+### Tim's open bets
+- KYM Jeanty OVER 35.5 rec yds: ACTIVE, RB1 (snaps 61-84% last 5, 3-9 targets). Mayer (TE) and Bech (WR) inactive = more short
+  targets. Rookie QB Mendoza starts (checkdowns help). Last 5 rec yds (old to new) 46, 90, 66, 29, 86 = 4/5 over.
+- RB parlay and value parlay #5: CMC ACTIVE.
+
+### 1 PM in-game check (2:41 PM ET, not final)
+- Henry FTD L (Justice Hill scored BAL's first TD). Hampton FTD L (Ollie Gordon scored first). High-stakes so far -$4.
+- Henry ATD: no TD yet (5 car, 5 yds, 3rd Q, BAL 13-6). Hampton ATD: none yet (halftime, 10-43). Vele ATD: none yet (2-16, halftime).
+- Hubbard KYM rush OVER 80.5: 31 yds on 11 car at halftime (1 TD). Needs 50 more.
