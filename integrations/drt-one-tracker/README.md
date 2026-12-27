@@ -32,7 +32,7 @@ touched; keep them running through January so DRT One can be checked against the
 | `STOP` | Stop hit (if stop and target touch on one bar, the stop counts first) | Closes the row |
 | `EXIT` reason `EOD` | Flat at 16:00 ET, or a session gap (early close) | Closes the row |
 
-Every payload has `"source":"drt-one"` and `"version":"drt-one-v1"`.
+Every payload has `"source":"drt-one"` and `"version":"drt-one-v1"` (v1.1 from 12/27: `"drt-one-v1.1"`, same fields).
 
 ## Columns (tab DRT One Trades)
 

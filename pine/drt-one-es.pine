@@ -1,5 +1,5 @@
 // ══════════════════════════════════════════════════════════════════════════════
-// DRT One ES v1 | Indicator | Pine Script v6
+// DRT One ES v1.1 | Indicator | Pine Script v6
 // ══════════════════════════════════════════════════════════════════════════════
 // Tim's ONE combined indicator (End goal, Tim 11/18; spec Tim 12/23).
 // Built from: pine/crt-pro-es.pine (CRT long signal), pine/crt-divergence-sr.pine
@@ -30,7 +30,7 @@
 // FVG tags are logged with every entry so they can be tested later.
 //
 // Trade log: one JSON alert() per ENTRY, TP (1R touch / TARGET), STOP and
-// EXIT (end of day), "source":"drt-one", "version":"drt-one-v1", times ET.
+// EXIT (end of day), "source":"drt-one", "version":"drt-one-v1.1", times ET.
 // Tracker: integrations/drt-one-tracker (Code.gs + README).
 //
 // INSTALL (Tim, about 15 minutes at the desk):
@@ -166,10 +166,12 @@ ifvgAge = input.int(720, "Forget IFVGs after (bars)", minval=20, maxval=2000, gr
 
 grpWk = "10. Weekly high / low (from the 1 hour chart)"
 showWk = input.bool(true, "Show previous-week and 2-weeks-ago high / low", group=grpWk)
-wkRollDow = input.int(1, "Week rolls on day (1 = Sunday ... 7 = Saturday)", minval=1, maxval=7, group=grpWk, tooltip="Tim: the week rolls Sunday 14:00 ET. Globex is closed then, so the new levels show from the first bar after (Sunday 18:00 ET).")
+wkRollDow = input.int(1, "Week rolls on day (1 = Sunday ... 7 = Saturday)", minval=1, maxval=7, group=grpWk, tooltip="Tim: the week rolls Sunday 14:00 ET. Once the week is over (Friday 17:00 ET), the chart already shows the week that just ended as the previous week. Levels always use the full Globex day (extended hours).")
 wkRollHM = input.int(1400, "Week rolls at (HHMM ET)", minval=0, maxval=2359, group=grpWk)
 wkKeep = input.int(4, "Keep old weeks' lines on the chart (weeks)", minval=1, maxval=20, group=grpWk, tooltip="Each week's lines stay where they were. 4 lines a week.")
 wkLabels = input.bool(true, "Price labels at the right edge", group=grpWk)
+wkShowCur = input.bool(false, "Also show this week's running high / low", group=grpWk, inline="wcur")
+wkCurCol = input.color(color.new(#B0BEC5, 0), "", group=grpWk, inline="wcur")
 pwHiCol = input.color(color.new(#FF1744, 0), "Previous week HIGH", group=grpWk, inline="pwh")
 pwHiSty = input.string("Dashed", "", options=["Dashed", "Dotted", "Solid"], group=grpWk, inline="pwh")
 pwLoCol = input.color(color.new(#00E676, 0), "Previous week LOW", group=grpWk, inline="pwl")
@@ -1051,6 +1053,17 @@ bool vbStrongVol = not na(vbPz) and vbPz >= vbPivZ and not na(vbPRv) and vbPRv >
 // roll is decided by the bar's time alone, so lookahead_on cannot leak future
 // prices here and the levels do not repaint: they change once, on the first
 // 1h bar at or after the roll (Sunday 18:00 ET when Globex reopens).
+// v1.1 (12/27):
+//   - Always the full Globex day: the 1h request is forced to extended hours,
+//     so an RTH chart still counts the overnight highs and lows.
+//   - Weekend view: once the week is over (Friday 17:00 ET has passed and no
+//     new bar has printed), the chart shows the week that JUST ENDED as PW and
+//     the one before it as 2W, right away. Display only; the webhook fields
+//     (pw_high etc.) keep the live-week values, and no entries happen then.
+//   - The 4 current lines are redrawn on the last bar so they always show
+//     (v1 drew them as a zero-length line on the roll bar, which TradingView
+//     does not render, and old drawings could push them out of the 500 cap).
+//   - Optional current week running high / low (off by default).
 
 wkCalc() =>
     rP = (wkRollDow - 1) * 10000 + wkRollHM
@@ -1080,9 +1093,10 @@ wkCalc() =>
         curL := na(curL) ? low : math.min(curL, low)
         if na(curStart)
             curStart := time
-    [pH, pL, p2H, p2L, curStart]
+    [pH, pL, p2H, p2L, curStart, curH, curL, curFull]
 
-[pwHigh, pwLow, w2High, w2Low, wkStart] = request.security(syminfo.tickerid, "60", wkCalc(), lookahead=barmerge.lookahead_on)
+wkTicker = ticker.modify(syminfo.tickerid, session.extended)
+[pwHigh, pwLow, w2High, w2Low, wkStart, wkCurH, wkCurL, wkCurFull] = request.security(wkTicker, "60", wkCalc(), lookahead=barmerge.lookahead_on)
 
 wkStyle(string s) =>
     s == "Dotted" ? line.style_dotted : s == "Solid" ? line.style_solid : line.style_dashed
@@ -1092,46 +1106,85 @@ var line wlPH = na
 var line wlPL = na
 var line wl2H = na
 var line wl2L = na
+var line wnPH = na
+var line wnPL = na
+var line wn2H = na
+var line wn2L = na
+var line wcH = na
+var line wcL = na
 var label wbPH = na
 var label wbPL = na
 var label wb2H = na
 var label wb2L = na
+var label wbCH = na
+var label wbCL = na
 
-wkNew(float y, color c, string sty) =>
+// One horizontal line from x1 to x2 (bar times). x2 is pushed at least 1 hour
+// past x1 so the line is never zero length (zero-length lines do not draw).
+wkLine(int x1, int x2, float y, color c, string sty, bool ext) =>
     line ln = na
-    if not na(y)
-        ln := line.new(wkStart, y, time, y, xloc=xloc.bar_time, color=c, width=1, style=wkStyle(sty), extend=extend.right)
+    if not na(y) and not na(x1)
+        ln := line.new(x1, y, math.max(x2, x1 + 3600000), y, xloc=xloc.bar_time, color=c, width=1, style=wkStyle(sty), extend=ext ? extend.right : extend.none)
     ln
 
-if showWk and not na(wkStart) and wkStart != wkStart[1]
-    // Freeze last week's lines where that week ended, then draw this week's.
-    for ln in array.from(wlPH, wlPL, wl2H, wl2L)
-        if not na(ln)
-            line.set_extend(ln, extend.none)
-            line.set_x2(ln, time[1])
-    wlPH := wkNew(pwHigh, pwHiCol, pwHiSty)
-    wlPL := wkNew(pwLow, pwLoCol, pwLoSty)
-    wl2H := wkNew(w2High, w2HiCol, w2HiSty)
-    wl2L := wkNew(w2Low, w2LoCol, w2LoSty)
-    for ln in array.from(wlPH, wlPL, wl2H, wl2L)
+wkLabel(float y, string name, color c) =>
+    label lb = na
+    if not na(y)
+        lb := label.new(bar_index + 3, y, name + " " + str.tostring(y, format.mintick), style=label.style_label_left, color=color.new(color.black, 100), textcolor=c, size=size.small)
+    lb
+
+// History: at each roll, keep the levels that applied during the week that
+// just ended as fixed segments over that week.
+if showWk and not na(wkStart) and not na(wkStart[1]) and wkStart != wkStart[1]
+    for ln in array.from(wkLine(wkStart[1], time[1], pwHigh[1], pwHiCol, pwHiSty, false), wkLine(wkStart[1], time[1], pwLow[1], pwLoCol, pwLoSty, false), wkLine(wkStart[1], time[1], w2High[1], w2HiCol, w2HiSty, false), wkLine(wkStart[1], time[1], w2Low[1], w2LoCol, w2LoSty, false))
         if not na(ln)
             wkLines.push(ln)
     while wkLines.size() > 4 * wkKeep
         line.delete(wkLines.shift())
 
-if showWk and wkLabels and barstate.islast
-    label.delete(wbPH)
-    label.delete(wbPL)
-    label.delete(wb2H)
-    label.delete(wb2L)
-    if not na(pwHigh)
-        wbPH := label.new(bar_index + 3, pwHigh, "PW High " + str.tostring(pwHigh, format.mintick), style=label.style_label_left, color=color.new(color.black, 100), textcolor=pwHiCol, size=size.small)
-    if not na(pwLow)
-        wbPL := label.new(bar_index + 3, pwLow, "PW Low " + str.tostring(pwLow, format.mintick), style=label.style_label_left, color=color.new(color.black, 100), textcolor=pwLoCol, size=size.small)
-    if not na(w2High)
-        wb2H := label.new(bar_index + 3, w2High, "2W High " + str.tostring(w2High, format.mintick), style=label.style_label_left, color=color.new(color.black, 100), textcolor=w2HiCol, size=size.small)
-    if not na(w2Low)
-        wb2L := label.new(bar_index + 3, w2Low, "2W Low " + str.tostring(w2Low, format.mintick), style=label.style_label_left, color=color.new(color.black, 100), textcolor=w2LoCol, size=size.small)
+// Current lines and labels, redrawn on the last bar so they are always the
+// newest drawings on the chart.
+if showWk and barstate.islast
+    for ln in array.from(wlPH, wlPL, wl2H, wl2L, wnPH, wnPL, wn2H, wn2L, wcH, wcL)
+        line.delete(ln)
+    for lb in array.from(wbPH, wbPL, wb2H, wb2L, wbCH, wbCL)
+        label.delete(lb)
+    wnPH := na
+    wnPL := na
+    wn2H := na
+    wn2L := na
+    wcH := na
+    wcL := na
+    // Week over? Friday 17:00 ET of the current week has passed.
+    int wkDays = na(wkStart) ? na : (6 - dayofweek(wkStart, ET) + 7) % 7
+    int wkEnd = na(wkStart) ? na : timestamp(ET, year(wkStart, ET), month(wkStart, ET), dayofmonth(wkStart, ET) + wkDays, 17, 0)
+    bool wkOver = not na(wkEnd) and timenow >= wkEnd and not na(wkCurH)
+    float dPH = wkOver ? (wkCurFull ? wkCurH : na) : pwHigh
+    float dPL = wkOver ? (wkCurFull ? wkCurL : na) : pwLow
+    float d2H = wkOver ? pwHigh : w2High
+    float d2L = wkOver ? pwLow : w2Low
+    // The levels that applied this week, from the week's start.
+    wlPH := wkLine(wkStart, time, pwHigh, pwHiCol, pwHiSty, not wkOver)
+    wlPL := wkLine(wkStart, time, pwLow, pwLoCol, pwLoSty, not wkOver)
+    wl2H := wkLine(wkStart, time, w2High, w2HiCol, w2HiSty, not wkOver)
+    wl2L := wkLine(wkStart, time, w2Low, w2LoCol, w2LoSty, not wkOver)
+    if wkOver
+        // Next week's levels (the week that just ended), from the last bar on.
+        wnPH := wkLine(time, time, dPH, pwHiCol, pwHiSty, true)
+        wnPL := wkLine(time, time, dPL, pwLoCol, pwLoSty, true)
+        wn2H := wkLine(time, time, d2H, w2HiCol, w2HiSty, true)
+        wn2L := wkLine(time, time, d2L, w2LoCol, w2LoSty, true)
+    else if wkShowCur
+        wcH := wkLine(wkStart, time, wkCurH, wkCurCol, "Solid", true)
+        wcL := wkLine(wkStart, time, wkCurL, wkCurCol, "Solid", true)
+    if wkLabels
+        wbPH := wkLabel(dPH, "PW High", pwHiCol)
+        wbPL := wkLabel(dPL, "PW Low", pwLoCol)
+        wb2H := wkLabel(d2H, "2W High", w2HiCol)
+        wb2L := wkLabel(d2L, "2W Low", w2LoCol)
+        if wkShowCur and not wkOver
+            wbCH := wkLabel(wkCurH, "This wk High", wkCurCol)
+            wbCL := wkLabel(wkCurL, "This wk Low", wkCurCol)
 
 // ─── JSON HELPERS ─────────────────────────────────────────────────────────────
 
@@ -1153,7 +1206,7 @@ etStamp(int t) =>
 sendLog(string ev, string body) =>
     if logOn
         keyPart = logKey == "" ? "" : jS("key", logKey)
-        alert('{"source":"drt-one","version":"drt-one-v1"' + jS("symbol", syminfo.ticker) + jS("tf", timeframe.period) + keyPart + jS("event", ev) + body + '}', alert.freq_once_per_bar_close)
+        alert('{"source":"drt-one","version":"drt-one-v1.1"' + jS("symbol", syminfo.ticker) + jS("tf", timeframe.period) + keyPart + jS("event", ev) + body + '}', alert.freq_once_per_bar_close)
 
 recentBars(int lastBar) =>
     int r = na
@@ -1387,7 +1440,7 @@ if barstate.islast and showStatus
     hdr = color.new(color.blue, 40)
     stTxt = dayStopped ? "Daily stop hit" : dayTrades >= maxTrades ? "Done: max trades" : inWindow ? "Ready" : "Outside window"
     stCol = dayStopped ? color.red : dayTrades >= maxTrades ? color.orange : inWindow ? color.lime : color.gray
-    table.cell(oneTable, 0, 0, "DRT ONE v1", text_color=color.white, text_size=size.small, bgcolor=hdr)
+    table.cell(oneTable, 0, 0, "DRT ONE v1.1", text_color=color.white, text_size=size.small, bgcolor=hdr)
     table.cell(oneTable, 1, 0, stTxt, text_color=stCol, text_size=size.small, bgcolor=hdr)
     table.cell(oneTable, 0, 1, "Trades today", text_color=color.white, text_size=size.tiny)
     table.cell(oneTable, 1, 1, str.tostring(dayTrades) + " / " + str.tostring(maxTrades), text_color=color.white, text_size=size.tiny)

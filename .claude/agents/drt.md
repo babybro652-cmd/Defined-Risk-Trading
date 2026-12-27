@@ -124,6 +124,7 @@ ENTRY logs POC dist/side/at POC/room ahead, entry zone, shelf pos, thin, signal 
 (bar + bars ago), VB pivot vol/held, Vol hold + bubble recency, FVG/IFVG; closes log MFE/MAE and a 1R touch (tracking only). Also logs profile high/low/start, Asia high/low, shelf + thin zone in/above/below (lo/hi) and shelves_all / thin_all ("lo-hi;lo-hi", cap 20). Weekly levels (Tim 12/23): previous week high/low (red/green dashed) and 2 weeks ago (red/green dotted) from 1h bars via request.security "60", week = Sun 14:00 ET to Sun 14:00 ET (roll shows at the Sun 18:00 reopen), logged as pw_high/pw_low/w2_high/w2_low + entry-minus-level distances.
 Syntax passed an offline Pine parser (pynescript); TradingView compile not yet confirmed. Old alerts stay on through January.
 Review late January (execution-plan-2026-12-23.md Phase 3) on the DRT One Tracker tag tables.
+**v1.1 (12/27, weekly levels fix):** v1 weekly lines never drew (zero-length line at the roll bar); now redrawn on the last bar, 1h request forced to extended hours, weekend view shows the just-ended week as PW from Fri 17:00 ET, optional current-week H/L (off). Payload version `drt-one-v1.1`. Real levels (Yahoo ES=F, matched Tim's labels): wk 12/6 H 7331.00 L 6990.50; wk 12/13 H 7383.75 L 6922.25; wk 12/20 H 7499.75 L 7344.25. Drive copy "drt-one-es v1.1 12-27.txt".
 
 ## YouTube Shorts: footage only, 3-5 a week (Tim, 11/17; replaces the daily AI-voice Short of 10/30)
 The daily 6:12 PM AI-voice Short is STOPPED (median 18 views, 0 subs). Shorts on YouTube `48727` now

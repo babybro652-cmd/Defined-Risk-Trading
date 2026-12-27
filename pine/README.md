@@ -2,7 +2,7 @@
 
 | File | What | Status |
 |---|---|---|
-| `drt-one-es.pine` | **DRT One ES v1**, the ONE combined indicator (CRT longs + Div labels, NY 10-3:30, 4 pt stop / 8 pt target, max 2 a day, VMap profile display-only + tags). Phone copy `drt-one-es.txt`. Tracker `integrations/drt-one-tracker/` | built 12/23, Tim installs |
+| `drt-one-es.pine` | **DRT One ES v1.1**, the ONE combined indicator (CRT longs + Div labels, NY 10-3:30, 4 pt stop / 8 pt target, max 2 a day, VMap profile display-only + tags). Phone copy `drt-one-es.txt`. Tracker `integrations/drt-one-tracker/` | built 12/23, v1.1 12/27 (weekly lines fix) |
 | `crt-pro-es.pine` | CRT Pro ES, Tim's primary indicator, logs to the CRT Trade Tracker | live |
 | `crt-pro-vmap-es.pine` | CRT Pro VMap test version | test |
 | `crt-setups.pine` | CRT Setups (tracker dormant since 9/28) | test |
@@ -11,7 +11,12 @@
 
 The Divergence indicator source is saved as `crt-divergence-sr.pine` (from Tim's Drive doc, 11/18).
 
-## DRT One ES (`drt-one-es.pine`), v1 12/23
+## DRT One ES (`drt-one-es.pine`), v1 12/23, v1.1 12/27
+
+v1.1 (12/27, weekly levels only, entries/exits unchanged): the 4 weekly lines now always draw (v1 drew a
+zero-length line on the roll bar, which TradingView skips); the 1h request is forced to extended hours (full
+Globex day even on an RTH chart); once the week is over (Fri 17:00 ET) the chart shows the week that just
+ended as PW right away; optional "this week's running high / low" (off). Payload version `drt-one-v1.1`.
 
 Install: TradingView > Pine Editor > Open > New indicator > paste (Raw view, or `drt-one-es.txt` on the phone) >
 Save as "DRT One ES" > Add to chart (ES1! 1m). Then ONE alert: "DRT One ES" > "Any alert() function call" > Once
