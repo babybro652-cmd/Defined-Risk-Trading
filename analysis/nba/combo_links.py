@@ -25,7 +25,7 @@ FE = os.path.join(HERE, '..', 'first_events', 'log.csv')
 COLS = ['date', 'group', 'size', 'legs', 'games', 'teams', 'leg_p', 'leg_tip', 'combined_p', 'fair', 'take',
         'fd_legs', 'fd_product', 'vs_take', 'link', 'status', 'stake', 'placed', 'result', 'leg_results',
         'pnl_paper', 'pnl_real', 'note']
-GROUPS = ['main', 'tip60', 'lowtip', 'tip65mix', 'tip65pair', 'tipteam', 'top2all', 'mixed']
+GROUPS = ['main', 'tip60', 'lowtip', 'tip65mix', 'tip65pair', 'tipteam', 'top2all', 'set_fav', 'set_best', 'mixed']   # set_*: fb_sets.py (12/27)
 BUILT = {'main', 'tip60', 'lowtip', 'tip65mix', 'tip65pair'}   # groups `links` builds from combos_<OUT>.json
 STAKE = 0.10
 
