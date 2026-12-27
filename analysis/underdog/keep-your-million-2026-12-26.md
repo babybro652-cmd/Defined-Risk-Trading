@@ -48,6 +48,7 @@ Skipped: J. Taylor rush 57.5 (9/14 but 21 and 16 in 2 of last 3; IND a 9.5-pt do
 T. Warren 44.5 (4/12 but Pierce out; volatile), Richardson lines (3 starts only), tiny WR4 / TE2 lines.
 
 ## Results
-(grade after the game)
+Pick 8 LOST: Stefon Diggs 1 catch, 7 rec yds (1 target) vs 39.5. WAS won 17-10 at MIN; Antonio Williams 103 yds took the WR targets.
+Tim's KYM run ends at pick 8 (7-1; balance was $6,300).
 
 ## LOCKED (Tim ~9:45 AM 12/26, before inactives): OVER Stefon Diggs rec yds 39.5 (WAS@MIN 8:00 PM). Suggested Over $3,800 / Under $2,500.
