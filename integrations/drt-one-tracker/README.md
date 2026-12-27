@@ -98,3 +98,7 @@ volume, Vol hold, FVG, IFVG). Those tag tables are the late-January test.
 - `no matching entry` = a close arrived for a trade opened before the alert existed. Harmless.
 - To change the code later: paste the new version, Save, Deploy > Manage deployments > pencil > Version
   **New version** > Deploy. The URL stays the same.
+
+## Deployed 12/27
+Web app URL (Tim deployed 12/27): https://script.google.com/macros/s/AKfycbwn1tqT37pEtpPLqk5GDfEFXuJU-5hM3P3WIImvG7UKvN1goezpY1Oht_3AgRps3Yan/exec
+Sheet: DRT One Tracker (1UXtTLcmEJ7IQ2fc34fSFV5kpPNvW7OrQcGUOSkx5ctw). Tested 12/27: GET live, non-drt-one POST logged as OTHER SOURCE.
