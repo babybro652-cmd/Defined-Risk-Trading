@@ -68,3 +68,7 @@ https://www.gambly.com/deeplink/odds/2/31005745055,31005745008,31005745094,31005
 
 Stakes: 5-leg $0.50, 8-leg $0.25, 10-leg $0.25 ($1 total). Same-game legs are correlated. Not logged as placed.
 First basket: Desmond Bane free throw (1 of 2) at 11:35 of the 1st (Poeltl vs Carter Jr. jump, TOR got the tip).
+
+## GRADED 12/27 (final TOR 94, ORL 84; paper only, not placed)
+Early 8-leg W (Bane 29 pts / 3 threes / 6 ast, Carter 12 reb, Murray-Boyles 9 reb, Vucevic 12 reb, da Silva 17 pts, Black 6 ast, Barrett 9 reb); early 10-leg W (Suggs 7 reb, Bane 6 ast).
+Halftime 5-leg L, 8-leg L, 10-leg L: Quickley 6+ reb missed (5); Walter 2+ threes missed (1). Rest of the halftime legs hit.

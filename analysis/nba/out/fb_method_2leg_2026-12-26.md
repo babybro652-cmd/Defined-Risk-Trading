@@ -39,3 +39,6 @@ Combos (ranked by our combined %):
 - Desmond Bane - Three Point Field Goal + Duncan Robinson - Three Point Field Goal (TOR@ORL / DET@CHI) | 0.32% | fair +30749
 - Nikola Vucevic - Other + Duncan Robinson - Three Point Field Goal (TOR@ORL / DET@CHI) | 0.31% | fair +31709
 - Duncan Robinson - Three Point Field Goal + Cooper Flagg - Other (DET@CHI / PHX@DAL) | 0.30% | fair +32690
+
+## GRADED 12/27
+First points: TOR@ORL Bane FT, DET@CHI Powell layup, PHX@DAL Gafford dunk. 2-leg FB: Desmond Bane + Norman Powell W (FD +500 x +500 = about +3500); other 11 L. 2-leg method: all L (Bane's was a free throw, Powell's a layup, Gafford's a dunk).
