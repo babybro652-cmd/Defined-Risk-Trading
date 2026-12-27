@@ -35,7 +35,7 @@ Push notifications are OK for reminders he asked for.
 
 ## Access
 - Gmail connector: babybro652@gmail.com (reconnected 9/30). Tim is setting up
-  forwarding from support@definedrisktrading.com, so business mail may appear there too.
+  forwarding from support@definedrisktrading.com, peacebypage2@gmail.com and (12/27) tim.williams0415@gmail.com, so their mail may appear there too.
 - Google Calendar: connected 9/30.
 - Google Drive, Docs, Sheets.
 

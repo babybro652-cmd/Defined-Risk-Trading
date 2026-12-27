@@ -140,3 +140,4 @@ Newest decisions win; move finished items to Done with the date.
 - 9/29 Consolidate the trade trackers (replaced by the CRT Pro / Setups / comparison plan).
 - 9/29 Set main as the default branch on GitHub.
 - 9/28 Delete the "Post Text" placeholder on the DRT Facebook page.
+- 12/27: tim.williams0415@gmail.com forwarding to babybro652@gmail.com set up (Tim added it, confirmation link sent; Tim to click + Save). support@ (9/30) and peacebypage2 (11/12) already forward.
