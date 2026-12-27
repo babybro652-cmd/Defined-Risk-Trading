@@ -213,3 +213,22 @@ Combos: no week 16 combo has a WSH@MIN leg. Not rebuilt (Sunday inactives run re
 Files: game-day roster check only (first_td_status_wk16.csv, anytime_status_wk16.csv, injuries/notes/week_shortlist,
 market_check.csv). nfl_track and the other week 16 outputs left as committed (a full rerun would have overwritten the
 hand-fixed LA@SEA and live CIN@IND rows).
+
+## SUNDAY 12/27 FINAL (1 PM games, ESPN inactives posted, built 11:45 AM ET). 4 PM / SNF still PRELIMINARY.
+
+### High-stakes rule (Tim 12/26): team 55%+ to score first TD AND our #1 pick 15%+. Model only, no price filter.
+Qualify (1 PM): 2 games.
+| Pick | Game | Our 1st TD % | Team 1st TD % | Share of team 1st TD | FD | Suggested stake | Link |
+|---|---|---|---|---|---|---|---|
+| Derrick Henry | CLE @ BAL | 17.2% (fair +480) | BAL 55.5% | 31% | +380 | $8 | https://www.gambly.com/deeplink/odds/2/30461852937/_?utm_campaign=timwilliams |
+| Omarion Hampton | LAC @ MIA | 15.4% (fair +550) | LAC 57.6% | 27% | +450 | $8 | https://www.gambly.com/deeplink/odds/2/30583282238/_?utm_campaign=timwilliams |
+Reasons. Henry: BAL RB1, 48% team RZ share (3.6 RZ / 2.0 inside-10 opps a game), TD in 4 of last 5 and 6 of last 10, scored BAL's first TD in 7 of 14 games (2 of last 5). Brissett starts (Lamar IR); model already cuts for the lower total.
+Hampton: LAC RB1, snaps up (74%, 80% last 2), 39% RZ share, 15.4% first TD. Cold TD form: 2 of last 5, 3 of last 10 games; LAC first TD 3 of 14. Weaker of the two.
+Just missed: CAR @ PIT (CAR 53.6%, Hubbard 17.8%), SF @ KC prelim (SF 54.1%, CMC 16.3%), JAX @ DAL prelim (JAX 54.1% but #1 is DAL's Javonte). TB @ ATL TB 53.7% / Tucker 14.0%. MNF NYG @ DET qualifies on the prelim (DET 59.9%, Gibbs 18.5%): Monday, recheck after MNF inactives.
+Spend: $16 of $50. Keep about $34 for any late-game qualifier after the 4 PM inactives and the NBA 65%+ tip picks.
+
+### Tim's live bets: all legs ACTIVE (injury feed 12/27)
+- KYM GF Hubbard OVER 80.5 rush: active, RB1 (snaps 71-90%). Last 5 (old to new) 120, 198, 51, 174, 100 = 4/5 over; last 10 7/10; season 9/14, avg 96.7. PIT backup QB starts.
+- KYM Tim Jeanty OVER 35.5 rec yds: active (TEN @ LV inactives not posted yet). Last 5 46, 90, 66, 29, 86 = 4/5; last 10 8/10; season 11/14, avg 49.1. LV backup QB Mendoza.
+- RB parlay (CMC, Henry, Hampton, Skattebo, Dobbins ATD): all active. Henry, Hampton today 1 PM; CMC 4:25; Dobbins SNF; Skattebo MNF.
+- Value parlay #5 (CMC + Dobbins + Vele ATD): all active; Vele 1 PM (NO).
