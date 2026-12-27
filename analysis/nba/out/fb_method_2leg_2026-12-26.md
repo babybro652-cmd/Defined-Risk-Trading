@@ -42,3 +42,5 @@ Combos (ranked by our combined %):
 
 ## GRADED 12/27
 First points: TOR@ORL Bane FT, DET@CHI Powell layup, PHX@DAL Gafford dunk. 2-leg FB: Desmond Bane + Norman Powell W (FD +500 x +500 = about +3500); other 11 L. 2-leg method: all L (Bane's was a free throw, Powell's a layup, Gafford's a dunk).
+
+- PLACED (Tim confirmed 12/27): Bane + Powell 2-leg FB combo (TOR@ORL/DET@CHI), stake assumed $0.10 (not stated): WON, FD about +3500 (about +$3.50 on $0.10). Confirm actual payout.
