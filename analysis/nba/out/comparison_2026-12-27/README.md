@@ -1,0 +1,1 @@
+# 12/27 Tim's StarTool + cheat sheets (COMPARISON ONLY). Cheat tip: MIN Gobert 83%, MIA 75%, MIL 72% (Ware Q), LAL Kessler 69%, UTA 68%, CLE 65% (Davis Q), POR 62% (Duren Q), OKC 58%, BKN?NYK 57%, DEN 56%, LAC 54%, SAS 51%. Q/D: A. Davis, Diabate, Ware, Duren, Kuminga, Luka (D), Hachimura (D), Curry (P), Grayson Allen, Kyshawn George, Collins.
