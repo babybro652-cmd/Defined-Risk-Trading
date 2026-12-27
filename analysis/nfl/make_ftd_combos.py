@@ -18,6 +18,8 @@ NAVY, GREEN, GRAY, PURPLE = '#1f3a5f', '#1e7b34', '#555555', '#6a1b9a'
 
 def pick_combos(glist, size, n, pool_games):
     gs = glist[:pool_games]
+    if size > len(gs):
+        return []  # late-week runs: fewer games left than legs
     cs = [c for sub in itertools.combinations(gs, size) for c in itertools.product(*[G['legs'] for G in sub])]
     P = lambda c: math.prod(L['p'] for L in c)
     cs.sort(key=lambda c: -P(c))

@@ -274,3 +274,37 @@ Pollard: market has him about 62% anytime vs our 39% (Spears out, Tate out); we 
 - Henry FTD L (Justice Hill scored BAL's first TD). Hampton FTD L (Ollie Gordon scored first). High-stakes so far -$4.
 - Henry ATD: no TD yet (5 car, 5 yds, 3rd Q, BAL 13-6). Hampton ATD: none yet (halftime, 10-43). Vele ATD: none yet (2-16, halftime).
 - Hubbard KYM rush OVER 80.5: 31 yds on 11 car at halftime (1 TD). Needs 50 more.
+
+## SUNDAY 12/27 FINAL: JAX @ DAL (SNF 8:20), ESPN inactives posted, built 6:56 PM ET
+
+### High-stakes rule (team 55%+ first TD AND #1 pick 15%+): NO. $0 high-stakes.
+- JAX 54.1% to score first TD (misses by 0.9), JAX #1 Tuten 10.4% (fails 15%). DAL 42.9%, Javonte 13.7% (fails both).
+
+Inactives / outs. JAX: Travis Hunter (Out), LeQuint Allen Jr. (Out), CJ Williams inactive. DAL: Jake Ferguson (IR). No backup
+shift needed (no vacated RB1/WR1). Numbers moved less than 1 point vs prelim.
+
+| Market | Pick | Ours | Fair | Take-at | FD | Tag | Link |
+|---|---|---|---|---|---|---|---|
+| First TD | Javonte Williams (DAL RB) | 13.7% | +629 | +775 | +450 | SHORT BELOW FAIR (AGREE) | https://www.gambly.com/deeplink/odds/2/30350973079/_?utm_campaign=timwilliams |
+| First TD | Bhayshul Tuten (JAX RB) | 10.4% | +864 | +1057 | +500 | SHORT BELOW FAIR (mkt higher) | https://www.gambly.com/deeplink/odds/2/30350973135/_?utm_campaign=timwilliams |
+| First TD | CeeDee Lamb (DAL WR) | 7.7% | +1200 | +1460 | app | not on feed | - |
+| Anytime | Javonte Williams (Play) | 62.1% | -164 | -137 | -220 | SHORT BELOW FAIR (AGREE) | https://www.gambly.com/deeplink/odds/2/30350965854/0.500?utm_campaign=timwilliams |
+| Anytime | Bhayshul Tuten (Play) | 56.6% | -130 | -109 | -190 | SHORT BELOW FAIR (AGREE) | https://www.gambly.com/deeplink/odds/2/30350965895/0.500?utm_campaign=timwilliams |
+| Anytime | J.K. Dobbins (Small) | 39.4% | +154 | +185 | +280 | TAKE VALUE (DISAGREE) | https://www.gambly.com/deeplink/odds/2/30350965881/0.500?utm_campaign=timwilliams |
+| Anytime | CeeDee Lamb (WR) | 37.7% | +165 | +198 | -125 | SKIP (WR needs +250) | https://www.gambly.com/deeplink/odds/2/30350965853/0.500?utm_campaign=timwilliams |
+| Anytime | Parker Washington (WR) | 36.9% | +171 | +206 | -115 | SKIP (WR needs +250) | https://www.gambly.com/deeplink/odds/2/30350965885/0.500?utm_campaign=timwilliams |
+| Anytime | George Pickens (WR) | 33.4% | +200 | +240 | +120 | SKIP (WR needs +250) | https://www.gambly.com/deeplink/odds/2/30350965860/0.500?utm_campaign=timwilliams |
+| 2+ TD | Javonte Williams | 25.3% | +295 | +374 | +250 | SHORT BELOW FAIR (AGREE) | https://www.gambly.com/deeplink/odds/2/30349915009/1.5?utm_campaign=timwilliams |
+| 2+ TD | Bhayshul Tuten | 20.4% | +390 | +488 | +280 | SHORT BELOW FAIR (mkt higher) | https://www.gambly.com/deeplink/odds/2/30347831565/1.5?utm_campaign=timwilliams |
+Either pairs (app price only): Javonte or Tuten 24.1% fair +315 take +398; Javonte or Lamb 21.4% +367/+461;
+Tuten or Dobbins 18.0% +456/+568.
+Combos (2-leg only, 2 games left; MNF legs PRELIMINARY until Monday inactives): out/ftd_combo_links_wk16.csv, all SHORT.
+
+### Grades (ESPN, 6:58 PM ET)
+- Hubbard KYM OVER 80.5 rush (GF): W (27 car, 124 yds, 1 TD).
+- Jeanty KYM OVER 35.5 rec yds (Tim): 56 yds on 6 rec, 2:00 left in 4th: cleared, grade W at final.
+- Henry ATD: L (17 car, 24 yds, 0 TD). Hampton ATD: L (0 TD). Vele ATD: L (2-16, 0 TD).
+- RB parlay (CMC, Henry, Hampton, Skattebo, Dobbins): L (Henry, Hampton).
+- Value parlay #5 (CMC + Dobbins + Vele): L (Vele).
+- SF @ KC live (KC 20-9, 3:50 left 4th): CMC 0 TD so far (10-20 rush, 3-12 rec). CMC ATD -165 $2 and 2+ TD +350 $2 near-certain L;
+  2+ TD needs 2 TDs in 3:50, grade at final.
