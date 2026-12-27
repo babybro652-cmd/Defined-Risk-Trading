@@ -558,6 +558,14 @@ Paper ROI = paid at take-at (fair x1.2); (SE) in points.
   December: guards 0 of 9 live. No live test, no play-list change. guard_track.csv (top guard, tracking only) continues;
   revisit with real FanDuel guard prices after about 100 graded guard_track rows with fd_price.
 
+## Tests 12/26/26: back-to-back term and 60-65% vs 65%+ tip band (Tim approved). Report only (`fb-tests-2026-12-26.md`)
+
+Script `python3 analysis/nba/fb_tests.py`. B2B term (B2B team vs rested opponent, -2/-4/-6 pts, tip conversion x0.85-0.95,
+tip -4, walk-forward fit): helps 2023-24 and 2024-25, hurts 2025-26, flat 2026-27 on team-first log loss. No variant
+improves every season: NOT ADOPTED; recheck after 2026-27. Tip band: 65%+ favorites score first 58-71% every season (model
+says 56-59%: under-priced); 60-65% near a coin flip. The #1 pick hits about the same in both bands; the tip team's top 2
+hit 42-44% in 65%+ walk-forward games (expected 30-33%), 33% live. No play-list change.
+
 ## Tip calibration 12/13/26 (Tim approved). ADOPTED
 
 Problem (12/13 grading): teams we made 70%+ tip favorites won the tip 53 of 85 (62%) 11/4-12/12 while we priced them
