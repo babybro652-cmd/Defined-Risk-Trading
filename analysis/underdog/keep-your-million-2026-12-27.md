@@ -41,3 +41,7 @@ Bucky Irving OUT (TB), Drake London OUT (ATL).
 
 ## Results
 (grade after the games)
+
+## LOCKED (Tim ~11:55 AM 12/27)
+- Girlfriend (pick 3, $130,000): OVER Chuba Hubbard rush yds 80.5 (CAR@PIT 1:00), the backup. Suggested Over $76,700 / Under $53,300.
+- Tim (NEW entry, balance $2,500, pick 1): OVER Ashton Jeanty rec yds 35.5 (TEN@LV 4:05), locked before LV inactives. Suggested Over $1,550 / Under $950.
