@@ -48,3 +48,4 @@ Balance snapshots from Tim's FanDuel screenshots. Newest at the bottom. Deposits
 - **11/30 (Jarvis): daily budget cut from $20 to $2/day until the balance rebuilds** (10% rule). NBA ~$1, CBB/other ~$1. Recheck when Tim deposits or the balance changes.
 - 12/26 4:09 PM (screenshot): FanDuel $34.70.
 - 12/27 ~11:35 AM (Tim): FanDuel $61.68 after the 12/26 wins (CHA@ATL team FB, MEM@LAC Coward+Ingram SGP + Ingram team FB, Bane+Powell combo). Today (12/27) is the approved high-stakes FB/FTD day, up to $50 (memory/plans/high-stakes-sun-2026-12-27.md).
+- 12/27 6:22 PM (screenshot): FanDuel $136.36 (+$74.68 since 11:35 AM). Tailed FB wins: Klay Thompson CHA@MIA +900 $5 (returned $50), Mikal Bridges BKN@NY +750 $5 (returned $42.50). Losses: another $5 BKN@NY straight, a $0.10 MEM@LAL bet, 2-leg Bam+Reaves, 4-leg Bam+Clingan+LaMelo+Kessler (parlay stakes not visible). Open: LaMelo +500 $5, Kuminga +700 $5 (MIN@GS).

@@ -108,6 +108,9 @@ def summarize(items):
 
 
 # ---------- results ----------
+import fb_overrides  # noqa: E402
+
+
 def results():
     out = {}
     for s in ('2026-27',):
@@ -125,6 +128,9 @@ def results():
             out[(g['date'], f"{g['away']}@{g['home']}")] = dict(
                 fp=norm(nm[g['fp'][0]]), played=played, tp=tp,
                 method=(norm(nm.get(fm[2], '?')), fm[1]) if fm else None)
+            _ov = fb_overrides.get(g['date'], g['away'], g['home'])   # FanDuel settlement override (12/27/26)
+            if _ov:
+                out[(g['date'], f"{g['away']}@{g['home']}")]['fp'] = norm(_ov['name'])
     return out
 
 

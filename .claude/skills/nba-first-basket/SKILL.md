@@ -55,6 +55,9 @@ If a rule here and bets.md ever disagree, bets.md wins; fix this file.
    `python3 analysis/nba/combo_links.py grade Y` then `combo_links.py report` (one line per group, incl. tip65mix / tip65pair).
    Also grade Y's Streaks 2, FB combos (main AND any test groups, kept separate), method combos, top guard
    (`out/guard_track.csv`), team FB, StarTool / cheat sheet side by side, and any parlays Tim placed.
+   FanDuel settlement wins (12/27): if a slip shows FanDuel paid a different first basket player than ESPN's play-by-play
+   (12/27 CHA@MIA: ESPN Larsson, FanDuel Klay), add a row to `analysis/nba/data/fb_settlement_overrides.csv` BEFORE
+   running first_events.py; the graders read it. Check ESPN's play for that game again in STEP 0.
    Grading rule: FanDuel settles on first POINTS, free throws included. Results "W" / "L" / "Void" only.
    Bets rows still open (old rows only): column I only.
 3. Add the day's results line to the README Lessons log, commit, push (see Commit).

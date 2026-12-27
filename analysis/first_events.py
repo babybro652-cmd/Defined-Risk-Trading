@@ -35,6 +35,10 @@ COLS = ['date', 'sport', 'game', 'first_shot', 'first_shot_result', 'away_first_
 sys.path.insert(0, os.path.join(HERE, 'nba'))
 
 
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), 'nba'))
+import fb_overrides  # noqa: E402
+
+
 def get(url):
     req = urllib.request.Request(url, headers={'User-Agent': 'Mozilla/5.0'})
     with urllib.request.urlopen(req, timeout=30) as r:
@@ -99,6 +103,13 @@ def nba(date):
             'first_shot_method': classify(first) if first else '',
             'fga_to_first_make': (fga.index(made) + 1) if made else '',
         })
+        # FanDuel settlement override (analysis/nba/fb_overrides.py): grade on FanDuel's winner
+        ov = fb_overrides.load().get((date, ev['shortName']))
+        if ov:
+            r = rows[-1]
+            r['first_points_any'] = f"{ov['name']} ({ov['team']})"
+            r['first_score'] = f"{ov['name']} ({ov['team']})"
+            r['note'] += f"; FD OVERRIDE: ESPN had {ov['espn']}, FanDuel settled {ov['name']}"
     return rows
 
 

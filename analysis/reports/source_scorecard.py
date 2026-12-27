@@ -8,7 +8,7 @@ the logged cards (out/startool/*.md, star_bomb.txt, out/cheatsheet/*.md and the 
 tipproj_log.csv). A pick who did not play is dropped and the next name moves up.
 Run: python3 analysis/reports/source_scorecard.py
 """
-import csv, json, re, subprocess, collections, unicodedata
+import sys, csv, json, re, subprocess, collections, unicodedata
 
 R = '/home/user/Defined-Risk-Trading'
 COMMITS = {'2026-11-04': 'ea0de84', '2026-11-05': 'a3b7043', '2026-11-06': '9799f9f', '2026-11-07': '08379c3',
@@ -28,6 +28,9 @@ def show(c, p):
 games = json.load(open(R + '/analysis/nba/data/games_2026-27.json'))
 games = list(games.values()) if isinstance(games, dict) else games
 opening = json.load(open(R + '/analysis/nba/data/opening_2026-27.json'))
+sys.path.insert(0, R + '/analysis/nba')
+import fb_overrides  # noqa: E402
+_FBO = fb_overrides.load()
 G = {}
 for g in games:
     if isinstance(g, dict) and g.get('date') in COMMITS:
@@ -35,6 +38,9 @@ for g in games:
         tp = {t: norm(g['nm'].get(p, '?')) for t, p in opening.get(g['id'], {}).get('tp', {}).items()}
         G[(g['date'], g['away'], g['home'])] = dict(tipw=(g['tip'] or {}).get('w'), fp=norm(g['nm'][g['fp'][0]]),
                                                     fpteam=g['fp'][1], tp=tp, played=played)
+        _ov = _FBO.get((g['date'], f"{g['away']} @ {g['home']}"))   # FanDuel settlement override (12/27/26)
+        if _ov:
+            G[(g['date'], g['away'], g['home'])].update(fp=norm(_ov['name']), fpteam=_ov['team'])
 
 
 def gkey(d, a, h):
