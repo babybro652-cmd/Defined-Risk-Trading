@@ -1,0 +1,7 @@
+file '/home/user/Defined-Risk-Trading/posts/media/2026-12-27-trade/slide1_paper.png'
+duration 4.0
+file '/home/user/Defined-Risk-Trading/posts/media/2026-12-27-trade/slide2_paper.png'
+duration 5.0
+file '/home/user/Defined-Risk-Trading/posts/media/2026-12-27-trade/slide3_paper.png'
+duration 4.0
+file '/home/user/Defined-Risk-Trading/posts/media/2026-12-27-trade/slide3_paper.png'
