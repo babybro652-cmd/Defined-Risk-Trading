@@ -46,3 +46,5 @@ Balance snapshots from Tim's FanDuel screenshots. Newest at the bottom. Deposits
 - 11/28 graded 11/29 (est., Tim to confirm balance): PrizePicks $5 Power Play lost (4 W, 1 L, Diabate DNP; SGA 31 vs 31.5): -$5.00. CFB picks not confirmed placed; if placed at $8: sides 2-3 (-$2.17), ATDs 2-1 (about +$0.41), about -$1.76. Day net about -$5.00 (PP only) or about -$6.76 with CFB. NBA/CBB graded separately.
 - 11/30/26 ~5:35 PM (Tim): FanDuel $7.84, Fliff $2.00, PrizePicks $0. (Tim withdrew $97 from FanDuel 11/27-11/29.) Total betting balance about $9.84.
 - **11/30 (Jarvis): daily budget cut from $20 to $2/day until the balance rebuilds** (10% rule). NBA ~$1, CBB/other ~$1. Recheck when Tim deposits or the balance changes.
+- 12/26 4:09 PM (screenshot): FanDuel $34.70.
+- 12/27 ~11:35 AM (Tim): FanDuel $61.68 after the 12/26 wins (CHA@ATL team FB, MEM@LAC Coward+Ingram SGP + Ingram team FB, Bane+Powell combo). Today (12/27) is the approved high-stakes FB/FTD day, up to $50 (memory/plans/high-stakes-sun-2026-12-27.md).
