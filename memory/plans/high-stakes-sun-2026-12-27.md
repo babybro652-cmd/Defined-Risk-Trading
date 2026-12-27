@@ -8,3 +8,5 @@
 - Bet from FINAL runs only (NFL after inactives ~90 min pre-kick; NBA after STEP 2 lineups). If a pick is out, recheck whether the game still qualifies.
 - Every pick: our %, the stat reasons (tip %, team first-score %, recent form/role), FD price and full Gambly link.
 - Grade Monday; report the day's P&L separately. Back to normal sizing after Sunday.
+
+## HIGH-STAKES PLACED (Tim ~12:55 PM 12/27): Henry first TD +380 $2, Hampton first TD +450 $2 (not $8). Day total so far $4 of $50.
