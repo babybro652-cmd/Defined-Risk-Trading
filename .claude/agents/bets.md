@@ -276,6 +276,7 @@ Rule from here (Tim to confirm): TD bets on RBs/goal-line QBs only; WR/TE TDs on
 
 ## Underdog Streaks 2 (Tim, 12/3)
 - RECENT FORM CHECK (Tim 12/26, all Over/Under picks: Streaks, KYM, props): always show last 5 AND last 10 results vs the line (oldest to newest, say which), hit count for each, and flag a cold stretch (2+ misses in the last 5, or the last 5 average on the wrong side of the line). Prefer picks whose last 5 agree with the season; if recent form disagrees with the model, say so and lower the chance or pass.
+- STREAKS LINES (Tim 12/27): Underdog sets Streaks lines at about the player's LAST-5 AVERAGE, pushed up to the next .5 or 1. So a Higher on a hot player is usually priced at his hot form. Always estimate the Underdog line as ceil(last-5 avg) (+0.5 / +1) BEFORE picking, and grade our % AT THAT LINE, not at a softer cutoff. Edges come from: (a) Lowers where the last 5 ran above the season/projection (line inflated), (b) Highers where the last 5 ran below the season/projection (line deflated, e.g. after a minutes dip or a blowout), (c) role/injury changes the last 5 doesn't reflect. Ask Tim for the actual Underdog lines (screenshot) when possible.
 
 Underdog Streaks starts with 2 picks, player props only, any sport (we skip esports: no model).
 Every NBA STEP 1 plan adds a "Streaks 2" section: our 2 strongest NBA player props that night
