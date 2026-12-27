@@ -66,3 +66,4 @@ python3 analysis/cs2/grade.py                          # fill ledger actuals fro
 - 12/12 (Sat 4 AM): DYLAN W (from Tim's streak checks). G2/NAVI picks in `picks-2026-12-12.md`: Aleksib O22.5 K, backup r1nkle O9.5 HS.
   Data fix: removed matches 135519, 134443, 135520 (bo3.gg attached other teams' player stats; duplicates of 134451, 134431, 135449).
   Check for duplicate stat lines after each fetch. NAVI "Wonderful" = w0nderful in data.
+- 12/27 (Sun 12 AM BEA vs WXM, 7 AM LUN vs Nemesis): bo3.gg 403, data through 12/4; opponents not in data (--p assumed). Picks in `picks-2026-12-27.md`; ledger streaks "12/27 A" / "12/27 B".
