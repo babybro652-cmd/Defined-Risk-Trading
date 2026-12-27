@@ -34,3 +34,37 @@ Stake: $1 or less. Same-game legs are correlated (one cold ORL half sinks severa
 Rerun `python3 analysis/odds/live_check.py --game "TOR@ORL"`. Lines will move up as stats grow; swap any leg
 already cashed for the next rung (e.g. Vucevic 10+ reb, Bane 20+ pts) only if he is within about 3 of it.
 Drop any player with 3 fouls. If ORL leads by 20+, starters sit late: drop the TOR legs.
+
+## HALFTIME rebuild (8:15 PM ET): TOR 53, ORL 43
+
+Rules for Tim's FanDuel: one leg per player, open feed lines only, points/rebounds/assists/threes, legs already cleared removed.
+Dropped for 3 fouls: RJ Barrett, Collin Murray-Boyles, Anthony Black. TOR leads by 10, so no blowout cut.
+Our % = 50/50 blend of live projection and FD price. FD feed prices last updated about 8:05 PM; the slip will reprice.
+
+| # | Leg | Now | Our % | FD |
+|---|---|---|---|---|
+| 1 | Desmond Bane 4+ Assists | 3 | 90% | -1400 |
+| 2 | Wendell Carter 6+ Rebounds | 4 | 88% | -1450 |
+| 3 | Nikola Vučević 10+ Rebounds | 7 | 84% | -350 |
+| 4 | Tristan da Silva 3+ Made Threes | 2 | 81% | -550 |
+| 5 | Immanuel Quickley 6+ Rebounds | 5 | 79% | -174 |
+| 6 | Jalen Suggs 6+ Rebounds | 5 | 79% | -172 |
+| 7 | Jakob Poeltl 8+ Rebounds | 6 | 73% | -102 |
+| 8 | Allen Graves 6+ Points | 5 | 71% | -125 |
+| 9 | Ja'Kobe Walter 2+ Made Threes | 1 | 67% | -320 |
+| 10 | Jamal Shead 1+ Rebounds | 0 | 66% | -245 |
+
+### 5-leg BACKUP (legs 1-5)
+Combined 42% (fair +136), feed product +174, status full_support
+https://www.gambly.com/deeplink/odds/2/31005745055,31005745008,31005745094,31005739283,31005739082/3.5,5.5,9.5,2.5,5.5?utm_campaign=timwilliams
+
+### 8-leg (legs 1-8)
+Combined 17% (fair +476), feed product +1445, status full_support
+https://www.gambly.com/deeplink/odds/2/31005745055,31005745008,31005745094,31005739283,31005739082,31005742556,31005739087,31005742522/3.5,5.5,9.5,2.5,5.5,5.5,7.5,5.5?utm_campaign=timwilliams
+
+### 10-leg (legs 1-10)
+Combined 8% (fair +1205), feed product +2755, status full_support
+https://www.gambly.com/deeplink/odds/2/31005745055,31005745008,31005745094,31005739283,31005739082,31005742556,31005739087,31005742522,31005745012,31005739141/3.5,5.5,9.5,2.5,5.5,5.5,7.5,5.5,1.5,0.5?utm_campaign=timwilliams
+
+Stakes: 5-leg $0.50, 8-leg $0.25, 10-leg $0.25 ($1 total). Same-game legs are correlated. Not logged as placed.
+First basket: Desmond Bane free throw (1 of 2) at 11:35 of the 1st (Poeltl vs Carter Jr. jump, TOR got the tip).
