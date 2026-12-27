@@ -52,6 +52,7 @@ If a rule here and bets.md ever disagree, bets.md wins; fix this file.
    python3 analysis/reports/model_track.py grade --sport NBA --date Y "Pick=W:actual" ...  # props, method, combos, team FB
    python3 analysis/nba/top3_track.py report
    ```
+   `python3 analysis/nba/combo_links.py grade Y` then `combo_links.py report` (one line per group, incl. tip65mix / tip65pair).
    Also grade Y's Streaks 2, FB combos (main AND any test groups, kept separate), method combos, top guard
    (`out/guard_track.csv`), team FB, StarTool / cheat sheet side by side, and any parlays Tim placed.
    Grading rule: FanDuel settles on first POINTS, free throws included. Results "W" / "L" / "Void" only.
@@ -137,6 +138,15 @@ changing (12/24: main combos unchanged, plus a TEST split into "Tip 60%+ combos"
 separately, never mixing legs). Read the current bets.md section and the `make_combo_chart.py` header each run.
 Fixed parts: legs from different games, combined % = product, fair = 1/combined, take-at = fair x1.2, $0.10 each,
 FanDuel format, ONE parlay link per combo (rule 5), every test group graded and reported on its own line.
+
+**Tip 65 tests (Tim 12/26 night):** STEP 1 (and STEP 2 if legs change) `make_combo_chart.py` also builds `tip65mix`
+(a 65%+ tip-team top-2 leg + another game's #1 at 16%+) and `tip65pair` (top 2 of two different 65%+ tip teams), 2-leg,
+up to 4 each, on the combos test chart; `combo_links.py links D` prices them, gives ONE parlay link each and logs them.
+No 65%+ game (or under 2 for tip65pair) = no combos: the script prints it, say it in the report. STEP 0:
+`combo_links.py grade Y` grades every group, then `combo_links.py report` and send one line per group (main, tip60,
+lowtip, tip65mix, tip65pair, tipteam, top2all): combos, hits vs expected, paper P&L. Recheck the tip 65 tests at about
+500 combos. Dry run on an old date: `make_combo_chart.py D '<games>' dryrun_D --cand=<old fb_candidates.json>` then
+`combo_links.py links D --out dryrun_D --dry-run` (writes nothing to the log); delete the dryrun files after.
 
 ## Commit
 

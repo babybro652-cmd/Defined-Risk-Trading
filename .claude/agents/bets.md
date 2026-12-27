@@ -106,11 +106,25 @@ chats, so read the files below that the task touches before acting.
     shown TAKE or SHORT. make_combo_chart.py writes the main chart plus `combos_fbtest_<date>.png` (both groups) and
     `combos_<date>.json` (group main / tip60 / lowtip); then `python3 analysis/nba/combo_links.py links <date>` prices the
     legs, builds the parlay links (`out/combo_links_<date>.json`) and logs every combo in `out/combo_test_log.csv`
-    (reruns replace ungraded rows). Tim's slips: `combo_links.py placed <date> --group main|tip60|lowtip [--legs "A + B"]`.
+    (reruns replace ungraded rows). Tim's slips: `combo_links.py placed <date> --group main|tip60|lowtip|tip65mix|tip65pair [--legs "A + B"]`.
     Next morning: `combo_links.py grade <yesterday> [--void "Name"]` (first points incl FT). Weekly: `combo_links.py report`
     (hit vs expected, paper ROI at FD product, real P&L, by group and size). Compare main vs tip60 vs lowtip at about 30
     nights. Report each group on its own line; "mixed" is 12/23 history only.
     Daily: run make_fb_chart.py AND make_combo_chart.py in STEP 1, re-run both in STEP 2 if legs change, send all.
+  - Combo TEST 2, tip 65 (Tim approved 12/26 night, from analysis/nba/fb-combo-pairing-2026-12-26.md: the only leg pool
+    with an edge in both backtest seasons is the top 2 of a 65%+ calibrated tip favorite). Two MORE tracked groups, 2-leg
+    only, built every night by make_combo_chart.py (on the combos test chart) and logged by `combo_links.py links`; main /
+    tip60 / lowtip / tipteam / top2all stay unchanged.
+    "tip65mix": leg A = one of the top 2 (our model) of a 65%+ calibrated tip favorite (as rounded on the cards); leg B = a
+    DIFFERENT game's #1 overall pick at 16%+. Up to 4 a night, each player at most twice, every A leg in at least one combo
+    (3+ games at 65%+ can push it past 4 to cover every A leg). No 65%+ game = no combos (say so in the report).
+    "tip65pair": top 2 from two DIFFERENT 65%+ tip teams, up to 4 a night (each player at most twice), only on nights with
+    2+ such games (about 1 in 4).
+    Each combo: combined %, fair, take-at (fair x1.2), FD product, TAKE/SHORT, ONE Gambly parlay link, $0.10. Graded by
+    `combo_links.py grade`, reported by `combo_links.py report` (now prints every group: main, tip60, lowtip, tip65mix,
+    tip65pair, tipteam, top2all, mixed). Report each group on its own line. Backtest: mix about +64% at fair in both seasons
+    (about 2 SE, about 1 hit every 5-6 nights at about +3800); live picks have not shown the edge yet. Recheck at about 500
+    combos (about 4 months); before that results are mostly luck. Tracking test, $0.10 only.
   - Same-game parlays (Tim 12/12): when Tim asks for an SGP, lead with the CORE (4-5 legs, ~50%, take near even money) as the main play and offer the long version (10+ legs) as a small side bet. 12/11: core went 5/5, 12-leg missed by one leg.
   - Top-guard tracking (Tim 12/11, TRACKING ONLY, no money): every NBA night log each game's model top guard (G) with
     his model %, fair, take-at and FanDuel's first basket price, and grade it the next day, in out/guard_track.csv.

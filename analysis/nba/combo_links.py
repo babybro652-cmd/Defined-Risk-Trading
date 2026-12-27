@@ -1,6 +1,6 @@
 """FB combo links + the combo test log (Tim 12/24: Main vs Tip 60%+ vs Lower-tip, tracked separately).
 
-  python3 analysis/nba/combo_links.py links DATE [--out OUT]      # after make_combo_chart.py (STEP 1 and STEP 2)
+  python3 analysis/nba/combo_links.py links DATE [--out OUT] [--dry-run]   # --dry-run: print only, write nothing. After make_combo_chart.py (STEP 1 and STEP 2)
       reads out/combos_<OUT>.json (sections main / tip60 / lowtip), prices each leg on the FanDuel first basket board
       (Unabated feed), builds ONE Gambly parlay link per combo (unabated.parlay_link, tagged ?utm_campaign=timwilliams),
       writes out/combo_links_<DATE>.json and replaces that date's ungraded rows in out/combo_test_log.csv.
@@ -11,7 +11,9 @@
   python3 analysis/nba/combo_links.py backfill DATE --tips "SA=74,LAC=64,..."   # one-off from older files (12/23)
 
 Groups: main (default build, unchanged), tip60 (legs only from 60%+ calibrated tip favorites), lowtip (legs only from
-tip favorites under 60%), mixed (history only: an older combo with legs from both). $0.10 each.
+tip favorites under 60%), tip65mix (12/26: one leg from the top 2 of a 65%+ tip favorite + a different game's #1 at
+16%+), tip65pair (12/26: top 2 of two different 65%+ tip favorites), tipteam / top2all (12/25 tip-team rule tracking,
+written by the play-list run), mixed (history only: an older combo with legs from both). $0.10 each.
 fd_product = product of FanDuel straight leg prices (FanDuel's own parlay price can differ); vs_take compares it with take-at.
 Paper P&L: $0.10 on every combo with a full FD price. Real P&L: placed rows only. A void leg drops out (FanDuel rule).
 """
@@ -23,6 +25,8 @@ FE = os.path.join(HERE, '..', 'first_events', 'log.csv')
 COLS = ['date', 'group', 'size', 'legs', 'games', 'teams', 'leg_p', 'leg_tip', 'combined_p', 'fair', 'take',
         'fd_legs', 'fd_product', 'vs_take', 'link', 'status', 'stake', 'placed', 'result', 'leg_results',
         'pnl_paper', 'pnl_real', 'note']
+GROUPS = ['main', 'tip60', 'lowtip', 'tip65mix', 'tip65pair', 'tipteam', 'top2all', 'mixed']
+BUILT = {'main', 'tip60', 'lowtip', 'tip65mix', 'tip65pair'}   # groups `links` builds from combos_<OUT>.json
 STAKE = 0.10
 
 
@@ -49,8 +53,7 @@ def read_log():
 
 
 def write_log(rows):
-    rows.sort(key=lambda r: (r['date'], ['main', 'tip60', 'lowtip', 'mixed'].index(r['group'])
-                             if r['group'] in ('main', 'tip60', 'lowtip', 'mixed') else 9, int(r['size'] or 0)))
+    rows.sort(key=lambda r: (r['date'], GROUPS.index(r['group']) if r['group'] in GROUPS else 99, int(r['size'] or 0)))
     w = csv.DictWriter(open(LOG, 'w', newline=''), fieldnames=COLS)
     w.writeheader()
     w.writerows([{k: r.get(k, '') for k in COLS} for r in rows])
@@ -81,7 +84,7 @@ def cmd_links(a):
     import log_prices as LP, unabated as U
     out = a.out or a.date
     dump = json.load(open(os.path.join(OUT, f'combos_{out}.json')))
-    combos = [r for name, rs in dump.items() for r in rs if r.get('group') in ('main', 'tip60', 'lowtip')]
+    combos = [r for name, rs in dump.items() for r in rs if r.get('group') in BUILT]
     b = LP.Board('nba', ['fb'])
     res, rows = [], []
     for c in combos:
@@ -105,15 +108,24 @@ def cmd_links(a):
         res.append(dict(group=c['group'], section=c['section'], legs=[L['label'] for L in c['legs']],
                         games=[L['game'] for L in c['legs']], p=c['p'], fair=r['fair'], take=r['take'],
                         fd_legs=prices, fd_product=r['fd_product'], vs_take=r['vs_take'], link=link, status=status))
-    json.dump(res, open(os.path.join(OUT, f'combo_links_{a.date}.json'), 'w'), indent=1)
-    upsert(a.date, rows, {'main', 'tip60', 'lowtip'})
+    if a.dry_run:
+        print('DRY RUN: nothing written')
+    else:
+        json.dump(res, open(os.path.join(OUT, f'combo_links_{a.date}.json'), 'w'), indent=1)
+        upsert(a.date, rows, BUILT)
+    for g in ('tip65mix', 'tip65pair'):
+        if not any(r['group'] == g for r in rows):
+            print(f"\n### TEST {g}: no combos tonight" + (' (no 65%+ tip game)' if g == 'tip65mix' else ' (needs 2+ games at 65%+)'))
     print_lines(rows)
 
 
 def print_lines(rows):
     titles = {'main': 'Main FB combos (default build)', 'tip60': 'TEST Tip 60%+ combos (legs from 60%+ tip favorites only)',
-              'lowtip': 'TEST Lower-tip combos (legs from tip favorites under 60% only)', 'mixed': 'Mixed (history only)'}
-    for g in ('main', 'tip60', 'lowtip', 'mixed'):
+              'lowtip': 'TEST Lower-tip combos (legs from tip favorites under 60% only)',
+              'tip65mix': 'TEST Tip 65 mix (one 65%+ tip-team leg + another game #1 at 16%+)',
+              'tip65pair': 'TEST Tip 65 pair (top 2 of two 65%+ tip teams)',
+              'tipteam': 'Tip-team rule tracking', 'top2all': 'Top 2 overall tracking', 'mixed': 'Mixed (history only)'}
+    for g in GROUPS:
         rs = [r for r in rows if r['group'] == g]
         if not rs:
             continue
@@ -190,8 +202,8 @@ def cmd_report(a, only=None):
     rows = [r for r in read_log() if r['result'] and (only is None or r['date'] == only)]
     nights = len({r['date'] for r in rows})
     print(f"Combo test log{' ' + only if only else ''}: {len(rows)} graded combos, {nights} night(s)")
-    print(f"{'group':7} {'size':>4} {'n':>4} {'hits':>4} {'exp':>6} {'paper n':>7} {'paper $':>8} {'ROI':>7} {'placed':>6} {'real $':>7}")
-    for g in ('main', 'tip60', 'lowtip', 'mixed'):
+    print(f"{'group':9} {'size':>4} {'n':>4} {'hits':>4} {'exp':>6} {'paper n':>7} {'paper $':>8} {'ROI':>7} {'placed':>6} {'real $':>7}")
+    for g in GROUPS:
         for s in ('2', '3', '4', 'all'):
             rs = [r for r in rows if r['group'] == g and (s == 'all' or r['size'] == s) and r['result'] != 'Void']
             if not rs:
@@ -201,7 +213,7 @@ def cmd_report(a, only=None):
             pp = [float(r['pnl_paper']) for r in rs if r['pnl_paper'] != '']
             pr = [float(r['pnl_real']) for r in rs if r['pnl_real'] != '']
             roi = f"{sum(pp) / (STAKE * len(pp)) * 100:+.0f}%" if pp else ''
-            print(f"{g:7} {s:>4} {len(rs):>4} {hits:>4} {exp:>6.2f} {len(pp):>7} {sum(pp):>8.2f} {roi:>7} {len(pr):>6} {sum(pr):>7.2f}")
+            print(f"{g:9} {s:>4} {len(rs):>4} {hits:>4} {exp:>6.2f} {len(pp):>7} {sum(pp):>8.2f} {roi:>7} {len(pr):>6} {sum(pr):>7.2f}")
 
 
 # ---------------------------------------------------------------- backfill (older files)
@@ -249,6 +261,7 @@ def main():
     ap.add_argument('--legs', action='append')
     ap.add_argument('--void', action='append')
     ap.add_argument('--tips')
+    ap.add_argument('--dry-run', action='store_true')
     ap.add_argument('--placed-tipfav', action='append')
     a = ap.parse_args()
     {'links': cmd_links, 'placed': cmd_placed, 'grade': cmd_grade, 'report': cmd_report, 'backfill': cmd_backfill}[a.cmd](a)

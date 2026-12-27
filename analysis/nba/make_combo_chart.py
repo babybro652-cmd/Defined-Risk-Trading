@@ -6,6 +6,12 @@ Usage: python3 analysis/nba/make_combo_chart.py DATE 'AWAY,HOME,TIME,AWAYTIP;...
 TEST (Tim 12/24, tracked separately, never mixes legs): "Tip 60%+" combos use legs only from games whose calibrated tip
 favorite is 60%+, "Lower-tip" combos only from games under 60%. Top 2 of the tip-favored team, one leg per game,
 2/3/4-leg, up to 4 per size (each player at most twice per size). Main build above is unchanged and stays the default.
+TEST 2 (Tim 12/26 night, from analysis/nba/fb-combo-pairing-2026-12-26.md), two more tracked groups, 2-leg only:
+  tip65mix:  leg A = one of the top 2 of a 65%+ calibrated tip favorite (rounded as on the cards), leg B = a DIFFERENT
+             game's #1 overall pick at 16%+. Up to 4 a night, each player at most twice, every A leg in at least one
+             combo (3+ games at 65%+ can push it past 4 to cover every A leg). No 65%+ game = no combos.
+  tip65pair: top 2 from two DIFFERENT 65%+ tip favorites, up to 4 a night, only on nights with 2+ such games.
+Optional --cand=PATH reads another fb_candidates.json (dry runs on old dates; pair with an outname like dryrun_<date>).
 Then run analysis/nba/combo_links.py DATE for FD prices, one Gambly parlay link per combo and the combo_test_log.csv rows.
 FB legs: top 2 scorers of the tip-favored team in each game (Tim 12/12); games ranked tip-edge 60%+ (calibrated, 12/13) first, then
 best leg. Each size uses the top N games and mixes both players per game. Method legs: best player+method per game. Combined = product
@@ -17,6 +23,7 @@ from matplotlib.patches import FancyBboxPatch
 plt.rcParams['text.parse_math'] = False
 
 args = [a for a in sys.argv[1:] if not a.startswith('--')]
+CAND = next((a.split('=', 1)[1] for a in sys.argv[1:] if a.startswith('--cand=')), 'analysis/nba/out/fb_candidates.json')
 date = args[0]
 games = [(a, h, t, int(p)) for a, h, t, p in (g.split(',') for g in args[1].split(';'))]
 out = args[2] if len(args) > 2 else date
@@ -39,7 +46,7 @@ def take(p):
 
 
 # ---------- leg pools ----------
-fb = [r for r in json.load(open('analysis/nba/out/fb_candidates.json')) if r.get('inj') != 'Out']
+fb = [r for r in json.load(open(CAND)) if r.get('inj') != 'Out']
 byteam = collections.defaultdict(list)
 for r in fb: byteam[r['tm']].append(r)
 # 12/13/26 tip calibration: use the calibrated tip % the build stored (p_tip_team) over the AWAYTIP argument.
@@ -59,7 +66,10 @@ for a, h, tm, ap in games:
     pool = sorted(byteam[fav], key=lambda r: -r['p_v2'])[:2]
     if not pool: continue
     edge = max(ap, 100 - ap)
-    fb_games.append(dict(game=f"{a}@{h}", edge=edge,
+    # 12/26: the game's #1 overall pick (either team), for the tip65mix B legs
+    t1 = max(byteam[a] + byteam[h], key=lambda r: r['p_v2'])
+    top1 = dict(game=f"{a}@{h}", label=t1['player'], p=t1['p_v2'], tm=t1['tm'], edge=ap if t1['tm'] == a else 100 - ap)
+    fb_games.append(dict(game=f"{a}@{h}", edge=edge, top1=top1,
                          legs=[dict(game=f"{a}@{h}", label=r['player'], p=r['p_v2'], tm=fav, edge=edge) for r in pool]))
 fb_games.sort(key=lambda G: (G['edge'] < PLAY_TIP, -G['legs'][0]['p']))
 
@@ -206,6 +216,39 @@ def test_combos(gl, size, n=4, max_use=2):
 
 TEST_GROUPS = [('tip60', 'Tip 60%+ test', [G for G in fb_games if G['edge'] >= PLAY_TIP]),
                ('lowtip', 'Lower-tip test', [G for G in fb_games if G['edge'] < PLAY_TIP])]
+TIP65, TOP1_MIN = 65, 0.16
+
+
+def tip65mix_combos(gl, n=4, max_use=2):
+    """A = top 2 of each 65%+ tip favorite, B = another game's #1 at 16%+. Coverage of every A leg first."""
+    import math as _m
+    g65 = [G for G in gl if G['edge'] >= TIP65]
+    A = [L for G in g65 for L in G['legs']]
+    B = [G['top1'] for G in gl if G['top1']['p'] >= TOP1_MIN]
+    cs, seen = [], set()
+    for a in A:
+        for b in B:
+            key = frozenset((a['label'], b['label']))
+            if a['game'] == b['game'] or key in seen: continue
+            seen.add(key); cs.append((a, b))
+    P = lambda c: _m.prod(L['p'] for L in c)
+    cs.sort(key=lambda c: -P(c))
+    alab = {L['label'] for L in A}
+    picked, use, covered = [], collections.Counter(), set()
+    ok = lambda c: c not in picked and all(use[L['label']] < max_use for L in c)
+    while True:   # cover every A leg: take the combo covering the most uncovered A legs, then the strongest
+        need = alab - covered
+        cand = [c for c in cs if ok(c) and need & {L['label'] for L in c}]
+        if not need or not cand: break
+        c = max(cand, key=lambda c: (len(need & {L['label'] for L in c}), P(c)))
+        picked.append(c); use.update(L['label'] for L in c); covered |= alab & {L['label'] for L in c}
+    for c in cs:
+        if len(picked) >= n: break
+        if ok(c): picked.append(c); use.update(L['label'] for L in c)
+    picked.sort(key=lambda c: -P(c))
+    return picked, g65, B
+
+
 test_secs, TEST_GROUP_OF = [], {}
 for key, title, gl in TEST_GROUPS:
     for n in (2, 3, 4):
@@ -215,6 +258,18 @@ for key, title, gl in TEST_GROUPS:
             TEST_GROUP_OF[f"{title}: {n}-leg"] = key
     _gs = ', '.join('%s %d%%' % (G['game'], G['edge']) for G in gl) or 'none'
     print(f"{title}: {len(gl)} games ({_gs})", file=sys.stderr)
+# 12/26 TEST 2: tip65mix and tip65pair (2-leg only), own groups, never mixed with the lists above
+mix, g65, Bl = tip65mix_combos(fb_games)
+if mix:
+    test_secs.append(("Tip 65 mix test: 2-leg (65%+ tip leg + other game #1 at 16%+)", mix))
+    TEST_GROUP_OF[test_secs[-1][0]] = 'tip65mix'
+print(f"Tip 65 mix test: {len(g65)} games at 65%+ ({', '.join('%s %d%%' % (G['game'], G['edge']) for G in g65) or 'none'}), "
+      f"{len(Bl)} #1 picks at 16%+ -> {len(mix)} combos" + ('' if g65 else ' (no 65%+ game, no combos tonight)'), file=sys.stderr)
+pair = test_combos(g65, 2) if len(g65) >= 2 else []
+if pair:
+    test_secs.append(("Tip 65 pair test: 2-leg (two 65%+ tip teams)", pair))
+    TEST_GROUP_OF[test_secs[-1][0]] = 'tip65pair'
+print(f"Tip 65 pair test: {len(g65)} games at 65%+ -> {len(pair)} combos" + ('' if len(g65) >= 2 else ' (needs 2+ games at 65%+)'), file=sys.stderr)
 if test_secs:
     render(test_secs, f"First Basket Combos TEST  {date}", f"combos_fbtest_{out}")
 for name, rows in DUMP.items():
