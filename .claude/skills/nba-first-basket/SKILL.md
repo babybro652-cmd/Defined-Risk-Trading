@@ -21,6 +21,9 @@ If a rule here and bets.md ever disagree, bets.md wins; fix this file.
 3. **Take-at = fair x1.2** (decimal profit). Straights (Tim 12/24): bettable at any FanDuel price EXCEPT -300 or shorter; show take-at, TAKE/SHORT and the value tag as info. Combos keep their own rules. Sizing: $20/day across all sports;
    FB straights $0.50-1, longshots and combos $0.10-0.25 (bets.md "Daily budget"; balance in `analysis/bankroll.md`,
    ask Tim if unknown).
+   Tails (Tim 12/27): bets copied from Jason ("First Basket King", @JPWVOH) or any outside picker are normal size
+   ($0.50-1) and count INSIDE the daily budget. Log every Jason pick he posts (tailed or not) in
+   `analysis/nba/data/jason_picks.csv` with our rank, chance and fair price; judge him only after 50+ picks.
 4. **Share every Gambly link, TAKE or SHORT** (Tim 12/23). Mark TAKE/SHORT next to it, never hold one back. Every
    link tagged `?utm_campaign=timwilliams` (`unabated.tracked_link()`; `log_prices.py` does it).
 5. **Every combo gets ONE parlay link** with all legs: `analysis/odds/unabated.py` `parlay_link([line_ids], points)`.
@@ -35,7 +38,10 @@ If a rule here and bets.md ever disagree, bets.md wins; fix this file.
 9. **Parlay script side effect:** `analysis/parlays.py` overwrites `analysis/nhl/out/shortlist.md`. Before every
    commit: `git checkout -- analysis/nhl/out/shortlist.md` (unless the NHL job made it today).
 10. **Shared tree:** other agents work in this checkout. `git add` only the files you changed; never `git add -A`.
-11. Honest framing: first basket is mostly noise. Say the hit chance plainly (combos usually under 1%). Never
+11. **High-stakes days (Tim 12/27):** at the STEP 2 lineup rerun, SKIP a high-stakes game if any doubtful or
+    questionable starter, or either likely jumper, is still unresolved (12/27 PHI@LAC: Embiid doubtful, played,
+    scored first). Recheck the calibrated tip % on the confirmed jumpers; below 65% = skip.
+12. Honest framing: first basket is mostly noise. Say the hit chance plainly (combos usually under 1%). Never
     promise wins. No em dashes or filler words in anything Tim reads.
 
 ## STEP 0: grade and schedule (10:07 AM routine)
@@ -55,9 +61,10 @@ If a rule here and bets.md ever disagree, bets.md wins; fix this file.
    `python3 analysis/nba/combo_links.py grade Y` then `combo_links.py report` (one line per group, incl. tip65mix / tip65pair).
    Also grade Y's Streaks 2, FB combos (main AND any test groups, kept separate), method combos, top guard
    (`out/guard_track.csv`), team FB, StarTool / cheat sheet side by side, and any parlays Tim placed.
-   FanDuel settlement wins (12/27): if a slip shows FanDuel paid a different first basket player than ESPN's play-by-play
-   (12/27 CHA@MIA: ESPN Larsson, FanDuel Klay), add a row to `analysis/nba/data/fb_settlement_overrides.csv` BEFORE
-   running first_events.py; the graders read it. Check ESPN's play for that game again in STEP 0.
+   Settled wins only (Tim 12/27): count a first basket WIN only when FanDuel has settled it AND ESPN's play-by-play
+   agrees. If they disagree (12/27 CHA@MIA: FanDuel paid Klay, then reversed it; ESPN had Larsson, who was right),
+   mark it PENDING, tell Tim, and recheck next STEP 0. Add a row to `analysis/nba/data/fb_settlement_overrides.csv`
+   only after FanDuel's settlement still differs at that recheck (the graders read it). Never report a disputed win as banked.
    Grading rule: FanDuel settles on first POINTS, free throws included. Results "W" / "L" / "Void" only.
    Bets rows still open (old rows only): column I only.
 3. Add the day's results line to the README Lessons log, commit, push (see Commit).
