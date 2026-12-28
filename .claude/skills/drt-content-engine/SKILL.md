@@ -56,7 +56,7 @@ Write each from scratch. Don't write one and trim it into the others.
 | Platform | Blotato account | Native shape |
 |---|---|---|
 | **Instagram** | `68887` (@definedrisktrading) | Hook in the first 125 chars. 3-6 short lines with line breaks. CTA that drives **saves or shares**. 3-5 niche hashtags at the end, always including `#MyHobbyismyFREEDOM` and `#definedrisktrading`. **Reels only** (`mediaType: "reel"`): usually the TikTok video with its own caption. |
-| **TikTok** | `58063` (@definedrisktrading) | Short caption: **under 150 chars**, keyword in the first 30. Talks like a person, not a post. Max 5 hashtags, always including `#definedrisktrading`. Video or photo carousel (the top TikTok so far was a carousel). `privacyLevel: PUBLIC_TO_EVERYONE` for live posts, `isAiGenerated: false`, `isBrandedContent: false`, `isYourBrand: false`. |
+| **TikTok** | `58063` (@definedrisktrading) | Short caption: **under 150 chars**, keyword in the first 30. Talks like a person, not a post. Max 5 hashtags, always including `#definedrisktrading`. Video or photo carousel (the top TikTok so far was a carousel). `privacyLevel: PUBLIC_TO_EVERYONE` for live posts, `isAiGenerated: false`, `isBrandedContent: false`, `isYourBrand: false`. **Until the 12/28 TikTok violation clears (see drt.md "TikTok account warning"): end every caption with the question, then a blank line, `Education only. Not financial advice.`, a blank line, then the hashtags.** The disclaimer does not count toward the 150 chars; shorten the caption text, never the disclaimer. |
 | **Facebook** | `50185`, **pageId `993318963868124`** (Defined Risk Trading page) | Story-first and conversational. Can run longer than IG. **No hashtags.** **Every post needs a video (reel). No text-only posts.** CTA that drives **saves or shares**. ⚠️ The account's default page is Prosperity Legendz, so **always pass `pageId: 993318963868124` explicitly.** |
 
 YouTube (`48727`) gets one Short a day from the daily content routine (6:12 PM ET, rules in `.claude/agents/drt.md` under "Daily YouTube Short"). Write its title and description fresh, like any other platform.
@@ -109,6 +109,7 @@ For AI image prompts add "no text, no numbers, no dates, no calendars, no screen
 - [ ] Fact-check done: every market claim matches "Verified Market Facts" or was cut
 - [ ] Rule 4 placeholder scan passes
 - [ ] Hashtag counts: IG 3-5, TikTok ≤5, Facebook 0. `#definedrisktrading` on IG and TikTok
+- [ ] DRT TikTok (`58063`): caption ends question, blank line, "Education only. Not financial advice.", blank line, hashtags
 - [ ] Video attached for IG and Facebook, video or carousel for TikTok
 - [ ] No filler words, no comment/tag CTAs
 - [ ] Facebook `pageId` = `993318963868124`

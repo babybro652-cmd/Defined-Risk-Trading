@@ -86,7 +86,7 @@ mark the old URL superseded in the post file.
 
 | Platform | Account | Shape |
 |---|---|---|
-| DRT TikTok | `58063` | Under 150 chars before hashtags, keyword in first 30; max 5 tags incl. `#definedrisktrading`; PUBLIC_TO_EVERYONE, isAiGenerated false, isBrandedContent false, isYourBrand false |
+| DRT TikTok | `58063` | Under 150 chars before hashtags, keyword in first 30; max 5 tags incl. `#definedrisktrading`; PUBLIC_TO_EVERYONE, isAiGenerated false, isBrandedContent false, isYourBrand false. **Ends with the question, blank line, "Education only. Not financial advice.", blank line, then hashtags** (rule since 12/28 TikTok violation; disclaimer not counted in the 150, shorten the text instead) |
 | Instagram | `68887` reel | Hook in first 125 chars, short lines, 3-5 tags incl. `#MyHobbyismyFREEDOM` `#definedrisktrading` |
 | Facebook | `50185`, **pageId `993318963868124`** | Story-first, longer, no hashtags, reel |
 | Personal TikTok | `59764` | Tim's casual first person, under 150 chars, 2-4 tags incl. `#MyHobbyismyFREEDOM`; same rules as DRT TikTok |
@@ -99,6 +99,8 @@ Every caption:
 - **"Comment SKOOL" line only on IG trade reels, from Mon 12/28/2026 on** (IG automation 34586 active), placed
   before the question. Not on FB, TikTok, YouTube or non-trade posts.
 - No clock times; day-job mentions only per drt.md "Day job facts".
+- DRT TikTok (`58063`) only: "Education only. Not financial advice." on its own line between the question and the
+  hashtags (blank line before and after). Strip it before the 5-gram uniqueness check.
 - Fact-check every claim against "Verified Market Facts"; run `post-grader` (8+/10).
 
 Uniqueness: save `captions.json` (`tiktok`, `instagram`, `facebook`, `personal`, `youtube`) and run
