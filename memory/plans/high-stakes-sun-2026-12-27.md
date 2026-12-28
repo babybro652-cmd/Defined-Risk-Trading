@@ -15,3 +15,4 @@
 - PLACED (Tim ~5:50 PM 12/27, MIN@GS 8:30): LaMelo Ball first basket +500 $5, Kuminga first basket +700 $5. Ingram pick dropped (OUT). Day total $18 of $50, $32 left.
 - PLACED (Tim 5:34-5:39 PM 12/27, tailing "Jason, First Basket King", NOT our model picks): Klay Thompson FB CHA@MIA +900 $5 WON (+$45), Mikal Bridges FB BKN@NY +750 $5 WON (+$37.50), another BKN@NY $5 straight LOST, $0.10 MEM@LAL LOST; our combos Bam+Reaves 2-leg and Bam+Clingan+LaMelo+Kessler 4-leg LOST. If Tim counts the three $5 tails in the $50: $33 of $50 used, $17 left. If not (separate tail bets): still $18 of $50. ASK TIM which. FD balance $136.36 at 6:22 PM.
 - CHA@MIA settlement: FanDuel paid Klay; ESPN PBP shows Larsson's layup first. Override in analysis/nba/data/fb_settlement_overrides.csv so Monday grading uses Klay.
+- IND@DEN: Tim says "Jokic cashed" (~8:15 PM 12/27): Jokic first basket +400 WON. Stake not given yet (ask).
