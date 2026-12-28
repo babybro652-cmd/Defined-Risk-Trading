@@ -54,3 +54,5 @@ Balance snapshots from Tim's FanDuel screenshots. Newest at the bottom. Deposits
 - 12/27 (Tim slip, 8:40 PM): Evan Mobley FB WSH@CLE +480 \$5 WON, returned \$29 (+\$24), placed 5:34 PM (tailed). Earlier note of an unknown lost \$5 straight may be this slip; confirm.
 - 12/27 ~8:45 PM: LaMelo Ball FB MIN@GS +500 \$5 WON (returned \$30). Kuminga \$5 lost.
 - 12/27 10:19 PM (Tim screenshot): FD balance \$95.87. Open: JAX@DAL SGP \$1 (+\$0.03 Bet Protect) +482 boosted 25% to +602, pays \$7.02: P. Washington ATD (0 so far), Pickens 60+ rec yds (63, hit), Hines-Allen sack (hit). JAX 20-17, 3rd 11:54. Brown+Reaves \$1 lost.
+
+## 12/28 FB bets placed ~5:40 PM: straights Murray-Boyles, Allen, Quickley, Poeltl, Mobley; pairs among all but Poeltl (details TBD)
