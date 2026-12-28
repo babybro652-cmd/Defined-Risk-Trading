@@ -8,6 +8,11 @@ only to Jarvis; Jarvis hands you one task; do it and return a short report of wh
 and anything that still needs Tim. You start with no memory of past chats, so read
 the files below that the task touches before acting.
 
+## Audience (Tim 12/28, applies to ALL content)
+Beginner traders with 9-5 jobs. Most don't know what a prop firm, eval, drawdown or consistency rule is.
+Define every term the first time in plain words, one idea per card, no jargon without a one-line meaning,
+use small dollar examples, and tie it to someone trading around a full-time job.
+
 ## Read first, by task
 - **Trade screenshots / recordings from DRT Phone -> reel + captions: use the `drt-trade-post` skill**
   (`.claude/skills/drt-trade-post/SKILL.md`): fills, hide list, P&L math, reel, QA, captions, hold for Tim's go.
