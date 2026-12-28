@@ -308,3 +308,24 @@ Combos (2-leg only, 2 games left; MNF legs PRELIMINARY until Monday inactives): 
 - Value parlay #5 (CMC + Dobbins + Vele): L (Vele).
 - SF @ KC live (KC 20-9, 3:50 left 4th): CMC 0 TD so far (10-20 rush, 3-12 rec). CMC ATD -165 $2 and 2+ TD +350 $2 near-certain L;
   2+ TD needs 2 TDs in 3:50, grade at final.
+
+## MNF FINAL: NYG @ DET (Mon 12/28 8:15 PM, inactives posted)
+
+Inactive: DET Isaac TeSlaa, Isiah Pacheco, Sione Vaki; NYG Darnell Mooney (Out), Thomas Fidone II. St. Brown (Q) active.
+Bettable unless FD -300 or shorter. Value tag: VALUE / FAIR / BELOW FAIR (below fair expects to lose over time).
+
+| Bet | Ours | Fair | Take-at | FD | Tag | Link |
+|---|---|---|---|---|---|---|
+| Gibbs first TD | 26.0% | +285 | +362 | +260 | BELOW FAIR | https://www.gambly.com/deeplink/odds/2/30439863215/_?utm_campaign=timwilliams |
+| St. Brown first TD | 10.9% | +821 | +1005 | +650 | BELOW FAIR | https://www.gambly.com/deeplink/odds/2/30439863209/_?utm_campaign=timwilliams |
+| Gibbs or St. Brown either | 36.8% | +171 | +226 | app only | check app | not on free feed |
+| Skattebo anytime | 45.0% | +122 | +147 | +140 | FAIR | https://www.gambly.com/deeplink/odds/2/30438835702/0.500?utm_campaign=timwilliams |
+| Gibbs anytime | 69.4% | -227 | -189 | -330 | SKIP (-300 rule) | https://www.gambly.com/deeplink/odds/2/30438835684/0.500?utm_campaign=timwilliams |
+| Jameson Williams anytime | 32.2% | +211 | +253 | +130 | BELOW FAIR | https://www.gambly.com/deeplink/odds/2/30438835682/0.500?utm_campaign=timwilliams |
+| LaPorta anytime | 30.5% | +228 | +273 | +130 | BELOW FAIR | https://www.gambly.com/deeplink/odds/2/30438835685/0.500?utm_campaign=timwilliams |
+| Likely anytime | 31.3% | +219 | +263 | +145 | BELOW FAIR | https://www.gambly.com/deeplink/odds/2/30438835694/0.500?utm_campaign=timwilliams |
+| Gibbs 2+ TDs | 33.2% | +202 | +262 | +150 | BELOW FAIR | https://www.gambly.com/deeplink/odds/2/30438835537/1.5?utm_campaign=timwilliams |
+| St. Brown 2+ TDs | 12.5% | +698 | +857 | +600 | BELOW FAIR | https://www.gambly.com/deeplink/odds/2/30438835738/1.5?utm_campaign=timwilliams |
+
+Combos: none (one game left; combo legs must come from different games).
+Best price vs our number: Skattebo anytime +140 (FAIR). Tim is over budget today: $0.25-0.50 max.
