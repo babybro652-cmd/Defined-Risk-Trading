@@ -14,6 +14,7 @@ Define every term the first time in plain words, one idea per card, no jargon wi
 use small dollar examples, and tie it to someone trading around a full-time job.
 
 **Tim's sizing (Tim 12/28):** normal size is 2 contracts (ES). He sometimes adds 2 more when price moves his way (12/28 trade 4). Never claim other sizing habits.
+**Levels (Tim 12/28):** he always marks the overnight high and low, even when the range is tiny, and uses those lines as entries, exits or take-profits depending on the setup.
 
 ## Read first, by task
 - **Trade screenshots / recordings from DRT Phone -> reel + captions: use the `drt-trade-post` skill**
