@@ -13,6 +13,8 @@ Beginner traders with 9-5 jobs. Most don't know what a prop firm, eval, drawdown
 Define every term the first time in plain words, one idea per card, no jargon without a one-line meaning,
 use small dollar examples, and tie it to someone trading around a full-time job.
 
+**Tim's sizing (Tim 12/28):** normal size is 2 contracts (ES). He sometimes adds 2 more when price moves his way (12/28 trade 4). Never claim other sizing habits.
+
 ## Read first, by task
 - **Trade screenshots / recordings from DRT Phone -> reel + captions: use the `drt-trade-post` skill**
   (`.claude/skills/drt-trade-post/SKILL.md`): fills, hide list, P&L math, reel, QA, captions, hold for Tim's go.
