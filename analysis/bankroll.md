@@ -56,3 +56,10 @@ Balance snapshots from Tim's FanDuel screenshots. Newest at the bottom. Deposits
 - 12/27 10:19 PM (Tim screenshot): FD balance \$95.87. Open: JAX@DAL SGP \$1 (+\$0.03 Bet Protect) +482 boosted 25% to +602, pays \$7.02: P. Washington ATD (0 so far), Pickens 60+ rec yds (63, hit), Hines-Allen sack (hit). JAX 20-17, 3rd 11:54. Brown+Reaves \$1 lost.
 
 ## 12/28 FB bets placed ~5:40 PM: straights Murray-Boyles, Allen, Quickley, Poeltl, Mobley; pairs among all but Poeltl (details TBD)
+### 12/28 open FD bets (slip screenshot 5:44 PM, balance $56.72)
+- FB straights $5 each: Poeltl +700 (pays $40), Allen +600 ($35), Quickley +600 ($35), Murray-Boyles +600 ($35), Mobley +500 ($30) = $25
+- FB 2-leg $2 each: Murray-Boyles+Allen +4800 ($98), Murray-Boyles+Mobley +4100 ($84), Quickley+Allen +4800 ($98), Quickley+Mobley +4100 ($84) = $8
+- Shead AST (Bet Protect+, $1.03 each): 6+ +120, 8+ +360, 10+ +900
+- Gillespie PTS+AST (Bet Protect+, $1.03 each): 20+ +240, 25+ +800
+- Cornell +15.5 -102 $1 (CBB, 10 PM)
+- FB total $33 (over the $20/day cap); all bets about $39.15
