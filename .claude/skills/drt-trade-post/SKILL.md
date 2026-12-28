@@ -99,7 +99,7 @@ Every caption:
 - **"Comment SKOOL" line only on IG trade reels, from Mon 12/28/2026 on** (IG automation 34586 active), placed
   before the question. Not on FB, TikTok, YouTube or non-trade posts.
 - No clock times; day-job mentions only per drt.md "Day job facts".
-- DRT TikTok (`58063`) only: "Education only. Not financial advice." on its own line between the question and the
+- Both TikToks (`58063` and personal `59764`, Tim 12/28): "Education only. Not financial advice." on its own line between the question and the
   hashtags (blank line before and after). Strip it before the 5-gram uniqueness check.
 - Fact-check every claim against "Verified Market Facts"; run `post-grader` (8+/10).
 

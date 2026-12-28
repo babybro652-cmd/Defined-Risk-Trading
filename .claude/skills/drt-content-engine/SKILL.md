@@ -109,7 +109,7 @@ For AI image prompts add "no text, no numbers, no dates, no calendars, no screen
 - [ ] Fact-check done: every market claim matches "Verified Market Facts" or was cut
 - [ ] Rule 4 placeholder scan passes
 - [ ] Hashtag counts: IG 3-5, TikTok ≤5, Facebook 0. `#definedrisktrading` on IG and TikTok
-- [ ] DRT TikTok (`58063`): caption ends question, blank line, "Education only. Not financial advice.", blank line, hashtags
+- [ ] DRT TikTok (`58063`) and personal TikTok (`59764`): caption ends question, blank line, "Education only. Not financial advice.", blank line, hashtags
 - [ ] Video attached for IG and Facebook, video or carousel for TikTok
 - [ ] No filler words, no comment/tag CTAs
 - [ ] Facebook `pageId` = `993318963868124`
