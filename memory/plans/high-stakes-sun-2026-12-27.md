@@ -18,3 +18,4 @@
 - IND@DEN: Tim says "Jokic cashed" (~8:15 PM 12/27): Jokic first basket +400 WON. Stake $2, paid $10 (+$8).
 - MIN@GS (Tim ~8:45 PM): LaMelo Ball FB +500 $5 WON, returned $30 (+$25). Kuminga $5 LOST (-$5). High-stakes game net +$20.
 - 12/27 ~8:55 PM: PLACED 2-leg FB parlay Jaylen Brown (PHI@LAC +700) + Austin Reaves (MEM@LAL +470), $1, about +4460. Link https://www.gambly.com/deeplink/odds/2/31077586755,31047271763/_,_?utm_campaign=timwilliams
+- REVIEW (12/27 ~9:20 PM, analysis/nba/out/high-stakes-review-2026-12-27.md): known net about +$75 (our model about +$18.70: MIN@GS rule +$20, Jokic +$8, NFL FTD -$4, CMC -$4, combos -$1.30; Jason tails +$56.50); balance math says about +$47 (about $28 of stakes with no slip: NFL parlays, JAX@DAL live). Our NBA #1 2 of 12 (expected 1.9). Proposed: settle-before-counting, skip high-stakes games with an unresolved doubtful starter, tails at normal size inside the budget; started analysis/nba/data/jason_picks.csv.

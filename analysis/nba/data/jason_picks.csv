@@ -1,0 +1,4 @@
+date,game,player,team,market,fd_odds,tim_stake,tim_placed,our_game_rank,our_team_rank,our_p,our_fair,price_vs_fair,espn_first_scorer,result,fd_settlement,tim_pnl,notes
+2026-12-27,CHA @ MIA,Klay Thompson,MIA,First basket,+900,5,Yes,4,3,0.110,+806,past fair (short of take-at +967),Pelle Larsson,L,paid then reversed,-5.00,FanDuel paid Klay then reversed to Larsson (ESPN had Larsson's layup first all along)
+2026-12-27,WSH @ CLE,Evan Mobley,CLE,First basket,+480,5,Yes,3,2,0.140,+616,below fair,Evan Mobley,W,paid,24.00,Mobley was in our CLE tip-team top 2 (CLE 54% tip fav; lost the tip)
+2026-12-27,BKN @ NY,Mikal Bridges,NY,First basket,+750,5,Yes,7,3,0.078,+1186,well below fair,Mikal Bridges,W,paid,37.50,Running pullup 11:32 Q1 after BKN won the tip and missed
