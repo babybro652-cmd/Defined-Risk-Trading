@@ -4,7 +4,7 @@ Tip winner scores first 66% (25-26).
 
 - **First basket: Bam Adebayo** (MIA vs CHA 6:00). Est 22% (fair +354; old model 17%; tip jumper x1.2 if his team wins the tip; chain model): MIA scores first 56%; first pts 23/73 and first shot 33/73 starts 25-26, 9/31 26-27, first 3 FGA 1.00 per start, FG 48%; CHA vs C x1.01
 - **First basket: Nikola Jokic** (DEN vs IND 8:00). Est 17% (fair +480; old model 16%; tip jumper x1.2 if his team wins the tip; chain model): DEN scores first 52%; first pts 20/66 and first shot 18/66 starts 25-26, 8/29 26-27, first 3 FGA 0.67 per start, FG 54%; IND vs C x1.15
-- **First basket: Austin Reaves** (LAL vs MEM 9:00). Est 17% (fair +489; old model 13%; chain model): LAL scores first 54%; first pts 10/45 and first shot 7/45 starts 25-26, 7/25 26-27, first 3 FGA 0.73 per start, FG 48%; MEM vs G x1.07; Luka Doncic out (37% share spread to the rest); Day-To-Day
+- **First basket: Austin Reaves** (LAL vs MEM 9:00). Est 17% (fair +487; old model 13%; chain model): LAL scores first 55%; first pts 10/45 and first shot 7/45 starts 25-26, 7/25 26-27, first 3 FGA 0.73 per start, FG 48%; MEM vs G x1.07; Luka Doncic out (37% share spread to the rest)
 - **First basket: Karl-Anthony Towns** (NY vs BKN 6:00). Est 17% (fair +496; old model 12%; tip jumper x1.2 if his team wins the tip; chain model): NY scores first 52%; first pts 17/77 and first shot 15/77 starts 25-26, 6/29 26-27, first 3 FGA 0.59 per start, FG 53%; BKN vs C x1.15
 - **First basket: Aday Mara** (OKC @ HOU 3:30). Est 16% (fair +517; old model 20%; tip jumper x1.2 if his team wins the tip; chain model): OKC scores first 48%; first pts 0/0 and first shot 0/0 starts 25-26, 5/8 26-27, first 3 FGA 0.75 per start, FG 60%; HOU vs C x1.05; Ajay Mitchell out (28% share spread to the rest)
 - **First basket: Anthony Davis** (WSH @ CLE 6:00). Est 16% (fair +518; old model 11%; tip jumper x1.2 if his team wins the tip; chain model): WSH scores first 46%; first pts 5/20 and first shot 7/20 starts 25-26, 9/26 26-27, first 3 FGA 0.89 per start, FG 52%; CLE vs F x1.02
@@ -55,12 +55,12 @@ Tip winner scores first 66% (25-26).
 - MIN @ GS 8:30: tip MIN 66% (Rudy Gobert vs Draymond Green); MIN scores first 57%
   - MIN: 1st-shot pick Jonathan Kuminga 12% (fair +727; scores on MIN's first shot 11%); 2nd-chance pick LaMelo Ball 13% (fair +677; after a miss 14%)
   - GS: 1st-shot pick Stephen Curry 10% (fair +865; scores on GS's first shot 11%); 2nd-chance pick Yaxel Lendeborg 9% (fair +1056; after a miss 12%)
-- PHI @ LAC 9:00: tip LAC 66% (Adem Bona vs Yanic Konan Niederhauser); PHI scores first 45%
-  - LAC: 1st-shot pick Baba Miller 12% (fair +725; scores on LAC's first shot 11%); 2nd-chance pick Yanic Konan Niederhauser 13% (fair +690; after a miss 12%)
-  - PHI: 1st-shot pick Jaylen Brown 13% (fair +651; scores on PHI's first shot 14%); 2nd-chance pick Tyrese Maxey 12% (fair +732; after a miss 12%)
-- MEM @ LAL 9:00: tip LAL 61% (Zach Edey vs Walker Kessler); MEM scores first 46%
-  - LAL: 1st-shot pick Austin Reaves 17% (fair +489; scores on LAL's first shot 16%); 2nd-chance pick Walker Kessler 12% (fair +752; after a miss 12%)
-  - MEM: 1st-shot pick Cedric Coward 12% (fair +730; scores on MEM's first shot 13%); 2nd-chance pick Zach Edey 14% (fair +627; after a miss 14%)
+- PHI @ LAC 9:00: tip LAC 55% (Adem Bona vs Brook Lopez); PHI scores first 52%
+  - LAC: 1st-shot pick Brook Lopez 13% (fair +659; scores on LAC's first shot 11%); 2nd-chance pick Aaron Gordon 10% (fair +881; after a miss 15%)
+  - PHI: 1st-shot pick Jaylen Brown 15% (fair +552; scores on PHI's first shot 14%); 2nd-chance pick Tyrese Maxey 14% (fair +624; after a miss 12%)
+- MEM @ LAL 9:00: tip LAL 61% (Zach Edey vs Walker Kessler); MEM scores first 45%
+  - LAL: 1st-shot pick Austin Reaves 17% (fair +487; scores on LAL's first shot 16%); 2nd-chance pick Walker Kessler 12% (fair +750; after a miss 12%)
+  - MEM: 1st-shot pick Cedric Coward 11% (fair +824; scores on MEM's first shot 12%); 2nd-chance pick Zach Edey 12% (fair +714; after a miss 13%)
 
 ## First basket method
 
@@ -76,19 +76,19 @@ Dunk/layup includes tip-ins and putbacks; 2pt jumper includes floaters and hooks
 - ATL @ SA 7:00: first points Dunk/layup 38% (+162), 2pt jumper 22% (+349), 3-pointer 27% (+271), Free throw 13% (+693); first basket Dunk/layup 44% (+125), 2pt jumper 25% (+298), 3-pointer 30% (+229)
 - IND @ DEN 8:00: first points Dunk/layup 42% (+136), 2pt jumper 20% (+413), 3-pointer 31% (+221), Free throw 7% (+1336); first basket Dunk/layup 46% (+116), 2pt jumper 20% (+405), 3-pointer 34% (+194)
 - MIN @ GS 8:30: first points Dunk/layup 26% (+292), 2pt jumper 30% (+238), 3-pointer 34% (+196), Free throw 11% (+801); first basket Dunk/layup 31% (+224), 2pt jumper 34% (+195), 3-pointer 35% (+184)
-- PHI @ LAC 9:00: first points Dunk/layup 39% (+157), 2pt jumper 28% (+261), 3-pointer 22% (+363), Free throw 12% (+748); first basket Dunk/layup 45% (+124), 2pt jumper 29% (+250), 3-pointer 27% (+274)
-- MEM @ LAL 9:00: first points Dunk/layup 31% (+227), 2pt jumper 32% (+215), 3-pointer 28% (+251), Free throw 9% (+986); first basket Dunk/layup 33% (+199), 2pt jumper 35% (+187), 3-pointer 32% (+215)
+- PHI @ LAC 9:00: first points Dunk/layup 39% (+158), 2pt jumper 27% (+268), 3-pointer 22% (+359), Free throw 12% (+716); first basket Dunk/layup 45% (+124), 2pt jumper 28% (+257), 3-pointer 27% (+265)
+- MEM @ LAL 9:00: first points Dunk/layup 31% (+227), 2pt jumper 32% (+215), 3-pointer 29% (+251), Free throw 9% (+987); first basket Dunk/layup 33% (+199), 2pt jumper 35% (+187), 3-pointer 32% (+215)
 
 Best player + method (fair price; bet only if the book pays more):
 
 - **Domantas Sabonis first basket: Dunk/layup** (SAC vs UTAH 6:00). Est 13.2% (fair +659) = FB 16% x 82% if he scores first; his first-FG sample 30, made FGs 585
 - **Bam Adebayo first basket: 2pt jumper** (MIA vs CHA 6:00). Est 11.4% (fair +776) = FB 22% x 52% if he scores first; his first-FG sample 50, made FGs 1112
 - **Aday Mara first basket: Dunk/layup** (OKC @ HOU 3:30). Est 11.1% (fair +804) = FB 16% x 68% if he scores first; his first-FG sample 12, made FGs 402
-- **Walker Kessler first basket: Dunk/layup** (LAL vs MEM 9:00). Est 10.9% (fair +815) = FB 12% x 93% if he scores first; his first-FG sample 10, made FGs 491
+- **Walker Kessler first basket: Dunk/layup** (LAL vs MEM 9:00). Est 11.0% (fair +812) = FB 12% x 93% if he scores first; his first-FG sample 10, made FGs 491
 - **Luke Kornet first basket: Dunk/layup** (SA vs ATL 7:00). Est 10.8% (fair +827) = FB 12% x 89% if he scores first; his first-FG sample 3, made FGs 299
 - **Rudy Gobert first basket: Dunk/layup** (MIN @ GS 8:30). Est 10.1% (fair +891) = FB 10% x 97% if he scores first; his first-FG sample 35, made FGs 650
 - **Giannis Antetokounmpo first basket: Dunk/layup** (MIA vs CHA 6:00). Est 9.9% (fair +910) = FB 13% x 75% if he scores first; his first-FG sample 27, made FGs 1285
-- **Yanic Konan Niederhauser first basket: Dunk/layup** (LAC vs PHI 9:00). Est 9.6% (fair +942) = FB 13% x 76% if he scores first; his first-FG sample 0, made FGs 123
+- **Jarrett Allen first basket: Dunk/layup** (CLE vs WSH 6:00). Est 9.6% (fair +945) = FB 14% x 66% if he scores first; his first-FG sample 38, made FGs 754
 
 ## StarTool check (side by side, no blend)
 
@@ -106,8 +106,8 @@ Best player + method (fair price; bet only if the book pays more):
 - ATL @ SA 7:00 ET: Onyeka Okongwu vs Luke Kornet; away wins tip 49%, away scores first 49%; raw tip 48% (before the 12/13 calibration)
 - IND @ DEN 8:00 ET: Ivica Zubac vs Nikola Jokic; away wins tip 47%, away scores first 48%; raw tip 44% (before the 12/13 calibration)
 - MIN @ GS 8:30 ET: Rudy Gobert vs Draymond Green; away wins tip 66%, away scores first 57%; raw tip 78% (before the 12/13 calibration)
-- PHI @ LAC 9:00 ET: Adem Bona vs Yanic Konan Niederhauser; away wins tip 34%, away scores first 45%; raw tip 22% (before the 12/13 calibration)
-- MEM @ LAL 9:00 ET: Zach Edey vs Walker Kessler; away wins tip 39%, away scores first 46%; raw tip 29% (before the 12/13 calibration)
+- PHI @ LAC 9:00 ET: Adem Bona vs Brook Lopez; away wins tip 45%, away scores first 52%; raw tip 41% (before the 12/13 calibration)
+- MEM @ LAL 9:00 ET: Zach Edey vs Walker Kessler; away wins tip 39%, away scores first 45%; raw tip 29% (before the 12/13 calibration)
 
 <!-- parlays:begin -->
 ## Parlays 2026-12-27 (2-3 legs, $0.10 to $0.20)
