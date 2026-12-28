@@ -1,0 +1,5 @@
+file '/home/user/Defined-Risk-Trading/posts/media/2026-12-28-trade/trades1228_p2.mp4.parts/p0.mp4'
+file '/home/user/Defined-Risk-Trading/posts/media/2026-12-28-trade/trades1228_p2.mp4.parts/p1.mp4'
+file '/home/user/Defined-Risk-Trading/posts/media/2026-12-28-trade/trades1228_p2.mp4.parts/p2.mp4'
+file '/home/user/Defined-Risk-Trading/posts/media/2026-12-28-trade/trades1228_p2.mp4.parts/p3.mp4'
+file '/home/user/Defined-Risk-Trading/posts/media/2026-12-28-trade/trades1228_p2.mp4.parts/p4.mp4'
