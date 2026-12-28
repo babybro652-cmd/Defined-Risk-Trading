@@ -1,5 +1,20 @@
 # Prop firm stages series, 4 parts (Tue 12/29 to Fri 1/1)
 
+## v2 (12/28 ~12:15 PM ET): rewritten for BEGINNERS (Tim: "Remember our audience: beginner traders with 9-5 jobs.
+Most don't know about or what a prop firm is."). Same 12 schedule ids and times, updated in place (text + media).
+- Part 1 now opens with what a prop firm is (pay a fee, trade the firm's account, usually sim; pass a test; keep a share of
+  profit; small account + 9-5 = you risk the fee, not $50K), then the 3 stages. 10 cards, 36.8 s.
+- One idea per card, every term defined in one plain line the first time with a $ example: evaluation (the test), profit
+  target, drawdown/max loss ($2,000 on a 50K), daily loss limit ($1,000), trailing, end of day vs intraday ($800 example),
+  consistency rule (40%), funded, payout, buffer, split (80% or 90% example), cap. Part 2 30.4 s, Part 3 34.6 s, Part 4 29.4 s.
+- Captions rewritten beginner-first, 9-5 / full-time job tie-ins where natural, #tradingforbeginners on TikTok and Part 1 IG.
+  5-gram clean vs each other and 501 past captions/posts; banned-word scan clean; each ends with a question; TikTok 117/132/143/141.
+- QA: contact1-4_v2.png (0.5 fps, every card) and sheet1-4.png read; frame 0 = candles/bars + hook; no dates, prices, firm
+  names. AUDIO QA: PASS all 4 (same tracks). Hosted md5 = local; all 12 Blotato per-post copies verified
+  (f0006cbc / 45373bb3 / 7068b6f9 / 427f8d14). v1 captions kept in caps_v1.json. Credits 3,329 (0 used).
+
+## v1 (superseded)
+
 Built 12/28 ~11:30 AM ET by the drt agent from Jarvis (Tim's idea: "How prop firms have 3 stages and how they progress").
 NON-TRADE education, generic (no firm names, no account numbers, no balance, no lost accounts). Autopilot, no approval needed.
 Tim's corrections applied before scheduling: (1) payouts start in the FUNDED stage after the eval (funded accounts are often
