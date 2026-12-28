@@ -16,6 +16,8 @@ use small dollar examples, and tie it to someone trading around a full-time job.
 **Tim's sizing (Tim 12/28):** normal size is 2 contracts (ES). He sometimes adds 2 more when price moves his way (12/28 trade 4). Never claim other sizing habits.
 **Levels (Tim 12/28):** he always marks the overnight high and low, even when the range is tiny, and uses those lines as entries, exits or take-profits depending on the setup.
 
+**TikTok account warning (found 12/28):** DRT TikTok status "Fair", 1 violation: the 12/11 paper trade loss reel ("Paper trade: sold 2 ES at 7,066.75...", -$525), reason Regulated Goods and Services. All 19 DRT TikToks since 12/14 still live. Tim appealing 12/28. Until it clears: keep TikTok captions educational, no selling/offer language, no "get funded" pitches; consider "Education only. Not financial advice." on TikTok. A 2nd strike moves toward Severe.
+
 ## Read first, by task
 - **Trade screenshots / recordings from DRT Phone -> reel + captions: use the `drt-trade-post` skill**
   (`.claude/skills/drt-trade-post/SKILL.md`): fills, hide list, P&L math, reel, QA, captions, hold for Tim's go.
