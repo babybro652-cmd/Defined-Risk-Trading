@@ -1,0 +1,539 @@
+[
+ {
+  "group": "main",
+  "section": "2-leg",
+  "legs": [
+   "Jarrett Allen",
+   "Collin Murray-Boyles"
+  ],
+  "games": [
+   "CLE@BOS",
+   "NO@TOR"
+  ],
+  "p": 0.023294740000000005,
+  "fair": "+4193",
+  "take": "+5051",
+  "fd_legs": [
+   "+600",
+   "+600"
+  ],
+  "fd_product": "+4800",
+  "vs_take": "SHORT",
+  "link": "https://www.gambly.com/deeplink/odds/2/31259021150,31256706945/_,_?utm_campaign=timwilliams",
+  "status": "full_support"
+ },
+ {
+  "group": "main",
+  "section": "2-leg",
+  "legs": [
+   "Evan Mobley",
+   "Collin Murray-Boyles"
+  ],
+  "games": [
+   "CLE@BOS",
+   "NO@TOR"
+  ],
+  "p": 0.0210371,
+  "fair": "+4654",
+  "take": "+5604",
+  "fd_legs": [
+   "+500",
+   "+600"
+  ],
+  "fd_product": "+4100",
+  "vs_take": "SHORT",
+  "link": "https://www.gambly.com/deeplink/odds/2/31259021146,31256706945/_,_?utm_campaign=timwilliams",
+  "status": "full_support"
+ },
+ {
+  "group": "main",
+  "section": "2-leg",
+  "legs": [
+   "Jarrett Allen",
+   "Jakob Poeltl"
+  ],
+  "games": [
+   "CLE@BOS",
+   "NO@TOR"
+  ],
+  "p": 0.02086357,
+  "fair": "+4693",
+  "take": "+5652",
+  "fd_legs": [
+   "+600",
+   "+700"
+  ],
+  "fd_product": "+5500",
+  "vs_take": "SHORT",
+  "link": "https://www.gambly.com/deeplink/odds/2/31259021150,31256706937/_,_?utm_campaign=timwilliams",
+  "status": "full_support"
+ },
+ {
+  "group": "main",
+  "section": "2-leg",
+  "legs": [
+   "Evan Mobley",
+   "Jakob Poeltl"
+  ],
+  "games": [
+   "CLE@BOS",
+   "NO@TOR"
+  ],
+  "p": 0.01884155,
+  "fair": "+5207",
+  "take": "+6269",
+  "fd_legs": [
+   "+500",
+   "+700"
+  ],
+  "fd_product": "+4700",
+  "vs_take": "SHORT",
+  "link": "https://www.gambly.com/deeplink/odds/2/31259021146,31256706937/_,_?utm_campaign=timwilliams",
+  "status": "full_support"
+ },
+ {
+  "group": "main",
+  "section": "3-leg",
+  "legs": [
+   "Jarrett Allen",
+   "Collin Murray-Boyles",
+   "Charles Bassey"
+  ],
+  "games": [
+   "CLE@BOS",
+   "NO@TOR",
+   "GS@PHX"
+  ],
+  "p": 0.0030702467320000005,
+  "fair": "+32471",
+  "take": "+38985",
+  "fd_legs": [
+   "+600",
+   "+600",
+   "+750"
+  ],
+  "fd_product": "+41550",
+  "vs_take": "TAKE",
+  "link": "https://www.gambly.com/deeplink/odds/2/31259021150,31256706945,31256856583/_,_,_?utm_campaign=timwilliams",
+  "status": "full_support"
+ },
+ {
+  "group": "main",
+  "section": "3-leg",
+  "legs": [
+   "Evan Mobley",
+   "Collin Murray-Boyles",
+   "Charles Bassey"
+  ],
+  "games": [
+   "CLE@BOS",
+   "NO@TOR",
+   "GS@PHX"
+  ],
+  "p": 0.00277268978,
+  "fair": "+35966",
+  "take": "+43179",
+  "fd_legs": [
+   "+500",
+   "+600",
+   "+750"
+  ],
+  "fd_product": "+35600",
+  "vs_take": "SHORT",
+  "link": "https://www.gambly.com/deeplink/odds/2/31259021146,31256706945,31256856583/_,_,_?utm_campaign=timwilliams",
+  "status": "full_support"
+ },
+ {
+  "group": "main",
+  "section": "3-leg",
+  "legs": [
+   "Jarrett Allen",
+   "Jakob Poeltl",
+   "Charles Bassey"
+  ],
+  "games": [
+   "CLE@BOS",
+   "NO@TOR",
+   "GS@PHX"
+  ],
+  "p": 0.0027498185260000003,
+  "fair": "+36266",
+  "take": "+43539",
+  "fd_legs": [
+   "+600",
+   "+700",
+   "+750"
+  ],
+  "fd_product": "+47500",
+  "vs_take": "TAKE",
+  "link": "https://www.gambly.com/deeplink/odds/2/31259021150,31256706937,31256856583/_,_,_?utm_campaign=timwilliams",
+  "status": "full_support"
+ },
+ {
+  "group": "main",
+  "section": "3-leg",
+  "legs": [
+   "Jarrett Allen",
+   "Collin Murray-Boyles",
+   "Brandin Podziemski"
+  ],
+  "games": [
+   "CLE@BOS",
+   "NO@TOR",
+   "GS@PHX"
+  ],
+  "p": 0.0025810571920000004,
+  "fair": "+38644",
+  "take": "+46393",
+  "fd_legs": [
+   "+600",
+   "+600",
+   "+550"
+  ],
+  "fd_product": "+31750",
+  "vs_take": "SHORT",
+  "link": "https://www.gambly.com/deeplink/odds/2/31259021150,31256706945,31256856581/_,_,_?utm_campaign=timwilliams",
+  "status": "full_support"
+ },
+ {
+  "group": "main",
+  "section": "4-leg",
+  "legs": [
+   "Jarrett Allen",
+   "Collin Murray-Boyles",
+   "Charles Bassey",
+   "LaMelo Ball"
+  ],
+  "games": [
+   "CLE@BOS",
+   "NO@TOR",
+   "GS@PHX",
+   "MIN@DEN"
+  ],
+  "p": 0.00037733332336280007,
+  "fair": "+264918",
+  "take": "+317921",
+  "fd_legs": [
+   "+600",
+   "+600",
+   "+750",
+   "+600"
+  ],
+  "fd_product": "+291450",
+  "vs_take": "SHORT",
+  "link": "https://www.gambly.com/deeplink/odds/2/31259021150,31256706945,31256856583,31258177963/_,_,_,_?utm_campaign=timwilliams",
+  "status": "full_support"
+ },
+ {
+  "group": "main",
+  "section": "4-leg",
+  "legs": [
+   "Evan Mobley",
+   "Collin Murray-Boyles",
+   "Charles Bassey",
+   "LaMelo Ball"
+  ],
+  "games": [
+   "CLE@BOS",
+   "NO@TOR",
+   "GS@PHX",
+   "MIN@DEN"
+  ],
+  "p": 0.000340763573962,
+  "fair": "+293359",
+  "take": "+352050",
+  "fd_legs": [
+   "+500",
+   "+600",
+   "+750",
+   "+600"
+  ],
+  "fd_product": "+249800",
+  "vs_take": "SHORT",
+  "link": "https://www.gambly.com/deeplink/odds/2/31259021146,31256706945,31256856583,31258177963/_,_,_,_?utm_campaign=timwilliams",
+  "status": "full_support"
+ },
+ {
+  "group": "main",
+  "section": "4-leg",
+  "legs": [
+   "Jarrett Allen",
+   "Jakob Poeltl",
+   "Charles Bassey",
+   "LaMelo Ball"
+  ],
+  "games": [
+   "CLE@BOS",
+   "NO@TOR",
+   "GS@PHX",
+   "MIN@DEN"
+  ],
+  "p": 0.00033795269684540005,
+  "fair": "+295799",
+  "take": "+354979",
+  "fd_legs": [
+   "+600",
+   "+700",
+   "+750",
+   "+600"
+  ],
+  "fd_product": "+333100",
+  "vs_take": "SHORT",
+  "link": "https://www.gambly.com/deeplink/odds/2/31259021150,31256706937,31256856583,31258177963/_,_,_,_?utm_campaign=timwilliams",
+  "status": "full_support"
+ },
+ {
+  "group": "main",
+  "section": "4-leg",
+  "legs": [
+   "Jarrett Allen",
+   "Collin Murray-Boyles",
+   "Charles Bassey",
+   "Jaden McDaniels"
+  ],
+  "games": [
+   "CLE@BOS",
+   "NO@TOR",
+   "GS@PHX",
+   "MIN@DEN"
+  ],
+  "p": 0.00033035854836320006,
+  "fair": "+302601",
+  "take": "+363142",
+  "fd_legs": [
+   "+600",
+   "+600",
+   "+750",
+   "+800"
+  ],
+  "fd_product": "+374750",
+  "vs_take": "TAKE",
+  "link": "https://www.gambly.com/deeplink/odds/2/31259021150,31256706945,31256856583,31258177974/_,_,_,_?utm_campaign=timwilliams",
+  "status": "full_support"
+ },
+ {
+  "group": "main",
+  "section": "4-leg",
+  "legs": [
+   "Jarrett Allen",
+   "Collin Murray-Boyles",
+   "Brandin Podziemski",
+   "LaMelo Ball"
+  ],
+  "games": [
+   "CLE@BOS",
+   "NO@TOR",
+   "GS@PHX",
+   "MIN@DEN"
+  ],
+  "p": 0.00031721192889680005,
+  "fair": "+315147",
+  "take": "+378196",
+  "fd_legs": [
+   "+600",
+   "+600",
+   "+550",
+   "+600"
+  ],
+  "fd_product": "+222850",
+  "vs_take": "SHORT",
+  "link": "https://www.gambly.com/deeplink/odds/2/31259021150,31256706945,31256856581,31258177963/_,_,_,_?utm_campaign=timwilliams",
+  "status": "full_support"
+ },
+ {
+  "group": "lowtip",
+  "section": "Lower-tip test: 2-leg",
+  "legs": [
+   "Collin Murray-Boyles",
+   "Charles Bassey"
+  ],
+  "games": [
+   "NO@TOR",
+   "GS@PHX"
+  ],
+  "p": 0.01932188,
+  "fair": "+5075",
+  "take": "+6111",
+  "fd_legs": [
+   "+600",
+   "+750"
+  ],
+  "fd_product": "+5850",
+  "vs_take": "SHORT",
+  "link": "https://www.gambly.com/deeplink/odds/2/31256706945,31256856583/_,_?utm_campaign=timwilliams",
+  "status": "full_support"
+ },
+ {
+  "group": "lowtip",
+  "section": "Lower-tip test: 2-leg",
+  "legs": [
+   "Collin Murray-Boyles",
+   "LaMelo Ball"
+  ],
+  "games": [
+   "NO@TOR",
+   "MIN@DEN"
+  ],
+  "p": 0.01801714,
+  "fair": "+5450",
+  "take": "+6560",
+  "fd_legs": [
+   "+600",
+   "+600"
+  ],
+  "fd_product": "+4800",
+  "vs_take": "SHORT",
+  "link": "https://www.gambly.com/deeplink/odds/2/31256706945,31258177963/_,_?utm_campaign=timwilliams",
+  "status": "full_support"
+ },
+ {
+  "group": "lowtip",
+  "section": "Lower-tip test: 2-leg",
+  "legs": [
+   "Jakob Poeltl",
+   "Charles Bassey"
+  ],
+  "games": [
+   "NO@TOR",
+   "GS@PHX"
+  ],
+  "p": 0.01730534,
+  "fair": "+5679",
+  "take": "+6834",
+  "fd_legs": [
+   "+700",
+   "+750"
+  ],
+  "fd_product": "+6700",
+  "vs_take": "SHORT",
+  "link": "https://www.gambly.com/deeplink/odds/2/31256706937,31256856583/_,_?utm_campaign=timwilliams",
+  "status": "full_support"
+ },
+ {
+  "group": "lowtip",
+  "section": "Lower-tip test: 2-leg",
+  "legs": [
+   "Jakob Poeltl",
+   "LaMelo Ball"
+  ],
+  "games": [
+   "NO@TOR",
+   "MIN@DEN"
+  ],
+  "p": 0.016136769999999998,
+  "fair": "+6097",
+  "take": "+7336",
+  "fd_legs": [
+   "+700",
+   "+600"
+  ],
+  "fd_product": "+5500",
+  "vs_take": "SHORT",
+  "link": "https://www.gambly.com/deeplink/odds/2/31256706937,31258177963/_,_?utm_campaign=timwilliams",
+  "status": "full_support"
+ },
+ {
+  "group": "lowtip",
+  "section": "Lower-tip test: 3-leg",
+  "legs": [
+   "Collin Murray-Boyles",
+   "Charles Bassey",
+   "LaMelo Ball"
+  ],
+  "games": [
+   "NO@TOR",
+   "GS@PHX",
+   "MIN@DEN"
+  ],
+  "p": 0.0023746590519999997,
+  "fair": "+42011",
+  "take": "+50434",
+  "fd_legs": [
+   "+600",
+   "+750",
+   "+600"
+  ],
+  "fd_product": "+41550",
+  "vs_take": "SHORT",
+  "link": "https://www.gambly.com/deeplink/odds/2/31256706945,31256856583,31258177963/_,_,_?utm_campaign=timwilliams",
+  "status": "full_support"
+ },
+ {
+  "group": "lowtip",
+  "section": "Lower-tip test: 3-leg",
+  "legs": [
+   "Jakob Poeltl",
+   "Charles Bassey",
+   "LaMelo Ball"
+  ],
+  "games": [
+   "NO@TOR",
+   "GS@PHX",
+   "MIN@DEN"
+  ],
+  "p": 0.002126826286,
+  "fair": "+46918",
+  "take": "+56322",
+  "fd_legs": [
+   "+700",
+   "+750",
+   "+600"
+  ],
+  "fd_product": "+47500",
+  "vs_take": "SHORT",
+  "link": "https://www.gambly.com/deeplink/odds/2/31256706937,31256856583,31258177963/_,_,_?utm_campaign=timwilliams",
+  "status": "full_support"
+ },
+ {
+  "group": "lowtip",
+  "section": "Lower-tip test: 3-leg",
+  "legs": [
+   "Collin Murray-Boyles",
+   "Brandin Podziemski",
+   "Jaden McDaniels"
+  ],
+  "games": [
+   "NO@TOR",
+   "GS@PHX",
+   "MIN@DEN"
+  ],
+  "p": 0.001747776928,
+  "fair": "+57116",
+  "take": "+68559",
+  "fd_legs": [
+   "+600",
+   "+550",
+   "+800"
+  ],
+  "fd_product": "+40850",
+  "vs_take": "SHORT",
+  "link": "https://www.gambly.com/deeplink/odds/2/31256706945,31256856581,31258177974/_,_,_?utm_campaign=timwilliams",
+  "status": "full_support"
+ },
+ {
+  "group": "lowtip",
+  "section": "Lower-tip test: 3-leg",
+  "legs": [
+   "Jakob Poeltl",
+   "Brandin Podziemski",
+   "Jaden McDaniels"
+  ],
+  "games": [
+   "NO@TOR",
+   "GS@PHX",
+   "MIN@DEN"
+  ],
+  "p": 0.001565369104,
+  "fair": "+63783",
+  "take": "+76559",
+  "fd_legs": [
+   "+700",
+   "+550",
+   "+800"
+  ],
+  "fd_product": "+46700",
+  "vs_take": "SHORT",
+  "link": "https://www.gambly.com/deeplink/odds/2/31256706937,31256856581,31258177974/_,_,_?utm_campaign=timwilliams",
+  "status": "full_support"
+ }
+]

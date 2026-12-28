@@ -1,4 +1,10 @@
 {
- "DEN": {"five": ["Jamal Murray", "Christian Braun", "Cameron Johnson", "Derrick Jones Jr.", "Nikola Jokic"]},
- "MIN": {"five": ["LaMelo Ball", "Ayo Dosunmu", "Cody Williams", "Jaden McDaniels", "Rudy Gobert"]}
+ "NO": {"five": ["Jeremiah Fears", "Jalen Green", "Michael Porter Jr.", "Zion Williamson", "DeAndre Jordan"]},
+ "TOR": {"five": ["Immanuel Quickley", "Ja'Kobe Walter", "RJ Barrett", "Collin Murray-Boyles", "Jakob Poeltl"]},
+ "CLE": {"five": ["James Harden", "Donovan Mitchell", "Sam Merrill", "Evan Mobley", "Jarrett Allen"]},
+ "BOS": {"five": ["Derrick White", "Jordan Walsh", "Jayson Tatum", "Paul George", "Neemias Queta"]},
+ "GS": {"five": ["Brandin Podziemski", "Malevy Leons", "Gui Santos", "Yaxel Lendeborg", "Charles Bassey"]},
+ "PHX": {"five": ["Dejounte Murray", "Devin Booker", "Ryan Dunn", "Miles Bridges", "Khaman Maluach"]},
+ "MIN": {"five": ["LaMelo Ball", "Ayo Dosunmu", "Jaden McDaniels", "Trey Lyles", "Rudy Gobert"]},
+ "DEN": {"five": ["Jamal Murray", "Christian Braun", "Cameron Johnson", "Derrick Jones Jr.", "Nikola Jokic"]}
 }

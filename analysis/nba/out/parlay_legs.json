@@ -3,11 +3,11 @@
  "sport": "NBA",
  "legs": [
   {
-   "player": "Michael Porter Jr.",
+   "player": "Jeremiah Fears",
    "team": "NO",
    "game": "NO @ TOR",
    "market": "3+ threes",
-   "p": 0.655,
+   "p": 0.101,
    "note": "82 starts"
   },
   {
@@ -19,11 +19,11 @@
    "note": "55 starts"
   },
   {
-   "player": "Jeremiah Fears",
+   "player": "Michael Porter Jr.",
    "team": "NO",
    "game": "NO @ TOR",
    "market": "3+ threes",
-   "p": 0.101,
+   "p": 0.655,
    "note": "82 starts"
   },
   {
@@ -33,6 +33,14 @@
    "market": "3+ threes",
    "p": 0.545,
    "note": "98 starts"
+  },
+  {
+   "player": "Ja'Kobe Walter",
+   "team": "TOR",
+   "game": "NO @ TOR",
+   "market": "3+ threes",
+   "p": 0.398,
+   "note": "42 starts"
   },
   {
    "player": "RJ Barrett",
@@ -51,12 +59,12 @@
    "note": "34 starts"
   },
   {
-   "player": "Evan Mobley",
+   "player": "James Harden",
    "team": "CLE",
    "game": "CLE @ BOS",
    "market": "3+ threes",
-   "p": 0.214,
-   "note": "84 starts"
+   "p": 0.619,
+   "note": "100 starts"
   },
   {
    "player": "Donovan Mitchell",
@@ -67,14 +75,6 @@
    "note": "101 starts"
   },
   {
-   "player": "James Harden",
-   "team": "CLE",
-   "game": "CLE @ BOS",
-   "market": "3+ threes",
-   "p": 0.619,
-   "note": "100 starts"
-  },
-  {
    "player": "Sam Merrill",
    "team": "CLE",
    "game": "CLE @ BOS",
@@ -83,12 +83,28 @@
    "note": "49 starts"
   },
   {
+   "player": "Evan Mobley",
+   "team": "CLE",
+   "game": "CLE @ BOS",
+   "market": "3+ threes",
+   "p": 0.214,
+   "note": "84 starts"
+  },
+  {
    "player": "Derrick White",
    "team": "BOS",
    "game": "CLE @ BOS",
    "market": "3+ threes",
    "p": 0.419,
    "note": "107 starts"
+  },
+  {
+   "player": "Jordan Walsh",
+   "team": "BOS",
+   "game": "CLE @ BOS",
+   "market": "3+ threes",
+   "p": 0.121,
+   "note": "47 starts"
   },
   {
    "player": "Jayson Tatum",
@@ -105,14 +121,6 @@
    "market": "3+ threes",
    "p": 0.522,
    "note": "63 starts"
-  },
-  {
-   "player": "Jordan Walsh",
-   "team": "BOS",
-   "game": "CLE @ BOS",
-   "market": "3+ threes",
-   "p": 0.121,
-   "note": "47 starts"
   },
   {
    "player": "Neemias Queta",
@@ -147,22 +155,6 @@
    "note": "32 starts"
   },
   {
-   "player": "Devin Booker",
-   "team": "PHX",
-   "game": "GS @ PHX",
-   "market": "3+ threes",
-   "p": 0.294,
-   "note": "98 starts"
-  },
-  {
-   "player": "Miles Bridges",
-   "team": "PHX",
-   "game": "GS @ PHX",
-   "market": "3+ threes",
-   "p": 0.294,
-   "note": "108 starts"
-  },
-  {
    "player": "Dejounte Murray",
    "team": "PHX",
    "game": "GS @ PHX",
@@ -171,12 +163,28 @@
    "note": "29 starts"
   },
   {
-   "player": "Collin Gillespie",
+   "player": "Devin Booker",
    "team": "PHX",
    "game": "GS @ PHX",
    "market": "3+ threes",
-   "p": 0.603,
-   "note": "63 starts"
+   "p": 0.294,
+   "note": "98 starts"
+  },
+  {
+   "player": "Ryan Dunn",
+   "team": "PHX",
+   "game": "GS @ PHX",
+   "market": "3+ threes",
+   "p": 0.036,
+   "note": "20 starts"
+  },
+  {
+   "player": "Miles Bridges",
+   "team": "PHX",
+   "game": "GS @ PHX",
+   "market": "3+ threes",
+   "p": 0.294,
+   "note": "108 starts"
   },
   {
    "player": "LaMelo Ball",
@@ -193,14 +201,6 @@
    "market": "3+ threes",
    "p": 0.387,
    "note": "48 starts"
-  },
-  {
-   "player": "Cody Williams",
-   "team": "MIN",
-   "game": "MIN @ DEN",
-   "market": "3+ threes",
-   "p": 0.023,
-   "note": "42 starts"
   },
   {
    "player": "Jaden McDaniels",

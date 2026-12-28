@@ -1,0 +1,118 @@
+[
+ {
+  "legs": [
+   "Jarrett Allen",
+   "Charles Bassey"
+  ],
+  "p": 0.020943020000000003,
+  "fair": "+4675",
+  "take": "+5630",
+  "fd": "+5850",
+  "ratio": 1.2461096900000002,
+  "tag": "VALUE",
+  "link": "https://www.gambly.com/deeplink/odds/2/31259021150,31256856583/_,_?utm_campaign=timwilliams",
+  "status": "full_support"
+ },
+ {
+  "legs": [
+   "Jarrett Allen",
+   "Jakob Poeltl"
+  ],
+  "p": 0.02086357,
+  "fair": "+4693",
+  "take": "+5652",
+  "fd": "+5500",
+  "ratio": 1.16835992,
+  "tag": "FAIR",
+  "link": "https://www.gambly.com/deeplink/odds/2/31259021150,31256706937/_,_?utm_campaign=timwilliams",
+  "status": "full_support"
+ },
+ {
+  "legs": [
+   "Jakob Poeltl",
+   "Charles Bassey"
+  ],
+  "p": 0.01730534,
+  "fair": "+5679",
+  "take": "+6834",
+  "fd": "+6700",
+  "ratio": 1.17676312,
+  "tag": "FAIR",
+  "link": "https://www.gambly.com/deeplink/odds/2/31256706937,31256856583/_,_?utm_campaign=timwilliams",
+  "status": "full_support"
+ },
+ {
+  "legs": [
+   "Jarrett Allen",
+   "Nikola Jokic"
+  ],
+  "p": 0.027283130000000003,
+  "fair": "+3565",
+  "take": "+4298",
+  "fd": "+3890",
+  "ratio": 1.088596887,
+  "tag": "FAIR",
+  "link": "https://www.gambly.com/deeplink/odds/2/31259021150,31257957948/_,_?utm_campaign=timwilliams",
+  "status": "full_support"
+ },
+ {
+  "legs": [
+   "Jarrett Allen",
+   "Jakob Poeltl",
+   "Charles Bassey"
+  ],
+  "p": 0.0027498185260000003,
+  "fair": "+36266",
+  "take": "+43539",
+  "fd": "+47500",
+  "ratio": 1.3089136183760002,
+  "tag": "VALUE",
+  "link": "https://www.gambly.com/deeplink/odds/2/31259021150,31256706937,31256856583/_,_,_?utm_campaign=timwilliams",
+  "status": "full_support"
+ },
+ {
+  "legs": [
+   "Jarrett Allen",
+   "Collin Murray-Boyles",
+   "Charles Bassey"
+  ],
+  "p": 0.0030702467320000005,
+  "fair": "+32471",
+  "take": "+38985",
+  "fd": "+41550",
+  "ratio": 1.278757763878,
+  "tag": "VALUE",
+  "link": "https://www.gambly.com/deeplink/odds/2/31259021150,31256706945,31256856583/_,_,_?utm_campaign=timwilliams",
+  "status": "full_support"
+ },
+ {
+  "legs": [
+   "Jarrett Allen",
+   "Charles Bassey",
+   "Nikola Jokic"
+  ],
+  "p": 0.0035959165340000003,
+  "fair": "+27709",
+  "take": "+33271",
+  "fd": "+33815",
+  "ratio": 1.2195550925061003,
+  "tag": "VALUE",
+  "link": "https://www.gambly.com/deeplink/odds/2/31259021150,31256856583,31257957948/_,_,_?utm_campaign=timwilliams",
+  "status": "full_support"
+ },
+ {
+  "legs": [
+   "Jarrett Allen",
+   "Jakob Poeltl",
+   "Nikola Jokic"
+  ],
+  "p": 0.003582274969,
+  "fair": "+27815",
+  "take": "+33398",
+  "fd": "+31820",
+  "ratio": 1.1434621701047998,
+  "tag": "FAIR",
+  "link": "https://www.gambly.com/deeplink/odds/2/31259021150,31256706937,31257957948/_,_,_?utm_campaign=timwilliams",
+  "status": "full_support"
+ }
+]
