@@ -17,3 +17,4 @@
 - CHA@MIA settlement: FanDuel first paid Klay, then REVERSED (Tim 8:20 PM). Larsson was the first basket. Override removed; grade Larsson.
 - IND@DEN: Tim says "Jokic cashed" (~8:15 PM 12/27): Jokic first basket +400 WON. Stake $2, paid $10 (+$8).
 - MIN@GS (Tim ~8:45 PM): LaMelo Ball FB +500 $5 WON, returned $30 (+$25). Kuminga $5 LOST (-$5). High-stakes game net +$20.
+- 12/27 ~8:55 PM: PLACED 2-leg FB parlay Jaylen Brown (PHI@LAC +700) + Austin Reaves (MEM@LAL +470), $1, about +4460. Link https://www.gambly.com/deeplink/odds/2/31077586755,31047271763/_,_?utm_campaign=timwilliams
