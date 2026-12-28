@@ -51,3 +51,4 @@ Balance snapshots from Tim's FanDuel screenshots. Newest at the bottom. Deposits
 - 12/27 6:22 PM (screenshot): FanDuel $136.36 (+$74.68 since 11:35 AM). Tailed FB wins: Klay Thompson CHA@MIA +900 $5 (returned $50), Mikal Bridges BKN@NY +750 $5 (returned $42.50). Losses: another $5 BKN@NY straight, a $0.10 MEM@LAL bet, 2-leg Bam+Reaves, 4-leg Bam+Clingan+LaMelo+Kessler (parlay stakes not visible). Open: LaMelo +500 $5, Kuminga +700 $5 (MIN@GS).
 - 12/27 ~8:20 PM: FanDuel REVERSED the Klay Thompson FB payout ($50 taken back; Larsson was first). Klay = LOST -$5. Jokic FB IND@DEN +400 $2 WON (returned $10).
 - 12/27 ~8:35 PM (Tim): FanDuel balance $80.10 (after Klay reversal; MIN@GS LaMelo/Kuminga $5 each open).
+- 12/27 (Tim slip, 8:40 PM): Evan Mobley FB WSH@CLE +480 \$5 WON, returned \$29 (+\$24), placed 5:34 PM (tailed). Earlier note of an unknown lost \$5 straight may be this slip; confirm.
