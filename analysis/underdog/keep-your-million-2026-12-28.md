@@ -35,3 +35,5 @@ DET -7, total 50.5. Our % = recency-weighted hit rate vs line, pulled halfway to
   215/g allowed, DET -7 may run late. Split $1,375 Over / $1,125 Under.
 - Passed: Nabers U74.5 (Mooney out adds targets, 6/10), J. Williams 64.5 (5/10), St. Brown 68.5 (last 5 2/5, ribs),
   McCarthy pass O224.5 (last 5 2/5), Goff rush 2.5 (kneels).
+
+## Tim balance update (~8:00 PM): $650 (not $2,500). Skattebo OVER 44.5: $380 Over / $270 Under (58%).
