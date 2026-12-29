@@ -63,3 +63,4 @@ Balance snapshots from Tim's FanDuel screenshots. Newest at the bottom. Deposits
 - Gillespie PTS+AST (Bet Protect+, $1.03 each): 20+ +240, 25+ +800
 - Cornell +15.5 -102 $1 (CBB, 10 PM)
 - FB total $33 (over the $20/day cap); all bets about $39.15
+- 12/28 NO@TOR: Poeltl FB +700 $5 WON $40 (settled on FD; ESPN agrees: 10-ft hook 10:42 Q1). Murray-Boyles/Quickley straights and MB/Quickley pairs LOST.
