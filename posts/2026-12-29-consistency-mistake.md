@@ -1,4 +1,4 @@
-# Consistency rule mistake, real example (Tue 12/29) - HOLD FOR TIM'S GO
+# Consistency rule mistake, real example (Tue 12/29) - SCHEDULED (Tim: "Go", 12/29)
 
 Built 12/29 ~8 AM ET by the drt agent from Jarvis (Tim: "Can we make content about this today?").
 Real account (Tim's 50K eval), so NOT scheduled until Tim says go. Companion to prop stages Part 3 (Thu 12/31):
@@ -36,3 +36,15 @@ No "Comment SKOOL" (lesson reel, not a trade reel).
 | Personal TikTok 59764 | 45 min after the DRT TikTok | |
 | Instagram 68887 reel | 7:30 PM | 12:30 PM = series Part 1 |
 | Facebook page 993318963868124 reel | 8:15 PM | 5:00 PM = series Part 1 |
+
+## Scheduled 12/29 ~8:25 AM ET (Tim's go: "Go", dollar amounts kept in TikTok captions)
+Media md5 re-checked: hosted URL = local reel-music.mp4 (686622b5...). Exact captions from caps.json. All 4 confirmed in list_schedules.
+TikTok settings (both): PUBLIC_TO_EVERYONE, isAiGenerated true, branded content off, your brand off, comments/duet/stitch on.
+No clash with series Part 1 (TikTok 7 AM, IG 12:30 PM, FB 5 PM).
+| Platform | Time ET | Schedule id | Submission id |
+|---|---|---|---|
+| DRT TikTok 58063 | Tue 12/29 12:00 PM | 9401592 | b771fb0a-656e-49dc-a487-2e14459c55e2 |
+| Personal TikTok 59764 | Tue 12/29 12:45 PM | 9401629 | 6fe08970-93a8-4823-96d3-21de06516a09 |
+| Instagram 68887 reel | Tue 12/29 7:30 PM | 9401630 | d39384bf-05ff-4d5f-8621-d641918d0d57 |
+| Facebook page 993318963868124 reel | Tue 12/29 8:15 PM | 9401632 | b252bb08-c3f0-4bcd-9b41-f228f1103de3 |
+Credits after scheduling: 3,329.
