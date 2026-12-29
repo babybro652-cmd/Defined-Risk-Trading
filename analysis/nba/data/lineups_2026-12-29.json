@@ -1,0 +1,164 @@
+{
+ "CHI": {
+  "five": [
+   "Josh Giddey",
+   "Norman Powell",
+   "Isaac Okoro",
+   "Matas Buzelis",
+   "Nic Claxton"
+  ]
+ },
+ "ATL": {
+  "five": [
+   "Kingston Flemings",
+   "Nickeil Alexander-Walker",
+   "Dyson Daniels",
+   "Luguentz Dort",
+   "Onyeka Okongwu"
+  ]
+ },
+ "LAC": {
+  "five": [
+   "Keaton Wagler",
+   "Brandon Ingram",
+   "Max Strus",
+   "Aaron Gordon",
+   "Brook Lopez"
+  ]
+ },
+ "IND": {
+  "five": [
+   "Andrew Nembhard",
+   "Aaron Nesmith",
+   "Kelly Oubre Jr.",
+   "Pascal Siakam",
+   "Ivica Zubac"
+  ]
+ },
+ "ORL": {
+  "five": [
+   "Jalen Suggs",
+   "Desmond Bane",
+   "Tristan da Silva",
+   "Wendell Carter Jr.",
+   "Nikola Vucevic"
+  ]
+ },
+ "CHA": {
+  "five": [
+   "Dennis Schroder",
+   "Grayson Allen",
+   "Brandon Miller",
+   "Naz Reid",
+   "Moussa Diabate"
+  ]
+ },
+ "MIA": {
+  "five": [
+   "Davion Mitchell",
+   "Klay Thompson",
+   "Pelle Larsson",
+   "Giannis Antetokounmpo",
+   "Bam Adebayo"
+  ]
+ },
+ "DAL": {
+  "five": [
+   "Cooper Flagg",
+   "Caleb Martin",
+   "Zaccharie Risacher",
+   "Morez Johnson Jr.",
+   "Daniel Gafford"
+  ]
+ },
+ "MIL": {
+  "five": [
+   "Brayden Burries",
+   "Tyler Herro",
+   "AJ Green",
+   "Pete Nance",
+   "Kel'el Ware"
+  ]
+ },
+ "OKC": {
+  "five": [
+   "Shai Gilgeous-Alexander",
+   "Jared McCain",
+   "Kenrich Williams",
+   "Alex Caruso",
+   "Isaiah Hartenstein"
+  ]
+ },
+ "SA": {
+  "five": [
+   "Dylan Harper",
+   "Stephon Castle",
+   "Julian Champagnie",
+   "Devin Vassell",
+   "Victor Wembanyama"
+  ]
+ },
+ "MEM": {
+  "five": [
+   "Cam Spencer",
+   "Cedric Coward",
+   "Jaylen Wells",
+   "Cameron Boozer",
+   "Zach Edey"
+  ]
+ },
+ "BKN": {
+  "five": [
+   "Mikel Brown Jr.",
+   "Trey Murphy III",
+   "Danny Wolf",
+   "Julius Randle",
+   "Day'Ron Sharpe"
+  ]
+ },
+ "POR": {
+  "five": [
+   "Ja Morant",
+   "Jayson Kent",
+   "Toumani Camara",
+   "Deni Avdija",
+   "Donovan Clingan"
+  ]
+ },
+ "PHI": {
+  "five": [
+   "Tyrese Maxey",
+   "VJ Edgecombe",
+   "LeBron James",
+   "Dominick Barlow",
+   "Joel Embiid"
+  ]
+ },
+ "SAC": {
+  "five": [
+   "Darius Acuff Jr.",
+   "Zach LaVine",
+   "De'Andre Hunter",
+   "Precious Achiuwa",
+   "Domantas Sabonis"
+  ]
+ },
+ "HOU": {
+  "five": [
+   "Fred VanVleet",
+   "Amen Thompson",
+   "Kevin Durant",
+   "Jabari Smith Jr.",
+   "Alperen Sengun"
+  ]
+ },
+ "LAL": {
+  "five": [
+   "Luka Doncic",
+   "Austin Reaves",
+   "Matisse Thybulle",
+   "Jake LaRavia",
+   "Walker Kessler"
+  ]
+ }
+}

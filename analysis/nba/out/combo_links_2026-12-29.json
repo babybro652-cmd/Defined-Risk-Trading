@@ -1,0 +1,1151 @@
+[
+ {
+  "group": "main",
+  "section": "2-leg",
+  "legs": [
+   "Victor Wembanyama",
+   "Bam Adebayo"
+  ],
+  "games": [
+   "SA@MEM",
+   "MIA@DAL"
+  ],
+  "p": 0.049598920000000005,
+  "fair": "+1916",
+  "take": "+2319",
+  "fd_legs": [
+   "+400",
+   "+480"
+  ],
+  "fd_product": "+2800",
+  "vs_take": "TAKE",
+  "link": "https://www.gambly.com/deeplink/odds/2/31318574165,31313141752/_,_?utm_campaign=timwilliams",
+  "status": "full_support"
+ },
+ {
+  "group": "main",
+  "section": "2-leg",
+  "legs": [
+   "Victor Wembanyama",
+   "Giannis Antetokounmpo"
+  ],
+  "games": [
+   "SA@MEM",
+   "MIA@DAL"
+  ],
+  "p": 0.029403920000000004,
+  "fair": "+3301",
+  "take": "+3981",
+  "fd_legs": [
+   "+400",
+   "+500"
+  ],
+  "fd_product": "+2900",
+  "vs_take": "SHORT",
+  "link": "https://www.gambly.com/deeplink/odds/2/31318574165,31313141755/_,_?utm_campaign=timwilliams",
+  "status": "full_support"
+ },
+ {
+  "group": "main",
+  "section": "2-leg",
+  "legs": [
+   "Devin Vassell",
+   "Bam Adebayo"
+  ],
+  "games": [
+   "SA@MEM",
+   "MIA@DAL"
+  ],
+  "p": 0.02400433,
+  "fair": "+4066",
+  "take": "+4899",
+  "fd_legs": [
+   "+750",
+   "+480"
+  ],
+  "fd_product": "+4830",
+  "vs_take": "SHORT",
+  "link": "https://www.gambly.com/deeplink/odds/2/31318574169,31313141752/_,_?utm_campaign=timwilliams",
+  "status": "full_support"
+ },
+ {
+  "group": "main",
+  "section": "2-leg",
+  "legs": [
+   "Devin Vassell",
+   "Giannis Antetokounmpo"
+  ],
+  "games": [
+   "SA@MEM",
+   "MIA@DAL"
+  ],
+  "p": 0.014230580000000001,
+  "fair": "+6927",
+  "take": "+8333",
+  "fd_legs": [
+   "+750",
+   "+500"
+  ],
+  "fd_product": "+5000",
+  "vs_take": "SHORT",
+  "link": "https://www.gambly.com/deeplink/odds/2/31318574169,31313141755/_,_?utm_campaign=timwilliams",
+  "status": "full_support"
+ },
+ {
+  "group": "main",
+  "section": "3-leg",
+  "legs": [
+   "Victor Wembanyama",
+   "Bam Adebayo",
+   "Kel'el Ware"
+  ],
+  "games": [
+   "SA@MEM",
+   "MIA@DAL",
+   "MIL@OKC"
+  ],
+  "p": 0.007201763184,
+  "fair": "+13785",
+  "take": "+16563",
+  "fd_legs": [
+   "+400",
+   "+480",
+   "+650"
+  ],
+  "fd_product": "+21650",
+  "vs_take": "TAKE",
+  "link": "https://www.gambly.com/deeplink/odds/2/31318574165,31313141752,31314573400/_,_,_?utm_campaign=timwilliams",
+  "status": "full_support"
+ },
+ {
+  "group": "main",
+  "section": "3-leg",
+  "legs": [
+   "Victor Wembanyama",
+   "Bam Adebayo",
+   "Brayden Burries"
+  ],
+  "games": [
+   "SA@MEM",
+   "MIA@DAL",
+   "MIL@OKC"
+  ],
+  "p": 0.006492498628,
+  "fair": "+15302",
+  "take": "+18383",
+  "fd_legs": [
+   "+400",
+   "+480",
+   "+650"
+  ],
+  "fd_product": "+21650",
+  "vs_take": "TAKE",
+  "link": "https://www.gambly.com/deeplink/odds/2/31318574165,31313141752,31425013005/_,_,_?utm_campaign=timwilliams",
+  "status": "full_support"
+ },
+ {
+  "group": "main",
+  "section": "3-leg",
+  "legs": [
+   "Victor Wembanyama",
+   "Giannis Antetokounmpo",
+   "Kel'el Ware"
+  ],
+  "games": [
+   "SA@MEM",
+   "MIA@DAL",
+   "MIL@OKC"
+  ],
+  "p": 0.004269449184000001,
+  "fair": "+23322",
+  "take": "+28007",
+  "fd_legs": [
+   "+400",
+   "+500",
+   "+650"
+  ],
+  "fd_product": "+22400",
+  "vs_take": "SHORT",
+  "link": "https://www.gambly.com/deeplink/odds/2/31318574165,31313141755,31314573400/_,_,_?utm_campaign=timwilliams",
+  "status": "full_support"
+ },
+ {
+  "group": "main",
+  "section": "3-leg",
+  "legs": [
+   "Devin Vassell",
+   "Bam Adebayo",
+   "Kel'el Ware"
+  ],
+  "games": [
+   "SA@MEM",
+   "MIA@DAL",
+   "MIL@OKC"
+  ],
+  "p": 0.0034854287160000002,
+  "fair": "+28591",
+  "take": "+34329",
+  "fd_legs": [
+   "+750",
+   "+480",
+   "+650"
+  ],
+  "fd_product": "+36875",
+  "vs_take": "TAKE",
+  "link": "https://www.gambly.com/deeplink/odds/2/31318574169,31313141752,31314573400/_,_,_?utm_campaign=timwilliams",
+  "status": "full_support"
+ },
+ {
+  "group": "main",
+  "section": "4-leg",
+  "legs": [
+   "Victor Wembanyama",
+   "Bam Adebayo",
+   "Kel'el Ware",
+   "Joel Embiid"
+  ],
+  "games": [
+   "SA@MEM",
+   "MIA@DAL",
+   "MIL@OKC",
+   "PHI@SAC"
+  ],
+  "p": 0.0009700775008848,
+  "fair": "+102985",
+  "take": "+123601",
+  "fd_legs": [
+   "+400",
+   "+480",
+   "+650",
+   "+500"
+  ],
+  "fd_product": "+130400",
+  "vs_take": "TAKE",
+  "link": "https://www.gambly.com/deeplink/odds/2/31318574165,31313141752,31314573400,31368513637/_,_,_,_?utm_campaign=timwilliams",
+  "status": "full_support"
+ },
+ {
+  "group": "main",
+  "section": "4-leg",
+  "legs": [
+   "Victor Wembanyama",
+   "Bam Adebayo",
+   "Kel'el Ware",
+   "Tyrese Maxey"
+  ],
+  "games": [
+   "SA@MEM",
+   "MIA@DAL",
+   "MIL@OKC",
+   "PHI@SAC"
+  ],
+  "p": 0.0008922984584975999,
+  "fair": "+111970",
+  "take": "+134384",
+  "fd_legs": [
+   "+400",
+   "+480",
+   "+650",
+   "+430"
+  ],
+  "fd_product": "+115175",
+  "vs_take": "SHORT",
+  "link": "https://www.gambly.com/deeplink/odds/2/31318574165,31313141752,31314573400,31368513645/_,_,_,_?utm_campaign=timwilliams",
+  "status": "full_support"
+ },
+ {
+  "group": "main",
+  "section": "4-leg",
+  "legs": [
+   "Victor Wembanyama",
+   "Bam Adebayo",
+   "Brayden Burries",
+   "Joel Embiid"
+  ],
+  "games": [
+   "SA@MEM",
+   "MIA@DAL",
+   "MIL@OKC",
+   "PHI@SAC"
+  ],
+  "p": 0.0008745395651915999,
+  "fair": "+114246",
+  "take": "+137115",
+  "fd_legs": [
+   "+400",
+   "+480",
+   "+650",
+   "+500"
+  ],
+  "fd_product": "+130400",
+  "vs_take": "SHORT",
+  "link": "https://www.gambly.com/deeplink/odds/2/31318574165,31313141752,31425013005,31368513637/_,_,_,_?utm_campaign=timwilliams",
+  "status": "full_support"
+ },
+ {
+  "group": "main",
+  "section": "4-leg",
+  "legs": [
+   "Victor Wembanyama",
+   "Giannis Antetokounmpo",
+   "Kel'el Ware",
+   "Joel Embiid"
+  ],
+  "games": [
+   "SA@MEM",
+   "MIA@DAL",
+   "MIL@OKC",
+   "PHI@SAC"
+  ],
+  "p": 0.0005750948050848001,
+  "fair": "+173784",
+  "take": "+208561",
+  "fd_legs": [
+   "+400",
+   "+500",
+   "+650",
+   "+500"
+  ],
+  "fd_product": "+134900",
+  "vs_take": "SHORT",
+  "link": "https://www.gambly.com/deeplink/odds/2/31318574165,31313141755,31314573400,31368513637/_,_,_,_?utm_campaign=timwilliams",
+  "status": "full_support"
+ },
+ {
+  "group": "main",
+  "section": "4-leg",
+  "legs": [
+   "Devin Vassell",
+   "Bam Adebayo",
+   "Kel'el Ware",
+   "Joel Embiid"
+  ],
+  "games": [
+   "SA@MEM",
+   "MIA@DAL",
+   "MIL@OKC",
+   "PHI@SAC"
+  ],
+  "p": 0.0004694872480452,
+  "fair": "+212898",
+  "take": "+255498",
+  "fd_legs": [
+   "+750",
+   "+480",
+   "+650",
+   "+500"
+  ],
+  "fd_product": "+221750",
+  "vs_take": "SHORT",
+  "link": "https://www.gambly.com/deeplink/odds/2/31318574169,31313141752,31314573400,31368513637/_,_,_,_?utm_campaign=timwilliams",
+  "status": "full_support"
+ },
+ {
+  "group": "tip60",
+  "section": "Tip 60%+ test: 2-leg",
+  "legs": [
+   "Victor Wembanyama",
+   "Bam Adebayo"
+  ],
+  "games": [
+   "SA@MEM",
+   "MIA@DAL"
+  ],
+  "p": 0.049598920000000005,
+  "fair": "+1916",
+  "take": "+2319",
+  "fd_legs": [
+   "+400",
+   "+480"
+  ],
+  "fd_product": "+2800",
+  "vs_take": "TAKE",
+  "link": "https://www.gambly.com/deeplink/odds/2/31318574165,31313141752/_,_?utm_campaign=timwilliams",
+  "status": "full_support"
+ },
+ {
+  "group": "tip60",
+  "section": "Tip 60%+ test: 2-leg",
+  "legs": [
+   "Victor Wembanyama",
+   "Kel'el Ware"
+  ],
+  "games": [
+   "SA@MEM",
+   "MIL@OKC"
+  ],
+  "p": 0.03351216,
+  "fair": "+2884",
+  "take": "+3481",
+  "fd_legs": [
+   "+400",
+   "+650"
+  ],
+  "fd_product": "+3650",
+  "vs_take": "TAKE",
+  "link": "https://www.gambly.com/deeplink/odds/2/31318574165,31314573400/_,_?utm_campaign=timwilliams",
+  "status": "full_support"
+ },
+ {
+  "group": "tip60",
+  "section": "Tip 60%+ test: 2-leg",
+  "legs": [
+   "Bam Adebayo",
+   "Joel Embiid"
+  ],
+  "games": [
+   "MIA@DAL",
+   "PHI@SAC"
+  ],
+  "p": 0.02894703,
+  "fair": "+3355",
+  "take": "+4046",
+  "fd_legs": [
+   "+480",
+   "+500"
+  ],
+  "fd_product": "+3380",
+  "vs_take": "SHORT",
+  "link": "https://www.gambly.com/deeplink/odds/2/31313141752,31368513637/_,_?utm_campaign=timwilliams",
+  "status": "full_support"
+ },
+ {
+  "group": "tip60",
+  "section": "Tip 60%+ test: 2-leg",
+  "legs": [
+   "Kel'el Ware",
+   "Desmond Bane"
+  ],
+  "games": [
+   "MIL@OKC",
+   "ORL@CHA"
+  ],
+  "p": 0.0183678,
+  "fair": "+5344",
+  "take": "+6433",
+  "fd_legs": [
+   "+650",
+   "+470"
+  ],
+  "fd_product": "+4175",
+  "vs_take": "SHORT",
+  "link": "https://www.gambly.com/deeplink/odds/2/31314573400,31313685141/_,_?utm_campaign=timwilliams",
+  "status": "full_support"
+ },
+ {
+  "group": "tip60",
+  "section": "Tip 60%+ test: 3-leg",
+  "legs": [
+   "Victor Wembanyama",
+   "Bam Adebayo",
+   "Kel'el Ware"
+  ],
+  "games": [
+   "SA@MEM",
+   "MIA@DAL",
+   "MIL@OKC"
+  ],
+  "p": 0.007201763184,
+  "fair": "+13785",
+  "take": "+16563",
+  "fd_legs": [
+   "+400",
+   "+480",
+   "+650"
+  ],
+  "fd_product": "+21650",
+  "vs_take": "TAKE",
+  "link": "https://www.gambly.com/deeplink/odds/2/31318574165,31313141752,31314573400/_,_,_?utm_campaign=timwilliams",
+  "status": "full_support"
+ },
+ {
+  "group": "tip60",
+  "section": "Tip 60%+ test: 3-leg",
+  "legs": [
+   "Victor Wembanyama",
+   "Bam Adebayo",
+   "Joel Embiid"
+  ],
+  "games": [
+   "SA@MEM",
+   "MIA@DAL",
+   "PHI@SAC"
+  ],
+  "p": 0.006680974524,
+  "fair": "+14868",
+  "take": "+17861",
+  "fd_legs": [
+   "+400",
+   "+480",
+   "+500"
+  ],
+  "fd_product": "+17300",
+  "vs_take": "SHORT",
+  "link": "https://www.gambly.com/deeplink/odds/2/31318574165,31313141752,31368513637/_,_,_?utm_campaign=timwilliams",
+  "status": "full_support"
+ },
+ {
+  "group": "tip60",
+  "section": "Tip 60%+ test: 3-leg",
+  "legs": [
+   "Kel'el Ware",
+   "Joel Embiid",
+   "Desmond Bane"
+  ],
+  "games": [
+   "MIL@OKC",
+   "PHI@SAC",
+   "ORL@CHA"
+  ],
+  "p": 0.0024741426599999995,
+  "fair": "+40318",
+  "take": "+48402",
+  "fd_legs": [
+   "+650",
+   "+500",
+   "+470"
+  ],
+  "fd_product": "+25550",
+  "vs_take": "SHORT",
+  "link": "https://www.gambly.com/deeplink/odds/2/31314573400,31368513637,31313685141/_,_,_?utm_campaign=timwilliams",
+  "status": "full_support"
+ },
+ {
+  "group": "tip60",
+  "section": "Tip 60%+ test: 3-leg",
+  "legs": [
+   "Giannis Antetokounmpo",
+   "Brayden Burries",
+   "Desmond Bane"
+  ],
+  "games": [
+   "MIA@DAL",
+   "MIL@OKC",
+   "ORL@CHA"
+  ],
+  "p": 0.00210959749,
+  "fair": "+47302",
+  "take": "+56783",
+  "fd_legs": [
+   "+500",
+   "+650",
+   "+470"
+  ],
+  "fd_product": "+25550",
+  "vs_take": "SHORT",
+  "link": "https://www.gambly.com/deeplink/odds/2/31313141755,31425013005,31313685141/_,_,_?utm_campaign=timwilliams",
+  "status": "full_support"
+ },
+ {
+  "group": "tip60",
+  "section": "Tip 60%+ test: 4-leg",
+  "legs": [
+   "Victor Wembanyama",
+   "Bam Adebayo",
+   "Kel'el Ware",
+   "Joel Embiid"
+  ],
+  "games": [
+   "SA@MEM",
+   "MIA@DAL",
+   "MIL@OKC",
+   "PHI@SAC"
+  ],
+  "p": 0.0009700775008848,
+  "fair": "+102985",
+  "take": "+123601",
+  "fd_legs": [
+   "+400",
+   "+480",
+   "+650",
+   "+500"
+  ],
+  "fd_product": "+130400",
+  "vs_take": "TAKE",
+  "link": "https://www.gambly.com/deeplink/odds/2/31318574165,31313141752,31314573400,31368513637/_,_,_,_?utm_campaign=timwilliams",
+  "status": "full_support"
+ },
+ {
+  "group": "tip60",
+  "section": "Tip 60%+ test: 4-leg",
+  "legs": [
+   "Victor Wembanyama",
+   "Bam Adebayo",
+   "Kel'el Ware",
+   "Desmond Bane"
+  ],
+  "games": [
+   "SA@MEM",
+   "MIA@DAL",
+   "MIL@OKC",
+   "ORL@CHA"
+  ],
+  "p": 0.000911023042776,
+  "fair": "+109667",
+  "take": "+131620",
+  "fd_legs": [
+   "+400",
+   "+480",
+   "+650",
+   "+470"
+  ],
+  "fd_product": "+123875",
+  "vs_take": "SHORT",
+  "link": "https://www.gambly.com/deeplink/odds/2/31318574165,31313141752,31314573400,31313685141/_,_,_,_?utm_campaign=timwilliams",
+  "status": "full_support"
+ },
+ {
+  "group": "tip60",
+  "section": "Tip 60%+ test: 4-leg",
+  "legs": [
+   "Giannis Antetokounmpo",
+   "Brayden Burries",
+   "Joel Embiid",
+   "Desmond Bane"
+  ],
+  "games": [
+   "MIA@DAL",
+   "MIL@OKC",
+   "PHI@SAC",
+   "ORL@CHA"
+  ],
+  "p": 0.000284162781903,
+  "fair": "+351811",
+  "take": "+422193",
+  "fd_legs": [
+   "+500",
+   "+650",
+   "+500",
+   "+470"
+  ],
+  "fd_product": "+153800",
+  "vs_take": "SHORT",
+  "link": "https://www.gambly.com/deeplink/odds/2/31313141755,31425013005,31368513637,31313685141/_,_,_,_?utm_campaign=timwilliams",
+  "status": "full_support"
+ },
+ {
+  "group": "tip60",
+  "section": "Tip 60%+ test: 4-leg",
+  "legs": [
+   "Giannis Antetokounmpo",
+   "Brayden Burries",
+   "Tyrese Maxey",
+   "Wendell Carter Jr."
+  ],
+  "games": [
+   "MIA@DAL",
+   "MIL@OKC",
+   "PHI@SAC",
+   "ORL@CHA"
+  ],
+  "p": 0.00026013938610660003,
+  "fair": "+384309",
+  "take": "+461191",
+  "fd_legs": [
+   "+500",
+   "+650",
+   "+430",
+   "+700"
+  ],
+  "fd_product": "+190700",
+  "vs_take": "SHORT",
+  "link": "https://www.gambly.com/deeplink/odds/2/31313141755,31425013005,31368513645,31313685146/_,_,_,_?utm_campaign=timwilliams",
+  "status": "full_support"
+ },
+ {
+  "group": "lowtip",
+  "section": "Lower-tip test: 2-leg",
+  "legs": [
+   "Luka Doncic",
+   "Norman Powell"
+  ],
+  "games": [
+   "HOU@LAL",
+   "CHI@ATL"
+  ],
+  "p": 0.03200365,
+  "fair": "+3025",
+  "take": "+3650",
+  "fd_legs": [
+   "+410",
+   "+550"
+  ],
+  "fd_product": "+3215",
+  "vs_take": "SHORT",
+  "link": "https://www.gambly.com/deeplink/odds/2/31340354611,31308657405/_,_?utm_campaign=timwilliams",
+  "status": "full_support"
+ },
+ {
+  "group": "lowtip",
+  "section": "Lower-tip test: 2-leg",
+  "legs": [
+   "Luka Doncic",
+   "Donovan Clingan"
+  ],
+  "games": [
+   "HOU@LAL",
+   "BKN@POR"
+  ],
+  "p": 0.0291214,
+  "fair": "+3334",
+  "take": "+4021",
+  "fd_legs": [
+   "+410",
+   "+750"
+  ],
+  "fd_product": "+4235",
+  "vs_take": "TAKE",
+  "link": "https://www.gambly.com/deeplink/odds/2/31340354611,31336865439/_,_?utm_campaign=timwilliams",
+  "status": "full_support"
+ },
+ {
+  "group": "lowtip",
+  "section": "Lower-tip test: 2-leg",
+  "legs": [
+   "Norman Powell",
+   "Brook Lopez"
+  ],
+  "games": [
+   "CHI@ATL",
+   "LAC@IND"
+  ],
+  "p": 0.01836275,
+  "fair": "+5346",
+  "take": "+6435",
+  "fd_legs": [
+   "+550",
+   "+800"
+  ],
+  "fd_product": "+5750",
+  "vs_take": "SHORT",
+  "link": "https://www.gambly.com/deeplink/odds/2/31308657405,31374463232/_,_?utm_campaign=timwilliams",
+  "status": "full_support"
+ },
+ {
+  "group": "lowtip",
+  "section": "Lower-tip test: 2-leg",
+  "legs": [
+   "Nic Claxton",
+   "Donovan Clingan"
+  ],
+  "games": [
+   "CHI@ATL",
+   "BKN@POR"
+  ],
+  "p": 0.01674992,
+  "fair": "+5870",
+  "take": "+7064",
+  "fd_legs": [
+   "+800",
+   "+750"
+  ],
+  "fd_product": "+7550",
+  "vs_take": "TAKE",
+  "link": "https://www.gambly.com/deeplink/odds/2/31308657410,31336865439/_,_?utm_campaign=timwilliams",
+  "status": "full_support"
+ },
+ {
+  "group": "lowtip",
+  "section": "Lower-tip test: 3-leg",
+  "legs": [
+   "Luka Doncic",
+   "Norman Powell",
+   "Donovan Clingan"
+  ],
+  "games": [
+   "HOU@LAL",
+   "CHI@ATL",
+   "BKN@POR"
+  ],
+  "p": 0.00436529786,
+  "fair": "+22808",
+  "take": "+27390",
+  "fd_legs": [
+   "+410",
+   "+550",
+   "+750"
+  ],
+  "fd_product": "+28077",
+  "vs_take": "TAKE",
+  "link": "https://www.gambly.com/deeplink/odds/2/31340354611,31308657405,31336865439/_,_,_?utm_campaign=timwilliams",
+  "status": "full_support"
+ },
+ {
+  "group": "lowtip",
+  "section": "Lower-tip test: 3-leg",
+  "legs": [
+   "Luka Doncic",
+   "Norman Powell",
+   "Brook Lopez"
+  ],
+  "games": [
+   "HOU@LAL",
+   "CHI@ATL",
+   "LAC@IND"
+  ],
+  "p": 0.0039204471250000004,
+  "fair": "+25407",
+  "take": "+30509",
+  "fd_legs": [
+   "+410",
+   "+550",
+   "+800"
+  ],
+  "fd_product": "+29735",
+  "vs_take": "SHORT",
+  "link": "https://www.gambly.com/deeplink/odds/2/31340354611,31308657405,31374463232/_,_,_?utm_campaign=timwilliams",
+  "status": "full_support"
+ },
+ {
+  "group": "lowtip",
+  "section": "Lower-tip test: 3-leg",
+  "legs": [
+   "Nic Claxton",
+   "Donovan Clingan",
+   "Brook Lopez"
+  ],
+  "games": [
+   "CHI@ATL",
+   "BKN@POR",
+   "LAC@IND"
+  ],
+  "p": 0.0020518652,
+  "fair": "+48636",
+  "take": "+58383",
+  "fd_legs": [
+   "+800",
+   "+750",
+   "+800"
+  ],
+  "fd_product": "+68750",
+  "vs_take": "TAKE",
+  "link": "https://www.gambly.com/deeplink/odds/2/31308657410,31336865439,31374463232/_,_,_?utm_campaign=timwilliams",
+  "status": "full_support"
+ },
+ {
+  "group": "lowtip",
+  "section": "Lower-tip test: 3-leg",
+  "legs": [
+   "Austin Reaves",
+   "Nic Claxton",
+   "Deni Avdija"
+  ],
+  "games": [
+   "HOU@LAL",
+   "CHI@ATL",
+   "BKN@POR"
+  ],
+  "p": 0.0017547063920000001,
+  "fair": "+56890",
+  "take": "+68288",
+  "fd_legs": [
+   "+500",
+   "+800",
+   "+550"
+  ],
+  "fd_product": "+35000",
+  "vs_take": "SHORT",
+  "link": "https://www.gambly.com/deeplink/odds/2/31340354619,31308657410,31336865436/_,_,_?utm_campaign=timwilliams",
+  "status": "full_support"
+ },
+ {
+  "group": "lowtip",
+  "section": "Lower-tip test: 4-leg",
+  "legs": [
+   "Luka Doncic",
+   "Norman Powell",
+   "Donovan Clingan",
+   "Brook Lopez"
+  ],
+  "games": [
+   "HOU@LAL",
+   "CHI@ATL",
+   "BKN@POR",
+   "LAC@IND"
+  ],
+  "p": 0.00053474898785,
+  "fair": "+186904",
+  "take": "+224304",
+  "fd_legs": [
+   "+410",
+   "+550",
+   "+750",
+   "+800"
+  ],
+  "fd_product": "+253498",
+  "vs_take": "TAKE",
+  "link": "https://www.gambly.com/deeplink/odds/2/31340354611,31308657405,31336865439,31374463232/_,_,_,_?utm_campaign=timwilliams",
+  "status": "full_support"
+ },
+ {
+  "group": "lowtip",
+  "section": "Lower-tip test: 4-leg",
+  "legs": [
+   "Luka Doncic",
+   "Norman Powell",
+   "Donovan Clingan",
+   "Brandon Ingram"
+  ],
+  "games": [
+   "HOU@LAL",
+   "CHI@ATL",
+   "BKN@POR",
+   "LAC@IND"
+  ],
+  "p": 0.000501136194328,
+  "fair": "+199447",
+  "take": "+239356",
+  "fd_legs": [
+   "+410",
+   "+550",
+   "+750",
+   "+600"
+  ],
+  "fd_product": "+197142",
+  "vs_take": "SHORT",
+  "link": "https://www.gambly.com/deeplink/odds/2/31340354611,31308657405,31336865439,31315786099/_,_,_,_?utm_campaign=timwilliams",
+  "status": "full_support"
+ },
+ {
+  "group": "lowtip",
+  "section": "Lower-tip test: 4-leg",
+  "legs": [
+   "Austin Reaves",
+   "Nic Claxton",
+   "Deni Avdija",
+   "Brook Lopez"
+  ],
+  "games": [
+   "HOU@LAL",
+   "CHI@ATL",
+   "BKN@POR",
+   "LAC@IND"
+  ],
+  "p": 0.00021495153302,
+  "fair": "+465121",
+  "take": "+558165",
+  "fd_legs": [
+   "+500",
+   "+800",
+   "+550",
+   "+800"
+  ],
+  "fd_product": "+315800",
+  "vs_take": "SHORT",
+  "link": "https://www.gambly.com/deeplink/odds/2/31340354619,31308657410,31336865436,31374463232/_,_,_,_?utm_campaign=timwilliams",
+  "status": "full_support"
+ },
+ {
+  "group": "lowtip",
+  "section": "Lower-tip test: 4-leg",
+  "legs": [
+   "Austin Reaves",
+   "Nic Claxton",
+   "Deni Avdija",
+   "Brandon Ingram"
+  ],
+  "games": [
+   "HOU@LAL",
+   "CHI@ATL",
+   "BKN@POR",
+   "LAC@IND"
+  ],
+  "p": 0.00020144029380160001,
+  "fair": "+496325",
+  "take": "+595610",
+  "fd_legs": [
+   "+500",
+   "+800",
+   "+550",
+   "+600"
+  ],
+  "fd_product": "+245600",
+  "vs_take": "SHORT",
+  "link": "https://www.gambly.com/deeplink/odds/2/31340354619,31308657410,31336865436,31315786099/_,_,_,_?utm_campaign=timwilliams",
+  "status": "full_support"
+ },
+ {
+  "group": "tip65mix",
+  "section": "Tip 65 mix test: 2-leg (65%+ tip leg + other game #1 at 16%+)",
+  "legs": [
+   "Victor Wembanyama",
+   "Bam Adebayo"
+  ],
+  "games": [
+   "SA@MEM",
+   "MIA@DAL"
+  ],
+  "p": 0.049598920000000005,
+  "fair": "+1916",
+  "take": "+2319",
+  "fd_legs": [
+   "+400",
+   "+480"
+  ],
+  "fd_product": "+2800",
+  "vs_take": "TAKE",
+  "link": "https://www.gambly.com/deeplink/odds/2/31318574165,31313141752/_,_?utm_campaign=timwilliams",
+  "status": "full_support"
+ },
+ {
+  "group": "tip65mix",
+  "section": "Tip 65 mix test: 2-leg (65%+ tip leg + other game #1 at 16%+)",
+  "legs": [
+   "Giannis Antetokounmpo",
+   "Victor Wembanyama"
+  ],
+  "games": [
+   "MIA@DAL",
+   "SA@MEM"
+  ],
+  "p": 0.029403920000000004,
+  "fair": "+3301",
+  "take": "+3981",
+  "fd_legs": [
+   "+500",
+   "+400"
+  ],
+  "fd_product": "+2900",
+  "vs_take": "SHORT",
+  "link": "https://www.gambly.com/deeplink/odds/2/31313141755,31318574165/_,_?utm_campaign=timwilliams",
+  "status": "full_support"
+ },
+ {
+  "group": "tip65mix",
+  "section": "Tip 65 mix test: 2-leg (65%+ tip leg + other game #1 at 16%+)",
+  "legs": [
+   "Giannis Antetokounmpo",
+   "Luka Doncic"
+  ],
+  "games": [
+   "MIA@DAL",
+   "HOU@LAL"
+  ],
+  "p": 0.027199900000000003,
+  "fair": "+3576",
+  "take": "+4312",
+  "fd_legs": [
+   "+500",
+   "+410"
+  ],
+  "fd_product": "+2960",
+  "vs_take": "SHORT",
+  "link": "https://www.gambly.com/deeplink/odds/2/31313141755,31340354611/_,_?utm_campaign=timwilliams",
+  "status": "full_support"
+ },
+ {
+  "group": "tip65mix",
+  "section": "Tip 65 mix test: 2-leg (65%+ tip leg + other game #1 at 16%+)",
+  "legs": [
+   "Devin Vassell",
+   "Bam Adebayo"
+  ],
+  "games": [
+   "SA@MEM",
+   "MIA@DAL"
+  ],
+  "p": 0.02400433,
+  "fair": "+4066",
+  "take": "+4899",
+  "fd_legs": [
+   "+750",
+   "+480"
+  ],
+  "fd_product": "+4830",
+  "vs_take": "SHORT",
+  "link": "https://www.gambly.com/deeplink/odds/2/31318574169,31313141752/_,_?utm_campaign=timwilliams",
+  "status": "full_support"
+ },
+ {
+  "group": "tip65pair",
+  "section": "Tip 65 pair test: 2-leg (two 65%+ tip teams)",
+  "legs": [
+   "Victor Wembanyama",
+   "Bam Adebayo"
+  ],
+  "games": [
+   "SA@MEM",
+   "MIA@DAL"
+  ],
+  "p": 0.049598920000000005,
+  "fair": "+1916",
+  "take": "+2319",
+  "fd_legs": [
+   "+400",
+   "+480"
+  ],
+  "fd_product": "+2800",
+  "vs_take": "TAKE",
+  "link": "https://www.gambly.com/deeplink/odds/2/31318574165,31313141752/_,_?utm_campaign=timwilliams",
+  "status": "full_support"
+ },
+ {
+  "group": "tip65pair",
+  "section": "Tip 65 pair test: 2-leg (two 65%+ tip teams)",
+  "legs": [
+   "Victor Wembanyama",
+   "Giannis Antetokounmpo"
+  ],
+  "games": [
+   "SA@MEM",
+   "MIA@DAL"
+  ],
+  "p": 0.029403920000000004,
+  "fair": "+3301",
+  "take": "+3981",
+  "fd_legs": [
+   "+400",
+   "+500"
+  ],
+  "fd_product": "+2900",
+  "vs_take": "SHORT",
+  "link": "https://www.gambly.com/deeplink/odds/2/31318574165,31313141755/_,_?utm_campaign=timwilliams",
+  "status": "full_support"
+ },
+ {
+  "group": "tip65pair",
+  "section": "Tip 65 pair test: 2-leg (two 65%+ tip teams)",
+  "legs": [
+   "Devin Vassell",
+   "Bam Adebayo"
+  ],
+  "games": [
+   "SA@MEM",
+   "MIA@DAL"
+  ],
+  "p": 0.02400433,
+  "fair": "+4066",
+  "take": "+4899",
+  "fd_legs": [
+   "+750",
+   "+480"
+  ],
+  "fd_product": "+4830",
+  "vs_take": "SHORT",
+  "link": "https://www.gambly.com/deeplink/odds/2/31318574169,31313141752/_,_?utm_campaign=timwilliams",
+  "status": "full_support"
+ },
+ {
+  "group": "tip65pair",
+  "section": "Tip 65 pair test: 2-leg (two 65%+ tip teams)",
+  "legs": [
+   "Devin Vassell",
+   "Giannis Antetokounmpo"
+  ],
+  "games": [
+   "SA@MEM",
+   "MIA@DAL"
+  ],
+  "p": 0.014230580000000001,
+  "fair": "+6927",
+  "take": "+8333",
+  "fd_legs": [
+   "+750",
+   "+500"
+  ],
+  "fd_product": "+5000",
+  "vs_take": "SHORT",
+  "link": "https://www.gambly.com/deeplink/odds/2/31318574169,31313141755/_,_?utm_campaign=timwilliams",
+  "status": "full_support"
+ }
+]

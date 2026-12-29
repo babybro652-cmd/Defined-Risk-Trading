@@ -1,0 +1,1447 @@
+{
+ "combos_fb_2026-12-29": [
+  {
+   "section": "2-leg",
+   "legs": [
+    {
+     "label": "Victor Wembanyama",
+     "game": "SA@MEM",
+     "p": 0.2308,
+     "tm": "SA",
+     "tip": 73
+    },
+    {
+     "label": "Bam Adebayo",
+     "game": "MIA@DAL",
+     "p": 0.2149,
+     "tm": "MIA",
+     "tip": 65
+    }
+   ],
+   "p": 0.049598920000000005,
+   "fair": "+1916",
+   "take": "+2319",
+   "group": "main"
+  },
+  {
+   "section": "2-leg",
+   "legs": [
+    {
+     "label": "Victor Wembanyama",
+     "game": "SA@MEM",
+     "p": 0.2308,
+     "tm": "SA",
+     "tip": 73
+    },
+    {
+     "label": "Giannis Antetokounmpo",
+     "game": "MIA@DAL",
+     "p": 0.1274,
+     "tm": "MIA",
+     "tip": 65
+    }
+   ],
+   "p": 0.029403920000000004,
+   "fair": "+3301",
+   "take": "+3981",
+   "group": "main"
+  },
+  {
+   "section": "2-leg",
+   "legs": [
+    {
+     "label": "Devin Vassell",
+     "game": "SA@MEM",
+     "p": 0.1117,
+     "tm": "SA",
+     "tip": 73
+    },
+    {
+     "label": "Bam Adebayo",
+     "game": "MIA@DAL",
+     "p": 0.2149,
+     "tm": "MIA",
+     "tip": 65
+    }
+   ],
+   "p": 0.02400433,
+   "fair": "+4066",
+   "take": "+4899",
+   "group": "main"
+  },
+  {
+   "section": "2-leg",
+   "legs": [
+    {
+     "label": "Devin Vassell",
+     "game": "SA@MEM",
+     "p": 0.1117,
+     "tm": "SA",
+     "tip": 73
+    },
+    {
+     "label": "Giannis Antetokounmpo",
+     "game": "MIA@DAL",
+     "p": 0.1274,
+     "tm": "MIA",
+     "tip": 65
+    }
+   ],
+   "p": 0.014230580000000001,
+   "fair": "+6927",
+   "take": "+8333",
+   "group": "main"
+  },
+  {
+   "section": "3-leg",
+   "legs": [
+    {
+     "label": "Victor Wembanyama",
+     "game": "SA@MEM",
+     "p": 0.2308,
+     "tm": "SA",
+     "tip": 73
+    },
+    {
+     "label": "Bam Adebayo",
+     "game": "MIA@DAL",
+     "p": 0.2149,
+     "tm": "MIA",
+     "tip": 65
+    },
+    {
+     "label": "Kel'el Ware",
+     "game": "MIL@OKC",
+     "p": 0.1452,
+     "tm": "MIL",
+     "tip": 64
+    }
+   ],
+   "p": 0.007201763184,
+   "fair": "+13785",
+   "take": "+16563",
+   "group": "main"
+  },
+  {
+   "section": "3-leg",
+   "legs": [
+    {
+     "label": "Victor Wembanyama",
+     "game": "SA@MEM",
+     "p": 0.2308,
+     "tm": "SA",
+     "tip": 73
+    },
+    {
+     "label": "Bam Adebayo",
+     "game": "MIA@DAL",
+     "p": 0.2149,
+     "tm": "MIA",
+     "tip": 65
+    },
+    {
+     "label": "Brayden Burries",
+     "game": "MIL@OKC",
+     "p": 0.1309,
+     "tm": "MIL",
+     "tip": 64
+    }
+   ],
+   "p": 0.006492498628,
+   "fair": "+15302",
+   "take": "+18383",
+   "group": "main"
+  },
+  {
+   "section": "3-leg",
+   "legs": [
+    {
+     "label": "Victor Wembanyama",
+     "game": "SA@MEM",
+     "p": 0.2308,
+     "tm": "SA",
+     "tip": 73
+    },
+    {
+     "label": "Giannis Antetokounmpo",
+     "game": "MIA@DAL",
+     "p": 0.1274,
+     "tm": "MIA",
+     "tip": 65
+    },
+    {
+     "label": "Kel'el Ware",
+     "game": "MIL@OKC",
+     "p": 0.1452,
+     "tm": "MIL",
+     "tip": 64
+    }
+   ],
+   "p": 0.004269449184000001,
+   "fair": "+23322",
+   "take": "+28007",
+   "group": "main"
+  },
+  {
+   "section": "3-leg",
+   "legs": [
+    {
+     "label": "Devin Vassell",
+     "game": "SA@MEM",
+     "p": 0.1117,
+     "tm": "SA",
+     "tip": 73
+    },
+    {
+     "label": "Bam Adebayo",
+     "game": "MIA@DAL",
+     "p": 0.2149,
+     "tm": "MIA",
+     "tip": 65
+    },
+    {
+     "label": "Kel'el Ware",
+     "game": "MIL@OKC",
+     "p": 0.1452,
+     "tm": "MIL",
+     "tip": 64
+    }
+   ],
+   "p": 0.0034854287160000002,
+   "fair": "+28591",
+   "take": "+34329",
+   "group": "main"
+  },
+  {
+   "section": "4-leg",
+   "legs": [
+    {
+     "label": "Victor Wembanyama",
+     "game": "SA@MEM",
+     "p": 0.2308,
+     "tm": "SA",
+     "tip": 73
+    },
+    {
+     "label": "Bam Adebayo",
+     "game": "MIA@DAL",
+     "p": 0.2149,
+     "tm": "MIA",
+     "tip": 65
+    },
+    {
+     "label": "Kel'el Ware",
+     "game": "MIL@OKC",
+     "p": 0.1452,
+     "tm": "MIL",
+     "tip": 64
+    },
+    {
+     "label": "Joel Embiid",
+     "game": "PHI@SAC",
+     "p": 0.1347,
+     "tm": "PHI",
+     "tip": 61
+    }
+   ],
+   "p": 0.0009700775008848,
+   "fair": "+102985",
+   "take": "+123601",
+   "group": "main"
+  },
+  {
+   "section": "4-leg",
+   "legs": [
+    {
+     "label": "Victor Wembanyama",
+     "game": "SA@MEM",
+     "p": 0.2308,
+     "tm": "SA",
+     "tip": 73
+    },
+    {
+     "label": "Bam Adebayo",
+     "game": "MIA@DAL",
+     "p": 0.2149,
+     "tm": "MIA",
+     "tip": 65
+    },
+    {
+     "label": "Kel'el Ware",
+     "game": "MIL@OKC",
+     "p": 0.1452,
+     "tm": "MIL",
+     "tip": 64
+    },
+    {
+     "label": "Tyrese Maxey",
+     "game": "PHI@SAC",
+     "p": 0.1239,
+     "tm": "PHI",
+     "tip": 61
+    }
+   ],
+   "p": 0.0008922984584975999,
+   "fair": "+111970",
+   "take": "+134384",
+   "group": "main"
+  },
+  {
+   "section": "4-leg",
+   "legs": [
+    {
+     "label": "Victor Wembanyama",
+     "game": "SA@MEM",
+     "p": 0.2308,
+     "tm": "SA",
+     "tip": 73
+    },
+    {
+     "label": "Bam Adebayo",
+     "game": "MIA@DAL",
+     "p": 0.2149,
+     "tm": "MIA",
+     "tip": 65
+    },
+    {
+     "label": "Brayden Burries",
+     "game": "MIL@OKC",
+     "p": 0.1309,
+     "tm": "MIL",
+     "tip": 64
+    },
+    {
+     "label": "Joel Embiid",
+     "game": "PHI@SAC",
+     "p": 0.1347,
+     "tm": "PHI",
+     "tip": 61
+    }
+   ],
+   "p": 0.0008745395651915999,
+   "fair": "+114246",
+   "take": "+137115",
+   "group": "main"
+  },
+  {
+   "section": "4-leg",
+   "legs": [
+    {
+     "label": "Victor Wembanyama",
+     "game": "SA@MEM",
+     "p": 0.2308,
+     "tm": "SA",
+     "tip": 73
+    },
+    {
+     "label": "Giannis Antetokounmpo",
+     "game": "MIA@DAL",
+     "p": 0.1274,
+     "tm": "MIA",
+     "tip": 65
+    },
+    {
+     "label": "Kel'el Ware",
+     "game": "MIL@OKC",
+     "p": 0.1452,
+     "tm": "MIL",
+     "tip": 64
+    },
+    {
+     "label": "Joel Embiid",
+     "game": "PHI@SAC",
+     "p": 0.1347,
+     "tm": "PHI",
+     "tip": 61
+    }
+   ],
+   "p": 0.0005750948050848001,
+   "fair": "+173784",
+   "take": "+208561",
+   "group": "main"
+  },
+  {
+   "section": "4-leg",
+   "legs": [
+    {
+     "label": "Devin Vassell",
+     "game": "SA@MEM",
+     "p": 0.1117,
+     "tm": "SA",
+     "tip": 73
+    },
+    {
+     "label": "Bam Adebayo",
+     "game": "MIA@DAL",
+     "p": 0.2149,
+     "tm": "MIA",
+     "tip": 65
+    },
+    {
+     "label": "Kel'el Ware",
+     "game": "MIL@OKC",
+     "p": 0.1452,
+     "tm": "MIL",
+     "tip": 64
+    },
+    {
+     "label": "Joel Embiid",
+     "game": "PHI@SAC",
+     "p": 0.1347,
+     "tm": "PHI",
+     "tip": 61
+    }
+   ],
+   "p": 0.0004694872480452,
+   "fair": "+212898",
+   "take": "+255498",
+   "group": "main"
+  }
+ ],
+ "combos_method_2026-12-29": [
+  {
+   "section": "2-leg",
+   "legs": [
+    {
+     "label": "Luka Doncic - Other",
+     "game": "HOU@LAL",
+     "p": 0.11105882108732149,
+     "tm": null,
+     "tip": null
+    },
+    {
+     "label": "Bam Adebayo - Other",
+     "game": "MIA@DAL",
+     "p": 0.1045959597759537,
+     "tm": null,
+     "tip": null
+    }
+   ],
+   "p": 0.011616303983214317,
+   "fair": "+8509",
+   "take": "+10230",
+   "group": "method"
+  },
+  {
+   "section": "2-leg",
+   "legs": [
+    {
+     "label": "Luka Doncic - Other",
+     "game": "HOU@LAL",
+     "p": 0.11105882108732149,
+     "tm": null,
+     "tip": null
+    },
+    {
+     "label": "Victor Wembanyama - Dunk",
+     "game": "SA@MEM",
+     "p": 0.08858890479169138,
+     "tm": null,
+     "tip": null
+    }
+   ],
+   "p": 0.00983857932758221,
+   "fair": "+10064",
+   "take": "+12097",
+   "group": "method"
+  },
+  {
+   "section": "2-leg",
+   "legs": [
+    {
+     "label": "Bam Adebayo - Other",
+     "game": "MIA@DAL",
+     "p": 0.1045959597759537,
+     "tm": null,
+     "tip": null
+    },
+    {
+     "label": "Victor Wembanyama - Dunk",
+     "game": "SA@MEM",
+     "p": 0.08858890479169138,
+     "tm": null,
+     "tip": null
+    }
+   ],
+   "p": 0.009266041522187544,
+   "fair": "+10692",
+   "take": "+12851",
+   "group": "method"
+  },
+  {
+   "section": "2-leg",
+   "legs": [
+    {
+     "label": "Luka Doncic - Other",
+     "game": "HOU@LAL",
+     "p": 0.11105882108732149,
+     "tm": null,
+     "tip": null
+    },
+    {
+     "label": "Klay Thompson - Three Point FG",
+     "game": "MIA@DAL",
+     "p": 0.07068173283477426,
+     "tm": null,
+     "tip": null
+    }
+   ],
+   "p": 0.007849829921039051,
+   "fair": "+12639",
+   "take": "+15187",
+   "group": "method"
+  },
+  {
+   "section": "2-leg",
+   "legs": [
+    {
+     "label": "Kevin Durant - Other",
+     "game": "HOU@LAL",
+     "p": 0.07148038422864832,
+     "tm": null,
+     "tip": null
+    },
+    {
+     "label": "Bam Adebayo - Other",
+     "game": "MIA@DAL",
+     "p": 0.1045959597759537,
+     "tm": null,
+     "tip": null
+    }
+   ],
+   "p": 0.007476559393549415,
+   "fair": "+13275",
+   "take": "+15950",
+   "group": "method"
+  },
+  {
+   "section": "2-leg",
+   "legs": [
+    {
+     "label": "Luka Doncic - Other",
+     "game": "HOU@LAL",
+     "p": 0.11105882108732149,
+     "tm": null,
+     "tip": null
+    },
+    {
+     "label": "Devin Vassell - Three Point FG",
+     "game": "SA@MEM",
+     "p": 0.051341462325850774,
+     "tm": null,
+     "tip": null
+    }
+   ],
+   "p": 0.005701922278808118,
+   "fair": "+17438",
+   "take": "+20946",
+   "group": "method"
+  }
+ ],
+ "combos_fbtest_2026-12-29": [
+  {
+   "section": "Tip 60%+ test: 2-leg",
+   "legs": [
+    {
+     "label": "Victor Wembanyama",
+     "game": "SA@MEM",
+     "p": 0.2308,
+     "tm": "SA",
+     "tip": 73
+    },
+    {
+     "label": "Bam Adebayo",
+     "game": "MIA@DAL",
+     "p": 0.2149,
+     "tm": "MIA",
+     "tip": 65
+    }
+   ],
+   "p": 0.049598920000000005,
+   "fair": "+1916",
+   "take": "+2319",
+   "group": "tip60"
+  },
+  {
+   "section": "Tip 60%+ test: 2-leg",
+   "legs": [
+    {
+     "label": "Victor Wembanyama",
+     "game": "SA@MEM",
+     "p": 0.2308,
+     "tm": "SA",
+     "tip": 73
+    },
+    {
+     "label": "Kel'el Ware",
+     "game": "MIL@OKC",
+     "p": 0.1452,
+     "tm": "MIL",
+     "tip": 64
+    }
+   ],
+   "p": 0.03351216,
+   "fair": "+2884",
+   "take": "+3481",
+   "group": "tip60"
+  },
+  {
+   "section": "Tip 60%+ test: 2-leg",
+   "legs": [
+    {
+     "label": "Bam Adebayo",
+     "game": "MIA@DAL",
+     "p": 0.2149,
+     "tm": "MIA",
+     "tip": 65
+    },
+    {
+     "label": "Joel Embiid",
+     "game": "PHI@SAC",
+     "p": 0.1347,
+     "tm": "PHI",
+     "tip": 61
+    }
+   ],
+   "p": 0.02894703,
+   "fair": "+3355",
+   "take": "+4046",
+   "group": "tip60"
+  },
+  {
+   "section": "Tip 60%+ test: 2-leg",
+   "legs": [
+    {
+     "label": "Kel'el Ware",
+     "game": "MIL@OKC",
+     "p": 0.1452,
+     "tm": "MIL",
+     "tip": 64
+    },
+    {
+     "label": "Desmond Bane",
+     "game": "ORL@CHA",
+     "p": 0.1265,
+     "tm": "ORL",
+     "tip": 60
+    }
+   ],
+   "p": 0.0183678,
+   "fair": "+5344",
+   "take": "+6433",
+   "group": "tip60"
+  },
+  {
+   "section": "Tip 60%+ test: 3-leg",
+   "legs": [
+    {
+     "label": "Victor Wembanyama",
+     "game": "SA@MEM",
+     "p": 0.2308,
+     "tm": "SA",
+     "tip": 73
+    },
+    {
+     "label": "Bam Adebayo",
+     "game": "MIA@DAL",
+     "p": 0.2149,
+     "tm": "MIA",
+     "tip": 65
+    },
+    {
+     "label": "Kel'el Ware",
+     "game": "MIL@OKC",
+     "p": 0.1452,
+     "tm": "MIL",
+     "tip": 64
+    }
+   ],
+   "p": 0.007201763184,
+   "fair": "+13785",
+   "take": "+16563",
+   "group": "tip60"
+  },
+  {
+   "section": "Tip 60%+ test: 3-leg",
+   "legs": [
+    {
+     "label": "Victor Wembanyama",
+     "game": "SA@MEM",
+     "p": 0.2308,
+     "tm": "SA",
+     "tip": 73
+    },
+    {
+     "label": "Bam Adebayo",
+     "game": "MIA@DAL",
+     "p": 0.2149,
+     "tm": "MIA",
+     "tip": 65
+    },
+    {
+     "label": "Joel Embiid",
+     "game": "PHI@SAC",
+     "p": 0.1347,
+     "tm": "PHI",
+     "tip": 61
+    }
+   ],
+   "p": 0.006680974524,
+   "fair": "+14868",
+   "take": "+17861",
+   "group": "tip60"
+  },
+  {
+   "section": "Tip 60%+ test: 3-leg",
+   "legs": [
+    {
+     "label": "Kel'el Ware",
+     "game": "MIL@OKC",
+     "p": 0.1452,
+     "tm": "MIL",
+     "tip": 64
+    },
+    {
+     "label": "Joel Embiid",
+     "game": "PHI@SAC",
+     "p": 0.1347,
+     "tm": "PHI",
+     "tip": 61
+    },
+    {
+     "label": "Desmond Bane",
+     "game": "ORL@CHA",
+     "p": 0.1265,
+     "tm": "ORL",
+     "tip": 60
+    }
+   ],
+   "p": 0.0024741426599999995,
+   "fair": "+40318",
+   "take": "+48402",
+   "group": "tip60"
+  },
+  {
+   "section": "Tip 60%+ test: 3-leg",
+   "legs": [
+    {
+     "label": "Giannis Antetokounmpo",
+     "game": "MIA@DAL",
+     "p": 0.1274,
+     "tm": "MIA",
+     "tip": 65
+    },
+    {
+     "label": "Brayden Burries",
+     "game": "MIL@OKC",
+     "p": 0.1309,
+     "tm": "MIL",
+     "tip": 64
+    },
+    {
+     "label": "Desmond Bane",
+     "game": "ORL@CHA",
+     "p": 0.1265,
+     "tm": "ORL",
+     "tip": 60
+    }
+   ],
+   "p": 0.00210959749,
+   "fair": "+47302",
+   "take": "+56783",
+   "group": "tip60"
+  },
+  {
+   "section": "Tip 60%+ test: 4-leg",
+   "legs": [
+    {
+     "label": "Victor Wembanyama",
+     "game": "SA@MEM",
+     "p": 0.2308,
+     "tm": "SA",
+     "tip": 73
+    },
+    {
+     "label": "Bam Adebayo",
+     "game": "MIA@DAL",
+     "p": 0.2149,
+     "tm": "MIA",
+     "tip": 65
+    },
+    {
+     "label": "Kel'el Ware",
+     "game": "MIL@OKC",
+     "p": 0.1452,
+     "tm": "MIL",
+     "tip": 64
+    },
+    {
+     "label": "Joel Embiid",
+     "game": "PHI@SAC",
+     "p": 0.1347,
+     "tm": "PHI",
+     "tip": 61
+    }
+   ],
+   "p": 0.0009700775008848,
+   "fair": "+102985",
+   "take": "+123601",
+   "group": "tip60"
+  },
+  {
+   "section": "Tip 60%+ test: 4-leg",
+   "legs": [
+    {
+     "label": "Victor Wembanyama",
+     "game": "SA@MEM",
+     "p": 0.2308,
+     "tm": "SA",
+     "tip": 73
+    },
+    {
+     "label": "Bam Adebayo",
+     "game": "MIA@DAL",
+     "p": 0.2149,
+     "tm": "MIA",
+     "tip": 65
+    },
+    {
+     "label": "Kel'el Ware",
+     "game": "MIL@OKC",
+     "p": 0.1452,
+     "tm": "MIL",
+     "tip": 64
+    },
+    {
+     "label": "Desmond Bane",
+     "game": "ORL@CHA",
+     "p": 0.1265,
+     "tm": "ORL",
+     "tip": 60
+    }
+   ],
+   "p": 0.000911023042776,
+   "fair": "+109667",
+   "take": "+131620",
+   "group": "tip60"
+  },
+  {
+   "section": "Tip 60%+ test: 4-leg",
+   "legs": [
+    {
+     "label": "Giannis Antetokounmpo",
+     "game": "MIA@DAL",
+     "p": 0.1274,
+     "tm": "MIA",
+     "tip": 65
+    },
+    {
+     "label": "Brayden Burries",
+     "game": "MIL@OKC",
+     "p": 0.1309,
+     "tm": "MIL",
+     "tip": 64
+    },
+    {
+     "label": "Joel Embiid",
+     "game": "PHI@SAC",
+     "p": 0.1347,
+     "tm": "PHI",
+     "tip": 61
+    },
+    {
+     "label": "Desmond Bane",
+     "game": "ORL@CHA",
+     "p": 0.1265,
+     "tm": "ORL",
+     "tip": 60
+    }
+   ],
+   "p": 0.000284162781903,
+   "fair": "+351811",
+   "take": "+422193",
+   "group": "tip60"
+  },
+  {
+   "section": "Tip 60%+ test: 4-leg",
+   "legs": [
+    {
+     "label": "Giannis Antetokounmpo",
+     "game": "MIA@DAL",
+     "p": 0.1274,
+     "tm": "MIA",
+     "tip": 65
+    },
+    {
+     "label": "Brayden Burries",
+     "game": "MIL@OKC",
+     "p": 0.1309,
+     "tm": "MIL",
+     "tip": 64
+    },
+    {
+     "label": "Tyrese Maxey",
+     "game": "PHI@SAC",
+     "p": 0.1239,
+     "tm": "PHI",
+     "tip": 61
+    },
+    {
+     "label": "Wendell Carter Jr.",
+     "game": "ORL@CHA",
+     "p": 0.1259,
+     "tm": "ORL",
+     "tip": 60
+    }
+   ],
+   "p": 0.00026013938610660003,
+   "fair": "+384309",
+   "take": "+461191",
+   "group": "tip60"
+  },
+  {
+   "section": "Lower-tip test: 2-leg",
+   "legs": [
+    {
+     "label": "Luka Doncic",
+     "game": "HOU@LAL",
+     "p": 0.2135,
+     "tm": "LAL",
+     "tip": 59
+    },
+    {
+     "label": "Norman Powell",
+     "game": "CHI@ATL",
+     "p": 0.1499,
+     "tm": "CHI",
+     "tip": 57
+    }
+   ],
+   "p": 0.03200365,
+   "fair": "+3025",
+   "take": "+3650",
+   "group": "lowtip"
+  },
+  {
+   "section": "Lower-tip test: 2-leg",
+   "legs": [
+    {
+     "label": "Luka Doncic",
+     "game": "HOU@LAL",
+     "p": 0.2135,
+     "tm": "LAL",
+     "tip": 59
+    },
+    {
+     "label": "Donovan Clingan",
+     "game": "BKN@POR",
+     "p": 0.1364,
+     "tm": "POR",
+     "tip": 56
+    }
+   ],
+   "p": 0.0291214,
+   "fair": "+3334",
+   "take": "+4021",
+   "group": "lowtip"
+  },
+  {
+   "section": "Lower-tip test: 2-leg",
+   "legs": [
+    {
+     "label": "Norman Powell",
+     "game": "CHI@ATL",
+     "p": 0.1499,
+     "tm": "CHI",
+     "tip": 57
+    },
+    {
+     "label": "Brook Lopez",
+     "game": "LAC@IND",
+     "p": 0.1225,
+     "tm": "LAC",
+     "tip": 51
+    }
+   ],
+   "p": 0.01836275,
+   "fair": "+5346",
+   "take": "+6435",
+   "group": "lowtip"
+  },
+  {
+   "section": "Lower-tip test: 2-leg",
+   "legs": [
+    {
+     "label": "Nic Claxton",
+     "game": "CHI@ATL",
+     "p": 0.1228,
+     "tm": "CHI",
+     "tip": 57
+    },
+    {
+     "label": "Donovan Clingan",
+     "game": "BKN@POR",
+     "p": 0.1364,
+     "tm": "POR",
+     "tip": 56
+    }
+   ],
+   "p": 0.01674992,
+   "fair": "+5870",
+   "take": "+7064",
+   "group": "lowtip"
+  },
+  {
+   "section": "Lower-tip test: 3-leg",
+   "legs": [
+    {
+     "label": "Luka Doncic",
+     "game": "HOU@LAL",
+     "p": 0.2135,
+     "tm": "LAL",
+     "tip": 59
+    },
+    {
+     "label": "Norman Powell",
+     "game": "CHI@ATL",
+     "p": 0.1499,
+     "tm": "CHI",
+     "tip": 57
+    },
+    {
+     "label": "Donovan Clingan",
+     "game": "BKN@POR",
+     "p": 0.1364,
+     "tm": "POR",
+     "tip": 56
+    }
+   ],
+   "p": 0.00436529786,
+   "fair": "+22808",
+   "take": "+27390",
+   "group": "lowtip"
+  },
+  {
+   "section": "Lower-tip test: 3-leg",
+   "legs": [
+    {
+     "label": "Luka Doncic",
+     "game": "HOU@LAL",
+     "p": 0.2135,
+     "tm": "LAL",
+     "tip": 59
+    },
+    {
+     "label": "Norman Powell",
+     "game": "CHI@ATL",
+     "p": 0.1499,
+     "tm": "CHI",
+     "tip": 57
+    },
+    {
+     "label": "Brook Lopez",
+     "game": "LAC@IND",
+     "p": 0.1225,
+     "tm": "LAC",
+     "tip": 51
+    }
+   ],
+   "p": 0.0039204471250000004,
+   "fair": "+25407",
+   "take": "+30509",
+   "group": "lowtip"
+  },
+  {
+   "section": "Lower-tip test: 3-leg",
+   "legs": [
+    {
+     "label": "Nic Claxton",
+     "game": "CHI@ATL",
+     "p": 0.1228,
+     "tm": "CHI",
+     "tip": 57
+    },
+    {
+     "label": "Donovan Clingan",
+     "game": "BKN@POR",
+     "p": 0.1364,
+     "tm": "POR",
+     "tip": 56
+    },
+    {
+     "label": "Brook Lopez",
+     "game": "LAC@IND",
+     "p": 0.1225,
+     "tm": "LAC",
+     "tip": 51
+    }
+   ],
+   "p": 0.0020518652,
+   "fair": "+48636",
+   "take": "+58383",
+   "group": "lowtip"
+  },
+  {
+   "section": "Lower-tip test: 3-leg",
+   "legs": [
+    {
+     "label": "Austin Reaves",
+     "game": "HOU@LAL",
+     "p": 0.1213,
+     "tm": "LAL",
+     "tip": 59
+    },
+    {
+     "label": "Nic Claxton",
+     "game": "CHI@ATL",
+     "p": 0.1228,
+     "tm": "CHI",
+     "tip": 57
+    },
+    {
+     "label": "Deni Avdija",
+     "game": "BKN@POR",
+     "p": 0.1178,
+     "tm": "POR",
+     "tip": 56
+    }
+   ],
+   "p": 0.0017547063920000001,
+   "fair": "+56890",
+   "take": "+68288",
+   "group": "lowtip"
+  },
+  {
+   "section": "Lower-tip test: 4-leg",
+   "legs": [
+    {
+     "label": "Luka Doncic",
+     "game": "HOU@LAL",
+     "p": 0.2135,
+     "tm": "LAL",
+     "tip": 59
+    },
+    {
+     "label": "Norman Powell",
+     "game": "CHI@ATL",
+     "p": 0.1499,
+     "tm": "CHI",
+     "tip": 57
+    },
+    {
+     "label": "Donovan Clingan",
+     "game": "BKN@POR",
+     "p": 0.1364,
+     "tm": "POR",
+     "tip": 56
+    },
+    {
+     "label": "Brook Lopez",
+     "game": "LAC@IND",
+     "p": 0.1225,
+     "tm": "LAC",
+     "tip": 51
+    }
+   ],
+   "p": 0.00053474898785,
+   "fair": "+186904",
+   "take": "+224304",
+   "group": "lowtip"
+  },
+  {
+   "section": "Lower-tip test: 4-leg",
+   "legs": [
+    {
+     "label": "Luka Doncic",
+     "game": "HOU@LAL",
+     "p": 0.2135,
+     "tm": "LAL",
+     "tip": 59
+    },
+    {
+     "label": "Norman Powell",
+     "game": "CHI@ATL",
+     "p": 0.1499,
+     "tm": "CHI",
+     "tip": 57
+    },
+    {
+     "label": "Donovan Clingan",
+     "game": "BKN@POR",
+     "p": 0.1364,
+     "tm": "POR",
+     "tip": 56
+    },
+    {
+     "label": "Brandon Ingram",
+     "game": "LAC@IND",
+     "p": 0.1148,
+     "tm": "LAC",
+     "tip": 51
+    }
+   ],
+   "p": 0.000501136194328,
+   "fair": "+199447",
+   "take": "+239356",
+   "group": "lowtip"
+  },
+  {
+   "section": "Lower-tip test: 4-leg",
+   "legs": [
+    {
+     "label": "Austin Reaves",
+     "game": "HOU@LAL",
+     "p": 0.1213,
+     "tm": "LAL",
+     "tip": 59
+    },
+    {
+     "label": "Nic Claxton",
+     "game": "CHI@ATL",
+     "p": 0.1228,
+     "tm": "CHI",
+     "tip": 57
+    },
+    {
+     "label": "Deni Avdija",
+     "game": "BKN@POR",
+     "p": 0.1178,
+     "tm": "POR",
+     "tip": 56
+    },
+    {
+     "label": "Brook Lopez",
+     "game": "LAC@IND",
+     "p": 0.1225,
+     "tm": "LAC",
+     "tip": 51
+    }
+   ],
+   "p": 0.00021495153302,
+   "fair": "+465121",
+   "take": "+558165",
+   "group": "lowtip"
+  },
+  {
+   "section": "Lower-tip test: 4-leg",
+   "legs": [
+    {
+     "label": "Austin Reaves",
+     "game": "HOU@LAL",
+     "p": 0.1213,
+     "tm": "LAL",
+     "tip": 59
+    },
+    {
+     "label": "Nic Claxton",
+     "game": "CHI@ATL",
+     "p": 0.1228,
+     "tm": "CHI",
+     "tip": 57
+    },
+    {
+     "label": "Deni Avdija",
+     "game": "BKN@POR",
+     "p": 0.1178,
+     "tm": "POR",
+     "tip": 56
+    },
+    {
+     "label": "Brandon Ingram",
+     "game": "LAC@IND",
+     "p": 0.1148,
+     "tm": "LAC",
+     "tip": 51
+    }
+   ],
+   "p": 0.00020144029380160001,
+   "fair": "+496325",
+   "take": "+595610",
+   "group": "lowtip"
+  },
+  {
+   "section": "Tip 65 mix test: 2-leg (65%+ tip leg + other game #1 at 16%+)",
+   "legs": [
+    {
+     "label": "Victor Wembanyama",
+     "game": "SA@MEM",
+     "p": 0.2308,
+     "tm": "SA",
+     "tip": 73
+    },
+    {
+     "label": "Bam Adebayo",
+     "game": "MIA@DAL",
+     "p": 0.2149,
+     "tm": "MIA",
+     "tip": 65
+    }
+   ],
+   "p": 0.049598920000000005,
+   "fair": "+1916",
+   "take": "+2319",
+   "group": "tip65mix"
+  },
+  {
+   "section": "Tip 65 mix test: 2-leg (65%+ tip leg + other game #1 at 16%+)",
+   "legs": [
+    {
+     "label": "Giannis Antetokounmpo",
+     "game": "MIA@DAL",
+     "p": 0.1274,
+     "tm": "MIA",
+     "tip": 65
+    },
+    {
+     "label": "Victor Wembanyama",
+     "game": "SA@MEM",
+     "p": 0.2308,
+     "tm": "SA",
+     "tip": 73
+    }
+   ],
+   "p": 0.029403920000000004,
+   "fair": "+3301",
+   "take": "+3981",
+   "group": "tip65mix"
+  },
+  {
+   "section": "Tip 65 mix test: 2-leg (65%+ tip leg + other game #1 at 16%+)",
+   "legs": [
+    {
+     "label": "Giannis Antetokounmpo",
+     "game": "MIA@DAL",
+     "p": 0.1274,
+     "tm": "MIA",
+     "tip": 65
+    },
+    {
+     "label": "Luka Doncic",
+     "game": "HOU@LAL",
+     "p": 0.2135,
+     "tm": "LAL",
+     "tip": 59
+    }
+   ],
+   "p": 0.027199900000000003,
+   "fair": "+3576",
+   "take": "+4312",
+   "group": "tip65mix"
+  },
+  {
+   "section": "Tip 65 mix test: 2-leg (65%+ tip leg + other game #1 at 16%+)",
+   "legs": [
+    {
+     "label": "Devin Vassell",
+     "game": "SA@MEM",
+     "p": 0.1117,
+     "tm": "SA",
+     "tip": 73
+    },
+    {
+     "label": "Bam Adebayo",
+     "game": "MIA@DAL",
+     "p": 0.2149,
+     "tm": "MIA",
+     "tip": 65
+    }
+   ],
+   "p": 0.02400433,
+   "fair": "+4066",
+   "take": "+4899",
+   "group": "tip65mix"
+  },
+  {
+   "section": "Tip 65 pair test: 2-leg (two 65%+ tip teams)",
+   "legs": [
+    {
+     "label": "Victor Wembanyama",
+     "game": "SA@MEM",
+     "p": 0.2308,
+     "tm": "SA",
+     "tip": 73
+    },
+    {
+     "label": "Bam Adebayo",
+     "game": "MIA@DAL",
+     "p": 0.2149,
+     "tm": "MIA",
+     "tip": 65
+    }
+   ],
+   "p": 0.049598920000000005,
+   "fair": "+1916",
+   "take": "+2319",
+   "group": "tip65pair"
+  },
+  {
+   "section": "Tip 65 pair test: 2-leg (two 65%+ tip teams)",
+   "legs": [
+    {
+     "label": "Victor Wembanyama",
+     "game": "SA@MEM",
+     "p": 0.2308,
+     "tm": "SA",
+     "tip": 73
+    },
+    {
+     "label": "Giannis Antetokounmpo",
+     "game": "MIA@DAL",
+     "p": 0.1274,
+     "tm": "MIA",
+     "tip": 65
+    }
+   ],
+   "p": 0.029403920000000004,
+   "fair": "+3301",
+   "take": "+3981",
+   "group": "tip65pair"
+  },
+  {
+   "section": "Tip 65 pair test: 2-leg (two 65%+ tip teams)",
+   "legs": [
+    {
+     "label": "Devin Vassell",
+     "game": "SA@MEM",
+     "p": 0.1117,
+     "tm": "SA",
+     "tip": 73
+    },
+    {
+     "label": "Bam Adebayo",
+     "game": "MIA@DAL",
+     "p": 0.2149,
+     "tm": "MIA",
+     "tip": 65
+    }
+   ],
+   "p": 0.02400433,
+   "fair": "+4066",
+   "take": "+4899",
+   "group": "tip65pair"
+  },
+  {
+   "section": "Tip 65 pair test: 2-leg (two 65%+ tip teams)",
+   "legs": [
+    {
+     "label": "Devin Vassell",
+     "game": "SA@MEM",
+     "p": 0.1117,
+     "tm": "SA",
+     "tip": 73
+    },
+    {
+     "label": "Giannis Antetokounmpo",
+     "game": "MIA@DAL",
+     "p": 0.1274,
+     "tm": "MIA",
+     "tip": 65
+    }
+   ],
+   "p": 0.014230580000000001,
+   "fair": "+6927",
+   "take": "+8333",
+   "group": "tip65pair"
+  }
+ ]
+}

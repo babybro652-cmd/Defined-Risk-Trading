@@ -1418,3 +1418,71 @@ date,sport,model,game,market,pick,line,rank,inputs,model_p,fair,take_at,book_pri
 2026-12-28,NBA,nba_team_fb,NO @ TOR,Team first basket,"#1: Jeremiah Fears team first basket (NO), 7:30 PM ET (fair +328, take +413; FT counts)",,1,team_share=0.234; old=0.241; inj=-,0.2339,+328,+413,+340,,Pick,L,MPJ,-1.00,live
 2026-12-28,NBA,nba_team_fb,NO @ TOR,Team first basket,"#2: Jakob Poeltl team first basket (TOR), 7:30 PM ET (fair +351, take +442; FT counts)",,2,team_share=0.222; old=0.239; inj=-,0.2216,+351,+442,+370,,Pick,W,Poeltl,3.70,live
 2026-12-28,NBA,nba_team_fb,NO @ TOR,Team first basket,"#2: Michael Porter Jr. team first basket (NO), 7:30 PM ET (fair +351, take +441; FT counts)",,2,team_share=0.222; old=0.218; inj=-,0.2217,+351,+441,+250,,Pick,W,MPJ,2.50,live
+2026-12-29,NBA,nba_team_fb,CHI @ ATL,Team first basket,"#1: Norman Powell team first basket (CHI), 7:00 PM ET (fair +267, take +340; FT counts)",,1,team_share=0.273; old=0.285; inj=-,0.2725,+267,+340,+250,,Pick,,,,live
+2026-12-29,NBA,nba_team_fb,CHI @ ATL,Team first basket,"#2: Nic Claxton team first basket (CHI), 7:00 PM ET (fair +375, take +470; FT counts)",,2,team_share=0.211; old=0.234; inj=-,0.2106,+375,+470,+400,,Pick,,,,live
+2026-12-29,NBA,nba_team_fb,CHI @ ATL,Team first basket,"#1: Onyeka Okongwu team first basket (ATL), 7:00 PM ET (fair +324, take +409; FT counts)",,1,team_share=0.236; old=0.250; inj=-,0.2361,+324,+409,+250,,Pick,,,,live
+2026-12-29,NBA,nba_team_fb,CHI @ ATL,Team first basket,"#2: Nickeil Alexander-Walker team first basket (ATL), 7:00 PM ET (fair +354, take +445; FT counts)",,2,team_share=0.220; old=0.218; inj=-,0.2201,+354,+445,+260,,Pick,,,,live
+2026-12-29,NBA,nba_team_fb,ORL @ CHA,Team first basket,"#1: Desmond Bane team first basket (ORL), 7:00 PM ET (fair +340, take +428; FT counts)",,1,team_share=0.228; old=0.234; inj=-,0.2275,+340,+428,+210,,Pick,,,,live
+2026-12-29,NBA,nba_team_fb,ORL @ CHA,Team first basket,"#2: Wendell Carter Jr. team first basket (ORL), 7:00 PM ET (fair +359, take +451; FT counts)",,2,team_share=0.218; old=0.233; inj=-,0.2178,+359,+451,+350,,Pick,,,,live
+2026-12-29,NBA,nba_team_fb,ORL @ CHA,Team first basket,"#1: Grayson Allen team first basket (CHA), 7:00 PM ET (fair +311, take +393; FT counts)",,1,team_share=0.243; old=0.258; inj=-,0.2433,+311,+393,+360,,Pick,,,,live
+2026-12-29,NBA,nba_team_fb,ORL @ CHA,Team first basket,"#2: Brandon Miller team first basket (CHA), 7:00 PM ET (fair +338, take +426; FT counts)",,2,team_share=0.228; old=0.229; inj=-,0.2284,+338,+426,+250,,Pick,,,,live
+2026-12-29,NBA,nba_team_fb,LAC @ IND,Team first basket,"#1: Brandon Ingram team first basket (LAC), 7:00 PM ET (fair +316, take +399; FT counts)",,1,team_share=0.240; old=0.237; inj=-,0.2403,+316,+399,+250,,Pick,,,,live
+2026-12-29,NBA,nba_team_fb,LAC @ IND,Team first basket,"#2: Brook Lopez team first basket (LAC), 7:00 PM ET (fair +358, take +450; FT counts)",,2,team_share=0.218; old=0.253; inj=-,0.2182,+358,+450,+340,,Pick,,,,live
+2026-12-29,NBA,nba_team_fb,LAC @ IND,Team first basket,"#1: Ivica Zubac team first basket (IND), 7:00 PM ET (fair +304, take +385; FT counts)",,1,team_share=0.248; old=0.269; inj=-,0.2477,+304,+385,+260,,Pick,,,,live
+2026-12-29,NBA,nba_team_fb,LAC @ IND,Team first basket,"#2: Andrew Nembhard team first basket (IND), 7:00 PM ET (fair +373, take +468; FT counts)",,2,team_share=0.211; old=0.210; inj=-,0.2112,+373,+468,+340,,Pick,,,,live
+2026-12-29,NBA,nba_team_fb,MIA @ DAL,Team first basket,"#1: Bam Adebayo team first basket (MIA), 8:00 PM ET (fair +209, take +271; FT counts)",,1,team_share=0.323; old=0.388; inj=-,0.3233,+209,+271,+220,,Pick,,,,live
+2026-12-29,NBA,nba_team_fb,MIA @ DAL,Team first basket,"#2: Giannis Antetokounmpo team first basket (MIA), 8:00 PM ET (fair +298, take +378; FT counts)",,2,team_share=0.252; old=0.230; inj=-,0.2515,+298,+378,+230,,Pick,,,,live
+2026-12-29,NBA,nba_team_fb,MIA @ DAL,Team first basket,"#1: Cooper Flagg team first basket (DAL), 8:00 PM ET (fair +249, take +319; FT counts)",,1,team_share=0.286; old=0.298; inj=-,0.2862,+249,+319,+185,,Pick,,,,live
+2026-12-29,NBA,nba_team_fb,MIA @ DAL,Team first basket,"#2: Daniel Gafford team first basket (DAL), 8:00 PM ET (fair +363, take +456; FT counts)",,2,team_share=0.216; old=0.231; inj=-,0.2160,+363,+456,+300,,Pick,,,,live
+2026-12-29,NBA,nba_team_fb,SA @ MEM,Team first basket,"#1: Victor Wembanyama team first basket (SA), 8:00 PM ET (fair +193, take +252; FT counts)",,1,team_share=0.341; old=0.394; inj=Day-To-Day,0.3412,+193,+252,+185,,Pick,,,,live
+2026-12-29,NBA,nba_team_fb,SA @ MEM,Team first basket,"#2: Devin Vassell team first basket (SA), 8:00 PM ET (fair +396, take +495; FT counts)",,2,team_share=0.202; old=0.191; inj=-,0.2015,+396,+495,+390,,Pick,,,,live
+2026-12-29,NBA,nba_team_fb,SA @ MEM,Team first basket,"#1: Zach Edey team first basket (MEM), 8:00 PM ET (fair +320, take +404; FT counts)",,1,team_share=0.238; old=0.264; inj=-,0.2380,+320,+404,+340,,Pick,,,,live
+2026-12-29,NBA,nba_team_fb,SA @ MEM,Team first basket,"#2: Cedric Coward team first basket (MEM), 8:00 PM ET (fair +335, take +422; FT counts)",,2,team_share=0.230; old=0.235; inj=-,0.2297,+335,+422,+260,,Pick,,,,live
+2026-12-29,NBA,nba_team_fb,MIL @ OKC,Team first basket,"#1: Kel'el Ware team first basket (MIL), 8:00 PM ET (fair +293, take +372; FT counts)",,1,team_share=0.254; old=0.281; inj=-,0.2544,+293,+372,+260,,Pick,,,,live
+2026-12-29,NBA,nba_team_fb,MIL @ OKC,Team first basket,"#2: Brayden Burries team first basket (MIL), 8:00 PM ET (fair +294, take +373; FT counts)",,2,team_share=0.254; old=0.253; inj=-,0.2538,+294,+373,+260,,Pick,,,,live
+2026-12-29,NBA,nba_team_fb,MIL @ OKC,Team first basket,"#1: Shai Gilgeous-Alexander team first basket (OKC), 8:00 PM ET (fair +284, take +361; FT counts)",,1,team_share=0.260; old=0.257; inj=-,0.2603,+284,+361,+190,,Pick,,,,live
+2026-12-29,NBA,nba_team_fb,MIL @ OKC,Team first basket,"#2: Jared McCain team first basket (OKC), 8:00 PM ET (fair +376, take +471; FT counts)",,2,team_share=0.210; old=0.210; inj=-,0.2100,+376,+471,+320,,Pick,,,,live
+2026-12-29,NBA,nba_team_fb,BKN @ POR,Team first basket,"#1: Julius Randle team first basket (BKN), 10:00 PM ET (fair +281, take +357; FT counts)",,1,team_share=0.263; old=0.264; inj=-,0.2627,+281,+357,+250,,Pick,,,,live
+2026-12-29,NBA,nba_team_fb,BKN @ POR,Team first basket,"#2: Day'Ron Sharpe team first basket (BKN), 10:00 PM ET (fair +358, take +450; FT counts)",,2,team_share=0.218; old=0.236; inj=-,0.2183,+358,+450,+340,,Pick,,,,live
+2026-12-29,NBA,nba_team_fb,BKN @ POR,Team first basket,"#1: Donovan Clingan team first basket (POR), 10:00 PM ET (fair +311, take +393; FT counts)",,1,team_share=0.244; old=0.263; inj=Day-To-Day,0.2436,+311,+393,+370,,Pick,,,,live
+2026-12-29,NBA,nba_team_fb,BKN @ POR,Team first basket,"#2: Ja Morant team first basket (POR), 10:00 PM ET (fair +338, take +426; FT counts)",,2,team_share=0.228; old=0.223; inj=-,0.2283,+338,+426,+270,,Pick,,,,live
+2026-12-29,NBA,nba_team_fb,PHI @ SAC,Team first basket,"#1: Joel Embiid team first basket (PHI), 10:00 PM ET (fair +337, take +424; FT counts)",,1,team_share=0.229; old=0.245; inj=Day-To-Day,0.2289,+337,+424,+270,,Pick,,,,live
+2026-12-29,NBA,nba_team_fb,PHI @ SAC,Team first basket,"#2: Tyrese Maxey team first basket (PHI), 10:00 PM ET (fair +352, take +442; FT counts)",,2,team_share=0.221; old=0.226; inj=-,0.2214,+352,+442,+210,,Pick,,,,live
+2026-12-29,NBA,nba_team_fb,PHI @ SAC,Team first basket,"#1: Domantas Sabonis team first basket (SAC), 10:00 PM ET (fair +250, take +320; FT counts)",,1,team_share=0.286; old=0.333; inj=-,0.2861,+250,+320,+250,,Pick,,,,live
+2026-12-29,NBA,nba_team_fb,PHI @ SAC,Team first basket,"#2: Precious Achiuwa team first basket (SAC), 10:00 PM ET (fair +390, take +488; FT counts)",,2,team_share=0.204; old=0.202; inj=-,0.2039,+390,+488,+450,,Pick,,,,live
+2026-12-29,NBA,nba_team_fb,HOU @ LAL,Team first basket,"#1: Alperen Sengun team first basket (HOU), 10:30 PM ET (fair +249, take +319; FT counts)",,1,team_share=0.286; old=0.317; inj=-,0.2864,+249,+319,+240,,Pick,,,,live
+2026-12-29,NBA,nba_team_fb,HOU @ LAL,Team first basket,"#2: Kevin Durant team first basket (HOU), 10:30 PM ET (fair +318, take +402; FT counts)",,2,team_share=0.239; old=0.237; inj=-,0.2395,+318,+402,+260,,Pick,,,,live
+2026-12-29,NBA,nba_team_fb,HOU @ LAL,Team first basket,"#1: Luka Doncic team first basket (LAL), 10:30 PM ET (fair +164, take +217; FT counts)",,1,team_share=0.379; old=0.406; inj=Day-To-Day,0.3785,+164,+217,+180,,Pick,,,,live
+2026-12-29,NBA,nba_team_fb,HOU @ LAL,Team first basket,"#2: Austin Reaves team first basket (LAL), 10:30 PM ET (fair +323, take +408; FT counts)",,2,team_share=0.236; old=0.231; inj=-,0.2363,+323,+408,+240,,Pick,,,,live
+2026-12-29,NBA,nba_method,PHI @ SAC,Method of first basket,Domantas Sabonis - Layup,,1,,0.0670,+1392,+1690,,,Pick,,,,live
+2026-12-29,NBA,nba_method,PHI @ SAC,Method of first basket,Joel Embiid - Other,,2,,0.0636,+1473,+1788,,,Pick,,,,live
+2026-12-29,NBA,nba_method,MIL @ OKC,Method of first basket,Shai Gilgeous-Alexander - Other,,1,,0.0709,+1310,+1592,,,Pick,,,,live
+2026-12-29,NBA,nba_method,MIL @ OKC,Method of first basket,AJ Green - Three Point Field Goal,,2,,0.0623,+1504,+1825,,,Pick,,,,live
+2026-12-29,NBA,nba_method,SA @ MEM,Method of first basket,Victor Wembanyama - Dunk,,1,,0.0886,+1029,+1255,,,Pick,,,,live
+2026-12-29,NBA,nba_method,SA @ MEM,Method of first basket,Devin Vassell - Three Point Field Goal,,2,,0.0513,+1848,+2238,,,Pick,,,,live
+2026-12-29,NBA,nba_method,MIA @ DAL,Method of first basket,Bam Adebayo - Other,,1,,0.1046,+856,+1047,,,Pick,,,,live
+2026-12-29,NBA,nba_method,MIA @ DAL,Method of first basket,Klay Thompson - Three Point Field Goal,,2,,0.0707,+1315,+1598,,,Pick,,,,live
+2026-12-29,NBA,nba_method,CHI @ ATL,Method of first basket,Norman Powell - Three Point Field Goal,,1,,0.0605,+1552,+1882,,,Pick,,,,live
+2026-12-29,NBA,nba_method,CHI @ ATL,Method of first basket,Nickeil Alexander-Walker - Three Point Field Goal,,2,,0.0494,+1926,+2331,,,Pick,,,,live
+2026-12-29,NBA,nba_method,ORL @ CHA,Method of first basket,Grayson Allen - Three Point Field Goal,,1,,0.0591,+1592,+1930,,,Pick,,,,live
+2026-12-29,NBA,nba_method,ORL @ CHA,Method of first basket,Desmond Bane - Three Point Field Goal,,2,,0.0584,+1613,+1956,,,Pick,,,,live
+2026-12-29,NBA,nba_method,LAC @ IND,Method of first basket,Brandon Ingram - Other,,1,,0.0605,+1552,+1882,,,Pick,,,,live
+2026-12-29,NBA,nba_method,LAC @ IND,Method of first basket,Ivica Zubac - Other,,2,,0.0529,+1790,+2168,,,Pick,,,,live
+2026-12-29,NBA,nba_method,BKN @ POR,Method of first basket,Julius Randle - Other,,1,,0.0668,+1398,+1698,,,Pick,,,,live
+2026-12-29,NBA,nba_method,BKN @ POR,Method of first basket,Toumani Camara - Three Point Field Goal,,2,,0.0587,+1604,+1945,,,Pick,,,,live
+2026-12-29,NBA,nba_method,HOU @ LAL,Method of first basket,Luka Doncic - Other,,1,,0.1111,+800,+980,,,Pick,,,,live
+2026-12-29,NBA,nba_method,HOU @ LAL,Method of first basket,Kevin Durant - Other,,2,,0.0715,+1299,+1579,,,Pick,,,,live
+2026-12-29,NBA,nba_threes,HOU @ LAL,Threes,"Luka Doncic 4+ threes (shortlist 62%; 3+ is 79%, shorter than -300; Luka Q)",3.5,1,shortlist blend,0.6200,-163,,-200,,Pick,,,,live
+2026-12-29,NBA,nba_points,MIL @ OKC,Points,Shai Gilgeous-Alexander 25+ points (shortlist 83%; singles only),24.5,2,shortlist blend,0.8300,-488,,-520,,Pick,,,,live
+2026-12-29,NBA,nba_points,SA @ MEM,Points,Victor Wembanyama 25+ points (shortlist 75%; singles only; Wemby Q),24.5,3,shortlist blend,0.7500,-300,,-310,,Pick,,,,live
+2026-12-29,NBA,nba_points,MIA @ DAL,Points,Giannis Antetokounmpo 25+ points (shortlist 66%; 20+ shorter than -300; singles only),24.5,4,shortlist blend,0.6600,-194,,-162,,Pick,,,,live
+2026-12-29,NBA,nba_points,PHI @ SAC,Points,Tyrese Maxey 25+ points (shortlist 61%; 20+ shorter than -300; singles only),24.5,5,shortlist blend,0.6100,-156,,-180,,Pick,,,,live
+2026-12-29,NBA,nba_points,PHI @ SAC,Points,Darius Acuff Jr. 25+ points (shortlist 50%; 20+ shorter than -300; singles only),24.5,6,shortlist blend,0.5000,+100,,+100,,Pick,,,,live
+2026-12-29,NBA,nba_streaks,SA @ MEM,Underdog Streaks,Cameron Boozer Higher 4.5 rebounds (Underdog line est = last-5 avg 5.0; ok at 5.5),4.5,1,"proj=7.5; szn=8.3; l5avg=5.0; l10 old->new 11,10,8,7,8,6,6,5,6,2 (9/10 over 4.5); l5 6,6,5,6,2 (4/5); season 19/20; Wemby Q (more boards if he sits)",0.7000,,,,,Pick,,,,live
+2026-12-29,NBA,nba_streaks,MIA @ DAL,Underdog Streaks,Giannis Antetokounmpo Higher 8.5 rebounds (Underdog line est = last-5 avg 9.0; ok at 9.5 smaller edge),8.5,2,"proj=11.1; szn=12.3; l5avg=9.0; l10 old->new 4,17,13,20,14,10,9,9,7,10 (8/10 over 8.5); l5 10,9,9,7,10 (4/5); season 26/30",0.6800,,,,,Pick,,,,live
+2026-12-29,NBA,nba_method_combo,multi,Method 2-leg,Luka Doncic - Other + Bam Adebayo - Other,,1,group=method; no FD feed for method,0.0116,+8509,+10230,,,Pick,,,,live
+2026-12-29,NBA,nba_method_combo,multi,Method 2-leg,Luka Doncic - Other + Victor Wembanyama - Dunk,,2,group=method; no FD feed for method,0.0098,+10064,+12097,,,Pick,,,,live
+2026-12-29,NBA,nba_method_combo,multi,Method 2-leg,Bam Adebayo - Other + Victor Wembanyama - Dunk,,3,group=method; no FD feed for method,0.0093,+10692,+12851,,,Pick,,,,live
+2026-12-29,NBA,nba_method_combo,multi,Method 2-leg,Luka Doncic - Other + Klay Thompson - Three Point FG,,4,group=method; no FD feed for method,0.0078,+12639,+15187,,,Pick,,,,live
+2026-12-29,NBA,nba_method_combo,multi,Method 2-leg,Kevin Durant - Other + Bam Adebayo - Other,,5,group=method; no FD feed for method,0.0075,+13275,+15950,,,Pick,,,,live
+2026-12-29,NBA,nba_method_combo,multi,Method 2-leg,Luka Doncic - Other + Devin Vassell - Three Point FG,,6,group=method; no FD feed for method,0.0057,+17438,+20946,,,Pick,,,,live
