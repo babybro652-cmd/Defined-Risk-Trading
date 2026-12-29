@@ -37,3 +37,9 @@ DET -7, total 50.5. Our % = recency-weighted hit rate vs line, pulled halfway to
   McCarthy pass O224.5 (last 5 2/5), Goff rush 2.5 (kneels).
 
 ## Tim balance update (~8:00 PM): $650 (not $2,500). Skattebo OVER 44.5: $380 Over / $270 Under (58%).
+
+## Grades (MNF 12/28, NYG @ DET, ESPN final DET 17, NYG 10), graded 12/29
+- Tim: Cam Skattebo OVER 44.5 rush yds: LOST (5 car, 16 yds). Tracy led NYG (10 car, 34). Under box kept: **Tim balance $270** (from $650).
+- Girlfriend: Jahmyr Gibbs OVER 103.5 rush yds: LOST (25 car, 94 yds, 1 rush TD; 2 TD total). Under box kept: **$1,050 if her entry was $2,500** (58% split; confirm her real balance in the app).
+- Both runs continue on the smaller balance (KYM keeps the money on the winning side).
+- Lesson: low-scoring game (27 total vs 50.5); DET run D held Skattebo to 3.2 ypc; Gibbs had volume (25 car) and missed by 10. Cold flag on Gibbs (2 of last 5 misses) was right.
