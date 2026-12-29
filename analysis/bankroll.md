@@ -70,3 +70,4 @@ Balance snapshots from Tim's FanDuel screenshots. Newest at the bottom. Deposits
 - 12/28 ~11:00 PM (Tim): LaMelo FB $5 placed (OUR model pick + Jason split), LOST -$5. **FanDuel balance $185.79** (from $56.72 at 5:44 PM, +$129.07). Open: Cornell +15.5 $1 (if not settled).
 - 12/28 MIN@DEN model review: OUR picks Jokic 17.2% + LaMelo 12.3% both LOST. DEN won the tip (we had MIN 51%), Jokic bad pass 11:48, Gobert steal, McDaniels 18-ft pullup 11:35 (our 10.8%, MIN #2, 4th in game). Jokic hit a 3 at 11:21 (2nd basket). Not a fluke: McDaniels was a top-4 option.
 - NFL Wk16 (Tim 12/29): 8 Christmas parlays were $1 each, all lost (-$8). Wk16 NFL slips total -$18.03.
+- 12/29 CBB: Tim placed 8 x $1 = $8 (see analysis/ncaab/picks-2026-12-29.md). Day budget $20: $12 left for NBA.
