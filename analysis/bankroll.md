@@ -66,3 +66,4 @@ Balance snapshots from Tim's FanDuel screenshots. Newest at the bottom. Deposits
 - 12/28 NO@TOR: Poeltl FB +700 $5 WON $40 (settled on FD; ESPN agrees: 10-ft hook 10:42 Q1). Murray-Boyles/Quickley straights and MB/Quickley pairs LOST.
 - 12/28 CLE@BOS: Mobley FB +500 $5 WON $30 (FD settled). Allen straight LOST. Extra unlogged bet: Poeltl+Mobley 2-leg $1 +4540 WON $46.40. FB tonight: spent $39 (incl. that $1), back $116.40.
 - 12/28 GS@PHX: first points Dejounte Murray layup 11:39 (our 8.6%), off a GS turnover after GS won the tip (we had GS 54%). Booker scored the next 2 baskets. Bassey + Booker LOST.
+- 12/28 MIN@DEN: McDaniels FB (Jason tail) +1000 boosted $5 WON $55 (ESPN agrees, 18-ft pullup 11:35). Jokic/LaMelo LOST if placed.
