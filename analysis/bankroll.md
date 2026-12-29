@@ -64,3 +64,4 @@ Balance snapshots from Tim's FanDuel screenshots. Newest at the bottom. Deposits
 - Cornell +15.5 -102 $1 (CBB, 10 PM)
 - FB total $33 (over the $20/day cap); all bets about $39.15
 - 12/28 NO@TOR: Poeltl FB +700 $5 WON $40 (settled on FD; ESPN agrees: 10-ft hook 10:42 Q1). Murray-Boyles/Quickley straights and MB/Quickley pairs LOST.
+- 12/28 CLE@BOS: Mobley FB +500 $5 WON $30 (FD settled). Allen straight LOST. Extra unlogged bet: Poeltl+Mobley 2-leg $1 +4540 WON $46.40. FB tonight: spent $39 (incl. that $1), back $116.40.
