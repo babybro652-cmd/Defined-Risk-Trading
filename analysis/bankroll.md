@@ -71,3 +71,9 @@ Balance snapshots from Tim's FanDuel screenshots. Newest at the bottom. Deposits
 - 12/28 MIN@DEN model review: OUR picks Jokic 17.2% + LaMelo 12.3% both LOST. DEN won the tip (we had MIN 51%), Jokic bad pass 11:48, Gobert steal, McDaniels 18-ft pullup 11:35 (our 10.8%, MIN #2, 4th in game). Jokic hit a 3 at 11:21 (2nd basket). Not a fluke: McDaniels was a top-4 option.
 - NFL Wk16 (Tim 12/29): 8 Christmas parlays were $1 each, all lost (-$8). Wk16 NFL slips total -$18.03.
 - 12/29 CBB: Tim placed 8 x $1 = $8 (see analysis/ncaab/picks-2026-12-29.md). Day budget $20: $12 left for NBA.
+### 12/29 NBA FD slips (screenshot ~6:25 PM)
+- FB straights $5 each (5:28 PM / 2:44 PM): Powell +550 (CHI@ATL), Buzelis +650 (CHI@ATL), Bane +470 (ORL@CHA), Suggs +800 (ORL@CHA), Klay +750 (MIA@DAL), Bam +490 (MIA@DAL) = $30.
+- 8 x 3-leg FB parlays $1 (ORL Suggs/Bane x CHI Powell/Buzelis x MIA Klay/Bam), +21759 to +60650 = $8.
+- 11-leg SGP+ $1 (+$0.03 Bet Protect), +2686, placed 1:59 PM.
+- NBA total about $39.03; CBB $8 earlier. Day total about $47 vs $20 budget.
+- Not our model's picks except Bam (play list TAKE at +480). Powell = our CHI #1 (SHORT), Bane = our ORL #1 (SHORT).
