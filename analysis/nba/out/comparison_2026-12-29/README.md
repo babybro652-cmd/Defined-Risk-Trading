@@ -13,3 +13,9 @@ Tip % (outside table / FirstBasket matchup / Game Script):
 Injury stars (*): Claxton, Garland, Siakam, Wembanyama, Lillard, Clingan, LeBron, Embiid, Luka. Check STEP 2.
 Game Script top FB: Flagg 16.6, Bam 15.6, Wemby 15.1, SGA 17.3, Bane 16.1, Luka 20.7, Powell 14.1, Maxey 13.2, Morant 13.4.
 Tim focus games: PHI@SAC, MIL@OKC, SA@MEM, MIA@DAL.
+
+## Injury news (Underdog NBA via Tim, status as of 3:10 PM ET)
+Questionable: Luka Doncic, Victor Wembanyama, LeBron James, Joel Embiid, Jaylen Brown, Pascal Siakam, Donovan Clingan.
+Probable: CJ McCollum, Moussa Diabate, Naz Reid, Nic Claxton.
+Plans to play: Damian Lillard. Doubtful: Darius Garland.
+STEP 1/2: Tim focus games hit: SA@MEM (Wemby jumper Q), PHI@SAC (Embiid jumper Q, LeBron Q, Brown Q). Rule 11: skip high-stakes if a doubtful starter/jumper is unresolved.
