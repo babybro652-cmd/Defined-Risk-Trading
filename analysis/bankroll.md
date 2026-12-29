@@ -67,4 +67,5 @@ Balance snapshots from Tim's FanDuel screenshots. Newest at the bottom. Deposits
 - 12/28 CLE@BOS: Mobley FB +500 $5 WON $30 (FD settled). Allen straight LOST. Extra unlogged bet: Poeltl+Mobley 2-leg $1 +4540 WON $46.40. FB tonight: spent $39 (incl. that $1), back $116.40.
 - 12/28 GS@PHX: first points Dejounte Murray layup 11:39 (our 8.6%), off a GS turnover after GS won the tip (we had GS 54%). Booker scored the next 2 baskets. Bassey + Booker LOST.
 - 12/28 MIN@DEN: McDaniels FB (Jason tail) +1000 boosted $5 WON $55 (ESPN agrees, 18-ft pullup 11:35). Jokic/LaMelo LOST if placed.
-- 12/28 ~11:00 PM (Tim): LaMelo FB placed (Jason split), LOST (stake not given). **FanDuel balance $185.79** (from $56.72 at 5:44 PM, +$129.07). Open: Cornell +15.5 $1 (if not settled).
+- 12/28 ~11:00 PM (Tim): LaMelo FB $5 placed (OUR model pick + Jason split), LOST -$5. **FanDuel balance $185.79** (from $56.72 at 5:44 PM, +$129.07). Open: Cornell +15.5 $1 (if not settled).
+- 12/28 MIN@DEN model review: OUR picks Jokic 17.2% + LaMelo 12.3% both LOST. DEN won the tip (we had MIN 51%), Jokic bad pass 11:48, Gobert steal, McDaniels 18-ft pullup 11:35 (our 10.8%, MIN #2, 4th in game). Jokic hit a 3 at 11:21 (2nd basket). Not a fluke: McDaniels was a top-4 option.
