@@ -92,3 +92,5 @@ so logging to it is allowed.
 Kept in `TODO.md` (repo root) under Personal. As of 9/30: Workspace bill (Thu 10/1),
 support@ forwarding, Skool login codes from 9/29, Stripe second sign-in method,
 support@ recovery email change (8/23), chat-data export, profile doc cleanup.
+
+- Tim is OFF work every Wednesday (Tim 12/30: "We all off on Wednesdays"). Wednesday appointments are not during work hours.
