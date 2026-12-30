@@ -656,6 +656,24 @@ every fix, against +14% for the chain (noise, +-45 pts).
 - Recommendation: keep the default. Recheck at about 800 2026-27 games (mid-February) with the opening FT x0.5 + OREB
   x0.8 fix and a joint refit of the live tip slope (both together, not one alone).
 
+## Model test 12/30/26 (role-aware injury ripple). NOT ADOPTED, no flag added
+
+Tim: "Do we factor in how out players affect game play, pace, and our top 2?" Today a missing regular's shooter share goes
+to the other four starters in proportion to their own shares (the chain sees only tonight's five); the replacement is
+rated on his own history. Test (`python3 analysis/nba/backtest_rolerip.py`, full table in `role_ripple_test_2026-12-30.md`):
+does a specific teammate's share rise more than proportional? Same walk-forward games; tune 2025-26 (933), check 2026-27
+(490). Regular = 20+ starts in the team's last 60, still on the roster, started 70%+ of his last 10 games played. A
+regular was missing in 778 / 405 games; a 25%+ usage starter in 430 / 162.
+- Ideas: 1a pair on/off first 3 FGA, 1b pair on/off usage (both shrunk to proportional, kap pseudo games), 2a same
+  position gets part w of the vacated share, 2b the replacement starter, 2c the highest-usage remaining guard when a guard
+  sits, 3 vacated share spread by usage instead of shooter share.
+- 2025-26 (fit): every variant worse, monotone in strength (1b kap10 +.0054, 2.6 SE; 2a w0.5 star out +.025, 3 SE). CV
+  picks the weakest setting = the current rule. 2026-27: 1b usage kap10 -.0018 (0.7 SE) and 2c ball handler w0.25 -.0022
+  (0.7 SE, #1 18.0% vs 15.5%) lean better but lost on 2025-26. Noise. 3 usage: within .0007 everywhere.
+- Examples of bumps the usage on/off would make: DEN Peyton Watson with Jokic out about 19% -> 27%; PHX Jalen Green with
+  Booker out 33% -> 41%; MIL Ousmane Dieng with Giannis out 21% -> 30%. Real usage jumps, no first basket gain.
+- Keep the proportional ripple. Recheck 1b kap30 and 2c w0.25 at about 800 2026-27 games (mid-February).
+
 ## Tip calibration 12/13/26 (Tim approved). ADOPTED
 
 Problem (12/13 grading): teams we made 70%+ tip favorites won the tip 53 of 85 (62%) 11/4-12/12 while we priced them
