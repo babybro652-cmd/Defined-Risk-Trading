@@ -10,3 +10,9 @@
 | 6 | Monthly review: January vs December | Not started | Compare at end of January |
 | 7 | Set improvement targets with Mario after the baseline | Not started | Meet Mario after goal 1 |
 | 8 | Collaborate with Mario, Jamal and the POLs; explore wider training department use | Not started | Share the tracker, collect feedback |
+
+## Tim notes 12/30 (brainstorm; not met with Mario yet)
+1. Analytics filter by month AND by year, or a monthly/yearly reset that keeps every month's and year's history.
+2. Track paperwork errors and computer errors per trainer. Keep these OUT of the certification message.
+3. Terminology change: "signoff" becomes "certified / certify / certification" everywhere (sheets, scripts, messages, Power Automate).
+Still open: first-attempt pass rate per trainee vs per machine, targets (both wait on Mario).
