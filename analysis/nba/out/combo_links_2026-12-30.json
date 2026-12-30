@@ -1,0 +1,655 @@
+[
+ {
+  "group": "main",
+  "section": "2-leg",
+  "legs": [
+   "Norman Powell",
+   "Karl-Anthony Towns"
+  ],
+  "games": [
+   "BOS@CHI",
+   "NY@UTAH"
+  ],
+  "p": 0.025866300000000002,
+  "fair": "+3766",
+  "take": "+4539",
+  "fd_legs": [
+   "+600",
+   "+600"
+  ],
+  "fd_product": "+4800",
+  "vs_take": "TAKE",
+  "link": "https://www.gambly.com/deeplink/odds/2/31541527986,31490670771/_,_?utm_campaign=timwilliams",
+  "status": "full_support"
+ },
+ {
+  "group": "main",
+  "section": "2-leg",
+  "legs": [
+   "Norman Powell",
+   "Jalen Brunson"
+  ],
+  "games": [
+   "BOS@CHI",
+   "NY@UTAH"
+  ],
+  "p": 0.0229369,
+  "fair": "+4260",
+  "take": "+5132",
+  "fd_legs": [
+   "+600",
+   "+500"
+  ],
+  "fd_product": "+4100",
+  "vs_take": "SHORT",
+  "link": "https://www.gambly.com/deeplink/odds/2/31541527986,31490670770/_,_?utm_campaign=timwilliams",
+  "status": "full_support"
+ },
+ {
+  "group": "main",
+  "section": "2-leg",
+  "legs": [
+   "Nic Claxton",
+   "Karl-Anthony Towns"
+  ],
+  "games": [
+   "BOS@CHI",
+   "NY@UTAH"
+  ],
+  "p": 0.021189810000000003,
+  "fair": "+4619",
+  "take": "+5563",
+  "fd_legs": [
+   "+800",
+   "+600"
+  ],
+  "fd_product": "+6200",
+  "vs_take": "TAKE",
+  "link": "https://www.gambly.com/deeplink/odds/2/31541527992,31490670771/_,_?utm_campaign=timwilliams",
+  "status": "full_support"
+ },
+ {
+  "group": "main",
+  "section": "2-leg",
+  "legs": [
+   "Nic Claxton",
+   "Jalen Brunson"
+  ],
+  "games": [
+   "BOS@CHI",
+   "NY@UTAH"
+  ],
+  "p": 0.018790030000000003,
+  "fair": "+5222",
+  "take": "+6286",
+  "fd_legs": [
+   "+800",
+   "+500"
+  ],
+  "fd_product": "+5300",
+  "vs_take": "SHORT",
+  "link": "https://www.gambly.com/deeplink/odds/2/31541527992,31490670770/_,_?utm_campaign=timwilliams",
+  "status": "full_support"
+ },
+ {
+  "group": "main",
+  "section": "3-leg",
+  "legs": [
+   "Norman Powell",
+   "Karl-Anthony Towns",
+   "Collin Murray-Boyles"
+  ],
+  "games": [
+   "BOS@CHI",
+   "NY@UTAH",
+   "WSH@TOR"
+  ],
+  "p": 0.00394978401,
+  "fair": "+25218",
+  "take": "+30281",
+  "fd_legs": [
+   "+600",
+   "+600",
+   "+550"
+  ],
+  "fd_product": "+31750",
+  "vs_take": "TAKE",
+  "link": "https://www.gambly.com/deeplink/odds/2/31541527986,31490670771,31513349954/_,_,_?utm_campaign=timwilliams",
+  "status": "full_support"
+ },
+ {
+  "group": "main",
+  "section": "3-leg",
+  "legs": [
+   "Norman Powell",
+   "Karl-Anthony Towns",
+   "Jakob Poeltl"
+  ],
+  "games": [
+   "BOS@CHI",
+   "NY@UTAH",
+   "WSH@TOR"
+  ],
+  "p": 0.0036238686300000002,
+  "fair": "+27495",
+  "take": "+33014",
+  "fd_legs": [
+   "+600",
+   "+600",
+   "+700"
+  ],
+  "fd_product": "+39100",
+  "vs_take": "TAKE",
+  "link": "https://www.gambly.com/deeplink/odds/2/31541527986,31490670771,31513349951/_,_,_?utm_campaign=timwilliams",
+  "status": "full_support"
+ },
+ {
+  "group": "main",
+  "section": "3-leg",
+  "legs": [
+   "Norman Powell",
+   "Jalen Brunson",
+   "Collin Murray-Boyles"
+  ],
+  "games": [
+   "BOS@CHI",
+   "NY@UTAH",
+   "WSH@TOR"
+  ],
+  "p": 0.00350246463,
+  "fair": "+28451",
+  "take": "+34162",
+  "fd_legs": [
+   "+600",
+   "+500",
+   "+550"
+  ],
+  "fd_product": "+27200",
+  "vs_take": "SHORT",
+  "link": "https://www.gambly.com/deeplink/odds/2/31541527986,31490670770,31513349954/_,_,_?utm_campaign=timwilliams",
+  "status": "full_support"
+ },
+ {
+  "group": "main",
+  "section": "3-leg",
+  "legs": [
+   "Nic Claxton",
+   "Karl-Anthony Towns",
+   "Collin Murray-Boyles"
+  ],
+  "games": [
+   "BOS@CHI",
+   "NY@UTAH",
+   "WSH@TOR"
+  ],
+  "p": 0.0032356839870000004,
+  "fair": "+30805",
+  "take": "+36986",
+  "fd_legs": [
+   "+800",
+   "+600",
+   "+550"
+  ],
+  "fd_product": "+40850",
+  "vs_take": "TAKE",
+  "link": "https://www.gambly.com/deeplink/odds/2/31541527992,31490670771,31513349954/_,_,_?utm_campaign=timwilliams",
+  "status": "full_support"
+ },
+ {
+  "group": "main",
+  "section": "4-leg",
+  "legs": [
+   "Norman Powell",
+   "Karl-Anthony Towns",
+   "Collin Murray-Boyles",
+   "Jaylen Brown"
+  ],
+  "games": [
+   "BOS@CHI",
+   "NY@UTAH",
+   "WSH@TOR",
+   "PHI@PHX"
+  ],
+  "p": 0.000538750538964,
+  "fair": "+185515",
+  "take": "+222638",
+  "fd_legs": [
+   "+600",
+   "+600",
+   "+550",
+   "+550"
+  ],
+  "fd_product": "+206925",
+  "vs_take": "SHORT",
+  "link": "https://www.gambly.com/deeplink/odds/2/31541527986,31490670771,31513349954,31574179111/_,_,_,_?utm_campaign=timwilliams",
+  "status": "full_support"
+ },
+ {
+  "group": "main",
+  "section": "4-leg",
+  "legs": [
+   "Norman Powell",
+   "Karl-Anthony Towns",
+   "Jakob Poeltl",
+   "Jaylen Brown"
+  ],
+  "games": [
+   "BOS@CHI",
+   "NY@UTAH",
+   "WSH@TOR",
+   "PHI@PHX"
+  ],
+  "p": 0.000494295681132,
+  "fair": "+202208",
+  "take": "+242670",
+  "fd_legs": [
+   "+600",
+   "+600",
+   "+700",
+   "+550"
+  ],
+  "fd_product": "+254700",
+  "vs_take": "TAKE",
+  "link": "https://www.gambly.com/deeplink/odds/2/31541527986,31490670771,31513349951,31574179111/_,_,_,_?utm_campaign=timwilliams",
+  "status": "full_support"
+ },
+ {
+  "group": "main",
+  "section": "4-leg",
+  "legs": [
+   "Norman Powell",
+   "Karl-Anthony Towns",
+   "Collin Murray-Boyles",
+   "Tyrese Maxey"
+  ],
+  "games": [
+   "BOS@CHI",
+   "NY@UTAH",
+   "WSH@TOR",
+   "PHI@PHX"
+  ],
+  "p": 0.0004905631740420001,
+  "fair": "+203747",
+  "take": "+244517",
+  "fd_legs": [
+   "+600",
+   "+600",
+   "+550",
+   "+500"
+  ],
+  "fd_product": "+191000",
+  "vs_take": "SHORT",
+  "link": "https://www.gambly.com/deeplink/odds/2/31541527986,31490670771,31513349954,31555581666/_,_,_,_?utm_campaign=timwilliams",
+  "status": "full_support"
+ },
+ {
+  "group": "main",
+  "section": "4-leg",
+  "legs": [
+   "Norman Powell",
+   "Jalen Brunson",
+   "Collin Murray-Boyles",
+   "Jaylen Brown"
+  ],
+  "games": [
+   "BOS@CHI",
+   "NY@UTAH",
+   "WSH@TOR",
+   "PHI@PHX"
+  ],
+  "p": 0.00047773617553199994,
+  "fair": "+209221",
+  "take": "+251085",
+  "fd_legs": [
+   "+600",
+   "+500",
+   "+550",
+   "+550"
+  ],
+  "fd_product": "+177350",
+  "vs_take": "SHORT",
+  "link": "https://www.gambly.com/deeplink/odds/2/31541527986,31490670770,31513349954,31574179111/_,_,_,_?utm_campaign=timwilliams",
+  "status": "full_support"
+ },
+ {
+  "group": "main",
+  "section": "4-leg",
+  "legs": [
+   "Nic Claxton",
+   "Karl-Anthony Towns",
+   "Collin Murray-Boyles",
+   "Jaylen Brown"
+  ],
+  "games": [
+   "BOS@CHI",
+   "NY@UTAH",
+   "WSH@TOR",
+   "PHI@PHX"
+  ],
+  "p": 0.00044134729582680004,
+  "fair": "+226479",
+  "take": "+271795",
+  "fd_legs": [
+   "+800",
+   "+600",
+   "+550",
+   "+550"
+  ],
+  "fd_product": "+266075",
+  "vs_take": "SHORT",
+  "link": "https://www.gambly.com/deeplink/odds/2/31541527992,31490670771,31513349954,31574179111/_,_,_,_?utm_campaign=timwilliams",
+  "status": "full_support"
+ },
+ {
+  "group": "lowtip",
+  "section": "Lower-tip test: 2-leg",
+  "legs": [
+   "Karl-Anthony Towns",
+   "Collin Murray-Boyles"
+  ],
+  "games": [
+   "NY@UTAH",
+   "WSH@TOR"
+  ],
+  "p": 0.026157510000000002,
+  "fair": "+3723",
+  "take": "+4488",
+  "fd_legs": [
+   "+600",
+   "+550"
+  ],
+  "fd_product": "+4450",
+  "vs_take": "SHORT",
+  "link": "https://www.gambly.com/deeplink/odds/2/31490670771,31513349954/_,_?utm_campaign=timwilliams",
+  "status": "full_support"
+ },
+ {
+  "group": "lowtip",
+  "section": "Lower-tip test: 2-leg",
+  "legs": [
+   "Karl-Anthony Towns",
+   "Jaylen Brown"
+  ],
+  "games": [
+   "NY@UTAH",
+   "PHI@PHX"
+  ],
+  "p": 0.02336532,
+  "fair": "+4180",
+  "take": "+5036",
+  "fd_legs": [
+   "+600",
+   "+550"
+  ],
+  "fd_product": "+4450",
+  "vs_take": "SHORT",
+  "link": "https://www.gambly.com/deeplink/odds/2/31490670771,31574179111/_,_?utm_campaign=timwilliams",
+  "status": "full_support"
+ },
+ {
+  "group": "lowtip",
+  "section": "Lower-tip test: 2-leg",
+  "legs": [
+   "Collin Murray-Boyles",
+   "Jeremiah Fears"
+  ],
+  "games": [
+   "WSH@TOR",
+   "NO@DET"
+  ],
+  "p": 0.019683029999999997,
+  "fair": "+4981",
+  "take": "+5997",
+  "fd_legs": [
+   "+550",
+   "+650"
+  ],
+  "fd_product": "+4775",
+  "vs_take": "SHORT",
+  "link": "https://www.gambly.com/deeplink/odds/2/31513349954,31462934750/_,_?utm_campaign=timwilliams",
+  "status": "full_support"
+ },
+ {
+  "group": "lowtip",
+  "section": "Lower-tip test: 2-leg",
+  "legs": [
+   "Jalen Brunson",
+   "Charles Bassey"
+  ],
+  "games": [
+   "NY@UTAH",
+   "HOU@GS"
+  ],
+  "p": 0.01897231,
+  "fair": "+5171",
+  "take": "+6225",
+  "fd_legs": [
+   "+500",
+   "+700"
+  ],
+  "fd_product": "+4700",
+  "vs_take": "SHORT",
+  "link": "https://www.gambly.com/deeplink/odds/2/31490670770,31553860301/_,_?utm_campaign=timwilliams",
+  "status": "full_support"
+ },
+ {
+  "group": "lowtip",
+  "section": "Lower-tip test: 3-leg",
+  "legs": [
+   "Karl-Anthony Towns",
+   "Collin Murray-Boyles",
+   "Jaylen Brown"
+  ],
+  "games": [
+   "NY@UTAH",
+   "WSH@TOR",
+   "PHI@PHX"
+  ],
+  "p": 0.003567884364,
+  "fair": "+27928",
+  "take": "+33533",
+  "fd_legs": [
+   "+600",
+   "+550",
+   "+550"
+  ],
+  "fd_product": "+29475",
+  "vs_take": "SHORT",
+  "link": "https://www.gambly.com/deeplink/odds/2/31490670771,31513349954,31574179111/_,_,_?utm_campaign=timwilliams",
+  "status": "full_support"
+ },
+ {
+  "group": "lowtip",
+  "section": "Lower-tip test: 3-leg",
+  "legs": [
+   "Karl-Anthony Towns",
+   "Collin Murray-Boyles",
+   "Jeremiah Fears"
+  ],
+  "games": [
+   "NY@UTAH",
+   "WSH@TOR",
+   "NO@DET"
+  ],
+  "p": 0.003371703039,
+  "fair": "+29559",
+  "take": "+35490",
+  "fd_legs": [
+   "+600",
+   "+550",
+   "+650"
+  ],
+  "fd_product": "+34025",
+  "vs_take": "SHORT",
+  "link": "https://www.gambly.com/deeplink/odds/2/31490670771,31513349954,31462934750/_,_,_?utm_campaign=timwilliams",
+  "status": "full_support"
+ },
+ {
+  "group": "lowtip",
+  "section": "Lower-tip test: 3-leg",
+  "legs": [
+   "Jalen Brunson",
+   "Jakob Poeltl",
+   "Jaylen Brown"
+  ],
+  "games": [
+   "NY@UTAH",
+   "WSH@TOR",
+   "PHI@PHX"
+  ],
+  "p": 0.002902754316,
+  "fair": "+34350",
+  "take": "+41240",
+  "fd_legs": [
+   "+500",
+   "+700",
+   "+550"
+  ],
+  "fd_product": "+31100",
+  "vs_take": "SHORT",
+  "link": "https://www.gambly.com/deeplink/odds/2/31490670770,31513349951,31574179111/_,_,_?utm_campaign=timwilliams",
+  "status": "full_support"
+ },
+ {
+  "group": "lowtip",
+  "section": "Lower-tip test: 3-leg",
+  "legs": [
+   "Jalen Brunson",
+   "Jakob Poeltl",
+   "Charles Bassey"
+  ],
+  "games": [
+   "NY@UTAH",
+   "WSH@TOR",
+   "HOU@GS"
+  ],
+  "p": 0.002658020631,
+  "fair": "+37522",
+  "take": "+45046",
+  "fd_legs": [
+   "+500",
+   "+700",
+   "+700"
+  ],
+  "fd_product": "+38300",
+  "vs_take": "SHORT",
+  "link": "https://www.gambly.com/deeplink/odds/2/31490670770,31513349951,31553860301/_,_,_?utm_campaign=timwilliams",
+  "status": "full_support"
+ },
+ {
+  "group": "lowtip",
+  "section": "Lower-tip test: 4-leg",
+  "legs": [
+   "Karl-Anthony Towns",
+   "Collin Murray-Boyles",
+   "Jaylen Brown",
+   "Jeremiah Fears"
+  ],
+  "games": [
+   "NY@UTAH",
+   "WSH@TOR",
+   "PHI@PHX",
+   "NO@DET"
+  ],
+  "p": 0.00045990029451959996,
+  "fair": "+217338",
+  "take": "+260826",
+  "fd_legs": [
+   "+600",
+   "+550",
+   "+550",
+   "+650"
+  ],
+  "fd_product": "+221712",
+  "vs_take": "SHORT",
+  "link": "https://www.gambly.com/deeplink/odds/2/31490670771,31513349954,31574179111,31462934750/_,_,_,_?utm_campaign=timwilliams",
+  "status": "full_support"
+ },
+ {
+  "group": "lowtip",
+  "section": "Lower-tip test: 4-leg",
+  "legs": [
+   "Karl-Anthony Towns",
+   "Collin Murray-Boyles",
+   "Jaylen Brown",
+   "Charles Bassey"
+  ],
+  "games": [
+   "NY@UTAH",
+   "WSH@TOR",
+   "PHI@PHX",
+   "HOU@GS"
+  ],
+  "p": 0.0004456287570636,
+  "fair": "+224302",
+  "take": "+269182",
+  "fd_legs": [
+   "+600",
+   "+550",
+   "+550",
+   "+700"
+  ],
+  "fd_product": "+236500",
+  "vs_take": "SHORT",
+  "link": "https://www.gambly.com/deeplink/odds/2/31490670771,31513349954,31574179111,31553860301/_,_,_,_?utm_campaign=timwilliams",
+  "status": "full_support"
+ },
+ {
+  "group": "lowtip",
+  "section": "Lower-tip test: 4-leg",
+  "legs": [
+   "Jalen Brunson",
+   "Jakob Poeltl",
+   "Jeremiah Fears",
+   "Charles Bassey"
+  ],
+  "games": [
+   "NY@UTAH",
+   "WSH@TOR",
+   "NO@DET",
+   "HOU@GS"
+  ],
+  "p": 0.0003426188593359,
+  "fair": "+291770",
+  "take": "+350143",
+  "fd_legs": [
+   "+500",
+   "+700",
+   "+650",
+   "+700"
+  ],
+  "fd_product": "+287900",
+  "vs_take": "SHORT",
+  "link": "https://www.gambly.com/deeplink/odds/2/31490670770,31513349951,31462934750,31553860301/_,_,_,_?utm_campaign=timwilliams",
+  "status": "full_support"
+ },
+ {
+  "group": "lowtip",
+  "section": "Lower-tip test: 4-leg",
+  "legs": [
+   "Jalen Brunson",
+   "Jakob Poeltl",
+   "Tyrese Maxey",
+   "Jalen Green"
+  ],
+  "games": [
+   "NY@UTAH",
+   "WSH@TOR",
+   "PHI@PHX",
+   "NO@DET"
+  ],
+  "p": 0.0002931224291982001,
+  "fair": "+341054",
+  "take": "+409285",
+  "fd_legs": [
+   "+500",
+   "+700",
+   "+500",
+   "+650"
+  ],
+  "fd_product": "+215900",
+  "vs_take": "SHORT",
+  "link": "https://www.gambly.com/deeplink/odds/2/31490670770,31513349951,31555581666,31462934752/_,_,_,_?utm_campaign=timwilliams",
+  "status": "full_support"
+ }
+]

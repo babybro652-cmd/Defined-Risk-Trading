@@ -1,0 +1,903 @@
+{
+ "combos_fb_2026-12-30": [
+  {
+   "section": "2-leg",
+   "legs": [
+    {
+     "label": "Norman Powell",
+     "game": "BOS@CHI",
+     "p": 0.151,
+     "tm": "CHI",
+     "tip": 62
+    },
+    {
+     "label": "Karl-Anthony Towns",
+     "game": "NY@UTAH",
+     "p": 0.1713,
+     "tm": "NY",
+     "tip": 55
+    }
+   ],
+   "p": 0.025866300000000002,
+   "fair": "+3766",
+   "take": "+4539",
+   "group": "main"
+  },
+  {
+   "section": "2-leg",
+   "legs": [
+    {
+     "label": "Norman Powell",
+     "game": "BOS@CHI",
+     "p": 0.151,
+     "tm": "CHI",
+     "tip": 62
+    },
+    {
+     "label": "Jalen Brunson",
+     "game": "NY@UTAH",
+     "p": 0.1519,
+     "tm": "NY",
+     "tip": 55
+    }
+   ],
+   "p": 0.0229369,
+   "fair": "+4260",
+   "take": "+5132",
+   "group": "main"
+  },
+  {
+   "section": "2-leg",
+   "legs": [
+    {
+     "label": "Nic Claxton",
+     "game": "BOS@CHI",
+     "p": 0.1237,
+     "tm": "CHI",
+     "tip": 62
+    },
+    {
+     "label": "Karl-Anthony Towns",
+     "game": "NY@UTAH",
+     "p": 0.1713,
+     "tm": "NY",
+     "tip": 55
+    }
+   ],
+   "p": 0.021189810000000003,
+   "fair": "+4619",
+   "take": "+5563",
+   "group": "main"
+  },
+  {
+   "section": "2-leg",
+   "legs": [
+    {
+     "label": "Nic Claxton",
+     "game": "BOS@CHI",
+     "p": 0.1237,
+     "tm": "CHI",
+     "tip": 62
+    },
+    {
+     "label": "Jalen Brunson",
+     "game": "NY@UTAH",
+     "p": 0.1519,
+     "tm": "NY",
+     "tip": 55
+    }
+   ],
+   "p": 0.018790030000000003,
+   "fair": "+5222",
+   "take": "+6286",
+   "group": "main"
+  },
+  {
+   "section": "3-leg",
+   "legs": [
+    {
+     "label": "Norman Powell",
+     "game": "BOS@CHI",
+     "p": 0.151,
+     "tm": "CHI",
+     "tip": 62
+    },
+    {
+     "label": "Karl-Anthony Towns",
+     "game": "NY@UTAH",
+     "p": 0.1713,
+     "tm": "NY",
+     "tip": 55
+    },
+    {
+     "label": "Collin Murray-Boyles",
+     "game": "WSH@TOR",
+     "p": 0.1527,
+     "tm": "TOR",
+     "tip": 57
+    }
+   ],
+   "p": 0.00394978401,
+   "fair": "+25218",
+   "take": "+30281",
+   "group": "main"
+  },
+  {
+   "section": "3-leg",
+   "legs": [
+    {
+     "label": "Norman Powell",
+     "game": "BOS@CHI",
+     "p": 0.151,
+     "tm": "CHI",
+     "tip": 62
+    },
+    {
+     "label": "Karl-Anthony Towns",
+     "game": "NY@UTAH",
+     "p": 0.1713,
+     "tm": "NY",
+     "tip": 55
+    },
+    {
+     "label": "Jakob Poeltl",
+     "game": "WSH@TOR",
+     "p": 0.1401,
+     "tm": "TOR",
+     "tip": 57
+    }
+   ],
+   "p": 0.0036238686300000002,
+   "fair": "+27495",
+   "take": "+33014",
+   "group": "main"
+  },
+  {
+   "section": "3-leg",
+   "legs": [
+    {
+     "label": "Norman Powell",
+     "game": "BOS@CHI",
+     "p": 0.151,
+     "tm": "CHI",
+     "tip": 62
+    },
+    {
+     "label": "Jalen Brunson",
+     "game": "NY@UTAH",
+     "p": 0.1519,
+     "tm": "NY",
+     "tip": 55
+    },
+    {
+     "label": "Collin Murray-Boyles",
+     "game": "WSH@TOR",
+     "p": 0.1527,
+     "tm": "TOR",
+     "tip": 57
+    }
+   ],
+   "p": 0.00350246463,
+   "fair": "+28451",
+   "take": "+34162",
+   "group": "main"
+  },
+  {
+   "section": "3-leg",
+   "legs": [
+    {
+     "label": "Nic Claxton",
+     "game": "BOS@CHI",
+     "p": 0.1237,
+     "tm": "CHI",
+     "tip": 62
+    },
+    {
+     "label": "Karl-Anthony Towns",
+     "game": "NY@UTAH",
+     "p": 0.1713,
+     "tm": "NY",
+     "tip": 55
+    },
+    {
+     "label": "Collin Murray-Boyles",
+     "game": "WSH@TOR",
+     "p": 0.1527,
+     "tm": "TOR",
+     "tip": 57
+    }
+   ],
+   "p": 0.0032356839870000004,
+   "fair": "+30805",
+   "take": "+36986",
+   "group": "main"
+  },
+  {
+   "section": "4-leg",
+   "legs": [
+    {
+     "label": "Norman Powell",
+     "game": "BOS@CHI",
+     "p": 0.151,
+     "tm": "CHI",
+     "tip": 62
+    },
+    {
+     "label": "Karl-Anthony Towns",
+     "game": "NY@UTAH",
+     "p": 0.1713,
+     "tm": "NY",
+     "tip": 55
+    },
+    {
+     "label": "Collin Murray-Boyles",
+     "game": "WSH@TOR",
+     "p": 0.1527,
+     "tm": "TOR",
+     "tip": 57
+    },
+    {
+     "label": "Jaylen Brown",
+     "game": "PHI@PHX",
+     "p": 0.1364,
+     "tm": "PHI",
+     "tip": 50
+    }
+   ],
+   "p": 0.000538750538964,
+   "fair": "+185515",
+   "take": "+222638",
+   "group": "main"
+  },
+  {
+   "section": "4-leg",
+   "legs": [
+    {
+     "label": "Norman Powell",
+     "game": "BOS@CHI",
+     "p": 0.151,
+     "tm": "CHI",
+     "tip": 62
+    },
+    {
+     "label": "Karl-Anthony Towns",
+     "game": "NY@UTAH",
+     "p": 0.1713,
+     "tm": "NY",
+     "tip": 55
+    },
+    {
+     "label": "Jakob Poeltl",
+     "game": "WSH@TOR",
+     "p": 0.1401,
+     "tm": "TOR",
+     "tip": 57
+    },
+    {
+     "label": "Jaylen Brown",
+     "game": "PHI@PHX",
+     "p": 0.1364,
+     "tm": "PHI",
+     "tip": 50
+    }
+   ],
+   "p": 0.000494295681132,
+   "fair": "+202208",
+   "take": "+242670",
+   "group": "main"
+  },
+  {
+   "section": "4-leg",
+   "legs": [
+    {
+     "label": "Norman Powell",
+     "game": "BOS@CHI",
+     "p": 0.151,
+     "tm": "CHI",
+     "tip": 62
+    },
+    {
+     "label": "Karl-Anthony Towns",
+     "game": "NY@UTAH",
+     "p": 0.1713,
+     "tm": "NY",
+     "tip": 55
+    },
+    {
+     "label": "Collin Murray-Boyles",
+     "game": "WSH@TOR",
+     "p": 0.1527,
+     "tm": "TOR",
+     "tip": 57
+    },
+    {
+     "label": "Tyrese Maxey",
+     "game": "PHI@PHX",
+     "p": 0.1242,
+     "tm": "PHI",
+     "tip": 50
+    }
+   ],
+   "p": 0.0004905631740420001,
+   "fair": "+203747",
+   "take": "+244517",
+   "group": "main"
+  },
+  {
+   "section": "4-leg",
+   "legs": [
+    {
+     "label": "Norman Powell",
+     "game": "BOS@CHI",
+     "p": 0.151,
+     "tm": "CHI",
+     "tip": 62
+    },
+    {
+     "label": "Jalen Brunson",
+     "game": "NY@UTAH",
+     "p": 0.1519,
+     "tm": "NY",
+     "tip": 55
+    },
+    {
+     "label": "Collin Murray-Boyles",
+     "game": "WSH@TOR",
+     "p": 0.1527,
+     "tm": "TOR",
+     "tip": 57
+    },
+    {
+     "label": "Jaylen Brown",
+     "game": "PHI@PHX",
+     "p": 0.1364,
+     "tm": "PHI",
+     "tip": 50
+    }
+   ],
+   "p": 0.00047773617553199994,
+   "fair": "+209221",
+   "take": "+251085",
+   "group": "main"
+  },
+  {
+   "section": "4-leg",
+   "legs": [
+    {
+     "label": "Nic Claxton",
+     "game": "BOS@CHI",
+     "p": 0.1237,
+     "tm": "CHI",
+     "tip": 62
+    },
+    {
+     "label": "Karl-Anthony Towns",
+     "game": "NY@UTAH",
+     "p": 0.1713,
+     "tm": "NY",
+     "tip": 55
+    },
+    {
+     "label": "Collin Murray-Boyles",
+     "game": "WSH@TOR",
+     "p": 0.1527,
+     "tm": "TOR",
+     "tip": 57
+    },
+    {
+     "label": "Jaylen Brown",
+     "game": "PHI@PHX",
+     "p": 0.1364,
+     "tm": "PHI",
+     "tip": 50
+    }
+   ],
+   "p": 0.00044134729582680004,
+   "fair": "+226479",
+   "take": "+271795",
+   "group": "main"
+  }
+ ],
+ "combos_method_2026-12-30": [
+  {
+   "section": "2-leg",
+   "legs": [
+    {
+     "label": "Devin Booker - Other",
+     "game": "PHI@PHX",
+     "p": 0.0909884948963037,
+     "tm": null,
+     "tip": null
+    },
+    {
+     "label": "Jalen Brunson - Other",
+     "game": "NY@UTAH",
+     "p": 0.0790811035918514,
+     "tm": null,
+     "tip": null
+    }
+   ],
+   "p": 0.007195470590561235,
+   "fair": "+13798",
+   "take": "+16577",
+   "group": "method"
+  },
+  {
+   "section": "2-leg",
+   "legs": [
+    {
+     "label": "Devin Booker - Other",
+     "game": "PHI@PHX",
+     "p": 0.0909884948963037,
+     "tm": null,
+     "tip": null
+    },
+    {
+     "label": "Alperen Sengun - Other",
+     "game": "HOU@GS",
+     "p": 0.07476312902614739,
+     "tm": null,
+     "tip": null
+    }
+   ],
+   "p": 0.006802584583827306,
+   "fair": "+14600",
+   "take": "+17540",
+   "group": "method"
+  },
+  {
+   "section": "2-leg",
+   "legs": [
+    {
+     "label": "Jalen Brunson - Other",
+     "game": "NY@UTAH",
+     "p": 0.0790811035918514,
+     "tm": null,
+     "tip": null
+    },
+    {
+     "label": "Alperen Sengun - Other",
+     "game": "HOU@GS",
+     "p": 0.07476312902614739,
+     "tm": null,
+     "tip": null
+    }
+   ],
+   "p": 0.005912350751367714,
+   "fair": "+16814",
+   "take": "+20196",
+   "group": "method"
+  },
+  {
+   "section": "2-leg",
+   "legs": [
+    {
+     "label": "Devin Booker - Other",
+     "game": "PHI@PHX",
+     "p": 0.0909884948963037,
+     "tm": null,
+     "tip": null
+    },
+    {
+     "label": "Jaren Jackson Jr. - Other",
+     "game": "NY@UTAH",
+     "p": 0.05937167120124114,
+     "tm": null,
+     "tip": null
+    }
+   ],
+   "p": 0.005402139002079151,
+   "fair": "+18411",
+   "take": "+22113",
+   "group": "method"
+  },
+  {
+   "section": "2-leg",
+   "legs": [
+    {
+     "label": "Devin Booker - Other",
+     "game": "PHI@PHX",
+     "p": 0.0909884948963037,
+     "tm": null,
+     "tip": null
+    },
+    {
+     "label": "Charles Bassey - Other",
+     "game": "HOU@GS",
+     "p": 0.052776620805745994,
+     "tm": null,
+     "tip": null
+    }
+   ],
+   "p": 0.004802065292827775,
+   "fair": "+20724",
+   "take": "+24889",
+   "group": "method"
+  },
+  {
+   "section": "2-leg",
+   "legs": [
+    {
+     "label": "Jaylen Brown - Other",
+     "game": "PHI@PHX",
+     "p": 0.0512163621444152,
+     "tm": null,
+     "tip": null
+    },
+    {
+     "label": "Jalen Brunson - Other",
+     "game": "NY@UTAH",
+     "p": 0.0790811035918514,
+     "tm": null,
+     "tip": null
+    }
+   ],
+   "p": 0.004050246440340275,
+   "fair": "+24590",
+   "take": "+29528",
+   "group": "method"
+  }
+ ],
+ "combos_fbtest_2026-12-30": [
+  {
+   "section": "Lower-tip test: 2-leg",
+   "legs": [
+    {
+     "label": "Karl-Anthony Towns",
+     "game": "NY@UTAH",
+     "p": 0.1713,
+     "tm": "NY",
+     "tip": 55
+    },
+    {
+     "label": "Collin Murray-Boyles",
+     "game": "WSH@TOR",
+     "p": 0.1527,
+     "tm": "TOR",
+     "tip": 57
+    }
+   ],
+   "p": 0.026157510000000002,
+   "fair": "+3723",
+   "take": "+4488",
+   "group": "lowtip"
+  },
+  {
+   "section": "Lower-tip test: 2-leg",
+   "legs": [
+    {
+     "label": "Karl-Anthony Towns",
+     "game": "NY@UTAH",
+     "p": 0.1713,
+     "tm": "NY",
+     "tip": 55
+    },
+    {
+     "label": "Jaylen Brown",
+     "game": "PHI@PHX",
+     "p": 0.1364,
+     "tm": "PHI",
+     "tip": 50
+    }
+   ],
+   "p": 0.02336532,
+   "fair": "+4180",
+   "take": "+5036",
+   "group": "lowtip"
+  },
+  {
+   "section": "Lower-tip test: 2-leg",
+   "legs": [
+    {
+     "label": "Collin Murray-Boyles",
+     "game": "WSH@TOR",
+     "p": 0.1527,
+     "tm": "TOR",
+     "tip": 57
+    },
+    {
+     "label": "Jeremiah Fears",
+     "game": "NO@DET",
+     "p": 0.1289,
+     "tm": "NO",
+     "tip": 53
+    }
+   ],
+   "p": 0.019683029999999997,
+   "fair": "+4981",
+   "take": "+5997",
+   "group": "lowtip"
+  },
+  {
+   "section": "Lower-tip test: 2-leg",
+   "legs": [
+    {
+     "label": "Jalen Brunson",
+     "game": "NY@UTAH",
+     "p": 0.1519,
+     "tm": "NY",
+     "tip": 55
+    },
+    {
+     "label": "Charles Bassey",
+     "game": "HOU@GS",
+     "p": 0.1249,
+     "tm": "GS",
+     "tip": 54
+    }
+   ],
+   "p": 0.01897231,
+   "fair": "+5171",
+   "take": "+6225",
+   "group": "lowtip"
+  },
+  {
+   "section": "Lower-tip test: 3-leg",
+   "legs": [
+    {
+     "label": "Karl-Anthony Towns",
+     "game": "NY@UTAH",
+     "p": 0.1713,
+     "tm": "NY",
+     "tip": 55
+    },
+    {
+     "label": "Collin Murray-Boyles",
+     "game": "WSH@TOR",
+     "p": 0.1527,
+     "tm": "TOR",
+     "tip": 57
+    },
+    {
+     "label": "Jaylen Brown",
+     "game": "PHI@PHX",
+     "p": 0.1364,
+     "tm": "PHI",
+     "tip": 50
+    }
+   ],
+   "p": 0.003567884364,
+   "fair": "+27928",
+   "take": "+33533",
+   "group": "lowtip"
+  },
+  {
+   "section": "Lower-tip test: 3-leg",
+   "legs": [
+    {
+     "label": "Karl-Anthony Towns",
+     "game": "NY@UTAH",
+     "p": 0.1713,
+     "tm": "NY",
+     "tip": 55
+    },
+    {
+     "label": "Collin Murray-Boyles",
+     "game": "WSH@TOR",
+     "p": 0.1527,
+     "tm": "TOR",
+     "tip": 57
+    },
+    {
+     "label": "Jeremiah Fears",
+     "game": "NO@DET",
+     "p": 0.1289,
+     "tm": "NO",
+     "tip": 53
+    }
+   ],
+   "p": 0.003371703039,
+   "fair": "+29559",
+   "take": "+35490",
+   "group": "lowtip"
+  },
+  {
+   "section": "Lower-tip test: 3-leg",
+   "legs": [
+    {
+     "label": "Jalen Brunson",
+     "game": "NY@UTAH",
+     "p": 0.1519,
+     "tm": "NY",
+     "tip": 55
+    },
+    {
+     "label": "Jakob Poeltl",
+     "game": "WSH@TOR",
+     "p": 0.1401,
+     "tm": "TOR",
+     "tip": 57
+    },
+    {
+     "label": "Jaylen Brown",
+     "game": "PHI@PHX",
+     "p": 0.1364,
+     "tm": "PHI",
+     "tip": 50
+    }
+   ],
+   "p": 0.002902754316,
+   "fair": "+34350",
+   "take": "+41240",
+   "group": "lowtip"
+  },
+  {
+   "section": "Lower-tip test: 3-leg",
+   "legs": [
+    {
+     "label": "Jalen Brunson",
+     "game": "NY@UTAH",
+     "p": 0.1519,
+     "tm": "NY",
+     "tip": 55
+    },
+    {
+     "label": "Jakob Poeltl",
+     "game": "WSH@TOR",
+     "p": 0.1401,
+     "tm": "TOR",
+     "tip": 57
+    },
+    {
+     "label": "Charles Bassey",
+     "game": "HOU@GS",
+     "p": 0.1249,
+     "tm": "GS",
+     "tip": 54
+    }
+   ],
+   "p": 0.002658020631,
+   "fair": "+37522",
+   "take": "+45046",
+   "group": "lowtip"
+  },
+  {
+   "section": "Lower-tip test: 4-leg",
+   "legs": [
+    {
+     "label": "Karl-Anthony Towns",
+     "game": "NY@UTAH",
+     "p": 0.1713,
+     "tm": "NY",
+     "tip": 55
+    },
+    {
+     "label": "Collin Murray-Boyles",
+     "game": "WSH@TOR",
+     "p": 0.1527,
+     "tm": "TOR",
+     "tip": 57
+    },
+    {
+     "label": "Jaylen Brown",
+     "game": "PHI@PHX",
+     "p": 0.1364,
+     "tm": "PHI",
+     "tip": 50
+    },
+    {
+     "label": "Jeremiah Fears",
+     "game": "NO@DET",
+     "p": 0.1289,
+     "tm": "NO",
+     "tip": 53
+    }
+   ],
+   "p": 0.00045990029451959996,
+   "fair": "+217338",
+   "take": "+260826",
+   "group": "lowtip"
+  },
+  {
+   "section": "Lower-tip test: 4-leg",
+   "legs": [
+    {
+     "label": "Karl-Anthony Towns",
+     "game": "NY@UTAH",
+     "p": 0.1713,
+     "tm": "NY",
+     "tip": 55
+    },
+    {
+     "label": "Collin Murray-Boyles",
+     "game": "WSH@TOR",
+     "p": 0.1527,
+     "tm": "TOR",
+     "tip": 57
+    },
+    {
+     "label": "Jaylen Brown",
+     "game": "PHI@PHX",
+     "p": 0.1364,
+     "tm": "PHI",
+     "tip": 50
+    },
+    {
+     "label": "Charles Bassey",
+     "game": "HOU@GS",
+     "p": 0.1249,
+     "tm": "GS",
+     "tip": 54
+    }
+   ],
+   "p": 0.0004456287570636,
+   "fair": "+224302",
+   "take": "+269182",
+   "group": "lowtip"
+  },
+  {
+   "section": "Lower-tip test: 4-leg",
+   "legs": [
+    {
+     "label": "Jalen Brunson",
+     "game": "NY@UTAH",
+     "p": 0.1519,
+     "tm": "NY",
+     "tip": 55
+    },
+    {
+     "label": "Jakob Poeltl",
+     "game": "WSH@TOR",
+     "p": 0.1401,
+     "tm": "TOR",
+     "tip": 57
+    },
+    {
+     "label": "Jeremiah Fears",
+     "game": "NO@DET",
+     "p": 0.1289,
+     "tm": "NO",
+     "tip": 53
+    },
+    {
+     "label": "Charles Bassey",
+     "game": "HOU@GS",
+     "p": 0.1249,
+     "tm": "GS",
+     "tip": 54
+    }
+   ],
+   "p": 0.0003426188593359,
+   "fair": "+291770",
+   "take": "+350143",
+   "group": "lowtip"
+  },
+  {
+   "section": "Lower-tip test: 4-leg",
+   "legs": [
+    {
+     "label": "Jalen Brunson",
+     "game": "NY@UTAH",
+     "p": 0.1519,
+     "tm": "NY",
+     "tip": 55
+    },
+    {
+     "label": "Jakob Poeltl",
+     "game": "WSH@TOR",
+     "p": 0.1401,
+     "tm": "TOR",
+     "tip": 57
+    },
+    {
+     "label": "Tyrese Maxey",
+     "game": "PHI@PHX",
+     "p": 0.1242,
+     "tm": "PHI",
+     "tip": 50
+    },
+    {
+     "label": "Jalen Green",
+     "game": "NO@DET",
+     "p": 0.1109,
+     "tm": "NO",
+     "tip": 53
+    }
+   ],
+   "p": 0.0002931224291982001,
+   "fair": "+341054",
+   "take": "+409285",
+   "group": "lowtip"
+  }
+ ]
+}

@@ -1,0 +1,14 @@
+{
+ "NO": {"five": ["Jeremiah Fears", "Jalen Green", "Herbert Jones", "Zion Williamson", "DeAndre Jordan"]},
+ "DET": {"five": ["Daniss Jenkins", "Isaiah Joe", "Duncan Robinson", "Ausar Thompson", "Jalen Duren"]},
+ "WSH": {"five": ["Trae Young", "Bub Carrington", "AJ Dybantsa", "Bilal Coulibaly", "Alex Sarr"]},
+ "TOR": {"five": ["Jamal Shead", "Ja'Kobe Walter", "RJ Barrett", "Collin Murray-Boyles", "Jakob Poeltl"]},
+ "BOS": {"five": ["Derrick White", "Jordan Walsh", "Jayson Tatum", "Paul George", "Neemias Queta"]},
+ "CHI": {"five": ["Josh Giddey", "Norman Powell", "Isaac Okoro", "Matas Buzelis", "Nic Claxton"]},
+ "PHI": {"five": ["Tyrese Maxey", "VJ Edgecombe", "Jaylen Brown", "Dominick Barlow", "Adem Bona"]},
+ "PHX": {"five": ["Dejounte Murray", "Devin Booker", "Ryan Dunn", "Miles Bridges", "Khaman Maluach"]},
+ "NY": {"five": ["Jalen Brunson", "Josh Hart", "Mikal Bridges", "OG Anunoby", "Karl-Anthony Towns"]},
+ "UTAH": {"five": ["Keyonte George", "Svi Mykhailiuk", "Ace Bailey", "Lauri Markkanen", "Jaren Jackson Jr."]},
+ "HOU": {"five": ["Marcus Smart", "Amen Thompson", "Tari Eason", "Jabari Smith Jr.", "Alperen Sengun"]},
+ "GS": {"five": ["Brandin Podziemski", "Will Richard", "Gui Santos", "Yaxel Lendeborg", "Charles Bassey"]}
+}
