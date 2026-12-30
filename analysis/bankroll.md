@@ -77,3 +77,5 @@ Balance snapshots from Tim's FanDuel screenshots. Newest at the bottom. Deposits
 - 11-leg SGP+ $1 (+$0.03 Bet Protect), +2686, placed 1:59 PM.
 - NBA total about $39.03; CBB $8 earlier. Day total about $47 vs $20 budget.
 - Not our model's picks except Bam (play list TAKE at +480). Powell = our CHI #1 (SHORT), Bane = our ORL #1 (SHORT).
+- Added ~7:05 PM 12/29 (Tim: "All 3 legs and 2 legs in for $1"): 19 missing 3-leg FB parlays (CHI Powell/Buzelis/Claxton x ORL Bane/Suggs/Carter x MIA Bam/Klay/Giannis, list in analysis/nba/out/grid_missing_links_2026-12-29.txt) = $19; 21 two-leg FB parlays (CHI x SA x MIA pairs, analysis/nba/out/grid_2leg_links_2026-12-29.txt) = $21. Straights Claxton/Carter/Giannis NOT confirmed placed.
+- 12/29 total now about $87 (NBA ~$79 + CBB $8) vs $20 budget.
