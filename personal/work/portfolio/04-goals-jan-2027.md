@@ -37,3 +37,8 @@ Log which items were missing, per trainer.
 - Each missing paperwork item = 1 trainer error (a packet missing 3 items = 3 errors).
 - Days taken = trainee's computer certification date to the date Tim logs Mario's error. Over 2 days = red flag.
 - Computer Errors tab also logs the date the TRAINER SAYS they completed the computer certification (trainer-reported date). Which gap the 2-day rule uses: asked Tim 12/30.
+### Computer certification rule (Tim 12/30, replaces the "over 2 days" wording)
+- Trainer must complete the computer certification the SAME day the trainee is certified, or the NEXT day at the latest. Any later = violation, noted per trainer.
+- Mario does the final check and sees the trainee's completion date. A trainee on Mario's list = trainee did their part, trainer did not.
+- Log per case: trainer, trainee, trainee certified date, trainee computer completion date (from Mario), date Mario flagged it, date trainer says they did it.
+- Days late = trainer-reported date (or Mario's flag date if still open) minus trainee certified date. 0-1 = OK, 2+ = violation (red).
