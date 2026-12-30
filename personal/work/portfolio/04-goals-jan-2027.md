@@ -16,3 +16,20 @@
 2. Track paperwork errors and computer errors per trainer. Keep these OUT of the certification message.
 3. Terminology change: "signoff" becomes "certified / certify / certification" everywhere (sheets, scripts, messages, Power Automate).
 Still open: first-attempt pass rate per trainee vs per machine, targets (both wait on Mario).
+
+## Tim notes 12/30, round 2 (brainstorm)
+### Paperwork errors (trainer error)
+Checklist; any item missing = 1 trainer error (trainer did not check paperwork before turning it in):
+- Trainee Name
+- Trainee Signature
+- Date
+- Paper test
+- Trainer Name
+- Trainer Signature
+Log which items were missing, per trainer.
+### Computer certification errors
+- Only Mario can check these, so Tim logs them when Mario reports.
+- Log: trainee's computer certification date, error logged date. Days between = how long the trainer took to complete the computer certification.
+- More than 2 days = unacceptable (flag).
+### Certification message
+- Use "PIT CERTIFIED" or "PIT CERTIFICATION COMPLETE" wording. Error tracking never appears in it.
