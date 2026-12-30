@@ -3,3 +3,4 @@
 - Coordinated trading = multiple traders replicating/synchronizing trades (shared signals, third-party bots, copiers). Copying his own trades across accounts he personally owns is NOT coordinated trading.
 - Tim asked if Tradesyncer would be a violation; Kei's answer covered copiers for own accounts generally (screenshots lucid_kei_1/2.jpg).
 - Still waiting: Apex's answer. Then: pick copier (Tradesyncer etc.), cost, sizing per account, Apex activation fees. Apex sale: 5 eval accounts for $102 (Tim decides; spending needs his OK).
+- 6:07 PM: Kei confirmed by name: a trade copier such as TradeSyncer to copy across personally owned accounts is OK if all Lucid rules are followed (lucid_kei_3_tradesyncer.jpg). No email copy sent; Tim keeps the screenshots. LUCID SIDE = GO.
