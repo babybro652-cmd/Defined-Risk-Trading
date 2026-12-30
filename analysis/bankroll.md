@@ -94,3 +94,6 @@ Games: BUF@FLA 7:00, EDM@BOS 7:30, SEA@VAN 9:30, TOR@LAK 10:00 ET.
 - 2-6 on 8 x $1: Bradley +6.5 W (+$0.85), Lamar +18.5 W (+$0.98); Fairfield +3.5, Rider +6.5, SIU +17.5, SDST +17.5, Rider ML, Fairfield ML L (-$6). CBB net about -$4.17 at the logged prices (Tim's slip prices not confirmed).
 ### 12/30 CBB plan (picks-2026-12-30.md)
 - 8 plays at $0.50 + Wofford ML $0.25 = $4.25, plus VCU -5.5 $0.25 only if Jennings plays. Budget note: 12/29 ran about $110 vs the $20/day cap; keep CBB at $1 or less a play.
+
+### 12/30 CBB placed (Tim: "Placed all cbb at 1")
+- 9 x $1 = $9: WCU -2.5, Navy +1.5, UNC -4.5, Wofford +11.5, Wofford ML +480, Mercer +1.5, Davidson -3.5, Colgate -2.5, PFW -1.5. VCU -5.5 (conditional on Jennings) not counted unless Tim confirms.
