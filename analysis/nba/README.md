@@ -566,6 +566,52 @@ improves every season: NOT ADOPTED; recheck after 2026-27. Tip band: 65%+ favori
 says 56-59%: under-priced); 60-65% near a coin flip. The #1 pick hits about the same in both bands; the tip team's top 2
 hit 42-44% in 65%+ walk-forward games (expected 30-33%), 33% live. No play-list change.
 
+## Model test 12/30/26 (first-shot miss). NOT ADOPTED, no flag added
+
+Tim: "test a 1st shot missed % with first baskets ... test it all to see if results improve". Background in
+`first_shot_miss_test_2026-12-30.md` (first shot misses 56%; after a miss the shooter scores first 11%, the other team
+63%). Script `python3 analysis/nba/backtest_firstshot.py` (wraps backtest_chain.run: same walk-forward games, actual
+starters and jumpers, every player stat from games BEFORE the date; baseline = default chain on the calibrated tip).
+Fit 2025-26 (933 games), out of sample 2026-27 10/20-12/28 (481). LL = game first points log loss (FT count), d = paired
+delta vs the chain (SE). Play list = calibrated tip 60%+ and #1 16%+ (hit / model expected). ROI = flat $1 on the #1 pick
+at the real FanDuel price (top3_log odds + odds feed, 2026-27 only, 77 priced #1s; take-at bets were 12-20, too few).
+
+| Variant | d LL 25-26 | d LL 26-27 | #1 hit 25-26 / 26-27 | Play list 26-27 | ROI #1 26-27 |
+|---|---|---|---|---|---|
+| Chain (baseline) | 2.2561 | 2.2641 | 15.0% / 15.6% | 21/95 22.1% (exp 20.5%) | +14% |
+| 1a make rate shrunk to his OPENING make rate, k 150 | +.0000 (.0003) | +.0005 (.0004) | 15.2% / 16.0% | 20/95 | +22% |
+| 1a same, k 20 | +.0008 (.0014) | +.0037 (.0021) | 16.2% / 17.5% | 20/94 | +18% |
+| 1b scale by his FIRST-SHOT make rate, k 40 | +.0004 (.0012) | +.0026 (.0021) | 15.0% / 17.0% | 20/94 | +6% |
+| 1b same, k 5 | +.0086 (.0049) | +.0181 (.0069) | 14.8% / 16.4% | 18/98 | +13% |
+| 1c shot mix shrunk to his opening mix, k 20 | -.0002 (.0006) | -.0000 (.0009) | 15.0% / 15.0% | 21/93 | +4% |
+| 2 OREB rate x0.85 | +.0001 (.0003) | -.0003 (.0004) | 15.4% / 14.8% | 21/93 | +0% |
+| 2 all make rates x0.9 | +.0005 (.0004) | +.0006 (.0006) | 15.1% / 15.8% | 21/95 | +2% |
+| 3 fade (4+ first shots, shrunk make < 36%) x0.9 | +.0006 (.0011) | +.0001 (.0015) | 15.8% / 16.6% | 20/97 | +25% |
+| 3 fade x0.8 | +.0026 (.0024) | +.0015 (.0032) | 16.0% / 17.3% | 23/105 | +25% |
+| 3 fade 3-point first shooters x0.8 | +.0018 (.0018) | +.0034 (.0025) | 15.2% / 15.8% | 21/99 | +22% |
+| Combined 1a k150 + 1c k20 | -.0002 (.0007) | +.0004 (.0011) | 15.5% / 15.4% | 20/94 | +13% |
+| Combined + fade x0.9 | +.0006 (.0015) | +.0007 (.0020) | 15.6% / 16.2% | 22/99 | +15% |
+
+SE of a #1 hit rate is about 1.2 pts (25-26) and 1.7 pts (26-27); play list about 4 pts; ROI on 77 bets about +-45 pts.
+- No variant beats the chain on log loss in either season by more than noise; the stronger the first-shot term, the
+  worse it gets (1b k5 is 2.6 SE worse out of sample). A player's first-shot history is 5 to 30 shots: mostly noise. The
+  chain already carries shot mix, make rates and FT trips from full games.
+- The #1 hit gains (fade x0.8 17.3% vs 15.6%) are 8 games of 481, under 1 SE, and come with a worse log loss.
+- Fade list: a first run looked good (-.008) but it read the whole season's first shots (lookahead). Fixed to a
+  walk-forward snapshot: it is flat to worse. 1,895 flagged starter-games.
+- Idea 2 (after a miss): model says the other team scores first 55.4% / 55.0% after the tip team's first shot misses;
+  actual 56.4% (404 games) / 60.7% (219, SE 3.3). Shooter still scores first: model 9.2% / 9.3%, actual 10.1% / 12.8%.
+  Fine in 25-26; 26-27 leans the other team's way (1.7 SE). Bigger: with the ACTUAL tip winner the chain says the tip team
+  scores first 68.6% / 68.7%, actual 65.7% (933) / 62.2% (481, 2.9 SE). Make rates x0.8 brings it to 65.7% but costs log
+  loss (+.0016); the gap is about who scores, not when. Same signal as the 12/10 and 12/26 tip tests: the tip team's
+  conversion is over-stated this season. No change now; recheck the tip-team conversion at 800 games (about mid-February).
+- Team first basket (team chain share shrunk 0.1 to 1/5, as live) is calibrated: 2026-27 quintiles pred / hit 13.8/14.4,
+  17.3/17.2, 19.8/20.9, 22.4/23.1, 26.7/24.4 (959 each); top quintile 2.3 pts high (about 1.4 SE).
+- Side note: the backtest's raw tip (pseudo 3 of 6) scored a little better than the same tip calibrated (-.0017, 0.6 SE);
+  that raw formula is not the live one, so this says nothing against the 12/13 calibration.
+- Recommendation: keep the default chain. Keep first-shot miss % as a card fact only (Klay 0/8), not a model input. The
+  `fs_*` knobs live in backtest_firstshot.py only; `chain_model.py` is unchanged.
+
 ## Tip calibration 12/13/26 (Tim approved). ADOPTED
 
 Problem (12/13 grading): teams we made 70%+ tip favorites won the tip 53 of 85 (62%) 11/4-12/12 while we priced them

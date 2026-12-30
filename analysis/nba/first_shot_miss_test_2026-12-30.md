@@ -6,3 +6,5 @@
 - By shot type: first shot at the rim misses 37% (119); first shot a 3 misses 64% (193).
 - Players (first shots, miss%): Bam 9 (33%), Brunson 9 (56%), Vassell 8 (62%), Klay 8 (100%), Luka 7 (43%), Barnes 7 (43%), Maxey 6 (50%), J. Allen 5 (0%), Nembhard 5 (80%), Ace Bailey 5 (60%).
 Next: per-player first-shot rate x make rate as a model input / card column; flag 3-point-first shooters (Klay) as fades.
+
+Backtest 12/30 (backtest_firstshot.py, README "Model test 12/30/26 (first-shot miss)"): none of the three ideas (first-shot make history, after-miss split, fade list) beats the chain out of sample. Not adopted.
