@@ -100,3 +100,4 @@ B (morning): Thu 12/31 TikTok DRT 7:40 AM, IG 8:15 AM, personal TikTok 8:25 AM, 
 
 ## Tim 12/30 ~7 PM
 - There was a losing trade before this one (about -$353). The session (Thu 12/31 trading day, started 6 PM) nets +$647. Captions currently say +$1,000 for this trade only; Tim to choose whether to mention the earlier loss / net.
+- Tim chose "Add the loss and net": captions.json rewritten 12/30 ~7:10 PM (trade 1 -$353, trade 2 +$1,000, session +$647). captions.json is the source of truth; older caption text above is superseded. Reel end card (+$1,000 before fees, trade 2 only) unchanged. Still HELD for Go + post time.
