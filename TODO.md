@@ -28,6 +28,7 @@ Newest decisions win; move finished items to Done with the date.
 - [ ] Phone widget: ON HOLD (Tim 12/16). Mockups sent (tonight's picks / bills / trading rules / daily dashboard); Jarvis recommends the daily dashboard. Build with the android-widget-builder skill when Tim says go.
 - [ ] Desk upgrade: tiered list in personal/desk-upgrade.md (buy after Verizon/Spotloan are caught up). Find the clap-on light.
 - [ ] Work: PIT TEST Documents (9 photos, 12/15, Work folder): check full-page captures later (Drive can read them as text).
+- [ ] Work: PIT tracker upgrades TABLED 12/30 (design in personal/work/portfolio/04-goals-jan-2027.md): month/year filters, paperwork error checklist per trainer, computer certification timing (same/next day, 2+ days = violation), "PIT CERTIFIED" wording. Waiting on Mario for pass rate and targets; build only when Tim says go.
 
 ### Decisions only Tim can make
 - [ ] Shopify / Propa Pit store: keep, pause or close.
