@@ -81,3 +81,4 @@ Balance snapshots from Tim's FanDuel screenshots. Newest at the bottom. Deposits
 - 12/29 total now about $87 (NBA ~$79 + CBB $8) vs $20 budget.
 - Straights placed (Tim confirmed): Claxton +750, Carter +700, Giannis +480, $5 each = $15. 12/29 total now about $102 (NBA ~$94 + CBB $8).
 - Placed ~7:45 PM: 8 x 3-leg FB grid MIL Ware/Burries x MIA Bam/Giannis x SA Wemby/Vassell, $1 each = $8 (analysis/nba/out/grid_3leg_mil_mia_sa_2026-12-29.txt). 12/29 total now about $110.
+- 8:10 PM grade: CHI@ATL first basket Isaac Okoro (CHI, Claxton assist) -> CHI won the tip side but not in pool; ORL@CHA first basket Brandon Miller (CHA). LOST: 6 CHI/ORL straights (-$30), all 27 CHI/ORL/MIA 3-legs (-$27), 15 CHI 2-legs (-$15) = -$72. ALIVE: Bam, Klay, Giannis straights ($15), 6 SA+MIA 2-legs ($6), 8 MIL/MIA/SA 3-legs ($8), 11-leg SGP ($1). 8:00 games not started at 8:10.
