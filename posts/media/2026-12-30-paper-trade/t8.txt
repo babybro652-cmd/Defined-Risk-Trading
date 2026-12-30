@@ -1,2 +1,3 @@
 PAPER TRADE
-Trade 3: Short 2 ES @ 7,437.25
+Trade 3: re-entered
+Short 2 ES @ 7,437.25
