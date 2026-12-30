@@ -158,6 +158,25 @@ lowtip, tip65mix, tip65pair, tipteam, top2all): combos, hits vs expected, paper 
 500 combos. Dry run on an old date: `make_combo_chart.py D '<games>' dryrun_D --cand=<old fb_candidates.json>` then
 `combo_links.py links D --out dryrun_D --dry-run` (writes nothing to the log); delete the dryrun files after.
 
+## Tim's "2 legs" / "3 legs" grids (Tim 12/29: "so when I ask for 2 or 3 legs you know what I mean")
+When Tim asks for "2 legs" or "3 legs", he means a GRID, not single best combos:
+- Pick the games (his games, or "our games" = the play list games). Per game, list a POOL of players:
+  default = OUR top 2 from the TIP-FAVORED team; add his own picks from that game when he says "include my picks"
+  (pool can be 3).
+- "3 legs" = one player from each of 3 games, EVERY combination (2x2x2 = 8, 3x3x3 = 27). One player per game per
+  combo, so if a pool player scores first in every game, exactly one combo hits.
+- "2 legs" = every pair of games from the chosen games, every player pairing (CHI 3 x SA 2 + CHI 3 x MIA 3 + SA 2 x MIA 3 = 21).
+- "the ones that are missing" = the full grid minus combos already placed.
+- FIRST give an OUTLINE only: games, pool per game, numbered list of combos. No odds, no fair, no links unless asked
+  ("Nevermind odds. Just give me the parlays"). Send links only when he says "send the links": one parlay link per combo
+  via unabated.parlay_link (FD book 2, full URL with ?utm_campaign=timwilliams), and "include the straights" = straight
+  links for pool players he has not played.
+- Flag tip times and any Q jumper (rule 11) in one line. Log what he places in analysis/bankroll.md.
+- Example 12/29: analysis/nba/out/grid_3leg_2026-12-29.md, grid_missing_links_2026-12-29.txt, grid_2leg_links_2026-12-29.txt.
+  Tim placed his 2x2x2 (CHI Powell/Buzelis x ORL Bane/Suggs x MIA Bam/Klay) at $1, then the missing 19 with
+  Claxton/Carter/Giannis added, then the 21 two-legs (CHI/SA/MIA) at $1, plus all 9 pool straights at $5.
+  Grade each grid separately so we learn which pool rule works.
+
 ## Commit
 
 ```bash
