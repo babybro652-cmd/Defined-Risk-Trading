@@ -84,6 +84,7 @@ Balance snapshots from Tim's FanDuel screenshots. Newest at the bottom. Deposits
 - 8:10 PM grade: CHI@ATL first basket Isaac Okoro (CHI, Claxton assist) -> CHI won the tip side but not in pool; ORL@CHA first basket Brandon Miller (CHA). LOST: 6 CHI/ORL straights (-$30), all 27 CHI/ORL/MIA 3-legs (-$27), 15 CHI 2-legs (-$15) = -$72. ALIVE: Bam, Klay, Giannis straights ($15), 6 SA+MIA 2-legs ($6), 8 MIL/MIA/SA 3-legs ($8), 11-leg SGP ($1). 8:00 games not started at 8:10.
 - 8:30 PM grade: MIA@DAL first basket Cooper Flagg (DAL; our MIA #2 pick list had him 13.3%), SA@MEM Wembanyama (FT, our #1, 23.1%), MIL@OKC Brayden Burries (our MIL #2). LOST: Bam/Klay/Giannis straights (-$15), 6 SA+MIA 2-legs (-$6), 8 MIL/MIA/SA 3-legs (-$8; Burries+Wemby hit, MIA leg missed). Only the 11-leg SGP ($1) is unsettled. Night first-basket bets about -$101 so far.
 - Lesson: Wemby (#1, play list) and Burries both hit; no straight on either. MIA lost the tip-side read (Flagg DAL).
+- 12/30 STEP 0 final (ESPN confirmed, FT counts): 12/29 NBA staked about $102.03, returned $0 settled = -$101 (9 straights -$45, 56 FB parlays -$56). 11-leg SGP+ ($1.03) still ungraded: legs unknown, need Tim's screenshot. No grid hit (out/grid_3leg_2026-12-29.md).
 ### 12/30 NHL (Tim placed all 10 at $1 = $10)
 - 3+ SOG: Tkachuk +108 (TAKE), Draisaitl -215, McDavid -178, Kempe -190
 - Anytime goal: Draisaitl -115, Tage Thompson +140, McCann +200, Eberle +180

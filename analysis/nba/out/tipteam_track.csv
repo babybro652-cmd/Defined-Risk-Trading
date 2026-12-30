@@ -23,3 +23,12 @@ date,game,tip_fav_team,tip_fav_pct,tip_won,first_scorer,first_scorer_team,tiptea
 2026-12-28,CLE@BOS,CLE,62,Y,Evan Mobley,CLE,Jarrett Allen|Evan Mobley,Y,Jarrett Allen|Evan Mobley,Y
 2026-12-28,GS@PHX,GS,54,Y,Dejounte Murray,PHX,Charles Bassey|Brandin Podziemski,N,Devin Booker|Charles Bassey,N
 2026-12-28,MIN@DEN,MIN,51,N,Jaden McDaniels,MIN,LaMelo Ball|Jaden McDaniels,Y,Nikola Jokic|LaMelo Ball,N
+2026-12-29,BKN@POR,POR,56,Y,Damian Lillard,POR,Donovan Clingan|Deni Avdija,N,Donovan Clingan|Julius Randle,N
+2026-12-29,PHI@SAC,PHI,61,Y,Dominick Barlow,PHI,Joel Embiid|Tyrese Maxey,N,Domantas Sabonis|Joel Embiid,N
+2026-12-29,HOU@LAL,LAL,59,N,Fred VanVleet,HOU,Luka Doncic|Austin Reaves,N,Luka Doncic|Alperen Sengun,N
+2026-12-29,CHI@ATL,CHI,57,Y,Isaac Okoro,CHI,Norman Powell|Nic Claxton,N,Norman Powell|Nic Claxton,N
+2026-12-29,ORL@CHA,ORL,60,N,Brandon Miller,CHA,Desmond Bane|Wendell Carter Jr.,N,Desmond Bane|Wendell Carter Jr.,N
+2026-12-29,LAC@IND,LAC,51,Y,Aaron Gordon,LAC,Brook Lopez|Brandon Ingram,N,Ivica Zubac|Brook Lopez,N
+2026-12-29,MIA@DAL,MIA,65,N,Cooper Flagg,DAL,Bam Adebayo|Giannis Antetokounmpo,N,Bam Adebayo|Cooper Flagg,Y
+2026-12-29,SA@MEM,SA,73,Y,Victor Wembanyama,SA,Victor Wembanyama|Devin Vassell,Y,Victor Wembanyama|Devin Vassell,Y
+2026-12-29,MIL@OKC,MIL,64,Y,Brayden Burries,MIL,Kel'el Ware|Brayden Burries,Y,Kel'el Ware|Brayden Burries,Y

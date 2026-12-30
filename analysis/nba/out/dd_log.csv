@@ -230,21 +230,21 @@ date,game,player,team,dd_pct,fair,take_at,proj_pts_reb_ast,note,result
 2026-12-28,GS @ PHX,Yaxel Lendeborg,GS,19,+435,+547,23.2/8.7/5.7,tracking; big; starter; season DD 4/32; bet chance 17% (fair +488); min 36,L (16/4/4)
 2026-12-28,MIN @ DEN,Nikola Jokic,DEN,60,-151,-144,19.3/8.1/7.7,BET-ELIGIBLE at take-at or longer; big; starter; season DD 23/30; bet chance 65% (fair -184); min 31,L (32/7/2)
 2026-12-28,MIN @ DEN,Rudy Gobert,MIN,37,+170,+189,12.5/13.0/2.6,BET-ELIGIBLE at take-at or longer; big; starter; season DD 11/31; bet chance 38% (fair +163); min 35,W (17/20/6)
-2026-12-29,CHI @ ATL,Josh Giddey,CHI,26,+282,+293,11.3/6.8/8.1,tracking; guard/wing; starter; season DD 9/29; bet chance 28% (fair +257); min 29,
-2026-12-29,CHI @ ATL,Dyson Daniels,ATL,23,+340,+314,10.9/8.3/6.0,tracking; big; starter; season DD 8/31; bet chance 27% (fair +276); min 32,
-2026-12-29,ORL @ CHA,Naz Reid,CHA,36,+179,+219,22.1/9.9/3.5,BET-ELIGIBLE at take-at or longer; Day-To-Day; big; starter; season DD 10/30; bet chance 34% (fair +190); min 37,
-2026-12-29,ORL @ CHA,Moussa Diabate,CHA,34,+194,+201,11.7/10.5/2.9,tracking; big; starter; season DD 10/25; bet chance 37% (fair +174); min 31,
-2026-12-29,LAC @ IND,Ivica Zubac,IND,46,+119,+120,13.3/10.8/2.0,BET-ELIGIBLE at take-at or longer; big; starter; season DD 15/27; bet chance 50% (fair -100); min 27,
-2026-12-29,LAC @ IND,Andrew Nembhard,IND,17,+495,+453,12.9/3.0/7.6,tracking; guard/wing; starter; season DD 6/28; bet chance 20% (fair +403); min 31,
-2026-12-29,MIA @ DAL,Giannis Antetokounmpo,MIA,65,-187,-140,25.9/11.1/5.2,BET-ELIGIBLE at take-at or longer; big; starter; season DD 21/30; bet chance 64% (fair -179); min 31,
-2026-12-29,MIA @ DAL,Cooper Flagg,DAL,43,+135,+145,29.3/7.5/8.7,tracking; guard/wing; starter; season DD 13/29; bet chance 45% (fair +123); min 37,
-2026-12-29,SA @ MEM,Victor Wembanyama,SA,76,-323,-233,31.2/12.5/2.7,tracking; shorter than -300: skip; Day-To-Day; big; starter; season DD 26/31; bet chance 77% (fair -333); min 34,
-2026-12-29,SA @ MEM,Cameron Boozer,MEM,23,+338,+351,14.6/7.5/4.0,tracking; big; starter; season DD 5/20; bet chance 24% (fair +310); min 30,
-2026-12-29,MIL @ OKC,Kel'el Ware,MIL,43,+130,+197,18.5/12.8/2.0,tracking; big; starter; season DD 10/33; bet chance 37% (fair +170); min 33,
-2026-12-29,MIL @ OKC,Isaiah Hartenstein,OKC,35,+188,+224,10.4/12.2/3.9,tracking; big; starter; season DD 9/29; bet chance 34% (fair +195); min 29,
-2026-12-29,BKN @ POR,Donovan Clingan,POR,36,+178,+180,11.1/10.0/1.9,BET-ELIGIBLE at take-at or longer; Day-To-Day; big; starter; season DD 15/32; bet chance 39% (fair +155); min 26,
-2026-12-29,BKN @ POR,Deni Avdija,POR,30,+232,+240,22.6/7.5/6.6,tracking; big; starter; season DD 10/30; bet chance 32% (fair +209); min 34,
-2026-12-29,PHI @ SAC,Domantas Sabonis,SAC,57,-130,-109,14.2/12.2/4.2,BET-ELIGIBLE at take-at or longer; big; starter; season DD 19/29; bet chance 57% (fair -135); min 30,
-2026-12-29,PHI @ SAC,Joel Embiid,PHI,46,+118,+144,26.8/10.4/5.2,BET-ELIGIBLE at take-at or longer; Day-To-Day; big; starter; season DD 10/22; bet chance 45% (fair +122); min 34,
-2026-12-29,HOU @ LAL,Alperen Sengun,HOU,51,-102,+107,22.7/9.2/7.1,BET-ELIGIBLE at take-at or longer; big; starter; season DD 16/28; bet chance 53% (fair -113); min 34,
-2026-12-29,HOU @ LAL,Walker Kessler,LAL,44,+127,+129,11.3/10.6/2.0,BET-ELIGIBLE at take-at or longer; big; starter; season DD 18/31; bet chance 48% (fair +108); min 32,
+2026-12-29,CHI @ ATL,Josh Giddey,CHI,26,+282,+293,11.3/6.8/8.1,tracking; guard/wing; starter; season DD 9/29; bet chance 28% (fair +257); min 29,W (15/11/12)
+2026-12-29,CHI @ ATL,Dyson Daniels,ATL,23,+340,+314,10.9/8.3/6.0,tracking; big; starter; season DD 8/31; bet chance 27% (fair +276); min 32,W (18/15/7)
+2026-12-29,ORL @ CHA,Naz Reid,CHA,36,+179,+219,22.1/9.9/3.5,BET-ELIGIBLE at take-at or longer; Day-To-Day; big; starter; season DD 10/30; bet chance 34% (fair +190); min 37,W (20/10/5)
+2026-12-29,ORL @ CHA,Moussa Diabate,CHA,34,+194,+201,11.7/10.5/2.9,tracking; big; starter; season DD 10/25; bet chance 37% (fair +174); min 31,L (12/5/3)
+2026-12-29,LAC @ IND,Ivica Zubac,IND,46,+119,+120,13.3/10.8/2.0,BET-ELIGIBLE at take-at or longer; big; starter; season DD 15/27; bet chance 50% (fair -100); min 27,W (11/11/0)
+2026-12-29,LAC @ IND,Andrew Nembhard,IND,17,+495,+453,12.9/3.0/7.6,tracking; guard/wing; starter; season DD 6/28; bet chance 20% (fair +403); min 31,L (10/0/9)
+2026-12-29,MIA @ DAL,Giannis Antetokounmpo,MIA,65,-187,-140,25.9/11.1/5.2,BET-ELIGIBLE at take-at or longer; big; starter; season DD 21/30; bet chance 64% (fair -179); min 31,L (12/9/4)
+2026-12-29,MIA @ DAL,Cooper Flagg,DAL,43,+135,+145,29.3/7.5/8.7,tracking; guard/wing; starter; season DD 13/29; bet chance 45% (fair +123); min 37,W (39/11/10)
+2026-12-29,SA @ MEM,Victor Wembanyama,SA,76,-323,-233,31.2/12.5/2.7,tracking; shorter than -300: skip; Day-To-Day; big; starter; season DD 26/31; bet chance 77% (fair -333); min 34,L (25/9/4)
+2026-12-29,SA @ MEM,Cameron Boozer,MEM,23,+338,+351,14.6/7.5/4.0,tracking; big; starter; season DD 5/20; bet chance 24% (fair +310); min 30,L (2/3/5)
+2026-12-29,MIL @ OKC,Kel'el Ware,MIL,43,+130,+197,18.5/12.8/2.0,tracking; big; starter; season DD 10/33; bet chance 37% (fair +170); min 33,W (17/10/4)
+2026-12-29,MIL @ OKC,Isaiah Hartenstein,OKC,35,+188,+224,10.4/12.2/3.9,tracking; big; starter; season DD 9/29; bet chance 34% (fair +195); min 29,L (16/8/4)
+2026-12-29,BKN @ POR,Donovan Clingan,POR,36,+178,+180,11.1/10.0/1.9,BET-ELIGIBLE at take-at or longer; Day-To-Day; big; starter; season DD 15/32; bet chance 39% (fair +155); min 26,W (13/16/1)
+2026-12-29,BKN @ POR,Deni Avdija,POR,30,+232,+240,22.6/7.5/6.6,tracking; big; starter; season DD 10/30; bet chance 32% (fair +209); min 34,L (34/9/7)
+2026-12-29,PHI @ SAC,Domantas Sabonis,SAC,57,-130,-109,14.2/12.2/4.2,BET-ELIGIBLE at take-at or longer; big; starter; season DD 19/29; bet chance 57% (fair -135); min 30,L (5/11/2)
+2026-12-29,PHI @ SAC,Joel Embiid,PHI,46,+118,+144,26.8/10.4/5.2,BET-ELIGIBLE at take-at or longer; Day-To-Day; big; starter; season DD 10/22; bet chance 45% (fair +122); min 34,W (18/11/1)
+2026-12-29,HOU @ LAL,Alperen Sengun,HOU,51,-102,+107,22.7/9.2/7.1,BET-ELIGIBLE at take-at or longer; big; starter; season DD 16/28; bet chance 53% (fair -113); min 34,L (28/8/6)
+2026-12-29,HOU @ LAL,Walker Kessler,LAL,44,+127,+129,11.3/10.6/2.0,BET-ELIGIBLE at take-at or longer; big; starter; season DD 18/31; bet chance 48% (fair +108); min 32,W (13/14/3)
