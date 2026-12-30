@@ -1,0 +1,5 @@
+# Copy trading Lucid -> Apex (private notes, not for public content)
+- 12/30/26 Lucid support (Kei, human agent, ticket "General Question/Issue"): Tim may manually execute trades through TradingView on his Lucid account and copy them to his personally owned Apex accounts. Permitted on Lucid evaluation AND funded accounts, if he follows all rules incl. hedging and coordinated trading. Tim is responsible for monitoring the copier; Lucid will not adjust for copier discrepancies.
+- Coordinated trading = multiple traders replicating/synchronizing trades (shared signals, third-party bots, copiers). Copying his own trades across accounts he personally owns is NOT coordinated trading.
+- Tim asked if Tradesyncer would be a violation; Kei's answer covered copiers for own accounts generally (screenshots lucid_kei_1/2.jpg).
+- Still waiting: Apex's answer. Then: pick copier (Tradesyncer etc.), cost, sizing per account, Apex activation fees. Apex sale: 5 eval accounts for $102 (Tim decides; spending needs his OK).
