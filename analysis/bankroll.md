@@ -80,3 +80,4 @@ Balance snapshots from Tim's FanDuel screenshots. Newest at the bottom. Deposits
 - Added ~7:05 PM 12/29 (Tim: "All 3 legs and 2 legs in for $1"): 19 missing 3-leg FB parlays (CHI Powell/Buzelis/Claxton x ORL Bane/Suggs/Carter x MIA Bam/Klay/Giannis, list in analysis/nba/out/grid_missing_links_2026-12-29.txt) = $19; 21 two-leg FB parlays (CHI x SA x MIA pairs, analysis/nba/out/grid_2leg_links_2026-12-29.txt) = $21. Straights Claxton/Carter/Giannis NOT confirmed placed.
 - 12/29 total now about $87 (NBA ~$79 + CBB $8) vs $20 budget.
 - Straights placed (Tim confirmed): Claxton +750, Carter +700, Giannis +480, $5 each = $15. 12/29 total now about $102 (NBA ~$94 + CBB $8).
+- Placed ~7:45 PM: 8 x 3-leg FB grid MIL Ware/Burries x MIA Bam/Giannis x SA Wemby/Vassell, $1 each = $8 (analysis/nba/out/grid_3leg_mil_mia_sa_2026-12-29.txt). 12/29 total now about $110.
