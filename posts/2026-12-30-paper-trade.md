@@ -1,4 +1,4 @@
-# Paper trades Wed 12/30. PAPER (sim, no real money). 3 trades, 2 green 1 red, +$700 before fees. FINAL DRAFT v3, HELD for Tim's go (post today on approval).
+# Paper trades Wed 12/30. PAPER (sim, no real money). 3 trades, 2 green 1 red, +$700 before fees. FINAL v3, APPROVED by Tim ("Go", about 11:50 AM ET 12/30) and SCHEDULED.
 
 **Friday recap (week of 12/28): include these 3 trades as PAPER** (-$425, +$125, +$1,000 = +$700 before fees, sim account). Tim: paper because his eval is already up and he doesn't want a big day to raise the profit target (consistency rule).
 
@@ -105,3 +105,12 @@ Queue today: IG 12:30 PM (prop series part 2), FB 5:00 PM, Wed TikTok commentary
 | Facebook | A + 60 min, and 30+ min from the 5:00 PM FB |
 | Personal TikTok | A + 75 min (30-60 min after DRT TikTok), and 30+ min from 7:22 PM |
 Example, go at 12:00 PM: TikTok 12:30, IG 1:05, FB 1:30, personal 1:45. Re-check blotato_list_schedules before scheduling.
+
+## SCHEDULED (Tim's "Go" about 11:50 AM ET Wed 12/30; v3 media, v3 captions verbatim)
+| Time ET | Platform | Schedule id | Submission id |
+|---|---|---|---|
+| 12:25 PM | TikTok DRT 58063 (PUBLIC_TO_EVERYONE, isAiGenerated false) | 9473267 | 95960b6c-39e5-4381-b961-2d6df39076bd |
+| 12:55 PM | Facebook 50185 / page 993318963868124, reel | 9473276 | b2de1fcc-cf4d-451d-9dd7-c39a5a4edc62 |
+| 1:00 PM | Instagram 68887 reel (30 min after the 12:30 IG) | 9473274 | f8e5c734-4cb1-4053-a3eb-bb109ab77be5 |
+| 1:10 PM | Personal TikTok 59764 (PUBLIC_TO_EVERYONE, isAiGenerated false) | 9473278 | fa7ac84a-171d-43fe-8a35-c83b31a90903 |
+YouTube: skipped (Jarvis). All 4 confirmed in blotato_list_schedules; Blotato re-hosted the media per post and every copy has md5 76617f66ff94e67c084f1fe91f1a4f74 (= v3). Credits after: 3,329.
