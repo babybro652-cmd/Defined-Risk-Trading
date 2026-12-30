@@ -33,3 +33,6 @@ Log which items were missing, per trainer.
 - More than 2 days = unacceptable (flag).
 ### Certification message
 - Use "PIT CERTIFIED" or "PIT CERTIFICATION COMPLETE" wording. Error tracking never appears in it.
+### Confirmed by Tim 12/30
+- Each missing paperwork item = 1 trainer error (a packet missing 3 items = 3 errors).
+- Days taken = trainee's computer certification date to the date Tim logs Mario's error. Over 2 days = red flag.
