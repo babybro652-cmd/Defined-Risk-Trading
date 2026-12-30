@@ -612,6 +612,50 @@ SE of a #1 hit rate is about 1.2 pts (25-26) and 1.7 pts (26-27); play list abou
 - Recommendation: keep the default chain. Keep first-shot miss % as a card fact only (Klay 0/8), not a model input. The
   `fs_*` knobs live in backtest_firstshot.py only; `chain_model.py` is unchanged.
 
+## Model test 12/30/26 (tip-team overrate). NOT ADOPTED, no flag added
+
+Tim approved a fix test for the chain over-rating the tip winner (with the ACTUAL tip winner: model 68.6% / 68.7% scores
+first, actual 65.7% of 933 in 2025-26, 62.2% of 481 in 2026-27). Script `python3 analysis/nba/backtest_tipconv.py` (same
+walk-forward games as backtest_firstshot.py, tune 2025-26, check 2026-27; all fixes post-hoc, chain_model.py unchanged).
+
+Where the excess comes from (tip winner's first possession, model vs actual from the chain_data opening sequence):
+
+| Step | 2025-26 model / actual (n) | 2026-27 model / actual (n) |
+|---|---|---|
+| Tip winner has the first event | 100% / 99.8% (933) | 100% / 99.8% (481) |
+| First possession a turnover | 12.3% / 13.1% (931) | 12.6% / 14.2% (480) |
+| First event an FT trip | 10.7% / 4.4% (809) | 11.0% / 7.0% (412) |
+| First FGA goes in | 47.6% / 47.7% (773) | 47.8% / 42.8% (383) |
+| Offensive rebound after that miss | 31.6% / 25.7% (404) | 32.3% / 24.7% (219) |
+
+The tip-to-possession mapping is fine. The excess comes from FT trips (the model uses full-game trip rates; there is no
+bonus at the opening) and offensive rebounds (about 6 points high both seasons, 2.7 SE each), plus this season's cold
+first shots (5 points, 2 SE; the 11/15 test). Turnovers are 1-2 points low.
+
+| Fix (deltas vs chain, paired SE) | Tip team 1st 25-26 / 26-27 | d LL 25-26 | d LL 26-27 | #1 hit 26-27 | Play list 26-27 hit / games |
+|---|---|---|---|---|---|
+| Chain (baseline) | 68.6 / 68.7 (actual 65.7 / 62.2) | 2.2561 | 2.2641 | 15.6% | 21/95 (22.1%, exp 20.5%) |
+| Tip winner gets first possession 90% | 64.9 / 65.0 | +.0008 (.0005) | +.0011 (.0007) | 15.2% | 19/91 |
+| Shrink tip-team conversion 0.7 toward 50% | 63.0 / 63.1 | +.0020 (.0008) | +.0020 (.0013) | 15.0% | 19/87 |
+| First possession make rates x0.8 | 66.3 / 66.3 | +.0008 (.0005) | +.0000 (.0009) | 15.8% | 20/89 |
+| Opening FT trips x0.5 + OREB x0.8 | 66.9 / 67.0 | +.0003 (.0005) | -.0005 (.0007) | 15.6% | 19/91 |
+| Same + tip slope b 0.75 (backtest tip) | 66.9 / 67.0 | -.0009 (.0008) | -.0021 (.0012) | 15.6% | 23/103 |
+| Tip slope b 1.0 only (backtest tip) | 68.6 / 68.7 | -.0009 (.0019) | -.0017 (.0028) | 16.0% | 24/119 |
+
+Team first basket LL moved under .0005 in every fix (under 1.5 SE). ROI on the 77 priced #1 picks was +12% to +14% for
+every fix, against +14% for the chain (noise, +-45 pts).
+- Every fix that pulls the tip team down makes first basket log loss WORSE on both seasons. The reason: with the
+  calibrated tip, the chain's team-scores-first calls are too flat, not too sharp. Favored side, top quartile: model 56.7%
+  / 58.0%, actual 63.7% / 66.1%. Over-rating the conversion and under-rating the tip edge cancel, so lowering one alone hurts.
+- The opening FT and OREB fix is the principled one. It moves the components toward the real rates with no cost, but it
+  gains nothing (-.0005, under 1 SE). The only gains come from a sharper tip slope, and those are on the backtest's own tip
+  formula (pseudo 3 of 6). That formula is not the live jump_rate, so they do not argue for undoing the 12/13
+  calibration. The 12/13 fit on live tips stands.
+- Play list: "tip 60%+ calibrated" is P(win the tip) only (`tip_cal`, b 0.5); P(scores first) is a separate number
+  (pfirst). The fixes leave the tip % alone but move #1 chances, so the games that qualify change (87 to 103 vs 95).
+- Recommendation: keep the default. Recheck at about 800 2026-27 games (mid-February) with the opening FT x0.5 + OREB
+  x0.8 fix and a joint refit of the live tip slope (both together, not one alone).
+
 ## Tip calibration 12/13/26 (Tim approved). ADOPTED
 
 Problem (12/13 grading): teams we made 70%+ tip favorites won the tip 53 of 85 (62%) 11/4-12/12 while we priced them
