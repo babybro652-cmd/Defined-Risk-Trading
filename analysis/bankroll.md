@@ -97,3 +97,7 @@ Games: BUF@FLA 7:00, EDM@BOS 7:30, SEA@VAN 9:30, TOR@LAK 10:00 ET.
 
 ### 12/30 CBB placed (Tim: "Placed all cbb at 1")
 - 9 x $1 = $9: WCU -2.5, Navy +1.5, UNC -4.5, Wofford +11.5, Wofford ML +480, Mercer +1.5, Davidson -3.5, Colgate -2.5, PFW -1.5. VCU -5.5 (conditional on Jennings) not counted unless Tim confirms.
+### 12/30 NBA placed (Tim: "All at $1", ~6:25 PM)
+- Fallback 3-leg FB grid (CHI/TOR/NY top 2 overall) 8 x $1 = $8: Powell/George x Murray-Boyles/Poeltl x Towns/Brunson (links out/grid_fallback_links_2026-12-30.txt). Log each separately.
+- Straights FB $1 each = $2: Norman Powell +600 (BOS@CHI), Karl-Anthony Towns +600 (NY@UTAH).
+- Day total about $29 (NHL $10 + CBB $9 + NBA $10), over the $20 cap by ~$9 (Tim chose). Underdog: 2 boosted 4-leg entries + streak leg (Sheppard O2.5 reb) separate.
