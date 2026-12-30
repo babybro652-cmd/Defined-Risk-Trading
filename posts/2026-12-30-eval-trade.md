@@ -97,3 +97,6 @@ B (morning): Thu 12/31 TikTok DRT 7:40 AM, IG 8:15 AM, personal TikTok 8:25 AM, 
 2. Net after fees?
 3. OK to show $ amounts (TikTok included)?
 4. Time A or B?
+
+## Tim 12/30 ~7 PM
+- There was a losing trade before this one (about -$353). The session (Thu 12/31 trading day, started 6 PM) nets +$647. Captions currently say +$1,000 for this trade only; Tim to choose whether to mention the earlier loss / net.
