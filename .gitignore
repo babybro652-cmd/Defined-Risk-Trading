@@ -19,3 +19,8 @@ analysis/cs2/data/backtest.csv
 # Unabated raw odds snapshots
 analysis/odds/cache/
 *.whl
+
+# 12/30 paper trade: unblurred QA frames and working files stay local
+posts/media/2026-12-30-paper-trade/qa/
+posts/media/2026-12-30-paper-trade/paper1230.mp4
+posts/media/2026-12-30-paper-trade/paper1230.mp4.parts/
