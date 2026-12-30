@@ -233,7 +233,7 @@ Draymond Green,WSH,PF,24,3,4,8,68,8,15,17,,,,'4 / 0 / 0 / 0,7,Out,0.423,-
 Daniss Jenkins,DET,G,24,1,3,3,19,1,2,4,,,,'1 / 0 / 1 / 1,1,,0.433,0.17
 Marcus Smart,HOU,G,4,0,1,1,54,3,6,6,,,,'1 / 0 / 0 / 0,3,,0.394,0.144
 Kyshawn George,WSH,F,31,2,6,7,48,3,9,8,,,,'4 / 0 / 1 / 2,4,Out,0.461,-
-Nic Claxton,CHI,C,7,0,1,1,68,5,15,12,,,,'0 / 0 / 0 / 0,6,Day-To-Day,0.581,0.197
+Nic Claxton,CHI,C,7,0,1,1,68,5,15,12,,,,'0 / 0 / 0 / 0,6,,0.581,0.197
 Ryan Rollins,MIL,G,24,2,2,5,67,6,16,17,,,,'4 / 0 / 2 / 2,6,Out,0.444,-
 VJ Edgecombe,PHI,G,32,4,4,6,75,3,10,18,,,,'3 / 1 / 2 / 1,3,,0.445,0.18
 P.J. Washington,DAL,F,20,1,2,2,53,4,11,15,,,,'3 / 0 / 0 / 0,4,Out,0.447,-
@@ -382,7 +382,7 @@ Josh Hart,NY,8.3,12.0,0.545,0.261,0.06,0.015,1.5,0.716,0.433,0.231,0.104,'3 17 1
 Dyson Daniels,ATL,9.8,11.9,0.564,0.256,0.07,0.012,0.3,0.25,0.052,0.017,0.017,'18 13 22 2 6,'0 1 2 0 0,,,,
 Dylan Harper,SA,18.8,11.9,0.894,0.682,0.471,0.247,0.9,0.671,0.329,0.071,0.035,'20 26 4 21 30,'2 4 0 1 2,,,,
 Wendell Carter Jr.,ORL,11.6,11.8,0.567,0.304,0.099,0.029,0.9,0.608,0.24,0.07,0.012,'6 13 7 10 15,'0 2 1 1 0,,,,
-Nic Claxton,CHI,9.1,11.7,0.719,0.281,0.022,0.011,0.0,0.034,0.0,0.0,0.0,'12 18 9 17 6,'0 0 0 0 0,Day-To-Day,,,
+Nic Claxton,CHI,9.1,11.7,0.719,0.281,0.022,0.011,0.0,0.034,0.0,0.0,0.0,'12 18 9 17 6,'0 0 0 0 0,,,,
 Klay Thompson,MIA,13.9,11.7,0.731,0.346,0.144,0.115,2.9,0.942,0.846,0.683,0.404,'13 16 2 14 18,'4 3 0 3 4,,,,
 Bilal Coulibaly,WSH,6.3,11.7,0.6,0.25,0.087,0.025,1.2,0.575,0.312,0.163,0.075,'0 15 15 0 3,'0 3 4 0 0,,,,
 Pelle Larsson,MIA,10.9,11.4,0.675,0.289,0.114,0.009,0.9,0.658,0.325,0.096,0.0,'10 13 4 11 20,'1 1 0 2 2,,,,
@@ -501,4 +501,4 @@ Tue 1/5,8:00 PM,MIN @ HOU,Regular,Rudy Gobert vs Alperen Sengun,0.53,,,,,,,,,,,,
 Tue 1/5,10:00 PM,PHX @ DEN,Regular,Khaman Maluach vs Nikola Jokic,0.439,,,,,,,,,,,,,
 Tue 1/5,10:00 PM,DET @ SAC,Regular,Jalen Duren vs Domantas Sabonis,0.567,,,,,,,,,,,,,
 ,,,,,,,,,,,,,,,,,,
-Sources,"ESPN NBA scoreboard, game summaries (boxscore starters and play-by-play) for 1235 2025-26 regular-season games, 67 2026-27 preseason and 491 2026-27 regular-season games; ESPN rosters and injuries. Pulled 12/30 6:01 PM ET. Probable starters are an estimate from recent starts, not official lineups; the main jumper (most recent opening tips this season, weighted to the newest) is always put in the probable five. Rebuilt by analysis/nba/build_nba_tab.py; model check in analysis/nba/backtest_fb.py.",,,,,,,,,,,,,,,,,
+Sources,"ESPN NBA scoreboard, game summaries (boxscore starters and play-by-play) for 1235 2025-26 regular-season games, 67 2026-27 preseason and 491 2026-27 regular-season games; ESPN rosters and injuries. Pulled 12/30 6:31 PM ET. Probable starters are an estimate from recent starts, not official lineups; the main jumper (most recent opening tips this season, weighted to the newest) is always put in the probable five. Rebuilt by analysis/nba/build_nba_tab.py; model check in analysis/nba/backtest_fb.py.",,,,,,,,,,,,,,,,,
