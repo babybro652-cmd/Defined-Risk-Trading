@@ -38,3 +38,9 @@ Only categories that beat their price season to date: NBA 3+ threes, NHL 3+ SOG,
 - **3-leg #5:** Tage Thompson 3+ SOG (63%, BUF @ FLA) + Connor McDavid 3+ SOG (62%, EDM @ BOS) + Adrian Kempe 3+ SOG (60%, TOR @ LAK). Fair +331 (23%); take +374 or longer.
 
 <!-- parlays:end -->
+
+## FD prices 12/30 (Jarvis, from Unabated nhl/props; the feed DOES carry NHL props: bet types 278 anytime goal, 279 first goal, 86 SOG)
+- Tkachuk 3+ SOG +108 (fair -223) TAKE (big gap, stats API stale: small stake)
+- Draisaitl 3+ SOG -215 (fair -203) SHORT; McDavid 3+ -178 (fair -156) SHORT; Kempe 3+ -190 (fair -150) SHORT
+- Anytime: Draisaitl -115 (take +169), Tage Thompson +140 (+207), McCann +200 (+308), Eberle +180 (+326): all SHORT
+- First goal: McDavid +900 (take +1029), Kempe +950 (+1613): SHORT

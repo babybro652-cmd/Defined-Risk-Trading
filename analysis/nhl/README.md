@@ -97,3 +97,5 @@ in `out/startool/star_bomb.txt` (`date|AWAY @ HOME|star,star|bomb,bomb`; last na
 `api.nhle.com/stats/rest` started answering 400 "Unsupported request (SEASON)" for every season query. The builder now
 falls back to the last cached `data/stats_api.json` (12/16 pull) for GA/G, SA/G, PK%, PP TOI and goalie SV%, and logs
 "stats API down". Game logs, rosters, goalies and injuries still refresh. Recheck the API on the next run.
+
+- NHL FD prices ARE on the Unabated feed (league nhl, market props): bet types 278 Anytime Goalscorer, 279 First Goalscorer, 86 Shots on Goal, 275 Points, 276 Assists (period 1 = full game). Use them instead of saying fair-only.
