@@ -45,3 +45,4 @@ Log which items were missing, per trainer.
 ### Hours vs schedule (Tim 12/31, brainstorm, still tabled)
 - Tracker must accurately count hours and MISSED hours based on the schedule.
 - Open questions for Tim: whose hours (trainee training hours, trainer hours, or both); where the schedule comes from (typed in, imported, fixed shifts); what counts as missed (absent day, late/early out, partial); does a trainee need a set number of hours before certification; roll up by month/year like the other analytics.
+- Tim answers 12/31: (1) trainees only; (2) add a Training Schedule column = the planned schedule; (3) missed = all of it (absent days, late, early out, partial); (4) training hours: minimum 8, ideal 40, max 60 per trainee; (5) month/year rollup question unclear to Tim, re-asked in plain words.

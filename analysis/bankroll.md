@@ -137,3 +137,5 @@ Straights (15, $30):
 2 legs (6, $12): Wemby+Bam +2452, Wemby+Giannis +2496, Vassell+Bam +5120, Vassell+Giannis +4915, Wemby+Klay +3810, Vassell+Klay +7125
 - 12:27 add-on (MIL@ATL): Brayden Burries +600 $2, Kel'el Ware +650 $2
 NBA total $46 (23 bets; budget $20/day; Tim's choice). FD balance after: $9.41.
+- Groups A and C PLACED (Tim, ~2:40 PM; stake per slip not confirmed). A = 8 three-legs Bam/Giannis x Luka/Reaves x Ware/Burries + 4 two-legs Bam/Giannis x Luka/Reaves. C = 8 three-legs Wemby/Vassell x Allen/Mobley x Luka/Reaves: ALL LOST (Diabate scored first in SA@CHA).
+- Group B links sent (Allen/Mobley x Bane/Suggs x LaMelo/McDaniels), Tim placing.
