@@ -122,3 +122,9 @@ Games: BUF@FLA 7:00, EDM@BOS 7:30, SEA@VAN 9:30, TOR@LAK 10:00 ET.
 - Tim's NBA bets 0-22, staked $22, returned $0 = -$22: Powell FB L, Towns FB L; fallback 3-legs 0-8 (TOR leg missed every one); late grid 0-12 (PHI leg missed every one; Podziemski hit, Towns/Brunson missed).
 - NHL -$6.97 (above). Underdog +$7.33 (Entry A +$8.33, Entry B -$1). CBB 9 x $1 not graded yet (cbb_track result blank).
 - 12/30 day net so far: -$22 - $6.97 + $7.33 = -$21.64, CBB pending.
+### 12/30 CBB graded 12/31 (ESPN finals; 9 x $1 placed)
+- 5-4: Navy +1.5 W (+$0.83), UNC -4.5 W (+$0.83), Wofford +11.5 W (+$0.83), Davidson -3.5 W (+$0.91), Colgate -2.5 W (+$0.87); WCU -2.5 L (won by 1), Mercer +1.5 L (by 2), PFW -1.5 L, Wofford ML +480 L (-$4). VCU -5.5 conditional L, not placed, not counted.
+- CBB staked $9, returned $9.28, net +$0.28 at the logged prices (Tim's slip prices not confirmed).
+- 12/30 day total: -$21.64 + $0.28 = -$21.36 (NBA -$22, NHL -$6.97, Underdog +$7.33, CBB +$0.28).
+### 12/31 CBB plan (picks-2026-12-31.md)
+- 6 spreads at $0.50 + EIU ML and KENN ML at $0.25 = $3.50, plus JMU -2.5 and MARQ +2.5 at $0.25 only if their starters play.
