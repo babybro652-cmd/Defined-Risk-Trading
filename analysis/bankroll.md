@@ -101,3 +101,5 @@ Games: BUF@FLA 7:00, EDM@BOS 7:30, SEA@VAN 9:30, TOR@LAK 10:00 ET.
 - Fallback 3-leg FB grid (CHI/TOR/NY top 2 overall) 8 x $1 = $8: Powell/George x Murray-Boyles/Poeltl x Towns/Brunson (links out/grid_fallback_links_2026-12-30.txt). Log each separately.
 - Straights FB $1 each = $2: Norman Powell +600 (BOS@CHI), Karl-Anthony Towns +600 (NY@UTAH).
 - Day total about $29 (NHL $10 + CBB $9 + NBA $10), over the $20 cap by ~$9 (Tim chose). Underdog: 2 boosted 4-leg entries + streak leg (Sheppard O2.5 reb) separate.
+- Late grid (Tim: "Locked all at 1", ~8:40 PM): 8 three-legs PHI Maxey/Brown x NY Towns/Brunson x GS Podziemski/Bassey + 4 two-legs PHI x NY = 12 x $1 = $12 (out/grid_late_links_2026-12-30.txt). Log each separately.
+- Day total now about $41 (NHL $10 + CBB $9 + NBA $22), over the $20 cap by ~$21 (Tim chose).
