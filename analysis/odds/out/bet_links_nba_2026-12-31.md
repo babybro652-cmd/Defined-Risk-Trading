@@ -1,0 +1,49 @@
+## Bet links (NBA 2026-12-31, FanDuel via Gambly, tagged utm_campaign)
+
+Tap to load the bet on FanDuel. Check the price on the slip before placing: bet only at take-at or longer.
+
+- First basket: Domantas Sabonis | FD +700 | take-at +569 | DISAGREE | https://www.gambly.com/deeplink/odds/2/31720511385/_?utm_campaign=timwilliams
+- First basket: Julius Randle | FD +500 | take-at +766 | AGREE | https://www.gambly.com/deeplink/odds/2/31720511386/_?utm_campaign=timwilliams
+- First basket: Day'Ron Sharpe | FD +700 | take-at +876 | DISAGREE | https://www.gambly.com/deeplink/odds/2/31720511382/_?utm_campaign=timwilliams
+- First basket: Nikola Jokic | FD +450 | take-at +533 | DISAGREE | https://www.gambly.com/deeplink/odds/2/31652744704/_?utm_campaign=timwilliams
+- First basket: LaMelo Ball | FD +550 | take-at +869 | AGREE | https://www.gambly.com/deeplink/odds/2/31652744702/_?utm_campaign=timwilliams
+- First basket: Jamal Murray | FD +550 | take-at +916 | AGREE | https://www.gambly.com/deeplink/odds/2/31652744700/_?utm_campaign=timwilliams
+- First basket: Jarrett Allen | FD +600 | take-at +682 | AGREE | https://www.gambly.com/deeplink/odds/2/31659113536/_?utm_campaign=timwilliams
+- First basket: Evan Mobley | FD +480 | take-at +756 | AGREE | https://www.gambly.com/deeplink/odds/2/31659113534/_?utm_campaign=timwilliams
+- First basket: Donovan Mitchell | FD +650 | take-at +987 | AGREE | https://www.gambly.com/deeplink/odds/2/31659113537/_?utm_campaign=timwilliams
+- First basket: Luka Doncic | FD +380 | take-at +442 | DISAGREE | https://www.gambly.com/deeplink/odds/2/31705641439/_?utm_campaign=timwilliams
+- First basket: Austin Reaves | FD +500 | take-at +886 | MKT HIGHER | https://www.gambly.com/deeplink/odds/2/31705641441/_?utm_campaign=timwilliams
+- First basket: Jeremiah Fears | FD +850 | take-at +960 | DISAGREE | https://www.gambly.com/deeplink/odds/2/31705641450/_?utm_campaign=timwilliams
+- First basket: Bam Adebayo | FD +490 | take-at +445 | DISAGREE | https://www.gambly.com/deeplink/odds/2/31658775521/_?utm_campaign=timwilliams
+- First basket: Giannis Antetokounmpo | FD +500 | take-at +774 | AGREE | https://www.gambly.com/deeplink/odds/2/31658775525/_?utm_campaign=timwilliams
+- First basket: Shai Gilgeous-Alexander | FD +550 | take-at +944 | MKT HIGHER | https://www.gambly.com/deeplink/odds/2/31658775526/_?utm_campaign=timwilliams
+- First basket: Kel'el Ware | FD +650 | take-at +820 | AGREE | https://www.gambly.com/deeplink/odds/2/31672408667/_?utm_campaign=timwilliams
+- First basket: Brayden Burries | FD +600 | take-at +835 | DISAGREE | https://www.gambly.com/deeplink/odds/2/31672408665/_?utm_campaign=timwilliams
+- First basket: Onyeka Okongwu | FD +600 | take-at +888 | AGREE | https://www.gambly.com/deeplink/odds/2/31670289129/_?utm_campaign=timwilliams
+- First basket: Devin Booker | FD +490 | take-at +636 | AGREE | https://www.gambly.com/deeplink/odds/2/31717846934/_?utm_campaign=timwilliams
+- First basket: Karl-Anthony Towns | FD +650 | take-at +646 | DISAGREE | https://www.gambly.com/deeplink/odds/2/31717846937/_?utm_campaign=timwilliams
+- First basket: Jalen Brunson | FD +500 | take-at +755 | AGREE | https://www.gambly.com/deeplink/odds/2/31717846935/_?utm_campaign=timwilliams
+- First basket: Ivica Zubac | FD +600 | take-at +796 | AGREE | https://www.gambly.com/deeplink/odds/2/31658836985/_?utm_campaign=timwilliams
+- First basket: Desmond Bane | FD +480 | take-at +861 | MKT HIGHER | https://www.gambly.com/deeplink/odds/2/31658836966/_?utm_campaign=timwilliams
+- First basket: Wendell Carter Jr. | FD +750 | take-at +896 | DISAGREE | https://www.gambly.com/deeplink/odds/2/31658836989/_?utm_campaign=timwilliams
+- First basket: Victor Wembanyama | FD +360 | take-at +417 | DISAGREE | https://www.gambly.com/deeplink/odds/2/31648710727/_?utm_campaign=timwilliams
+- First basket: Devin Vassell | FD +750 | take-at +915 | AGREE | https://www.gambly.com/deeplink/odds/2/31648710731/_?utm_campaign=timwilliams
+- First basket: Stephon Castle | FD +600 | take-at +1015 | AGREE | https://www.gambly.com/deeplink/odds/2/31648710729/_?utm_campaign=timwilliams
+- Double-double: Victor Wembanyama double-double | FD -260 | take-at -214 | AGREE | https://www.gambly.com/deeplink/odds/2/31648708768/0.500?utm_campaign=timwilliams
+- Double-double: Naz Reid double-double | FD +164 | take-at +209 | AGREE | https://www.gambly.com/deeplink/odds/2/31651958652/0.500?utm_campaign=timwilliams
+- Double-double: Kel'el Ware double-double | FD -154 | take-at +173 | MKT HIGHER | https://www.gambly.com/deeplink/odds/2/31672404602/0.500?utm_campaign=timwilliams
+- Double-double: Dyson Daniels double-double | FD +154 | take-at +254 | AGREE | https://www.gambly.com/deeplink/odds/2/31672404596/0.500?utm_campaign=timwilliams
+- Double-double: Evan Mobley double-double | FD +132 | take-at +198 | AGREE | https://www.gambly.com/deeplink/odds/2/31670385243/0.500?utm_campaign=timwilliams
+- Double-double: Jarrett Allen double-double | FD +188 | take-at +252 | AGREE | https://www.gambly.com/deeplink/odds/2/31674638468/0.500?utm_campaign=timwilliams
+- Double-double: Ivica Zubac double-double | FD +106 | take-at +121 | AGREE | https://www.gambly.com/deeplink/odds/2/31662216942/0.500?utm_campaign=timwilliams
+- Double-double: Andrew Nembhard double-double | FD +320 | take-at +472 | MKT HIGHER | https://www.gambly.com/deeplink/odds/2/31662216946/0.500?utm_campaign=timwilliams
+- Double-double: Nikola Jokic double-double | FD -280 | take-at -158 | AGREE | https://www.gambly.com/deeplink/odds/2/31654967720/0.500?utm_campaign=timwilliams
+- Double-double: Rudy Gobert double-double | FD -148 | take-at +166 | MKT HIGHER | https://www.gambly.com/deeplink/odds/2/31652742168/0.500?utm_campaign=timwilliams
+- Double-double: Domantas Sabonis double-double | FD -174 | take-at +102 | AGREE | https://www.gambly.com/deeplink/odds/2/31723073488/0.500?utm_campaign=timwilliams
+- Double-double: Darius Acuff Jr. double-double | FD +300 | take-at +416 | MKT HIGHER | https://www.gambly.com/deeplink/odds/2/31723073486/0.500?utm_campaign=timwilliams
+- Double-double: Walker Kessler double-double | FD -118 | take-at +104 | AGREE | https://www.gambly.com/deeplink/odds/2/31711048148/0.500?utm_campaign=timwilliams
+- Double-double: Luka Doncic double-double | FD +154 | take-at +251 | MKT HIGHER | https://www.gambly.com/deeplink/odds/2/31711048150/0.500?utm_campaign=timwilliams
+- Double-double: Giannis Antetokounmpo double-double | FD -350 | take-at -135 | AGREE | https://www.gambly.com/deeplink/odds/2/31659293382/0.500?utm_campaign=timwilliams
+- Double-double: Bam Adebayo double-double | FD +142 | take-at +238 | MKT HIGHER | https://www.gambly.com/deeplink/odds/2/31659616214/0.500?utm_campaign=timwilliams
+- Double-double: Karl-Anthony Towns double-double | FD -490 | take-at -442 | DISAGREE | https://www.gambly.com/deeplink/odds/2/31720551961/0.500?utm_campaign=timwilliams
+- Double-double: Josh Hart double-double | FD +470 | take-at +656 | MKT HIGHER | https://www.gambly.com/deeplink/odds/2/31720855004/0.500?utm_campaign=timwilliams

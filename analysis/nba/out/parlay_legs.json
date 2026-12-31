@@ -3,12 +3,28 @@
  "sport": "NBA",
  "legs": [
   {
+   "player": "Dylan Harper",
+   "team": "SA",
+   "game": "SA @ CHA",
+   "market": "3+ threes",
+   "p": 0.071,
+   "note": "31 starts"
+  },
+  {
    "player": "Stephon Castle",
    "team": "SA",
    "game": "SA @ CHA",
    "market": "3+ threes",
    "p": 0.335,
    "note": "103 starts"
+  },
+  {
+   "player": "Julian Champagnie",
+   "team": "SA",
+   "game": "SA @ CHA",
+   "market": "3+ threes",
+   "p": 0.45,
+   "note": "89 starts"
   },
   {
    "player": "Devin Vassell",
@@ -27,20 +43,20 @@
    "note": "89 starts"
   },
   {
-   "player": "Julian Champagnie",
-   "team": "SA",
+   "player": "Dennis Schroder",
+   "team": "CHA",
    "game": "SA @ CHA",
    "market": "3+ threes",
-   "p": 0.45,
-   "note": "89 starts"
+   "p": 0.22,
+   "note": "28 starts"
   },
   {
-   "player": "Dylan Harper",
-   "team": "SA",
+   "player": "Grayson Allen",
+   "team": "CHA",
    "game": "SA @ CHA",
    "market": "3+ threes",
-   "p": 0.071,
-   "note": "31 starts"
+   "p": 0.52,
+   "note": "43 starts"
   },
   {
    "player": "Brandon Miller",
@@ -59,36 +75,12 @@
    "note": "34 starts"
   },
   {
-   "player": "Grayson Allen",
-   "team": "CHA",
-   "game": "SA @ CHA",
-   "market": "3+ threes",
-   "p": 0.52,
-   "note": "43 starts"
-  },
-  {
-   "player": "Dennis Schroder",
-   "team": "CHA",
-   "game": "SA @ CHA",
-   "market": "3+ threes",
-   "p": 0.22,
-   "note": "28 starts"
-  },
-  {
    "player": "Tyler Herro",
    "team": "MIL",
    "game": "MIL @ ATL",
    "market": "3+ threes",
    "p": 0.589,
    "note": "56 starts"
-  },
-  {
-   "player": "Kel'el Ware",
-   "team": "MIL",
-   "game": "MIL @ ATL",
-   "market": "3+ threes",
-   "p": 0.101,
-   "note": "49 starts"
   },
   {
    "player": "AJ Green",
@@ -99,12 +91,12 @@
    "note": "72 starts"
   },
   {
-   "player": "Dyson Daniels",
-   "team": "ATL",
+   "player": "Kel'el Ware",
+   "team": "MIL",
    "game": "MIL @ ATL",
    "market": "3+ threes",
-   "p": 0.017,
-   "note": "108 starts"
+   "p": 0.101,
+   "note": "49 starts"
   },
   {
    "player": "Nickeil Alexander-Walker",
@@ -115,12 +107,12 @@
    "note": "103 starts"
   },
   {
-   "player": "Onyeka Okongwu",
+   "player": "Dyson Daniels",
    "team": "ATL",
    "game": "MIL @ ATL",
    "market": "3+ threes",
-   "p": 0.314,
-   "note": "95 starts"
+   "p": 0.017,
+   "note": "108 starts"
   },
   {
    "player": "Luguentz Dort",
@@ -131,12 +123,12 @@
    "note": "80 starts"
   },
   {
-   "player": "Aaron Gordon",
-   "team": "LAC",
-   "game": "LAC @ CLE",
+   "player": "Onyeka Okongwu",
+   "team": "ATL",
+   "game": "MIL @ ATL",
    "market": "3+ threes",
-   "p": 0.085,
-   "note": "61 starts"
+   "p": 0.314,
+   "note": "95 starts"
   },
   {
    "player": "Brandon Ingram",
@@ -147,14 +139,6 @@
    "note": "92 starts"
   },
   {
-   "player": "Brook Lopez",
-   "team": "LAC",
-   "game": "LAC @ CLE",
-   "market": "3+ threes",
-   "p": 0.304,
-   "note": "64 starts"
-  },
-  {
    "player": "Kobe Sanders",
    "team": "LAC",
    "game": "LAC @ CLE",
@@ -163,20 +147,20 @@
    "note": "24 starts"
   },
   {
-   "player": "Evan Mobley",
-   "team": "CLE",
+   "player": "Aaron Gordon",
+   "team": "LAC",
    "game": "LAC @ CLE",
    "market": "3+ threes",
-   "p": 0.209,
-   "note": "85 starts"
+   "p": 0.085,
+   "note": "61 starts"
   },
   {
-   "player": "Donovan Mitchell",
-   "team": "CLE",
+   "player": "Brook Lopez",
+   "team": "LAC",
    "game": "LAC @ CLE",
    "market": "3+ threes",
-   "p": 0.44,
-   "note": "102 starts"
+   "p": 0.304,
+   "note": "64 starts"
   },
   {
    "player": "James Harden",
@@ -187,6 +171,14 @@
    "note": "101 starts"
   },
   {
+   "player": "Donovan Mitchell",
+   "team": "CLE",
+   "game": "LAC @ CLE",
+   "market": "3+ threes",
+   "p": 0.44,
+   "note": "102 starts"
+  },
+  {
    "player": "Sam Merrill",
    "team": "CLE",
    "game": "LAC @ CLE",
@@ -195,20 +187,12 @@
    "note": "50 starts"
   },
   {
-   "player": "Wendell Carter Jr.",
-   "team": "ORL",
-   "game": "ORL @ IND",
+   "player": "Evan Mobley",
+   "team": "CLE",
+   "game": "LAC @ CLE",
    "market": "3+ threes",
-   "p": 0.07,
-   "note": "109 starts"
-  },
-  {
-   "player": "Desmond Bane",
-   "team": "ORL",
-   "game": "ORL @ IND",
-   "market": "3+ threes",
-   "p": 0.606,
-   "note": "113 starts"
+   "p": 0.209,
+   "note": "85 starts"
   },
   {
    "player": "Jalen Suggs",
@@ -219,12 +203,12 @@
    "note": "79 starts"
   },
   {
-   "player": "Nikola Vucevic",
+   "player": "Desmond Bane",
    "team": "ORL",
    "game": "ORL @ IND",
    "market": "3+ threes",
-   "p": 0.209,
-   "note": "55 starts"
+   "p": 0.606,
+   "note": "113 starts"
   },
   {
    "player": "Tristan da Silva",
@@ -235,12 +219,20 @@
    "note": "45 starts"
   },
   {
-   "player": "Pascal Siakam",
-   "team": "IND",
+   "player": "Wendell Carter Jr.",
+   "team": "ORL",
    "game": "ORL @ IND",
    "market": "3+ threes",
-   "p": 0.263,
-   "note": "94 starts"
+   "p": 0.07,
+   "note": "109 starts"
+  },
+  {
+   "player": "Nikola Vucevic",
+   "team": "ORL",
+   "game": "ORL @ IND",
+   "market": "3+ threes",
+   "p": 0.209,
+   "note": "55 starts"
   },
   {
    "player": "Andrew Nembhard",
@@ -267,28 +259,12 @@
    "note": "58 starts"
   },
   {
-   "player": "Nikola Jokic",
-   "team": "DEN",
-   "game": "DEN @ MIN",
+   "player": "Pascal Siakam",
+   "team": "IND",
+   "game": "ORL @ IND",
    "market": "3+ threes",
-   "p": 0.164,
-   "note": "97 starts"
-  },
-  {
-   "player": "Christian Braun",
-   "team": "DEN",
-   "game": "DEN @ MIN",
-   "market": "3+ threes",
-   "p": 0.187,
-   "note": "74 starts"
-  },
-  {
-   "player": "Cameron Johnson",
-   "team": "DEN",
-   "game": "DEN @ MIN",
-   "market": "3+ threes",
-   "p": 0.254,
-   "note": "82 starts"
+   "p": 0.263,
+   "note": "94 starts"
   },
   {
    "player": "Jamal Murray",
@@ -307,12 +283,28 @@
    "note": "81 starts"
   },
   {
-   "player": "Jaden McDaniels",
-   "team": "MIN",
+   "player": "Christian Braun",
+   "team": "DEN",
    "game": "DEN @ MIN",
    "market": "3+ threes",
-   "p": 0.163,
-   "note": "106 starts"
+   "p": 0.187,
+   "note": "74 starts"
+  },
+  {
+   "player": "Cameron Johnson",
+   "team": "DEN",
+   "game": "DEN @ MIN",
+   "market": "3+ threes",
+   "p": 0.254,
+   "note": "82 starts"
+  },
+  {
+   "player": "Nikola Jokic",
+   "team": "DEN",
+   "game": "DEN @ MIN",
+   "market": "3+ threes",
+   "p": 0.164,
+   "note": "97 starts"
   },
   {
    "player": "LaMelo Ball",
@@ -339,12 +331,12 @@
    "note": "43 starts"
   },
   {
-   "player": "Julius Randle",
-   "team": "BKN",
-   "game": "BKN @ SAC",
+   "player": "Jaden McDaniels",
+   "team": "MIN",
+   "game": "DEN @ MIN",
    "market": "3+ threes",
-   "p": 0.287,
-   "note": "112 starts"
+   "p": 0.163,
+   "note": "106 starts"
   },
   {
    "player": "Trey Murphy III",
@@ -363,28 +355,12 @@
    "note": "38 starts"
   },
   {
-   "player": "Zach LaVine",
-   "team": "SAC",
+   "player": "Julius Randle",
+   "team": "BKN",
    "game": "BKN @ SAC",
    "market": "3+ threes",
-   "p": 0.532,
-   "note": "61 starts"
-  },
-  {
-   "player": "Precious Achiuwa",
-   "team": "SAC",
-   "game": "BKN @ SAC",
-   "market": "3+ threes",
-   "p": 0.028,
-   "note": "74 starts"
-  },
-  {
-   "player": "De'Andre Hunter",
-   "team": "SAC",
-   "game": "BKN @ SAC",
-   "market": "3+ threes",
-   "p": 0.33,
-   "note": "54 starts"
+   "p": 0.287,
+   "note": "112 starts"
   },
   {
    "player": "Darius Acuff Jr.",
@@ -393,6 +369,22 @@
    "market": "3+ threes",
    "p": 0.516,
    "note": "31 starts"
+  },
+  {
+   "player": "Zach LaVine",
+   "team": "SAC",
+   "game": "BKN @ SAC",
+   "market": "3+ threes",
+   "p": 0.532,
+   "note": "61 starts"
+  },
+  {
+   "player": "De'Andre Hunter",
+   "team": "SAC",
+   "game": "BKN @ SAC",
+   "market": "3+ threes",
+   "p": 0.33,
+   "note": "54 starts"
   },
   {
    "player": "Luka Doncic",
@@ -411,12 +403,12 @@
    "note": "72 starts"
   },
   {
-   "player": "Walker Kessler",
+   "player": "Matisse Thybulle",
    "team": "LAL",
    "game": "LAL @ NO",
    "market": "3+ threes",
-   "p": 0.01,
-   "note": "37 starts"
+   "p": 0.156,
+   "note": "32 starts"
   },
   {
    "player": "Jake LaRavia",
@@ -427,28 +419,12 @@
    "note": "70 starts"
   },
   {
-   "player": "Matisse Thybulle",
+   "player": "Walker Kessler",
    "team": "LAL",
    "game": "LAL @ NO",
    "market": "3+ threes",
-   "p": 0.156,
-   "note": "32 starts"
-  },
-  {
-   "player": "Michael Porter Jr.",
-   "team": "NO",
-   "game": "LAL @ NO",
-   "market": "3+ threes",
-   "p": 0.641,
-   "note": "83 starts"
-  },
-  {
-   "player": "Jalen Green",
-   "team": "NO",
-   "game": "LAL @ NO",
-   "market": "3+ threes",
-   "p": 0.231,
-   "note": "57 starts"
+   "p": 0.01,
+   "note": "37 starts"
   },
   {
    "player": "Jeremiah Fears",
@@ -459,28 +435,28 @@
    "note": "84 starts"
   },
   {
+   "player": "Jalen Green",
+   "team": "NO",
+   "game": "LAL @ NO",
+   "market": "3+ threes",
+   "p": 0.231,
+   "note": "57 starts"
+  },
+  {
+   "player": "Michael Porter Jr.",
+   "team": "NO",
+   "game": "LAL @ NO",
+   "market": "3+ threes",
+   "p": 0.641,
+   "note": "83 starts"
+  },
+  {
    "player": "Davion Mitchell",
    "team": "MIA",
    "game": "MIA @ OKC",
    "market": "3+ threes",
    "p": 0.259,
    "note": "102 starts"
-  },
-  {
-   "player": "Giannis Antetokounmpo",
-   "team": "MIA",
-   "game": "MIA @ OKC",
-   "market": "3+ threes",
-   "p": 0.024,
-   "note": "66 starts"
-  },
-  {
-   "player": "Bam Adebayo",
-   "team": "MIA",
-   "game": "MIA @ OKC",
-   "market": "3+ threes",
-   "p": 0.14,
-   "note": "106 starts"
   },
   {
    "player": "Klay Thompson",
@@ -497,6 +473,22 @@
    "market": "3+ threes",
    "p": 0.096,
    "note": "74 starts"
+  },
+  {
+   "player": "Giannis Antetokounmpo",
+   "team": "MIA",
+   "game": "MIA @ OKC",
+   "market": "3+ threes",
+   "p": 0.024,
+   "note": "66 starts"
+  },
+  {
+   "player": "Bam Adebayo",
+   "team": "MIA",
+   "game": "MIA @ OKC",
+   "market": "3+ threes",
+   "p": 0.14,
+   "note": "106 starts"
   },
   {
    "player": "Shai Gilgeous-Alexander",
@@ -531,12 +523,12 @@
    "note": "110 starts"
   },
   {
-   "player": "OG Anunoby",
+   "player": "Josh Hart",
    "team": "NY",
    "game": "NY @ PHX",
    "market": "3+ threes",
-   "p": 0.369,
-   "note": "95 starts"
+   "p": 0.248,
+   "note": "81 starts"
   },
   {
    "player": "Mikal Bridges",
@@ -547,36 +539,20 @@
    "note": "116 starts"
   },
   {
+   "player": "OG Anunoby",
+   "team": "NY",
+   "game": "NY @ PHX",
+   "market": "3+ threes",
+   "p": 0.369,
+   "note": "95 starts"
+  },
+  {
    "player": "Karl-Anthony Towns",
    "team": "NY",
    "game": "NY @ PHX",
    "market": "3+ threes",
    "p": 0.212,
    "note": "108 starts"
-  },
-  {
-   "player": "Josh Hart",
-   "team": "NY",
-   "game": "NY @ PHX",
-   "market": "3+ threes",
-   "p": 0.248,
-   "note": "81 starts"
-  },
-  {
-   "player": "Devin Booker",
-   "team": "PHX",
-   "game": "NY @ PHX",
-   "market": "3+ threes",
-   "p": 0.319,
-   "note": "100 starts"
-  },
-  {
-   "player": "Miles Bridges",
-   "team": "PHX",
-   "game": "NY @ PHX",
-   "market": "3+ threes",
-   "p": 0.301,
-   "note": "110 starts"
   },
   {
    "player": "Dejounte Murray",
@@ -587,12 +563,28 @@
    "note": "31 starts"
   },
   {
+   "player": "Devin Booker",
+   "team": "PHX",
+   "game": "NY @ PHX",
+   "market": "3+ threes",
+   "p": 0.319,
+   "note": "100 starts"
+  },
+  {
    "player": "Ryan Dunn",
    "team": "PHX",
    "game": "NY @ PHX",
    "market": "3+ threes",
    "p": 0.029,
    "note": "22 starts"
+  },
+  {
+   "player": "Miles Bridges",
+   "team": "PHX",
+   "game": "NY @ PHX",
+   "market": "3+ threes",
+   "p": 0.301,
+   "note": "110 starts"
   }
  ]
 }

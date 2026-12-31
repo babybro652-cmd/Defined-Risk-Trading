@@ -402,9 +402,15 @@ for d, tab in SH_RAW.items():
 
 TP_TIP = {}
 for r in csv.DictReader(open(R + '/analysis/nba/out/cheatsheet/tipproj_log.csv')):
-    if r['actual_tip_winner'] and r['tipproj_pick'] not in ('', 'EVEN'):   # 50/50 = no call
+    if r['tipproj_pick'] not in ('', 'EVEN'):   # 50/50 = no call; graded on G's tip winner (12/31)
         a, h = [x.strip() for x in r['game'].split('@')]
         TP_TIP[(r['date'], a, h)] = r['tipproj_pick']
+
+# PickList (12/31/26 NEW source: Tim's picks list with odds, 2 names per game): g1 = first name, g2 = either name.
+PL = {}
+for r in csv.DictReader(open(R + '/analysis/nba/out/cheatsheet/picklist_log.csv')):
+    a, h = [x.strip() for x in r['game'].split('@')]
+    PL[(r['date'], a, h)] = [r['pick1'], r['pick2']]
 
 # ---------- scoring ----------
 def alive(lst, k):
@@ -442,10 +448,18 @@ def records():
                 rows.append((s, 't2', (k, tm), hit))
                 if tm == g['fpteam']:
                     rows.append((s, 'win2', k, hit))
+        if k in PL:   # PickList vs our top 2 overall in the same games
+            pl = [n for n in PL[k] if norm(n) in g['played']]
+            if pl:
+                rows.append(('PickList', 'g1', k, norm(pl[0]) == g['fp']))
+                rows.append(('PickList', 'g2', k, g['fp'] in [norm(n) for n in pl]))
+            ours2 = sorted(alive(OURS.get((d, a), []), k) + alive(OURS.get((d, h), []), k), key=lambda x: -x[2])[:2]
+            if ours2:
+                rows.append(('Ours', 'g2', k, g['fp'] in [norm(x[0]) for x in ours2]))
     return rows
 
 
-SRC = ('Ours', 'StarTool', '@NBAFirstBasket', 'TipProj')
+SRC = ('Ours', 'StarTool', '@NBAFirstBasket', 'TipProj', 'PickList')
 
 
 def tally(rows, metric, items=None):
@@ -460,12 +474,13 @@ if __name__ == '__main__':
     rows = records()
     pct = lambda w, n: f"{w}/{n} ({100 * w / n:.0f}%)" if n else 'no data'
     print('ALL LOGGED')
-    for m in ('tip', 'g1', 'win2', 't2'):
+    for m in ('tip', 'g1', 'g2', 'win2', 't2'):
         print(m, {s: pct(*v) for s, v in tally(rows, m).items()})
     print('HEAD TO HEAD (items every listed source called)')
     for m, srcs in (('tip', ('Ours', 'StarTool', '@NBAFirstBasket')), ('tip', SRC), ('g1', ('Ours', 'StarTool', '@NBAFirstBasket')),
                     ('g1', ('Ours', '@NBAFirstBasket')), ('t2', ('Ours', 'StarTool', '@NBAFirstBasket')),
-                    ('win2', ('Ours', 'StarTool', '@NBAFirstBasket'))):
+                    ('win2', ('Ours', 'StarTool', '@NBAFirstBasket')), ('g2', ('Ours', 'PickList')),
+                    ('tip', ('Ours', 'TipProj'))):
         sets = [{it for (x, mm, it, h) in rows if x == s and mm == m} for s in srcs]
         common = set.intersection(*sets)
         t = tally(rows, m, common)
