@@ -26,10 +26,12 @@ def text(im,lines,y):
     return im
 Y=215
 slides=[
- (text(base,["EVAL ACCOUNT","Long 4 ES @ 7,350.25"],Y),4.0),
- (text(base,["EVAL ACCOUNT","Sold all 4 @ 7,360.25"],Y),4.0),
- (text(base,["+10 pts x 4 ES","x $50 a point","= +$2,000 before fees"],Y),5.0),
- (text(base,["1 trade, 4 ES","+$2,000 on ES before fees","Eval account"],Y),4.5),
+ (text(base,["NEW EVAL, DAY 1","Trade 1 was a loser","Day still ended +$1,551"],Y),4.0),
+ (text(base,["Trade 2: EVAL ACCOUNT","Long 4 ES @ 7,350.25"],Y),3.5),
+ (text(base,["Sold all 4 @ 7,360.25","+10 pts x 4 ES x $50","= +$2,000 before fees"],Y),4.5),
+ (text(base,["Trade 2: +$2,000","Trade 1 loss + fees: -$449","Day 1 net: +$1,551"],Y),4.5),
+ (text(base,["My other eval hit its","daily loss limit today","Got greedy and overtraded"],Y),4.5),
+ (text(base,["Lesson: don't get greedy,","don't overtrade.","The limit ended my day there."],Y),5.0),
 ]
 lst=[]
 for i,(im,dur) in enumerate(slides):

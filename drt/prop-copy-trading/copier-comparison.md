@@ -1,11 +1,13 @@
-# Trade copier comparison for Tim's Lucid (and later Apex) accounts
+# Trade copier comparison for Tim's Lucid accounts
+
+**12/31/26: Apex DROPPED (Tim: "Nevermind apex. Cost to much.").** Lucid accounts only for now. Apex rows and notes below are kept for reference; skip them when choosing or setting up.
 
 Research only, 12/31/2026. Nothing was bought, signed up for or connected. Private notes, not for public content.
 
 ## Tim's setup (what the copier has to fit)
 - Trades ES by hand on TradingView. Normal size 2 contracts, sometimes adds 2 (up to 4).
 - Lucid accounts show NinjaTrader, Tradovate and TradingView logos. Lucid's help center groups those three under the CQG / Tradovate route (Rithmic is a separate route with Quantower, Tradesea, R|Trader Pro etc.). So Tim's accounts are on the Tradovate side, and the copier must read a **Tradovate leader**.
-- 2 LucidFlex 50K evals (one about to pass, one on day 1). Maybe Apex evals later.
+- 2 LucidFlex 50K evals (one about to pass, one on day 1). No Apex (dropped 12/31).
 - Works 6:00 AM to 4:30 PM, so the copier must run in the cloud (no PC or VPS left on).
 - Lucid (Kei, 12/30, see README.md) approved copying his own trades across his own Lucid and Apex accounts, eval and funded. Conditions: no hedging, no coordinated trading with other traders, he is responsible for the copier. Kei named TradeSyncer as OK.
 
@@ -70,7 +72,7 @@ Today the main eval hit its DLL. With a copier there are two cases:
 - It is the one Lucid support named in writing as OK.
 - Cloud, so it runs while Tim is at work and his phone is off the floor.
 - Copies trades placed by hand in TradingView when the selected account is the leader (Tradovate leader), which matches how Tim trades.
-- Basic = 2 connections (a "connection" is one login, e.g. one for Lucid, one for Apex), up to 10 accounts each. That covers 2 Lucid evals now and Apex later.
+- Basic = 2 connections (a "connection" is one login, e.g. one for Lucid, one for Apex), up to 10 accounts each. That covers the Lucid evals with room to spare (Apex dropped 12/31).
 - Cost: $49/month, or $34/month billed yearly ($408/yr). Spending needs Tim's OK; the trial card is charged on day 7 unless cancelled.
 
 Runner-up: **Tradecopia Pro+ Lite** (cloud, per-account loss limits that close out the account and keep the others going until 5 PM CT), from $67.99/mo billed yearly. Its Lucid page does not confirm TradingView manual trades, so test that first.
@@ -87,7 +89,7 @@ Skip for Tim: Replikanto (needs NinjaTrader running all day, PC or VPS), Tradova
 8. In TradingView, open the trading panel and confirm the selected account is the leader account.
 9. **Test with 1 contract** on the first live trade: enter, place a plain stop order (not stop-limit) and a limit target, then exit. In TradeSyncer and in each Lucid dashboard, check the follower got the same entry, stop, target and exit, and how many ticks of slippage.
 10. Check both accounts are **flat** at the end of each session for the first week. Any mismatch: flatten the follower by hand and re-sync.
-11. Later, for Apex: buy Apex accounts on **Tradovate** (keeps one connection type), add a second connection with the Apex login, set multipliers and caps to Apex's size limits. Only after Apex answers in writing.
+11. (Dropped 12/31, Apex not used.) Later, for Apex: buy Apex accounts on **Tradovate** (keeps one connection type), add a second connection with the Apex login, set multipliers and caps to Apex's size limits. Only after Apex answers in writing.
 
 ## Sources (checked 12/31/2026)
 - Lucid supported platforms (CQG: NinjaTrader, Tradovate, TradingView; Rithmic list): https://support.lucidtrading.com/en/articles/11404614-what-platforms-are-supported
@@ -114,7 +116,7 @@ Skip for Tim: Replikanto (needs NinjaTrader running all day, PC or VPS), Tradova
 - WealthCharts Apex trade copier: https://www.wealthcharts.com/kb/category/brokers-and-trading/apex-trader-funding/Trade-Copier
 
 ## Open items
-- Apex written answer on copying (still waiting).
+- Apex written answer on copying (no longer needed; Apex dropped 12/31).
 - Lucid DLL dollar amount on Tim's two accounts (check each dashboard; not listed on the help page).
 - Lucid account caps per person: CrossTrade says 5 funded and 10 evals; not confirmed on Lucid's site.
 - Tim's go before any trial (card charged day 7) or purchase.
