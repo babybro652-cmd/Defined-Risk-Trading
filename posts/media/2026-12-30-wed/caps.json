@@ -1,0 +1,16 @@
+{
+ "t1": "ES trades about 23 hours a day. New York is 9:30 AM to 4 PM ET. A tick is $12.50 in every session. Which fits your day: Asia, London, or New York?",
+ "t2": "Passed the test? Funded = your account after passing. Payout = money you withdraw. Split = your share. Which part do you want explained next?",
+ "t3": "Profit target $3,000, made $4,026, still didn't pass. One $2,456 day was 61% vs a 40% consistency rule, so the target became $6,140. Surprised?",
+ "t4": "First ES trade of the session lost $353. Next one: long 2 at 7,384.25, added 2 at 7,385.75, sold all 4 at 7,390.00 for +$1,000. Session net +$647. How do you handle a red first trade?",
+ "t5": "Paper trade, sim, 2 ES: -$425, then I trailed my stop too close and got out at +$125, so I re-entered for +$1,000. Do you trail stops tight or loose?",
+ "t6": "Drawdown = your account's floor; hit it and you fail. Daily loss limit = your cap on losses for 1 day. Which rule confused you most?",
+ "t7": "Losing on purpose won't fix a consistency rule. I tried it on my 50K eval this morning and ended up $1,220 further from my target. Did you know?",
+ "t8": "New to prop firms? Pay a fee, pass a test on their account, then split what you earn. Would that fit around your 9-5?",
+ "t9": "2 lines to mark on ES before 9:30 AM ET: the overnight high and low. Which one does price test first today, high or low?",
+ "t10": "6 PM ET tonight, ES reopens. Mark the last close before the break, then see where the first print lands. Gap up, gap down, or flat open?",
+ "t11": "Weekend ES prep: last week's high and low go on the chart before the Sunday 6 PM ET reopen. Do you mark weekly levels, daily levels, or both?",
+ "t12": "ES short at the Sunday open on my eval account: sold 7,482.50, covered 7,477.25. +5.25 pts on 2 contracts = +$525. Sunday open or Monday?",
+ "t13": "Week recap: 8 ES trades, 7 green. Paper +$2,575, eval +$1,265 after fees. Worst one -$200. Win rate or worst loss, which do you check first?",
+ "new": "Stocks close at 4 PM ET. ES doesn't. The E-mini S&P 500 future runs about 23 hours, and 1 point = $50. Which surprised you: the hours or the $50?"
+}
