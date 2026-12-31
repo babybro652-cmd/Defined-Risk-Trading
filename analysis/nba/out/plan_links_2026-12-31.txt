@@ -7,3 +7,6 @@ Giannis $1 +500 https://www.gambly.com/deeplink/odds/2/31658775525/_?utm_campaig
 Wemby+Giannis https://www.gambly.com/deeplink/odds/2/31648710727,31658775525/_,_?utm_campaign=timwilliams
 Vassell+Bam https://www.gambly.com/deeplink/odds/2/31648710731,31658775521/_,_?utm_campaign=timwilliams
 Vassell+Giannis https://www.gambly.com/deeplink/odds/2/31648710731,31658775525/_,_?utm_campaign=timwilliams
+Tim add-on (Klay, Jason's MIA #2, outside our model; Klay FD +750 line 31658775527):
+Wemby+Klay https://www.gambly.com/deeplink/odds/2/31648710727,31658775527/_,_?utm_campaign=timwilliams
+Vassell+Klay https://www.gambly.com/deeplink/odds/2/31648710731,31658775527/_,_?utm_campaign=timwilliams
