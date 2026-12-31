@@ -8,3 +8,10 @@ date,game,player,team,market,fd_odds,tim_stake,tim_placed,our_game_rank,our_team
 2026-12-28,CLE @ BOS,Jarrett Allen,CLE,First basket,+750 (bet365),,Yes,1,1,0.159,+529,past fair at FD +600 (short of take-at +635),Evan Mobley,L,settled,-5.00,Jason 1:53 PM 0.50u Cavs split; Tim placed $5 straight +600
 2026-12-28,MIN @ DEN,Jaden McDaniels,MIN,First basket,+800 boosted 25% to +1000,5,Yes,,,0.108,+829,past fair (boosted +1000),Jaden McDaniels,W,settled,+50.00,Jason pick; 18-ft pullup 11:35 Q1 (ESPN agrees); $5 is above the $0.50-1 tail rule
 2026-12-28,MIN @ DEN,LaMelo Ball,MIN,First basket,+650,5,Yes,2,,0.123,+714,,Jaden McDaniels,L,settled,-5.00,Also OUR model pick (MIN #1). Jason 2nd pick for MIN@DEN (2-player split with McDaniels)
+2026-12-30,BOS @ CHI,Paul George,BOS,First basket,+750 (BetMGM first FG),,No,2,1,0.133,+651,,Paul George,W,not tailed,,Jason 0.50u; our BOS #1 (game #2); FD +600
+2026-12-30,BOS @ CHI,Jayson Tatum,BOS,First basket,+750 (bet365),,No,4,2,0.107,+835,,Paul George,L,not tailed,,Jason 0.50u
+2026-12-30,BOS @ CHI,Paul George,BOS,First basket method Free Throw,+10000 (FD),,No,2,1,0.133,+651,,Paul George,L,not tailed,,Jason .05u; George scored a 2pt jumper
+2026-12-30,WSH @ TOR,Collin Murray-Boyles,TOR,First basket,+650 (FD),,No,1,1,0.153,+555,,Jamal Shead,L,not tailed,,Jason 0.50u; our TOR #1
+2026-12-30,WSH @ TOR,Jakob Poeltl,TOR,First basket,+750 (FD),,No,2,2,0.14,+614,,Jamal Shead,L,not tailed,,Jason 0.50u; our TOR #2
+2026-12-30,NY @ UTAH,Jalen Brunson,NY,First basket,+500 (FD),,No,2,2,0.152,+558,,Josh Hart,L,not tailed,,Jason 0.50u; our NY #2
+2026-12-30,NY @ UTAH,Mikal Bridges,NY,First points,+940 (DK),,No,6,3,0.085,+1081,,Josh Hart,L,not tailed,,Jason 0.50u

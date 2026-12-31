@@ -117,3 +117,8 @@ Games: BUF@FLA 7:00, EDM@BOS 7:30, SEA@VAN 9:30, TOR@LAK 10:00 ET.
 - ACTIVE Champions streak: Jaren Jackson Jr. + Sheppard won, ~575.1x ($1 to ~$575.10), cash out now ~$1.72; next pick by Jan 10 12:52 AM.
 - Underdog balance $10.
 - FanDuel $47 withdrawal went through (spent on gas).
+### 12/30 STEP 0 final (graded 12/31, ESPN play-by-play, first points incl FT)
+- NBA first basket: Thompson (DET), Shead (TOR), P. George (BOS), Booker (PHX), Hart (NY), Podziemski (GS).
+- Tim's NBA bets 0-22, staked $22, returned $0 = -$22: Powell FB L, Towns FB L; fallback 3-legs 0-8 (TOR leg missed every one); late grid 0-12 (PHI leg missed every one; Podziemski hit, Towns/Brunson missed).
+- NHL -$6.97 (above). Underdog +$7.33 (Entry A +$8.33, Entry B -$1). CBB 9 x $1 not graded yet (cbb_track result blank).
+- 12/30 day net so far: -$22 - $6.97 + $7.33 = -$21.64, CBB pending.
