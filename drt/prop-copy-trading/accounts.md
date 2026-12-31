@@ -7,3 +7,7 @@
 | ...073 | Done for day (new, day 1) | $48,783 | $48,000 | $783 | -$1,217; target $53,000 | 1 |
 | ...072 | Done for day (new, day 1) | $48,722 | $48,000 | $722 | -$1,278; target $53,000 | 1 |
 Note: on 072/073 the room to MLL is below the $1,200 DLL, so the MLL is the real limit now.
+
+## TradeSyncer plan (Tim 12/31)
+- Leader 074. Followers: 071 at 1x (cap 4); 072 and 073 at FIXED 1 contract each (Tim's call, thin room to MLL).
+- Plain Stop orders only. First trade a 1-contract test.
