@@ -28,6 +28,7 @@ Newest decisions win; move finished items to Done with the date.
 - [ ] Phone widget: ON HOLD (Tim 12/16). Mockups sent (tonight's picks / bills / trading rules / daily dashboard); Jarvis recommends the daily dashboard. Build with the android-widget-builder skill when Tim says go.
 - [ ] Desk upgrade: tiered list in personal/desk-upgrade.md (buy after Verizon/Spotloan are caught up). Find the clap-on light.
 - [ ] Work: PIT TEST Documents (9 photos, 12/15, Work folder): check full-page captures later (Drive can read them as text).
+- [ ] TradeSyncer: start Basic trial Fri 1/1 (market closed), leader = new eval ...074, follower ...071 at 1x, cap 4, DLL $1,100 + Lockout, reverse OFF. 1-contract test trade Fri 1/2 session; stop = plain Stop with matching qty. Steps: drt/prop-copy-trading/copier-comparison.md. Cancel by day 6 if not keeping.
 - [ ] Wyoming LLC renewal (Legion Legacy Holdings, LLC) due within 60 days of 12/31 (PRIME notice). State annual report min $60; decide PRIME vs file direct at wyobiz.wyo.gov.
 - [ ] Boost Mobile credit line: payment failed, plan paused (ref 427522). Reschedule by email or 530-471-5414. (Real, not spam.)
 - [ ] Systeme.io API key "Tim Systeme" expires 1/1/27 (PL); renew when PL setup resumes.
