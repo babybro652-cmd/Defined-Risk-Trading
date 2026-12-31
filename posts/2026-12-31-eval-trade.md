@@ -1,4 +1,4 @@
-# EVAL trade Thu 12/31 (new eval, day 1). Trade 1 loss, trade 2 4 ES +$2,000 before fees; day net +$1,551 (Tim). Other eval hit its daily loss limit (lesson). HELD for Tim's "Go" (not scheduled). REVISED v2 12/31 with Tim's answers.
+# EVAL trade Thu 12/31 (new eval, day 1). Trade 1 loss, trade 2 4 ES +$2,000 before fees; day net +$1,551 (Tim). Other eval hit its daily loss limit (lesson). POSTED 12/31 ~11 AM ET (Tim: "Post now"). REVISED v2 12/31 with Tim's answers.
 
 **Friday recap (week of 12/28): include this trade as EVAL** (new eval day 1 net +$1,551: trade 1 loss, trade 2 +$2,000 before fees).
 
@@ -99,5 +99,11 @@ YouTube: skip (screenshot reel, not footage).
 ## Times (rechecked 12/31 ~10:45 AM; slots free)
 Tonight Thu 12/31: TikTok DRT 6:40 PM, IG 7:15 PM, personal TikTok 7:25 PM, FB 8:25 PM. Queue today: IG 12:30 PM, FB 4:30 PM, Thu FB routine 7:52 PM. Caps: TikTok 2/4, IG 2/2, FB 3/3.
 
-## Open
-- Tim's go on the v2 reel + captions. On go: schedule tonight's slots.
+## POSTED (Tim 12/31 ~11 AM: "Post now"; posted immediately, not at the evening slots). v2 media + v2 captions.
+| Platform | Submission id | Status | URL |
+|---|---|---|---|
+| DRT TikTok 58063 | 8fbe5b3b-ae73-427b-b30d-dba6bb7ff24c | published | https://www.tiktok.com/@definedrisktrading/video/7725488144774139150 |
+| Instagram 68887 reel | e7e745b6-7df1-4dcb-94d1-7698f4166a58 | published | https://www.instagram.com/reel/DhniUh_yDnx/ |
+| Facebook 50185 / page 993318963868124 reel | b51d6c17-f3e6-415b-8087-3c2804732e2a | published | https://facebook.com/reel/1883279299761351/ |
+| Personal TikTok 59764 | e63486ad-a172-4175-84ea-677b21ad8de1 | published | https://www.tiktok.com/@timothywilliams9902/video/7725488577588595982 |
+YouTube skipped.
