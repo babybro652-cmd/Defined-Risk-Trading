@@ -141,3 +141,4 @@ NBA total $46 (23 bets; budget $20/day; Tim's choice). FD balance after: $9.41.
 - Group B links sent (Allen/Mobley x Bane/Suggs x LaMelo/McDaniels), Tim placing.
 - 3 PM results: Burries (+600), Mobley (+480), Bane (+490) straights WON ($2 each, returns $37.40). Ware, Allen, Suggs lost.
 - Cross bets placed 3:00-3:09 PM, $0.10 each (seen open 3:36): Bane+Giannis +3322, Bane+Bam +3440, Burries+Bane+Bam +24680, Burries+McDaniels +6200, Burries+LaMelo +4450, Mobley+Bane+McDaniels +32300, Mobley+Bane+LaMelo +23300, Burries+Klay+Reaves +41337 (screenshot cut off below this). FD balance $47.84 at 3:36.
+- ~3:45 PM placed at $1 each (Tim): Reaves straight +550; Wolves 2-legs LaMelo/McDaniels x Bam/Giannis/Klay/Luka/Reaves/LaRavia (12); Heat x Lakers 2-legs Klay+Luka, Klay+Reaves, Klay+LaRavia, Bam+LaRavia, Giannis+LaRavia (5). 18 bets, $18. FD balance before ~$47.84, after ~$29.84.
