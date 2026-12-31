@@ -17,12 +17,11 @@ ATL,Bijan Robinson,RB,roster: inactive (roster)
 ATL,Drake London,WR,roster: inactive (roster)
 ATL,Jam Miller,RB,depth chart RB4 (top 3 only)
 ATL,Nick Muse,TE,depth chart TE4 (top 3 only)
-BAL,Chris Moore,WR,not on BAL depth chart at WR; roster: practice squad (P07)
-BAL,Devontez Walker,WR,depth chart WR6 (top 5 only); roster: reserve list (R01)
-BAL,Durham Smythe,TE,depth chart TE5 (top 3 only); roster: reserve list (R01)
-BAL,Gage Larvadain,WR,not on BAL depth chart at WR
-BAL,LaJohntay Wester,WR,not on BAL depth chart at WR; roster: practice squad (P02); roster: now on NYG
-BAL,Rashod Bateman,WR,roster: exempt list
+BAL,Chris Moore,WR,not on BAL depth chart at WR
+BAL,Devontez Walker,WR,not on game-day roster; depth chart WR7 (top 5 only); roster: reserve list (R01)
+BAL,Durham Smythe,TE,not on game-day roster; depth chart TE5 (top 3 only); roster: reserve list (R01)
+BAL,LaJohntay Wester,WR,not on game-day roster; not on BAL depth chart at WR; roster: practice squad (P02); roster: now on NYG
+BAL,Rashod Bateman,WR,not on game-day roster; depth chart WR6 (top 5 only); roster: exempt list
 BUF,Frank Gore Jr.,RB,not on BUF depth chart at RB; roster: practice squad (P01)
 BUF,Greg Dortch,WR,depth chart WR6 (top 5 only)
 BUF,Joshua Palmer,WR,injury report: IR; depth chart WR7 (top 5 only); roster: reserve list (R01)
@@ -43,24 +42,24 @@ CHI,Salvon Ahmed,RB,roster: inactive (roster)
 CHI,Stephen Carlson,TE,depth chart TE6 (top 3 only); roster: reserve list (R01)
 CIN,,,VACANCY CIN: RB out (Chase Brown); next up Samaje Perine
 CIN,Cam Grandy,TE,depth chart TE4 (top 3 only)
-CIN,Chase Brown,RB,roster: inactive (roster)
-CIN,Colbie Young,WR,roster: inactive (roster)
-CIN,Erick All Jr.,TE,depth chart TE5 (top 3 only); roster: reserve list (R01)
-CIN,Kendall Milton,RB,not on CIN depth chart at RB
-CIN,Mitchell Tinsley,WR,not on CIN depth chart at WR
-CIN,Tanner Hudson,TE,depth chart TE6 (top 3 only); roster: reserve list (R01)
+CIN,Chase Brown,RB,inactive (game-day list); roster: inactive (roster)
+CIN,Colbie Young,WR,inactive (game-day list); roster: inactive (roster)
+CIN,Erick All Jr.,TE,not on game-day roster; depth chart TE5 (top 3 only); roster: reserve list (R01)
+CIN,Kendall Milton,RB,not on game-day roster; not on CIN depth chart at RB
+CIN,Mitchell Tinsley,WR,not on game-day roster; not on CIN depth chart at WR
+CIN,Tanner Hudson,TE,not on game-day roster; depth chart TE6 (top 3 only); roster: reserve list (R01)
 CLE,Isaiah Bond,WR,depth chart WR8 (top 5 only); roster: inactive (roster)
 CLE,Jaleel McLaughlin,RB,not on CLE depth chart at RB; roster: practice squad (P07); roster: now on LAC
 CLE,Michael Burton,RB,depth chart RB4 (top 3 only); roster: reserve list (R01)
-DAL,Camden Brown,WR,injury report: IR; depth chart WR6 (top 5 only); roster: reserve list (R01)
+DAL,Camden Brown,WR,depth chart WR6 (top 5 only); roster: reserve list (R01)
 DAL,Hunter Luepke,RB,depth chart RB4 (top 3 only)
 DAL,Israel Abanikanda,RB,not on DAL depth chart at RB; roster: practice squad (P01)
-DAL,Jake Ferguson,TE,roster: reserve list (R01)
+DAL,Jake Ferguson,TE,depth chart TE4 (top 3 only); roster: reserve list (R01)
 DAL,Jashaun Corbin,RB,not on DAL depth chart at RB; roster: practice squad (P01)
 DAL,Jonathan Mingo,WR,injury report: IR
 DAL,Jordan Hudson,WR,not on DAL depth chart at WR; roster: practice squad (P01)
 DAL,Kendre Miller,RB,not on DAL depth chart at RB; roster: practice squad (P01)
-DAL,Luke Schoonmaker,TE,injury report: IR; depth chart TE4 (top 3 only)
+DAL,Luke Schoonmaker,TE,injury report: IR; depth chart TE5 (top 3 only)
 DEN,Adam Prentice,RB,depth chart RB4 (top 3 only)
 DEN,Cody Schrader,RB,not on DEN depth chart at RB; roster: practice squad (P01)
 DEN,Lil'Jordan Humphrey,WR,not on DEN depth chart at WR; roster: practice squad (P07)
@@ -94,17 +93,21 @@ IND,Davon Booth,RB,not on IND depth chart at RB; roster: practice squad (P01)
 IND,Mo Alie-Cox,TE,depth chart TE5 (top 3 only); roster: reserve list (R01)
 IND,Nick Westbrook-Ikhine,WR,not on IND depth chart at WR; roster: practice squad (P07)
 IND,Will Mallory,TE,depth chart TE7 (top 3 only); roster: reserve list (R01)
+JAX,,,VACANCY JAX: WR out (Brian Thomas Jr.); next up Josh Cameron
 JAX,Ameer Abdullah,RB,depth chart RB4 (top 3 only)
+JAX,Brian Thomas Jr.,WR,injury report: Out
 JAX,CJ Williams,WR,depth chart WR6 (top 5 only)
 JAX,Chris Rodriguez Jr.,RB,depth chart RB5 (top 3 only)
 JAX,LeQuint Allen Jr.,RB,roster: inactive (roster)
 JAX,Quintin Morris,TE,depth chart TE4 (top 3 only)
 JAX,Travis Hunter,WR,roster: inactive (roster)
+KC,,,VACANCY KC: WR out (Xavier Worthy); next up Cyrus Allen
 KC,Brashard Smith,RB,depth chart RB4 (top 3 only); roster: reserve list (R01)
 KC,Jalen Royals,WR,depth chart WR6 (top 5 only); roster: reserve list (R01)
 KC,Justin Watson,WR,not on KC depth chart at WR; roster: practice squad (P07)
 KC,Nate Carter,RB,not on KC depth chart at RB; roster: practice squad (P06)
 KC,Tyquan Thornton,WR,injury report: IR; depth chart WR7 (top 5 only); roster: reserve list (R01)
+KC,Xavier Worthy,WR,injury report: Out
 LAC,Alec Ingold,RB,injury report: IR; depth chart RB6 (top 3 only); roster: reserve list (R01)
 LAC,Brenen Thompson,WR,injury report: IR; depth chart WR6 (top 5 only); roster: reserve list (R01)
 LAC,Hayden Rucci,TE,not on LAC depth chart at TE; roster: practice squad (P01); roster: now on PHI
@@ -181,8 +184,10 @@ SEA,George Holani,RB,injury report: IR; depth chart RB4 (top 3 only); roster: re
 SEA,Jadarian Price,RB,depth chart RB5 (top 3 only); roster: reserve list (R01)
 SEA,Joe Mixon,RB,not on SEA depth chart at RB
 SEA,Zach Charbonnet,RB,roster: inactive (roster)
+SF,,,"VACANCY SF: RB out (Kyle Juszczyk, Christian McCaffrey); next up Kaelon Black"
 SF,,,"VACANCY SF: WR out (Mike Evans, Deebo Samuel Sr.); next up Jordan Watkins"
 SF,Brandin Cooks,WR,depth chart WR6 (top 5 only)
+SF,Christian McCaffrey,RB,injury report: Doubtful
 SF,Deebo Samuel Sr.,WR,roster: inactive (roster)
 SF,Jacob Cowing,WR,depth chart WR7 (top 5 only)
 SF,KhaDarel Hodge,WR,not on SF depth chart at WR; roster: practice squad (P07)

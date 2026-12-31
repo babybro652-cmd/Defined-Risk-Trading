@@ -1,18 +1,18 @@
 Game,Kickoff,Slot,Pair,Teams,Combined chance,Fair,Take at,Status
 BAL @ CIN,Thursday 2026-12-31 20:15,Top-2 combo,Ja'Marr Chase or Samaje Perine,CIN,26.9%,+272,+346,
 BAL @ CIN,Thursday 2026-12-31 20:15,Pair #2,Ja'Marr Chase or Tee Higgins,CIN,26.2%,+281,+357,
-BAL @ CIN,Thursday 2026-12-31 20:15,Pair #3,Ja'Marr Chase or Derrick Henry,CIN/BAL,26.0%,+285,+362,
+BAL @ CIN,Thursday 2026-12-31 20:15,Pair #3,Ja'Marr Chase or Derrick Henry,CIN/BAL,25.9%,+286,+363,
 BAL @ CIN,Thursday 2026-12-31 20:15,Same team CIN,Ja'Marr Chase or Samaje Perine,CIN,26.9%,+272,+346,
-BAL @ CIN,Thursday 2026-12-31 20:15,Same team BAL,Derrick Henry or Zay Flowers,BAL,17.4%,+476,+591,
-WAS @ JAX,Saturday 2027-01-02 16:30,Top-2 combo,Bhayshul Tuten or Parker Washington,JAX,21.4%,+368,+461,
-WAS @ JAX,Saturday 2027-01-02 16:30,Pair #2,Bhayshul Tuten or Jakobi Meyers,JAX,21.1%,+374,+469,
-WAS @ JAX,Saturday 2027-01-02 16:30,Pair #3,Bhayshul Tuten or J.K. Dobbins,JAX,21.0%,+376,+471,
-WAS @ JAX,Saturday 2027-01-02 16:30,Same team JAX,Bhayshul Tuten or Parker Washington,JAX,21.4%,+368,+461,
+BAL @ CIN,Thursday 2026-12-31 20:15,Same team BAL,Derrick Henry or Zay Flowers,BAL,17.0%,+487,+605,
+WAS @ JAX,Saturday 2027-01-02 16:30,Top-2 combo,Bhayshul Tuten or Parker Washington,JAX,22.8%,+338,+425,
+WAS @ JAX,Saturday 2027-01-02 16:30,Pair #2,Bhayshul Tuten or Jakobi Meyers,JAX,22.5%,+344,+433,
+WAS @ JAX,Saturday 2027-01-02 16:30,Pair #3,Bhayshul Tuten or J.K. Dobbins,JAX,21.4%,+368,+462,
+WAS @ JAX,Saturday 2027-01-02 16:30,Same team JAX,Bhayshul Tuten or Parker Washington,JAX,22.8%,+338,+425,
 WAS @ JAX,Saturday 2027-01-02 16:30,Same team WAS,Jacory Croskey-Merritt or Antonio Williams,WAS,9.8%,+921,+1126,
-KC @ LAC,Saturday 2027-01-02 20:00,Top-2 combo,Kenneth Walker III or Travis Kelce,KC,26.7%,+275,+350,
-KC @ LAC,Saturday 2027-01-02 20:00,Pair #2,Kenneth Walker III or Omarion Hampton,KC/LAC,26.3%,+281,+357,
-KC @ LAC,Saturday 2027-01-02 20:00,Pair #3,Kenneth Walker III or Rashee Rice,KC,25.7%,+288,+366,
-KC @ LAC,Saturday 2027-01-02 20:00,Same team KC,Kenneth Walker III or Travis Kelce,KC,26.7%,+275,+350,
+KC @ LAC,Saturday 2027-01-02 20:00,Top-2 combo,Kenneth Walker III or Travis Kelce,KC,27.7%,+261,+333,
+KC @ LAC,Saturday 2027-01-02 20:00,Pair #2,Kenneth Walker III or Rashee Rice,KC,26.9%,+272,+346,
+KC @ LAC,Saturday 2027-01-02 20:00,Pair #3,Kenneth Walker III or Omarion Hampton,KC/LAC,26.4%,+279,+354,
+KC @ LAC,Saturday 2027-01-02 20:00,Same team KC,Kenneth Walker III or Travis Kelce,KC,27.7%,+261,+333,
 KC @ LAC,Saturday 2027-01-02 20:00,Same team LAC,Omarion Hampton or Ladd McConkey,LAC,12.7%,+689,+847,
 NO @ ATL,Sunday 2027-01-03 13:00,Top-2 combo,Brian Robinson or Travis Etienne,ATL/NO,22.4%,+346,+436,
 NO @ ATL,Sunday 2027-01-03 13:00,Pair #2,Brian Robinson or Chris Olave,ATL/NO,19.8%,+406,+508,
@@ -26,19 +26,19 @@ SEA @ CAR,Sunday 2027-01-03 13:00,Same team SEA,Jaxon Smith-Njigba or Emanuel Wi
 SEA @ CAR,Sunday 2027-01-03 13:00,Same team CAR,Chuba Hubbard or Tetairoa McMillan,CAR,23.0%,+334,+421,
 IND @ CLE,Sunday 2027-01-03 13:00,Top-2 combo,Jonathan Taylor or Quinshon Judkins,IND/CLE,26.0%,+284,+361,
 IND @ CLE,Sunday 2027-01-03 13:00,Pair #2,Jonathan Taylor or Harold Fannin Jr.,IND/CLE,22.3%,+348,+437,
-IND @ CLE,Sunday 2027-01-03 13:00,Pair #3,Jonathan Taylor or Denzel Boston,IND/CLE,21.5%,+366,+459,
+IND @ CLE,Sunday 2027-01-03 13:00,Pair #3,Jonathan Taylor or Denzel Boston (Q),IND/CLE,21.5%,+366,+459,Q
 IND @ CLE,Sunday 2027-01-03 13:00,Same team CLE,Quinshon Judkins or Harold Fannin Jr.,CLE,19.4%,+416,+519,
 IND @ CLE,Sunday 2027-01-03 13:00,Same team IND,Jonathan Taylor or Anthony Richardson,IND,20.9%,+379,+475,
-NYG @ DAL,Sunday 2027-01-03 13:00,Top-2 combo,Javonte Williams or CeeDee Lamb (Q),DAL,27.9%,+259,+331,Q
-NYG @ DAL,Sunday 2027-01-03 13:00,Pair #2,Javonte Williams or George Pickens,DAL,27.2%,+267,+341,
-NYG @ DAL,Sunday 2027-01-03 13:00,Pair #3,Javonte Williams or Cam Skattebo,DAL/NYG,26.8%,+273,+347,
-NYG @ DAL,Sunday 2027-01-03 13:00,Same team DAL,Javonte Williams or CeeDee Lamb (Q),DAL,27.9%,+259,+331,Q
+NYG @ DAL,Sunday 2027-01-03 13:00,Top-2 combo,Javonte Williams or CeeDee Lamb (Q),DAL,27.0%,+270,+344,Q
+NYG @ DAL,Sunday 2027-01-03 13:00,Pair #2,Javonte Williams or George Pickens,DAL,26.4%,+278,+354,
+NYG @ DAL,Sunday 2027-01-03 13:00,Pair #3,Javonte Williams or Cam Skattebo,DAL/NYG,26.3%,+280,+356,
+NYG @ DAL,Sunday 2027-01-03 13:00,Same team DAL,Javonte Williams or CeeDee Lamb (Q),DAL,27.0%,+270,+344,Q
 NYG @ DAL,Sunday 2027-01-03 13:00,Same team NYG,Cam Skattebo or Isaiah Likely,NYG,16.2%,+515,+639,
 BUF @ MIA,Sunday 2027-01-03 13:00,Top-2 combo,James Cook or DJ Moore (Q),BUF,31.8%,+214,+277,Q
 BUF @ MIA,Sunday 2027-01-03 13:00,Pair #2,James Cook or Josh Allen,BUF,31.8%,+214,+277,
 BUF @ MIA,Sunday 2027-01-03 13:00,Pair #3,James Cook or Khalil Shakir,BUF,29.4%,+240,+308,
 BUF @ MIA,Sunday 2027-01-03 13:00,Same team BUF,James Cook or DJ Moore (Q),BUF,31.8%,+214,+277,Q
-BUF @ MIA,Sunday 2027-01-03 13:00,Same team MIA,Ollie Gordon II (Q) or Kyle McCord,MIA,5.9%,+1585,+1922,Q
+BUF @ MIA,Sunday 2027-01-03 13:00,Same team MIA,Ollie Gordon II or Kyle McCord,MIA,5.9%,+1585,+1922,
 MIN @ NYJ,Sunday 2027-01-03 13:00,Top-2 combo,Aaron Jones or Justin Jefferson,MIN,22.8%,+339,+426,
 MIN @ NYJ,Sunday 2027-01-03 13:00,Pair #2,Aaron Jones or Jordan Mason,MIN,20.4%,+390,+488,
 MIN @ NYJ,Sunday 2027-01-03 13:00,Pair #3,Aaron Jones or T.J. Hockenson,MIN,19.9%,+402,+502,
@@ -59,23 +59,23 @@ LV @ ARI,Sunday 2027-01-03 16:05,Pair #2,Ashton Jeanty or Trey McBride (Q),LV/AR
 LV @ ARI,Sunday 2027-01-03 16:05,Pair #3,Ashton Jeanty or Tyler Allgeier,LV/ARI,23.0%,+334,+421,
 LV @ ARI,Sunday 2027-01-03 16:05,Same team LV,Ashton Jeanty or Brock Bowers,LV,27.6%,+262,+335,
 LV @ ARI,Sunday 2027-01-03 16:05,Same team ARI,Trey McBride (Q) or Tyler Allgeier,ARI,16.1%,+522,+647,Q
-DET @ CHI,Sunday 2027-01-03 16:25,Top-2 combo,D'Andre Swift or Jahmyr Gibbs,CHI/DET,39.9%,+151,+201,
+DET @ CHI,Sunday 2027-01-03 16:25,Top-2 combo,D'Andre Swift or Jahmyr Gibbs (Q),CHI/DET,39.9%,+151,+201,Q
 DET @ CHI,Sunday 2027-01-03 16:25,Pair #2,D'Andre Swift or Amon-Ra St. Brown,CHI/DET,30.6%,+226,+292,
 DET @ CHI,Sunday 2027-01-03 16:25,Pair #3,D'Andre Swift or Rome Odunze,CHI,30.3%,+230,+296,
 DET @ CHI,Sunday 2027-01-03 16:25,Same team CHI,D'Andre Swift or Rome Odunze,CHI,30.3%,+230,+296,
-DET @ CHI,Sunday 2027-01-03 16:25,Same team DET,Jahmyr Gibbs or Amon-Ra St. Brown,DET,24.3%,+312,+394,
-PHI @ SF,Sunday 2027-01-03 16:25,Top-2 combo,Christian McCaffrey or George Kittle,SF,40.9%,+144,+193,
-PHI @ SF,Sunday 2027-01-03 16:25,Pair #2,Christian McCaffrey or Keenan Allen,SF,35.0%,+186,+243,
-PHI @ SF,Sunday 2027-01-03 16:25,Pair #3,Christian McCaffrey or Jordan Watkins,SF,32.3%,+210,+272,
-PHI @ SF,Sunday 2027-01-03 16:25,Same team SF,Christian McCaffrey or George Kittle,SF,40.9%,+144,+193,
+DET @ CHI,Sunday 2027-01-03 16:25,Same team DET,Jahmyr Gibbs (Q) or Amon-Ra St. Brown,DET,24.3%,+312,+394,Q
+PHI @ SF,Sunday 2027-01-03 16:25,Top-2 combo,Kaelon Black or George Kittle,SF,43.0%,+133,+179,
+PHI @ SF,Sunday 2027-01-03 16:25,Pair #2,Kaelon Black or Keenan Allen,SF,36.5%,+174,+228,
+PHI @ SF,Sunday 2027-01-03 16:25,Pair #3,Kaelon Black or Jordan Watkins,SF,33.6%,+197,+257,
+PHI @ SF,Sunday 2027-01-03 16:25,Same team SF,Kaelon Black or George Kittle,SF,43.0%,+133,+179,
 PHI @ SF,Sunday 2027-01-03 16:25,Same team PHI,Tank Bigsby or DeVonta Smith (Q),PHI,6.3%,+1475,+1790,Q
 DEN @ NE,Sunday 2027-01-03 20:20,Top-2 combo,Jonah Coleman or Rhamondre Stevenson (Q),DEN/NE,23.1%,+333,+420,Q
 DEN @ NE,Sunday 2027-01-03 20:20,Pair #2,Jonah Coleman or RJ Harvey,DEN,20.0%,+401,+501,
 DEN @ NE,Sunday 2027-01-03 20:20,Pair #3,Rhamondre Stevenson (Q) or RJ Harvey,NE/DEN,19.1%,+423,+528,Q
 DEN @ NE,Sunday 2027-01-03 20:20,Same team DEN,Jonah Coleman or RJ Harvey,DEN,20.0%,+401,+501,
 DEN @ NE,Sunday 2027-01-03 20:20,Same team NE,Rhamondre Stevenson (Q) or Hunter Henry,NE,16.0%,+525,+650,Q
-HOU @ GB,Monday 2027-01-04 20:15,Top-2 combo,Josh Jacobs or Woody Marks (Q),GB/HOU,24.4%,+310,+392,Q
-HOU @ GB,Monday 2027-01-04 20:15,Pair #2,Josh Jacobs or Christian Watson,GB,23.6%,+324,+409,
-HOU @ GB,Monday 2027-01-04 20:15,Pair #3,Josh Jacobs or Matthew Golden,GB,23.1%,+334,+420,
-HOU @ GB,Monday 2027-01-04 20:15,Same team GB,Josh Jacobs or Christian Watson,GB,23.6%,+324,+409,
+HOU @ GB,Monday 2027-01-04 20:15,Top-2 combo,Josh Jacobs (Q) or Woody Marks (Q),GB/HOU,24.4%,+310,+392,Q
+HOU @ GB,Monday 2027-01-04 20:15,Pair #2,Josh Jacobs (Q) or Christian Watson,GB,23.6%,+324,+409,Q
+HOU @ GB,Monday 2027-01-04 20:15,Pair #3,Josh Jacobs (Q) or Matthew Golden,GB,23.1%,+334,+420,Q
+HOU @ GB,Monday 2027-01-04 20:15,Same team GB,Josh Jacobs (Q) or Christian Watson,GB,23.6%,+324,+409,Q
 HOU @ GB,Monday 2027-01-04 20:15,Same team HOU,Woody Marks (Q) or Nico Collins,HOU,17.0%,+487,+605,Q

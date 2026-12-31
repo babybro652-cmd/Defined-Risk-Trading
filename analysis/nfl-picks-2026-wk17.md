@@ -65,6 +65,23 @@ Price rule: bettable unless -300 or shorter. TAKE/SHORT and VALUE / FAIR / BELOW
 - 2+TD Derrick Henry: 18% | fair +443 | take +552 | FD +850 TAKE | VALUE | DISAGREE | https://www.gambly.com/deeplink/odds/2/31251206777/1.5?utm_campaign=timwilliams
 - 2+TD Ja'Marr Chase: 11% | fair +785 | take +962 | FD +410 SHORT | BELOW FAIR | MKT HIGHER | https://www.gambly.com/deeplink/odds/2/31018830761/1.5?utm_campaign=timwilliams
 
+### BAL @ CIN (Thu 12/31 8:15 PM ET) FINAL (inactives posted, run 6:47 PM ET)
+Inactives / out: CIN Chase Brown (game-day inactive; Perine RB1), Colbie Young; BAL Rashod Bateman (not on game-day roster), Lamar Jackson (IR, Brissett/Huntley QB). Hand check: BAL WR Chris Moore (36% snaps, not on depth chart, dropped). Gage Larvadain back in the BAL WR pool. Model numbers unchanged vs prelim.
+- FTD Ja'Marr Chase: 15% | fair +564 | take +696 | FD +450 SHORT | BELOW FAIR | AGREE | https://www.gambly.com/deeplink/odds/2/31018830793/_?utm_campaign=timwilliams
+- FTD Samaje Perine: 12% | fair +747 | take +916 | FD +800 SHORT | FAIR | DISAGREE | https://www.gambly.com/deeplink/odds/2/31018830799/_?utm_campaign=timwilliams
+- FTD Tee Higgins 11% fair +796 take +975; Derrick Henry 11% fair +821 take +1006 (no feed price pulled; check app)
+- Either Chase or Perine: 27% | fair +272 | take +346 | app price only (not on free feed)
+- Either Chase or Higgins 26% fair +281 take +357; Chase or Henry 26% fair +286 take +363; Henry or Flowers 17% fair +487 take +605 (app only)
+- ATD Derrick Henry: 54% | fair -118 | take +101 | FD +125 TAKE | VALUE | DISAGREE | https://www.gambly.com/deeplink/odds/2/31251206759/0.500?utm_campaign=timwilliams
+- ATD Ja'Marr Chase: 46% | fair +118 | take +142 | FD -155 SHORT | BELOW FAIR | MKT HIGHER | https://www.gambly.com/deeplink/odds/2/31018830737/0.500?utm_campaign=timwilliams
+- ATD Tee Higgins: 44% | fair +125 | take +150 | FD -115 SHORT | BELOW FAIR | AGREE | https://www.gambly.com/deeplink/odds/2/31018830738/0.500?utm_campaign=timwilliams
+- ATD Samaje Perine: 39% | fair +154 | take +185 | FD +120 SHORT | BELOW FAIR | AGREE | https://www.gambly.com/deeplink/odds/2/31018830742/0.500?utm_campaign=timwilliams
+- ATD Mike Gesicki: 32% | fair +217 | take +261 | FD +220 SHORT | FAIR | AGREE | https://www.gambly.com/deeplink/odds/2/31018830747/0.500?utm_campaign=timwilliams
+- 2+TD Derrick Henry: 18% | fair +443 | take +552 | FD +850 TAKE | VALUE | DISAGREE | https://www.gambly.com/deeplink/odds/2/31251206777/1.5?utm_campaign=timwilliams
+- 2+TD Ja'Marr Chase: 11% | fair +785 | take +962 | FD +400 SHORT | BELOW FAIR | MKT HIGHER | https://www.gambly.com/deeplink/odds/2/31018830761/1.5?utm_campaign=timwilliams
+- Combos: no week 17 combo uses a BAL@CIN leg (top legs are Sun games, still PRELIMINARY).
+- Changes vs prelim: Henry ATD +120 -> +125, Perine FTD +850 -> +800, Chase 2+TD +410 -> +400, Gesicki ATD +250 -> +220. No pick changed.
+
 ### WAS @ JAX (Sat 1/2 4:30 PM ET) PRELIMINARY
 - FTD Bhayshul Tuten: 12% | fair +719 | take +883 | FD +430 SHORT | BELOW FAIR | AGREE | https://www.gambly.com/deeplink/odds/2/31309065324/_?utm_campaign=timwilliams
 - FTD Parker Washington: 9% | fair +989 | take +1208 | FD +650 SHORT | BELOW FAIR | AGREE | https://www.gambly.com/deeplink/odds/2/31309065314/_?utm_campaign=timwilliams
