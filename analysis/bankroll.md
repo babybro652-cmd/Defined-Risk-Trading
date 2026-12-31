@@ -133,6 +133,6 @@ Games: BUF@FLA 7:00, EDM@BOS 7:30, SEA@VAN 9:30, TOR@LAK 10:00 ET.
 Straights (15, $30):
 - 12:11-12:12 (our model): Wembanyama +340, Bam +480, Vassell +750, Giannis +490
 - 12:19 (our + Jason's): McDaniels +800, J. Allen +600, Giannis +490 (2nd ticket), Bane +490, Mobley +480, Luka +390, LaMelo +550, Bam +480 (2nd ticket), Klay +750, Suggs +850, LaRavia +1200
-- Note: Giannis and Bam each have 2 tickets (asked Tim if intended).
+- Giannis and Bam each have 2 tickets: intended (Tim: "These are the games im targeting and players").
 2 legs (6, $12): Wemby+Bam +2452, Wemby+Giannis +2496, Vassell+Bam +5120, Vassell+Giannis +4915, Wemby+Klay +3810, Vassell+Klay +7125
 NBA total $42 (budget $20/day; Tim's choice). FD balance after: $13.41.
