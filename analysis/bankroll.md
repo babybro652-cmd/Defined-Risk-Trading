@@ -108,3 +108,12 @@ Games: BUF@FLA 7:00, EDM@BOS 7:30, SEA@VAN 9:30, TOR@LAK 10:00 ET.
 - Day total about $29 (NHL $10 + CBB $9 + NBA $10), over the $20 cap by ~$9 (Tim chose). Underdog: 2 boosted 4-leg entries + streak leg (Sheppard O2.5 reb) separate.
 - Late grid (Tim: "Locked all at 1", ~8:40 PM): 8 three-legs PHI Maxey/Brown x NY Towns/Brunson x GS Podziemski/Bassey + 4 two-legs PHI x NY = 12 x $1 = $12 (out/grid_late_links_2026-12-30.txt). Log each separately.
 - Day total now about $41 (NHL $10 + CBB $9 + NBA $22), over the $20 cap by ~$21 (Tim chose).
+
+### 12/31 updates from Tim (5:58 AM screenshots)
+- 12/29 11-leg SGP+ $1.03: LOST (Tim: "11 leg missed"). 12/29 NBA final net about -$102.
+- Underdog 12/30: Entry A (Reed, Dybantsa, Murray, Sheppard) WON, $1 paid $9.33 (boosted 9.4x). Entry B (Scheierman, Bailey, Ighodaro, Smart) LOST $1. Net +$7.33.
+- Champions streak Tatum/Jokic/Sheppard (Sheppard OVER 2.5 reb leg) LOST, streak over.
+- Champions streak Murray-Boyles/Lendeborg (783x) LOST.
+- ACTIVE Champions streak: Jaren Jackson Jr. + Sheppard won, ~575.1x ($1 to ~$575.10), cash out now ~$1.72; next pick by Jan 10 12:52 AM.
+- Underdog balance $10.
+- FanDuel $47 withdrawal went through (spent on gas).
