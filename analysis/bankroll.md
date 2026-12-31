@@ -90,6 +90,11 @@ Balance snapshots from Tim's FanDuel screenshots. Newest at the bottom. Deposits
 - Anytime goal: Draisaitl -115, Tage Thompson +140, McCann +200, Eberle +180
 - First goal: McDavid +900, Kempe +950
 Games: BUF@FLA 7:00, EDM@BOS 7:30, SEA@VAN 9:30, TOR@LAK 10:00 ET.
+- GRADED 12/31 (api-web.nhle.com box + play-by-play; finals FLA 4-3 BUF, EDM 4-1 BOS, VAN 3-1 SEA, LAK 3-2 TOR): 2-8, no voids.
+  - W: Draisaitl 3+ SOG (4) $1.47 back; McDavid 3+ SOG (4) $1.56 back.
+  - L: Tkachuk 3+ SOG (Brady 1, Matthew 2; both FLA), Kempe 3+ SOG (0 in 19:47); anytime goal Draisaitl, Thompson, McCann, Eberle all 0 G.
+  - L: first goal McDavid (Bouchard 1st 3:24), Kempe (Roslovic 1st 12:20).
+  - Staked $10.00, returned $3.03, net -$6.97.
 ### 12/29 CBB graded 12/30 (ESPN finals)
 - 2-6 on 8 x $1: Bradley +6.5 W (+$0.85), Lamar +18.5 W (+$0.98); Fairfield +3.5, Rider +6.5, SIU +17.5, SDST +17.5, Rider ML, Fairfield ML L (-$6). CBB net about -$4.17 at the logged prices (Tim's slip prices not confirmed).
 ### 12/30 CBB plan (picks-2026-12-30.md)

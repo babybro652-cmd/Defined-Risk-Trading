@@ -290,15 +290,15 @@ date,sport,model,game,market,pick,line,rank,inputs,model_p,fair,take_at,book_pri
 2026-12-16,NHL,nhl_sog,Islanders @ Avalanche,SOG,Cale Makar 3+ SOG,,,1.5 line 83% shorter than -300; 2.9 SOG/G; L5 5 2 4 7 4,0.5100,-104,+115,,,Pick,W,5,,live
 2026-12-16,NHL,nhl_sog,Islanders @ Avalanche,SOG,Nazem Kadri 3+ SOG,,,1.5 line 78% shorter than -300; 2.7 SOG/G,0.5300,-113,+106,,,Pick,L,2,,live
 2026-12-16,NHL,nhl_sog,Sharks @ Golden Knights,SOG,Jack Eichel 3+ SOG,,,1.5 line 81% shorter than -300; 3.2 SOG/G; SJS 30.0 SA/G,0.6100,-156,-130,,,Pick,W,3,,live
-2026-12-30,NHL,nhl_anytime_goal,Kraken @ Canucks,Anytime goal,Jared McCann anytime goal,,,blend=0.35; est=0.77xblend; opp GA/G 4.1; G Leevi Merilainen 0.868 unconfirmed; 9:30 PM ET,0.2700,+270,308,,,Pick,,,,live
-2026-12-30,NHL,nhl_anytime_goal,Kraken @ Canucks,Anytime goal,Jordan Eberle anytime goal,,,blend=0.34; est=0.77xblend; opp GA/G 4.1; G Leevi Merilainen 0.868 unconfirmed; 9:30 PM ET,0.2600,+285,326,,,Pick,,,,live
-2026-12-30,NHL,nhl_anytime_goal,Oilers @ Bruins,Anytime goal,Leon Draisaitl anytime goal,,,blend=0.53; est=0.77xblend; opp GA/G 3.0; G Michael DiPietro 0.928 confirmed; 7:30 PM ET,0.4100,+144,169,,,Pick,,,,live
-2026-12-30,NHL,nhl_anytime_goal,Sabres @ Panthers,Anytime goal,Tage Thompson anytime goal,,,blend=0.46; est=0.77xblend; opp GA/G 3.1; G Jacob Markstrom 0.890 unconfirmed; 7:00 PM ET,0.3600,+178,207,,,Pick,,,,live
+2026-12-30,NHL,nhl_anytime_goal,Kraken @ Canucks,Anytime goal,Jared McCann anytime goal,,,blend=0.35; est=0.77xblend; opp GA/G 4.1; G Leevi Merilainen 0.868 unconfirmed; 9:30 PM ET,0.2700,+270,308,200,1.00,Yes,L,0 G,-1.00,live
+2026-12-30,NHL,nhl_anytime_goal,Kraken @ Canucks,Anytime goal,Jordan Eberle anytime goal,,,blend=0.34; est=0.77xblend; opp GA/G 4.1; G Leevi Merilainen 0.868 unconfirmed; 9:30 PM ET,0.2600,+285,326,180,1.00,Yes,L,0 G,-1.00,live
+2026-12-30,NHL,nhl_anytime_goal,Oilers @ Bruins,Anytime goal,Leon Draisaitl anytime goal,,,blend=0.53; est=0.77xblend; opp GA/G 3.0; G Michael DiPietro 0.928 confirmed; 7:30 PM ET,0.4100,+144,169,-115,1.00,Yes,L,0 G,-1.00,live
+2026-12-30,NHL,nhl_anytime_goal,Sabres @ Panthers,Anytime goal,Tage Thompson anytime goal,,,blend=0.46; est=0.77xblend; opp GA/G 3.1; G Jacob Markstrom 0.890 unconfirmed; 7:00 PM ET,0.3600,+178,207,140,1.00,Yes,L,0 G,-1.00,live
 2026-12-30,NHL,nhl_first_goal,Kraken @ Canucks,First goal,Matty Beniers first goal,,,goals_pg=0.31; team scores first 52%; 9:30 PM ET,0.0491,+1937,2323,,,Pick,,,,live
-2026-12-30,NHL,nhl_first_goal,Maple Leafs @ Kings,First goal,Adrian Kempe first goal,,,goals_pg=0.44; team scores first 46%; 10:00 PM ET,0.0692,+1345,1613,,,Pick,,,,live
-2026-12-30,NHL,nhl_first_goal,Oilers @ Bruins,First goal,Connor McDavid first goal,,,goals_pg=0.64; team scores first 60%; 7:30 PM ET,0.1044,+858,1029,,,Pick,,,,live
-2026-12-30,NHL,nhl_sog,Maple Leafs @ Kings,SOG,Adrian Kempe 3+ SOG,,,1.5 line 79% shorter than -300; 3.0 SOG/G; L5 3 5 4 4 6; opp 30.8 SA/G; 10:00 PM ET,0.6000,-150,-125,,,Pick,,,,live
+2026-12-30,NHL,nhl_first_goal,Maple Leafs @ Kings,First goal,Adrian Kempe first goal,,,goals_pg=0.44; team scores first 46%; 10:00 PM ET,0.0692,+1345,1613,950,1.00,Yes,L,first goal Roslovic 1st 12:20,-1.00,live
+2026-12-30,NHL,nhl_first_goal,Oilers @ Bruins,First goal,Connor McDavid first goal,,,goals_pg=0.64; team scores first 60%; 7:30 PM ET,0.1044,+858,1029,900,1.00,Yes,L,first goal Bouchard 1st 3:24,-1.00,live
+2026-12-30,NHL,nhl_sog,Maple Leafs @ Kings,SOG,Adrian Kempe 3+ SOG,,,1.5 line 79% shorter than -300; 3.0 SOG/G; L5 3 5 4 4 6; opp 30.8 SA/G; 10:00 PM ET,0.6000,-150,-125,-190,1.00,Yes,L,0 SOG,-1.00,live
 2026-12-30,NHL,nhl_sog,Maple Leafs @ Kings,SOG,Alex Laferriere 3+ SOG,,,1.5 line 83% shorter than -300; 3.0 SOG/G; L5 3 5 3 2 3; opp 30.8 SA/G; 10:00 PM ET,0.5500,-122,-102,,,Pick,,,,live
-2026-12-30,NHL,nhl_sog,Oilers @ Bruins,SOG,Connor McDavid 3+ SOG,,,1.5 line 86% shorter than -300; 3.2 SOG/G; L5 3 4 4 1 4; opp 29.0 SA/G; 7:30 PM ET,0.6100,-156,-130,,,Pick,,,,live
-2026-12-30,NHL,nhl_sog,Oilers @ Bruins,SOG,Leon Draisaitl 3+ SOG,,,1.5 line 87% shorter than -300; 3.4 SOG/G; L5 4 4 2 5 6; opp 29.0 SA/G; 7:30 PM ET,0.6700,-203,-169,,,Pick,,,,live
-2026-12-30,NHL,nhl_sog,Sabres @ Panthers,SOG,Brady Tkachuk 3+ SOG,,,1.5 line 84% shorter than -300; 3.5 SOG/G; L5 6 7 2 3 3; opp 28.2 SA/G; 7:00 PM ET,0.6900,-223,-185,,,Pick,,,,live
+2026-12-30,NHL,nhl_sog,Oilers @ Bruins,SOG,Connor McDavid 3+ SOG,,,1.5 line 86% shorter than -300; 3.2 SOG/G; L5 3 4 4 1 4; opp 29.0 SA/G; 7:30 PM ET,0.6100,-156,-130,-178,1.00,Yes,W,4 SOG,0.56,live
+2026-12-30,NHL,nhl_sog,Oilers @ Bruins,SOG,Leon Draisaitl 3+ SOG,,,1.5 line 87% shorter than -300; 3.4 SOG/G; L5 4 4 2 5 6; opp 29.0 SA/G; 7:30 PM ET,0.6700,-203,-169,-215,1.00,Yes,W,4 SOG,0.47,live
+2026-12-30,NHL,nhl_sog,Sabres @ Panthers,SOG,Brady Tkachuk 3+ SOG,,,1.5 line 84% shorter than -300; 3.5 SOG/G; L5 6 7 2 3 3; opp 28.2 SA/G; 7:00 PM ET,0.6900,-223,-185,108,1.00,Yes,L,B. Tkachuk 1 SOG (M. Tkachuk 2),-1.00,live
