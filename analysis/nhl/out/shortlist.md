@@ -25,22 +25,23 @@
 
 - No StarTool cards saved for this slate yet. Add lines to out/startool/star_bomb.txt (date|AWAY @ HOME|star,star|bomb,bomb) and rerun.
 
-<!-- parlays:begin -->
-## Parlays 2026-12-30 (2-3 legs, $0.10 to $0.20)
-
-Only categories that beat their price season to date: NBA 3+ threes, NHL 3+ SOG, NFL receptions, soccer 1+ shot on target. No points overs, no first basket / first goal / anytime goal legs. Fair = product of the leg chances (no correlation boost). Take only at the minimum price or longer (fair with a 10% cushion). Legs from the same game are correlated and marked.
-
-### NHL
-- **2-leg #1:** Brady Tkachuk 3+ SOG (70%, BUF @ FLA) + David Pastrnak 3+ SOG (68%, EDM @ BOS). Fair +111 (47%); take +132 or longer.
-- **2-leg #2:** Brady Tkachuk 3+ SOG (70%, BUF @ FLA) + Leon Draisaitl 3+ SOG (67%, EDM @ BOS). Fair +115 (47%); take +136 or longer.
-- **2-leg #3:** David Pastrnak 3+ SOG (68%, EDM @ BOS) + Auston Matthews 3+ SOG (63%, TOR @ LAK). Fair +133 (43%); take +157 or longer.
-- **3-leg #4:** Leon Draisaitl 3+ SOG (67%, EDM @ BOS) + Auston Matthews 3+ SOG (63%, TOR @ LAK) + Tage Thompson 3+ SOG (63%, BUF @ FLA). Fair +280 (26%); take +318 or longer.
-- **3-leg #5:** Tage Thompson 3+ SOG (63%, BUF @ FLA) + Connor McDavid 3+ SOG (62%, EDM @ BOS) + Adrian Kempe 3+ SOG (60%, TOR @ LAK). Fair +331 (23%); take +374 or longer.
-
-<!-- parlays:end -->
 
 ## FD prices 12/30 (Jarvis, from Unabated nhl/props; the feed DOES carry NHL props: bet types 278 anytime goal, 279 first goal, 86 SOG)
 - Tkachuk 3+ SOG +108 (fair -223) TAKE (big gap, stats API stale: small stake)
 - Draisaitl 3+ SOG -215 (fair -203) SHORT; McDavid 3+ -178 (fair -156) SHORT; Kempe 3+ -190 (fair -150) SHORT
 - Anytime: Draisaitl -115 (take +169), Tage Thompson +140 (+207), McCann +200 (+308), Eberle +180 (+326): all SHORT
 - First goal: McDavid +900 (take +1029), Kempe +950 (+1613): SHORT
+
+<!-- parlays:begin -->
+## Parlays 2026-12-31 (2-3 legs, $0.10 to $0.20)
+
+Only categories that beat their price season to date: NBA 3+ threes, NHL 3+ SOG, NFL receptions, soccer 1+ shot on target. No points overs, no first basket / first goal / anytime goal legs. Fair = product of the leg chances (no correlation boost). Take only at the minimum price or longer (fair with a 10% cushion). Legs from the same game are correlated and marked.
+
+### NBA
+- **2-leg #1:** Luka Doncic 3+ threes (80%, LAL @ NO) + Klay Thompson 3+ threes (68%, MIA @ OKC). Fair -119 (54%); take +102 or longer.
+- **2-leg #2:** Luka Doncic 3+ threes (80%, LAL @ NO) + LaMelo Ball 3+ threes (63%, DEN @ MIN). Fair -102 (50%); take +118 or longer.
+- **2-leg #3:** Klay Thompson 3+ threes (68%, MIA @ OKC) + Michael Porter Jr. 3+ threes (64%, LAL @ NO). Fair +128 (44%); take +151 or longer.
+- **3-leg #4:** Michael Porter Jr. 3+ threes (64%, LAL @ NO) + LaMelo Ball 3+ threes (63%, DEN @ MIN) + James Harden 3+ threes (63%, LAC @ CLE). Fair +294 (25%); take +333 or longer.
+- **3-leg #5:** James Harden 3+ threes (63%, LAC @ CLE) + Desmond Bane 3+ threes (61%, ORL @ IND) + Jared McCain 3+ threes (60%, MIA @ OKC). Fair +342 (23%); take +386 or longer.
+
+<!-- parlays:end -->
