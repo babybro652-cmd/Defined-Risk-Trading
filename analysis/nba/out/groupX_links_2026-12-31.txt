@@ -1,0 +1,46 @@
+Cross 2-leg links 12/31 (FD)
+## Bucks x Wolves
+Ware+LaMelo https://www.gambly.com/deeplink/odds/2/31672408667,31652744702/_,_?utm_campaign=timwilliams
+Ware+McDaniels https://www.gambly.com/deeplink/odds/2/31672408667,31652744699/_,_?utm_campaign=timwilliams
+Burries+LaMelo https://www.gambly.com/deeplink/odds/2/31672408665,31652744702/_,_?utm_campaign=timwilliams
+Burries+McDaniels https://www.gambly.com/deeplink/odds/2/31672408665,31652744699/_,_?utm_campaign=timwilliams
+## Magic x Heat
+Bane+Bam https://www.gambly.com/deeplink/odds/2/31658836966,31658775521/_,_?utm_campaign=timwilliams
+Bane+Giannis https://www.gambly.com/deeplink/odds/2/31658836966,31658775525/_,_?utm_campaign=timwilliams
+Suggs+Bam https://www.gambly.com/deeplink/odds/2/31658836991,31658775521/_,_?utm_campaign=timwilliams
+Suggs+Giannis https://www.gambly.com/deeplink/odds/2/31658836991,31658775525/_,_?utm_campaign=timwilliams
+## Cavs x Lakers
+Allen+Luka https://www.gambly.com/deeplink/odds/2/31659113536,31705641439/_,_?utm_campaign=timwilliams
+Allen+Reaves https://www.gambly.com/deeplink/odds/2/31659113536,31705641441/_,_?utm_campaign=timwilliams
+Mobley+Luka https://www.gambly.com/deeplink/odds/2/31659113534,31705641439/_,_?utm_campaign=timwilliams
+Mobley+Reaves https://www.gambly.com/deeplink/odds/2/31659113534,31705641441/_,_?utm_campaign=timwilliams
+## Bucks x Cavs
+Ware+Allen https://www.gambly.com/deeplink/odds/2/31672408667,31659113536/_,_?utm_campaign=timwilliams
+Ware+Mobley https://www.gambly.com/deeplink/odds/2/31672408667,31659113534/_,_?utm_campaign=timwilliams
+Burries+Allen https://www.gambly.com/deeplink/odds/2/31672408665,31659113536/_,_?utm_campaign=timwilliams
+Burries+Mobley https://www.gambly.com/deeplink/odds/2/31672408665,31659113534/_,_?utm_campaign=timwilliams
+## Bucks x Magic
+Ware+Bane https://www.gambly.com/deeplink/odds/2/31672408667,31658836966/_,_?utm_campaign=timwilliams
+Ware+Suggs https://www.gambly.com/deeplink/odds/2/31672408667,31658836991/_,_?utm_campaign=timwilliams
+Burries+Bane https://www.gambly.com/deeplink/odds/2/31672408665,31658836966/_,_?utm_campaign=timwilliams
+Burries+Suggs https://www.gambly.com/deeplink/odds/2/31672408665,31658836991/_,_?utm_campaign=timwilliams
+## Cavs x Heat
+Allen+Bam https://www.gambly.com/deeplink/odds/2/31659113536,31658775521/_,_?utm_campaign=timwilliams
+Allen+Giannis https://www.gambly.com/deeplink/odds/2/31659113536,31658775525/_,_?utm_campaign=timwilliams
+Mobley+Bam https://www.gambly.com/deeplink/odds/2/31659113534,31658775521/_,_?utm_campaign=timwilliams
+Mobley+Giannis https://www.gambly.com/deeplink/odds/2/31659113534,31658775525/_,_?utm_campaign=timwilliams
+## Wolves x Heat
+LaMelo+Bam https://www.gambly.com/deeplink/odds/2/31652744702,31658775521/_,_?utm_campaign=timwilliams
+LaMelo+Giannis https://www.gambly.com/deeplink/odds/2/31652744702,31658775525/_,_?utm_campaign=timwilliams
+McDaniels+Bam https://www.gambly.com/deeplink/odds/2/31652744699,31658775521/_,_?utm_campaign=timwilliams
+McDaniels+Giannis https://www.gambly.com/deeplink/odds/2/31652744699,31658775525/_,_?utm_campaign=timwilliams
+## Magic x Lakers
+Bane+Luka https://www.gambly.com/deeplink/odds/2/31658836966,31705641439/_,_?utm_campaign=timwilliams
+Bane+Reaves https://www.gambly.com/deeplink/odds/2/31658836966,31705641441/_,_?utm_campaign=timwilliams
+Suggs+Luka https://www.gambly.com/deeplink/odds/2/31658836991,31705641439/_,_?utm_campaign=timwilliams
+Suggs+Reaves https://www.gambly.com/deeplink/odds/2/31658836991,31705641441/_,_?utm_campaign=timwilliams
+## Wolves x Lakers
+LaMelo+Luka https://www.gambly.com/deeplink/odds/2/31652744702,31705641439/_,_?utm_campaign=timwilliams
+LaMelo+Reaves https://www.gambly.com/deeplink/odds/2/31652744702,31705641441/_,_?utm_campaign=timwilliams
+McDaniels+Luka https://www.gambly.com/deeplink/odds/2/31652744699,31705641439/_,_?utm_campaign=timwilliams
+McDaniels+Reaves https://www.gambly.com/deeplink/odds/2/31652744699,31705641441/_,_?utm_campaign=timwilliams
