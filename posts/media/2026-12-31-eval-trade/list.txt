@@ -1,0 +1,9 @@
+file '/home/user/Defined-Risk-Trading/posts/media/2026-12-31-eval-trade/slide1.png'
+duration 4.0
+file '/home/user/Defined-Risk-Trading/posts/media/2026-12-31-eval-trade/slide2.png'
+duration 4.0
+file '/home/user/Defined-Risk-Trading/posts/media/2026-12-31-eval-trade/slide3.png'
+duration 5.0
+file '/home/user/Defined-Risk-Trading/posts/media/2026-12-31-eval-trade/slide4.png'
+duration 4.5
+file '/home/user/Defined-Risk-Trading/posts/media/2026-12-31-eval-trade/slide4.png'
