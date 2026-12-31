@@ -1,0 +1,3614 @@
+{
+ "season": 2026,
+ "week": 17,
+ "injuries_feed": "2026-12-31T20:24:33Z",
+ "built": "2026-12-31T20:24",
+ "games": [
+  {
+   "game": "BAL @ CIN",
+   "kickoff": "Thursday 2026-12-31 20:15",
+   "spread_line": "8.5",
+   "total_line": "51.5",
+   "p_home": 0.6121287636270807,
+   "p_away": 0.3553163015972364,
+   "p_non": 0.03222589349638113,
+   "p_none": 0.00032904127930194585,
+   "p_home_recv": 0.5409013540073666,
+   "top": [
+    {
+     "name": "Ja'Marr Chase",
+     "team": "CIN",
+     "pos": "WR",
+     "share": 0.24612892118047947,
+     "p": 0.15066259221507408,
+     "status": ""
+    },
+    {
+     "name": "Samaje Perine",
+     "team": "CIN",
+     "pos": "RB",
+     "share": 0.19301098915988812,
+     "p": 0.11814757816088219,
+     "status": ""
+    },
+    {
+     "name": "Tee Higgins",
+     "team": "CIN",
+     "pos": "WR",
+     "share": 0.18240517662762862,
+     "p": 0.11165545524824957,
+     "status": ""
+    },
+    {
+     "name": "Derrick Henry",
+     "team": "BAL",
+     "pos": "RB",
+     "share": 0.30751829052120727,
+     "p": 0.10926626166149984,
+     "status": ""
+    },
+    {
+     "name": "Zay Flowers",
+     "team": "BAL",
+     "pos": "WR",
+     "share": 0.18132139342682196,
+     "p": 0.06442644691287583,
+     "status": ""
+    },
+    {
+     "name": "Mike Gesicki",
+     "team": "CIN",
+     "pos": "TE",
+     "share": 0.08025915112817363,
+     "p": 0.04912893494984794,
+     "status": ""
+    }
+   ],
+   "team_top": {
+    "CIN": [
+     {
+      "name": "Ja'Marr Chase",
+      "share": 0.24612892118047947
+     },
+     {
+      "name": "Samaje Perine",
+      "share": 0.19301098915988812
+     },
+     {
+      "name": "Tee Higgins",
+      "share": 0.18240517662762862
+     }
+    ],
+    "BAL": [
+     {
+      "name": "Derrick Henry",
+      "share": 0.30751829052120727
+     },
+     {
+      "name": "Zay Flowers",
+      "share": 0.18132139342682196
+     },
+     {
+      "name": "Mark Andrews",
+      "share": 0.10637761936475877
+     }
+    ]
+   },
+   "excluded": [
+    {
+     "team": "CIN",
+     "player": "Cam Grandy",
+     "pos": "TE",
+     "reason": "depth chart TE4 (top 3 only)"
+    },
+    {
+     "team": "CIN",
+     "player": "Erick All",
+     "pos": "TE",
+     "reason": "depth chart TE5 (top 3 only); roster: reserve list (R01)"
+    },
+    {
+     "team": "CIN",
+     "player": "Tanner Hudson",
+     "pos": "TE",
+     "reason": "depth chart TE6 (top 3 only); roster: reserve list (R01)"
+    },
+    {
+     "team": "CIN",
+     "player": "Colbie Young",
+     "pos": "WR",
+     "reason": "roster: inactive (roster)"
+    },
+    {
+     "team": "CIN",
+     "player": "Mitchell Tinsley",
+     "pos": "WR",
+     "reason": "not on CIN depth chart at WR"
+    },
+    {
+     "team": "CIN",
+     "player": "Kendric Pryor",
+     "pos": "WR",
+     "reason": "not on CIN depth chart at WR; roster: cut"
+    },
+    {
+     "team": "CIN",
+     "player": "Chase Brown",
+     "pos": "RB",
+     "reason": "roster: inactive (roster)"
+    },
+    {
+     "team": "BAL",
+     "player": "Gage Larvadain",
+     "pos": "WR",
+     "reason": "not on BAL depth chart at WR"
+    },
+    {
+     "team": "BAL",
+     "player": "Rashod Bateman",
+     "pos": "WR",
+     "reason": "roster: exempt list"
+    },
+    {
+     "team": "BAL",
+     "player": "Chris Moore",
+     "pos": "WR",
+     "reason": "not on BAL depth chart at WR; roster: practice squad (P07)"
+    },
+    {
+     "team": "BAL",
+     "player": "Nick Vannett",
+     "pos": "TE",
+     "reason": "depth chart TE4 (top 3 only)"
+    },
+    {
+     "team": "BAL",
+     "player": "Durham Smythe",
+     "pos": "TE",
+     "reason": "depth chart TE5 (top 3 only); roster: reserve list (R01)"
+    },
+    {
+     "team": "BAL",
+     "player": "Devontez Walker",
+     "pos": "WR",
+     "reason": "depth chart WR6 (top 5 only); roster: reserve list (R01)"
+    }
+   ],
+   "vacancy": [
+    "CIN: RB out (Chase Brown); next up Samaje Perine"
+   ],
+   "either": {
+    "top_pairs": [
+     {
+      "pair": "Ja'Marr Chase or Samaje Perine",
+      "teams": "CIN",
+      "p": 0.2688101703759563,
+      "fair": "+272",
+      "take_at": "+346",
+      "status": ""
+     },
+     {
+      "pair": "Ja'Marr Chase or Tee Higgins",
+      "teams": "CIN",
+      "p": 0.26231804746332366,
+      "fair": "+281",
+      "take_at": "+357",
+      "status": ""
+     },
+     {
+      "pair": "Ja'Marr Chase or Derrick Henry",
+      "teams": "CIN/BAL",
+      "p": 0.25992885387657394,
+      "fair": "+285",
+      "take_at": "+362",
+      "status": ""
+     }
+    ],
+    "same_team": {
+     "CIN": {
+      "pair": "Ja'Marr Chase or Samaje Perine",
+      "teams": "CIN",
+      "p": 0.2688101703759563,
+      "fair": "+272",
+      "take_at": "+346",
+      "status": ""
+     },
+     "BAL": {
+      "pair": "Derrick Henry or Zay Flowers",
+      "teams": "BAL",
+      "p": 0.1736927085743757,
+      "fair": "+476",
+      "take_at": "+591",
+      "status": ""
+     }
+    }
+   }
+  },
+  {
+   "game": "WAS @ JAX",
+   "kickoff": "Saturday 2027-01-02 16:30",
+   "spread_line": "7",
+   "total_line": "45.5",
+   "p_home": 0.6650097867163777,
+   "p_away": 0.2941573541958978,
+   "p_non": 0.03918839299705823,
+   "p_none": 0.001644466090666381,
+   "p_home_recv": 0.7057109588983815,
+   "top": [
+    {
+     "name": "Bhayshul Tuten",
+     "team": "JAX",
+     "pos": "RB",
+     "share": 0.18364576640351948,
+     "p": 0.12212623194737021,
+     "status": ""
+    },
+    {
+     "name": "Parker Washington",
+     "team": "JAX",
+     "pos": "WR",
+     "share": 0.13798315779114217,
+     "p": 0.09176015033313974,
+     "status": ""
+    },
+    {
+     "name": "Jakobi Meyers",
+     "team": "JAX",
+     "pos": "WR",
+     "share": 0.13373945329396159,
+     "p": 0.08893804531058234,
+     "status": ""
+    },
+    {
+     "name": "J.K. Dobbins",
+     "team": "JAX",
+     "pos": "RB",
+     "share": 0.13228671100224199,
+     "p": 0.08797195746901204,
+     "status": ""
+    },
+    {
+     "name": "Trevor Lawrence",
+     "team": "JAX",
+     "pos": "QB",
+     "share": 0.1082271137794781,
+     "p": 0.07197208985141987,
+     "status": ""
+    },
+    {
+     "name": "Brenton Strange",
+     "team": "JAX",
+     "pos": "TE",
+     "share": 0.09582876311552196,
+     "p": 0.06372706532074754,
+     "status": ""
+    }
+   ],
+   "team_top": {
+    "JAX": [
+     {
+      "name": "Bhayshul Tuten",
+      "share": 0.18364576640351948
+     },
+     {
+      "name": "Parker Washington",
+      "share": 0.13798315779114217
+     },
+     {
+      "name": "Jakobi Meyers",
+      "share": 0.13373945329396159
+     }
+    ],
+    "WAS": [
+     {
+      "name": "Jacory Croskey-Merritt",
+      "share": 0.20827371996136498
+     },
+     {
+      "name": "Antonio Williams",
+      "share": 0.12455370707593108
+     },
+     {
+      "name": "Jayden Daniels",
+      "share": 0.1222082153748165
+     }
+    ]
+   },
+   "excluded": [
+    {
+     "team": "JAX",
+     "player": "Travis Hunter",
+     "pos": "WR",
+     "reason": "roster: inactive (roster)"
+    },
+    {
+     "team": "JAX",
+     "player": "Austin Trammell",
+     "pos": "WR",
+     "reason": "not on JAX depth chart at WR; roster: practice squad (P07)"
+    },
+    {
+     "team": "JAX",
+     "player": "LeQuint Allen Jr.",
+     "pos": "RB",
+     "reason": "roster: inactive (roster)"
+    },
+    {
+     "team": "JAX",
+     "player": "Tim Jones",
+     "pos": "WR",
+     "reason": "not on JAX depth chart at WR; roster: practice squad (P07)"
+    },
+    {
+     "team": "JAX",
+     "player": "Quintin Morris",
+     "pos": "TE",
+     "reason": "depth chart TE4 (top 3 only)"
+    },
+    {
+     "team": "JAX",
+     "player": "Chris Rodriguez Jr.",
+     "pos": "RB",
+     "reason": "depth chart RB5 (top 3 only)"
+    },
+    {
+     "team": "JAX",
+     "player": "C.J. Williams",
+     "pos": "WR",
+     "reason": "depth chart WR6 (top 5 only)"
+    },
+    {
+     "team": "JAX",
+     "player": "Ameer Abdullah",
+     "pos": "RB",
+     "reason": "depth chart RB4 (top 3 only)"
+    },
+    {
+     "team": "WAS",
+     "player": "Terry McLaurin",
+     "pos": "WR",
+     "reason": "depth chart WR8 (top 5 only); roster: reserve list (R01)"
+    },
+    {
+     "team": "WAS",
+     "player": "Luke McCaffrey",
+     "pos": "WR",
+     "reason": "depth chart WR6 (top 5 only); roster: reserve list (R01)"
+    },
+    {
+     "team": "WAS",
+     "player": "Colson Yankoff",
+     "pos": "TE",
+     "reason": "depth chart TE4 (top 3 only)"
+    },
+    {
+     "team": "WAS",
+     "player": "Dyami Brown",
+     "pos": "WR",
+     "reason": "depth chart WR7 (top 5 only); roster: reserve list (R01)"
+    },
+    {
+     "team": "WAS",
+     "player": "Jacoby Jones",
+     "pos": "WR",
+     "reason": "not on WAS depth chart at WR; roster: cut"
+    },
+    {
+     "team": "WAS",
+     "player": "Jaylin Lane",
+     "pos": "WR",
+     "reason": "depth chart WR9 (top 5 only); roster: reserve list (R01)"
+    },
+    {
+     "team": "WAS",
+     "player": "Treylon Burks",
+     "pos": "WR",
+     "reason": "injury report: Out; roster: inactive (roster)"
+    },
+    {
+     "team": "WAS",
+     "player": "Jeremy McNichols",
+     "pos": "RB",
+     "reason": "depth chart RB5 (top 3 only); roster: reserve list (R01)"
+    }
+   ],
+   "vacancy": [
+    "WAS: WR out (Treylon Burks); next up Van Jefferson"
+   ],
+   "either": {
+    "top_pairs": [
+     {
+      "pair": "Bhayshul Tuten or Parker Washington",
+      "teams": "JAX",
+      "p": 0.21388638228050993,
+      "fair": "+368",
+      "take_at": "+461",
+      "status": ""
+     },
+     {
+      "pair": "Bhayshul Tuten or Jakobi Meyers",
+      "teams": "JAX",
+      "p": 0.21106427725795257,
+      "fair": "+374",
+      "take_at": "+469",
+      "status": ""
+     },
+     {
+      "pair": "Bhayshul Tuten or J.K. Dobbins",
+      "teams": "JAX",
+      "p": 0.21009818941638225,
+      "fair": "+376",
+      "take_at": "+471",
+      "status": ""
+     }
+    ],
+    "same_team": {
+     "JAX": {
+      "pair": "Bhayshul Tuten or Parker Washington",
+      "teams": "JAX",
+      "p": 0.21388638228050993,
+      "fair": "+368",
+      "take_at": "+461",
+      "status": ""
+     },
+     "WAS": {
+      "pair": "Jacory Croskey-Merritt or Antonio Williams",
+      "teams": "WAS",
+      "p": 0.09790363534111923,
+      "fair": "+921",
+      "take_at": "+1126",
+      "status": ""
+     }
+    }
+   }
+  },
+  {
+   "game": "KC @ LAC",
+   "kickoff": "Saturday 2027-01-02 20:00",
+   "spread_line": "-7",
+   "total_line": "43.5",
+   "p_home": 0.33216921181212067,
+   "p_away": 0.6207257643573174,
+   "p_non": 0.04322937992994001,
+   "p_none": 0.0038756439006220203,
+   "p_home_recv": 0.48918070405516684,
+   "top": [
+    {
+     "name": "Kenneth Walker III",
+     "team": "KC",
+     "pos": "RB",
+     "share": 0.2887433686981854,
+     "p": 0.17923044823828785,
+     "status": ""
+    },
+    {
+     "name": "Travis Kelce",
+     "team": "KC",
+     "pos": "TE",
+     "share": 0.1410237867836338,
+     "p": 0.08753709784383445,
+     "status": ""
+    },
+    {
+     "name": "Omarion Hampton",
+     "team": "LAC",
+     "pos": "RB",
+     "share": 0.2509960926898011,
+     "p": 0.08337317427669322,
+     "status": ""
+    },
+    {
+     "name": "Rashee Rice",
+     "team": "KC",
+     "pos": "WR",
+     "share": 0.12608311310059925,
+     "p": 0.07826303675191956,
+     "status": ""
+    },
+    {
+     "name": "Emmett Johnson",
+     "team": "KC",
+     "pos": "RB",
+     "share": 0.09844290386318338,
+     "p": 0.061106046746028424,
+     "status": ""
+    },
+    {
+     "name": "Xavier Worthy",
+     "team": "KC",
+     "pos": "WR",
+     "share": 0.08141870339338783,
+     "p": 0.05053868689684238,
+     "status": "Questionable"
+    }
+   ],
+   "team_top": {
+    "LAC": [
+     {
+      "name": "Omarion Hampton",
+      "share": 0.2509960926898011
+     },
+     {
+      "name": "Ladd McConkey",
+      "share": 0.13061278672706592
+     },
+     {
+      "name": "Justin Herbert",
+      "share": 0.11344926864182232
+     }
+    ],
+    "KC": [
+     {
+      "name": "Kenneth Walker III",
+      "share": 0.2887433686981854
+     },
+     {
+      "name": "Travis Kelce",
+      "share": 0.1410237867836338
+     },
+     {
+      "name": "Rashee Rice",
+      "share": 0.12608311310059925
+     }
+    ]
+   },
+   "excluded": [
+    {
+     "team": "LAC",
+     "player": "Tre Harris",
+     "pos": "WR",
+     "reason": "roster: inactive (roster)"
+    },
+    {
+     "team": "LAC",
+     "player": "Brenen Thompson",
+     "pos": "WR",
+     "reason": "injury report: Injured Reserve; depth chart WR6 (top 5 only); roster: reserve list (R01)"
+    },
+    {
+     "team": "LAC",
+     "player": "Amar Johnson",
+     "pos": "RB",
+     "reason": "not on LAC depth chart at RB; roster: practice squad (P01)"
+    },
+    {
+     "team": "LAC",
+     "player": "Theo Wease Jr.",
+     "pos": "WR",
+     "reason": "not on LAC depth chart at WR; roster: practice squad (P01)"
+    },
+    {
+     "team": "LAC",
+     "player": "Scott Matlock",
+     "pos": "RB",
+     "reason": "depth chart RB5 (top 3 only)"
+    },
+    {
+     "team": "LAC",
+     "player": "Alec Ingold",
+     "pos": "RB",
+     "reason": "injury report: Injured Reserve; depth chart RB6 (top 3 only); roster: reserve list (R01)"
+    },
+    {
+     "team": "LAC",
+     "player": "Luke Grimm",
+     "pos": "WR",
+     "reason": "not on LAC depth chart at WR"
+    },
+    {
+     "team": "KC",
+     "player": "John FitzPatrick",
+     "pos": "TE",
+     "reason": "not on KC depth chart at TE; roster: practice squad (P07)"
+    },
+    {
+     "team": "KC",
+     "player": "Jared Wiley",
+     "pos": "TE",
+     "reason": "depth chart TE4 (top 3 only); roster: reserve list (R01)"
+    },
+    {
+     "team": "KC",
+     "player": "Justin Watson",
+     "pos": "WR",
+     "reason": "not on KC depth chart at WR; roster: practice squad (P07)"
+    },
+    {
+     "team": "KC",
+     "player": "Jalen Royals",
+     "pos": "WR",
+     "reason": "depth chart WR6 (top 5 only); roster: reserve list (R01)"
+    },
+    {
+     "team": "KC",
+     "player": "Tyquan Thornton",
+     "pos": "WR",
+     "reason": "injury report: Injured Reserve; depth chart WR7 (top 5 only); roster: reserve list (R01)"
+    },
+    {
+     "team": "KC",
+     "player": "Brashard Smith",
+     "pos": "RB",
+     "reason": "depth chart RB4 (top 3 only); roster: reserve list (R01)"
+    }
+   ],
+   "vacancy": [],
+   "either": {
+    "top_pairs": [
+     {
+      "pair": "Kenneth Walker III or Travis Kelce",
+      "teams": "KC",
+      "p": 0.2667675460821223,
+      "fair": "+275",
+      "take_at": "+350",
+      "status": ""
+     },
+     {
+      "pair": "Kenneth Walker III or Omarion Hampton",
+      "teams": "KC/LAC",
+      "p": 0.26260362251498104,
+      "fair": "+281",
+      "take_at": "+357",
+      "status": ""
+     },
+     {
+      "pair": "Kenneth Walker III or Rashee Rice",
+      "teams": "KC",
+      "p": 0.2574934849902074,
+      "fair": "+288",
+      "take_at": "+366",
+      "status": ""
+     }
+    ],
+    "same_team": {
+     "KC": {
+      "pair": "Kenneth Walker III or Travis Kelce",
+      "teams": "KC",
+      "p": 0.2667675460821223,
+      "fair": "+275",
+      "take_at": "+350",
+      "status": ""
+     },
+     "LAC": {
+      "pair": "Omarion Hampton or Ladd McConkey",
+      "teams": "LAC",
+      "p": 0.1267587206964073,
+      "fair": "+689",
+      "take_at": "+847",
+      "status": ""
+     }
+    }
+   }
+  },
+  {
+   "game": "NO @ ATL",
+   "kickoff": "Sunday 2027-01-03 13:00",
+   "spread_line": "-3",
+   "total_line": "44.5",
+   "p_home": 0.43285622903368126,
+   "p_away": 0.5212063733593728,
+   "p_non": 0.043235136821238876,
+   "p_none": 0.0027022607857072013,
+   "p_home_recv": 0.5543094117113424,
+   "top": [
+    {
+     "name": "Brian Robinson",
+     "team": "ATL",
+     "pos": "RB",
+     "share": 0.297434930390412,
+     "p": 0.12874656235168924,
+     "status": ""
+    },
+    {
+     "name": "Travis Etienne",
+     "team": "NO",
+     "pos": "RB",
+     "share": 0.18274289737642527,
+     "p": 0.09524676279875066,
+     "status": ""
+    },
+    {
+     "name": "Chris Olave",
+     "team": "NO",
+     "pos": "WR",
+     "share": 0.1319226543200466,
+     "p": 0.06875892822209369,
+     "status": ""
+    },
+    {
+     "name": "Kyle Pitts",
+     "team": "ATL",
+     "pos": "TE",
+     "share": 0.14907628754435193,
+     "p": 0.06452859966478892,
+     "status": "Questionable"
+    },
+    {
+     "name": "Audric Estime",
+     "team": "NO",
+     "pos": "RB",
+     "share": 0.11835933024753001,
+     "p": 0.06168963727155943,
+     "status": "Questionable"
+    },
+    {
+     "name": "Alvin Kamara",
+     "team": "NO",
+     "pos": "RB",
+     "share": 0.1030017611915651,
+     "p": 0.053685174400283836,
+     "status": ""
+    }
+   ],
+   "team_top": {
+    "ATL": [
+     {
+      "name": "Brian Robinson",
+      "share": 0.297434930390412
+     },
+     {
+      "name": "Kyle Pitts",
+      "share": 0.14907628754435193
+     },
+     {
+      "name": "Jahan Dotson",
+      "share": 0.11988084632323211
+     }
+    ],
+    "NO": [
+     {
+      "name": "Travis Etienne",
+      "share": 0.18274289737642527
+     },
+     {
+      "name": "Chris Olave",
+      "share": 0.1319226543200466
+     },
+     {
+      "name": "Audric Estime",
+      "share": 0.11835933024753001
+     }
+    ]
+   },
+   "excluded": [
+    {
+     "team": "ATL",
+     "player": "Nick Muse",
+     "pos": "TE",
+     "reason": "depth chart TE4 (top 3 only)"
+    },
+    {
+     "team": "ATL",
+     "player": "Dylan Drummond",
+     "pos": "WR",
+     "reason": "not on ATL depth chart at WR; roster: practice squad (P06)"
+    },
+    {
+     "team": "ATL",
+     "player": "Bijan Robinson",
+     "pos": "RB",
+     "reason": "roster: inactive (roster)"
+    },
+    {
+     "team": "ATL",
+     "player": "Beaux Collins",
+     "pos": "WR",
+     "reason": "not on ATL depth chart at WR; roster: cut"
+    },
+    {
+     "team": "ATL",
+     "player": "Austin Hooper",
+     "pos": "TE",
+     "reason": "roster: inactive (roster)"
+    },
+    {
+     "team": "ATL",
+     "player": "Antwane Wells Jr.",
+     "pos": "WR",
+     "reason": "not on ATL depth chart at WR"
+    },
+    {
+     "team": "ATL",
+     "player": "Drake London",
+     "pos": "WR",
+     "reason": "roster: inactive (roster)"
+    },
+    {
+     "team": "NO",
+     "player": "Mason Tipton",
+     "pos": "WR",
+     "reason": "depth chart WR8 (top 5 only); roster: reserve list (R04)"
+    },
+    {
+     "team": "NO",
+     "player": "CJ Donaldson",
+     "pos": "RB",
+     "reason": "depth chart RB4 (top 3 only); roster: reserve list (R01)"
+    },
+    {
+     "team": "NO",
+     "player": "Zamir White",
+     "pos": "RB",
+     "reason": "not on NO depth chart at RB"
+    },
+    {
+     "team": "NO",
+     "player": "Barion Brown",
+     "pos": "WR",
+     "reason": "roster: inactive (roster)"
+    },
+    {
+     "team": "NO",
+     "player": "Kevin Austin Jr.",
+     "pos": "WR",
+     "reason": "not on NO depth chart at WR; roster: practice squad (P01)"
+    },
+    {
+     "team": "NO",
+     "player": "Bryce Lance",
+     "pos": "WR",
+     "reason": "depth chart WR6 (top 5 only); roster: inactive (roster)"
+    },
+    {
+     "team": "NO",
+     "player": "Moliki Matavao",
+     "pos": "TE",
+     "reason": "depth chart TE4 (top 3 only); roster: reserve list (R01)"
+    }
+   ],
+   "vacancy": [
+    "ATL: RB out (Bijan Robinson); next up Brian Robinson",
+    "ATL: WR out (Drake London); next up Chris Blair"
+   ],
+   "either": {
+    "top_pairs": [
+     {
+      "pair": "Brian Robinson or Travis Etienne",
+      "teams": "ATL/NO",
+      "p": 0.2239933251504399,
+      "fair": "+346",
+      "take_at": "+436",
+      "status": ""
+     },
+     {
+      "pair": "Brian Robinson or Chris Olave",
+      "teams": "ATL/NO",
+      "p": 0.19750549057378292,
+      "fair": "+406",
+      "take_at": "+508",
+      "status": ""
+     },
+     {
+      "pair": "Brian Robinson or Kyle Pitts (Q)",
+      "teams": "ATL",
+      "p": 0.19327516201647815,
+      "fair": "+417",
+      "take_at": "+521",
+      "status": "Q"
+     }
+    ],
+    "same_team": {
+     "NO": {
+      "pair": "Travis Etienne or Chris Olave",
+      "teams": "NO",
+      "p": 0.16400569102084434,
+      "fair": "+510",
+      "take_at": "+632",
+      "status": ""
+     },
+     "ATL": {
+      "pair": "Brian Robinson or Kyle Pitts (Q)",
+      "teams": "ATL",
+      "p": 0.19327516201647815,
+      "fair": "+417",
+      "take_at": "+521",
+      "status": "Q"
+     }
+    }
+   }
+  },
+  {
+   "game": "SEA @ CAR",
+   "kickoff": "Sunday 2027-01-03 13:00",
+   "spread_line": "-3",
+   "total_line": "45.5",
+   "p_home": 0.41705758281455046,
+   "p_away": 0.5405303689090106,
+   "p_non": 0.04015302604800128,
+   "p_none": 0.002259022228437853,
+   "p_home_recv": 0.4452393809028625,
+   "top": [
+    {
+     "name": "Chuba Hubbard",
+     "team": "CAR",
+     "pos": "RB",
+     "share": 0.3690301877411663,
+     "p": 0.15390683808493058,
+     "status": ""
+    },
+    {
+     "name": "Jaxon Smith-Njigba",
+     "team": "SEA",
+     "pos": "WR",
+     "share": 0.23632347937222994,
+     "p": 0.12774001748693242,
+     "status": ""
+    },
+    {
+     "name": "Emanuel Wilson",
+     "team": "SEA",
+     "pos": "RB",
+     "share": 0.20998552130212506,
+     "p": 0.11350355129498857,
+     "status": "Questionable"
+    },
+    {
+     "name": "AJ Barner",
+     "team": "SEA",
+     "pos": "TE",
+     "share": 0.18612149511583012,
+     "p": 0.10060432041685627,
+     "status": ""
+    },
+    {
+     "name": "Tetairoa McMillan",
+     "team": "CAR",
+     "pos": "WR",
+     "share": 0.18332096150591548,
+     "p": 0.07645539708489636,
+     "status": ""
+    },
+    {
+     "name": "Cooper Kupp",
+     "team": "SEA",
+     "pos": "WR",
+     "share": 0.12010596789066251,
+     "p": 0.06492092313211359,
+     "status": ""
+    }
+   ],
+   "team_top": {
+    "CAR": [
+     {
+      "name": "Chuba Hubbard",
+      "share": 0.3690301877411663
+     },
+     {
+      "name": "Tetairoa McMillan",
+      "share": 0.18332096150591548
+     },
+     {
+      "name": "Jalen Coker",
+      "share": 0.11874082654914851
+     }
+    ],
+    "SEA": [
+     {
+      "name": "Jaxon Smith-Njigba",
+      "share": 0.23632347937222994
+     },
+     {
+      "name": "Emanuel Wilson",
+      "share": 0.20998552130212506
+     },
+     {
+      "name": "AJ Barner",
+      "share": 0.18612149511583012
+     }
+    ]
+   },
+   "excluded": [
+    {
+     "team": "CAR",
+     "player": "Darren Waller",
+     "pos": "TE",
+     "reason": "roster: inactive (roster)"
+    },
+    {
+     "team": "CAR",
+     "player": "Ja'Seem Reed",
+     "pos": "WR",
+     "reason": "not on CAR depth chart at WR; roster: practice squad (P01)"
+    },
+    {
+     "team": "CAR",
+     "player": "Ja'Tavion Sanders",
+     "pos": "TE",
+     "reason": "depth chart TE4 (top 3 only)"
+    },
+    {
+     "team": "CAR",
+     "player": "Xavier Legette",
+     "pos": "WR",
+     "reason": "roster: reserve list (R01)"
+    },
+    {
+     "team": "CAR",
+     "player": "David Moore",
+     "pos": "WR",
+     "reason": "not on CAR depth chart at WR"
+    },
+    {
+     "team": "SEA",
+     "player": "Elijah Arroyo",
+     "pos": "TE",
+     "reason": "depth chart TE4 (top 3 only); roster: reserve list (R01)"
+    },
+    {
+     "team": "SEA",
+     "player": "Zach Charbonnet",
+     "pos": "RB",
+     "reason": "roster: inactive (roster)"
+    },
+    {
+     "team": "SEA",
+     "player": "Brady Russell",
+     "pos": "RB",
+     "reason": "depth chart RB6 (top 3 only)"
+    },
+    {
+     "team": "SEA",
+     "player": "Ricky White III",
+     "pos": "WR",
+     "reason": "not on SEA depth chart at WR; roster: practice squad (P01)"
+    },
+    {
+     "team": "SEA",
+     "player": "Jadarian Price",
+     "pos": "RB",
+     "reason": "depth chart RB5 (top 3 only); roster: reserve list (R01)"
+    },
+    {
+     "team": "SEA",
+     "player": "Jake Bobo",
+     "pos": "WR",
+     "reason": "depth chart WR6 (top 5 only); roster: reserve list (R01)"
+    },
+    {
+     "team": "SEA",
+     "player": "Joe Mixon",
+     "pos": "RB",
+     "reason": "not on SEA depth chart at RB"
+    },
+    {
+     "team": "SEA",
+     "player": "Jacardia Wright",
+     "pos": "RB",
+     "reason": "not on SEA depth chart at RB; roster: practice squad (P02)"
+    },
+    {
+     "team": "SEA",
+     "player": "George Holani",
+     "pos": "RB",
+     "reason": "injury report: Injured Reserve; depth chart RB4 (top 3 only); roster: reserve list (R01)"
+    },
+    {
+     "team": "SEA",
+     "player": "Robbie Ouzts",
+     "pos": "RB",
+     "reason": "depth chart RB7 (top 3 only); roster: reserve list (R01)"
+    }
+   ],
+   "vacancy": [
+    "SEA: RB out (Zach Charbonnet); next up Emanuel Wilson"
+   ],
+   "either": {
+    "top_pairs": [
+     {
+      "pair": "Chuba Hubbard or Jaxon Smith-Njigba",
+      "teams": "CAR/SEA",
+      "p": 0.281646855571863,
+      "fair": "+255",
+      "take_at": "+326",
+      "status": ""
+     },
+     {
+      "pair": "Chuba Hubbard or Emanuel Wilson (Q)",
+      "teams": "CAR/SEA",
+      "p": 0.2674103893799191,
+      "fair": "+274",
+      "take_at": "+349",
+      "status": "Q"
+     },
+     {
+      "pair": "Chuba Hubbard or AJ Barner",
+      "teams": "CAR/SEA",
+      "p": 0.25451115850178685,
+      "fair": "+293",
+      "take_at": "+371",
+      "status": ""
+     }
+    ],
+    "same_team": {
+     "SEA": {
+      "pair": "Jaxon Smith-Njigba or Emanuel Wilson (Q)",
+      "teams": "SEA",
+      "p": 0.241243568781921,
+      "fair": "+315",
+      "take_at": "+397",
+      "status": "Q"
+     },
+     "CAR": {
+      "pair": "Chuba Hubbard or Tetairoa McMillan",
+      "teams": "CAR",
+      "p": 0.23036223516982696,
+      "fair": "+334",
+      "take_at": "+421",
+      "status": ""
+     }
+    }
+   }
+  },
+  {
+   "game": "IND @ CLE",
+   "kickoff": "Sunday 2027-01-03 13:00",
+   "spread_line": "4.5",
+   "total_line": "40.5",
+   "p_home": 0.5449669108290389,
+   "p_away": 0.3996540165014004,
+   "p_non": 0.04884203146740096,
+   "p_none": 0.006537041202159638,
+   "p_home_recv": 0.5317656665638253,
+   "top": [
+    {
+     "name": "Jonathan Taylor",
+     "team": "IND",
+     "pos": "RB",
+     "share": 0.3627745193192385,
+     "p": 0.14498429373029856,
+     "status": ""
+    },
+    {
+     "name": "Quinshon Judkins",
+     "team": "CLE",
+     "pos": "RB",
+     "share": 0.21187865281956753,
+     "p": 0.11546685489769815,
+     "status": ""
+    },
+    {
+     "name": "Harold Fannin Jr.",
+     "team": "CLE",
+     "pos": "TE",
+     "share": 0.14391379023941725,
+     "p": 0.07842825369247351,
+     "status": ""
+    },
+    {
+     "name": "Denzel Boston",
+     "team": "CLE",
+     "pos": "WR",
+     "share": 0.12801718735040515,
+     "p": 0.06976513112337261,
+     "status": ""
+    },
+    {
+     "name": "Anthony Richardson",
+     "team": "IND",
+     "pos": "QB",
+     "share": 0.15980347066780776,
+     "p": 0.0638660989032531,
+     "status": ""
+    },
+    {
+     "name": "KC Concepcion",
+     "team": "CLE",
+     "pos": "WR",
+     "share": 0.11449563977192927,
+     "p": 0.06239633510990274,
+     "status": ""
+    }
+   ],
+   "team_top": {
+    "CLE": [
+     {
+      "name": "Quinshon Judkins",
+      "share": 0.21187865281956753
+     },
+     {
+      "name": "Harold Fannin Jr.",
+      "share": 0.14391379023941725
+     },
+     {
+      "name": "Denzel Boston",
+      "share": 0.12801718735040515
+     }
+    ],
+    "IND": [
+     {
+      "name": "Jonathan Taylor",
+      "share": 0.3627745193192385
+     },
+     {
+      "name": "Anthony Richardson",
+      "share": 0.15980347066780776
+     },
+     {
+      "name": "Tyler Warren",
+      "share": 0.15131803747897513
+     }
+    ]
+   },
+   "excluded": [
+    {
+     "team": "CLE",
+     "player": "Zaire Mitchell-Paden",
+     "pos": "TE",
+     "reason": "depth chart TE4 (top 3 only)"
+    },
+    {
+     "team": "CLE",
+     "player": "Isaiah Bond",
+     "pos": "WR",
+     "reason": "depth chart WR8 (top 5 only); roster: inactive (roster)"
+    },
+    {
+     "team": "CLE",
+     "player": "Michael Burton",
+     "pos": "RB",
+     "reason": "depth chart RB4 (top 3 only); roster: reserve list (R01)"
+    },
+    {
+     "team": "IND",
+     "player": "Will Mallory",
+     "pos": "TE",
+     "reason": "depth chart TE7 (top 3 only); roster: reserve list (R01)"
+    },
+    {
+     "team": "IND",
+     "player": "Harrison Bryant",
+     "pos": "TE",
+     "reason": "depth chart TE4 (top 3 only)"
+    },
+    {
+     "team": "IND",
+     "player": "Sean McKeon",
+     "pos": "TE",
+     "reason": "not on IND depth chart at TE; roster: practice squad (P07)"
+    },
+    {
+     "team": "IND",
+     "player": "Alec Pierce",
+     "pos": "WR",
+     "reason": "depth chart WR6 (top 5 only); roster: reserve list (R01)"
+    },
+    {
+     "team": "IND",
+     "player": "Mo Alie-Cox",
+     "pos": "TE",
+     "reason": "depth chart TE5 (top 3 only); roster: reserve list (R01)"
+    },
+    {
+     "team": "IND",
+     "player": "Nick Westbrook-Ikhine",
+     "pos": "WR",
+     "reason": "not on IND depth chart at WR; roster: practice squad (P07)"
+    }
+   ],
+   "vacancy": [],
+   "either": {
+    "top_pairs": [
+     {
+      "pair": "Jonathan Taylor or Quinshon Judkins",
+      "teams": "IND/CLE",
+      "p": 0.2604511486279967,
+      "fair": "+284",
+      "take_at": "+361",
+      "status": ""
+     },
+     {
+      "pair": "Jonathan Taylor or Harold Fannin Jr.",
+      "teams": "IND/CLE",
+      "p": 0.22341254742277206,
+      "fair": "+348",
+      "take_at": "+437",
+      "status": ""
+     },
+     {
+      "pair": "Jonathan Taylor or Denzel Boston",
+      "teams": "IND/CLE",
+      "p": 0.21474942485367116,
+      "fair": "+366",
+      "take_at": "+459",
+      "status": ""
+     }
+    ],
+    "same_team": {
+     "CLE": {
+      "pair": "Quinshon Judkins or Harold Fannin Jr.",
+      "teams": "CLE",
+      "p": 0.19389510859017167,
+      "fair": "+416",
+      "take_at": "+519",
+      "status": ""
+     },
+     "IND": {
+      "pair": "Jonathan Taylor or Anthony Richardson",
+      "teams": "IND",
+      "p": 0.20885039263355165,
+      "fair": "+379",
+      "take_at": "+475",
+      "status": ""
+     }
+    }
+   }
+  },
+  {
+   "game": "NYG @ DAL",
+   "kickoff": "Sunday 2027-01-03 13:00",
+   "spread_line": "3",
+   "total_line": "53.5",
+   "p_home": 0.5504312604999536,
+   "p_away": 0.41852169613027684,
+   "p_non": 0.030771241519038477,
+   "p_none": 0.0002758018507310084,
+   "p_home_recv": 0.5769337641444747,
+   "top": [
+    {
+     "name": "Javonte Williams",
+     "team": "DAL",
+     "pos": "RB",
+     "share": 0.3221807145308778,
+     "p": 0.1773383368080068,
+     "status": ""
+    },
+    {
+     "name": "CeeDee Lamb",
+     "team": "DAL",
+     "pos": "WR",
+     "share": 0.18379610025904977,
+     "p": 0.10116711914056462,
+     "status": "Questionable"
+    },
+    {
+     "name": "George Pickens",
+     "team": "DAL",
+     "pos": "WR",
+     "share": 0.17251244323531023,
+     "p": 0.09495624158193851,
+     "status": ""
+    },
+    {
+     "name": "Cam Skattebo",
+     "team": "NYG",
+     "pos": "RB",
+     "share": 0.21706584522616945,
+     "p": 0.0908467657160086,
+     "status": ""
+    },
+    {
+     "name": "Isaiah Likely",
+     "team": "NYG",
+     "pos": "TE",
+     "share": 0.17117579677953282,
+     "p": 0.07164078480462166,
+     "status": ""
+    },
+    {
+     "name": "Malik Nabers",
+     "team": "NYG",
+     "pos": "WR",
+     "share": 0.16746202083528913,
+     "p": 0.07008648899738897,
+     "status": ""
+    }
+   ],
+   "team_top": {
+    "DAL": [
+     {
+      "name": "Javonte Williams",
+      "share": 0.3221807145308778
+     },
+     {
+      "name": "CeeDee Lamb",
+      "share": 0.18379610025904977
+     },
+     {
+      "name": "George Pickens",
+      "share": 0.17251244323531023
+     }
+    ],
+    "NYG": [
+     {
+      "name": "Cam Skattebo",
+      "share": 0.21706584522616945
+     },
+     {
+      "name": "Isaiah Likely",
+      "share": 0.17117579677953282
+     },
+     {
+      "name": "Malik Nabers",
+      "share": 0.16746202083528913
+     }
+    ]
+   },
+   "excluded": [
+    {
+     "team": "DAL",
+     "player": "Jashaun Corbin",
+     "pos": "RB",
+     "reason": "not on DAL depth chart at RB; roster: practice squad (P01)"
+    },
+    {
+     "team": "DAL",
+     "player": "Hunter Luepke",
+     "pos": "RB",
+     "reason": "depth chart RB4 (top 3 only)"
+    },
+    {
+     "team": "DAL",
+     "player": "Parris Campbell",
+     "pos": "WR",
+     "reason": "not on DAL depth chart at WR; roster: retired"
+    },
+    {
+     "team": "DAL",
+     "player": "Jonathan Mingo",
+     "pos": "WR",
+     "reason": "injury report: Injured Reserve"
+    },
+    {
+     "team": "DAL",
+     "player": "Marquez Valdes-Scantling",
+     "pos": "WR",
+     "reason": "not on DAL depth chart at WR"
+    },
+    {
+     "team": "DAL",
+     "player": "Luke Schoonmaker",
+     "pos": "TE",
+     "reason": "injury report: Injured Reserve; depth chart TE4 (top 3 only)"
+    },
+    {
+     "team": "DAL",
+     "player": "Camden Brown",
+     "pos": "WR",
+     "reason": "injury report: Injured Reserve; depth chart WR6 (top 5 only); roster: reserve list (R01)"
+    },
+    {
+     "team": "DAL",
+     "player": "Malik Davis",
+     "pos": "RB",
+     "reason": "roster: reserve list (R01)"
+    },
+    {
+     "team": "DAL",
+     "player": "Kendre Miller",
+     "pos": "RB",
+     "reason": "not on DAL depth chart at RB; roster: practice squad (P01)"
+    },
+    {
+     "team": "DAL",
+     "player": "Jake Ferguson",
+     "pos": "TE",
+     "reason": "roster: reserve list (R01)"
+    },
+    {
+     "team": "NYG",
+     "player": "Braxton Berrios",
+     "pos": "WR",
+     "reason": "depth chart WR7 (top 5 only); roster: reserve list (R01)"
+    },
+    {
+     "team": "NYG",
+     "player": "Najee Harris",
+     "pos": "RB",
+     "reason": "not on NYG depth chart at RB; roster: cut"
+    },
+    {
+     "team": "NYG",
+     "player": "Thomas Fidone II",
+     "pos": "TE",
+     "reason": "depth chart TE4 (top 3 only); roster: inactive (roster)"
+    },
+    {
+     "team": "NYG",
+     "player": "Gunner Olszewski",
+     "pos": "WR",
+     "reason": "depth chart WR8 (top 5 only); roster: reserve list (R01)"
+    },
+    {
+     "team": "NYG",
+     "player": "Phil Mafah",
+     "pos": "RB",
+     "reason": "not on NYG depth chart at RB; roster: practice squad (P01)"
+    },
+    {
+     "team": "NYG",
+     "player": "Darnell Mooney",
+     "pos": "WR",
+     "reason": "roster: inactive (roster)"
+    },
+    {
+     "team": "NYG",
+     "player": "Patrick Ricard",
+     "pos": "RB",
+     "reason": "depth chart RB4 (top 3 only)"
+    }
+   ],
+   "vacancy": [
+    "NYG: WR out (Darnell Mooney); next up Jalin Hyatt"
+   ],
+   "either": {
+    "top_pairs": [
+     {
+      "pair": "Javonte Williams or CeeDee Lamb (Q)",
+      "teams": "DAL",
+      "p": 0.27850545594857146,
+      "fair": "+259",
+      "take_at": "+331",
+      "status": "Q"
+     },
+     {
+      "pair": "Javonte Williams or George Pickens",
+      "teams": "DAL",
+      "p": 0.2722945783899453,
+      "fair": "+267",
+      "take_at": "+341",
+      "status": ""
+     },
+     {
+      "pair": "Javonte Williams or Cam Skattebo",
+      "teams": "DAL/NYG",
+      "p": 0.2681851025240154,
+      "fair": "+273",
+      "take_at": "+347",
+      "status": ""
+     }
+    ],
+    "same_team": {
+     "DAL": {
+      "pair": "Javonte Williams or CeeDee Lamb (Q)",
+      "teams": "DAL",
+      "p": 0.27850545594857146,
+      "fair": "+259",
+      "take_at": "+331",
+      "status": "Q"
+     },
+     "NYG": {
+      "pair": "Cam Skattebo or Isaiah Likely",
+      "teams": "NYG",
+      "p": 0.16248755052063024,
+      "fair": "+515",
+      "take_at": "+639",
+      "status": ""
+     }
+    }
+   }
+  },
+  {
+   "game": "BUF @ MIA",
+   "kickoff": "Sunday 2027-01-03 13:00",
+   "spread_line": "-17.5",
+   "total_line": "43.5",
+   "p_home": 0.15386282709542787,
+   "p_away": 0.8062674905056368,
+   "p_non": 0.038055034084421076,
+   "p_none": 0.0018146483145141542,
+   "p_home_recv": 0.372832867988667,
+   "top": [
+    {
+     "name": "James Cook",
+     "team": "BUF",
+     "pos": "RB",
+     "share": 0.25546682543767185,
+     "p": 0.20597459625307327,
+     "status": ""
+    },
+    {
+     "name": "DJ Moore",
+     "team": "BUF",
+     "pos": "WR",
+     "share": 0.13936873464239447,
+     "p": 0.1123684799350694,
+     "status": "Questionable"
+    },
+    {
+     "name": "Josh Allen",
+     "team": "BUF",
+     "pos": "QB",
+     "share": 0.13894791266844234,
+     "p": 0.11202918485818139,
+     "status": ""
+    },
+    {
+     "name": "Khalil Shakir",
+     "team": "BUF",
+     "pos": "WR",
+     "share": 0.10915337874426795,
+     "p": 0.08800682076035224,
+     "status": ""
+    },
+    {
+     "name": "Dalton Kincaid",
+     "team": "BUF",
+     "pos": "TE",
+     "share": 0.08994648306169822,
+     "p": 0.0725209251779632,
+     "status": "Questionable"
+    },
+    {
+     "name": "Keon Coleman",
+     "team": "BUF",
+     "pos": "WR",
+     "share": 0.07567045862407892,
+     "p": 0.06101063078024674,
+     "status": ""
+    }
+   ],
+   "team_top": {
+    "MIA": [
+     {
+      "name": "Ollie Gordon II",
+      "share": 0.22586737571798046
+     },
+     {
+      "name": "Kyle McCord",
+      "share": 0.15976462469418792
+     },
+     {
+      "name": "Caleb Douglas",
+      "share": 0.13778008752787435
+     }
+    ],
+    "BUF": [
+     {
+      "name": "James Cook",
+      "share": 0.25546682543767185
+     },
+     {
+      "name": "DJ Moore",
+      "share": 0.13936873464239447
+     },
+     {
+      "name": "Josh Allen",
+      "share": 0.13894791266844234
+     }
+    ]
+   },
+   "excluded": [
+    {
+     "team": "MIA",
+     "player": "De'Von Achane",
+     "pos": "RB",
+     "reason": "depth chart RB4 (top 3 only); roster: reserve list (R01)"
+    },
+    {
+     "team": "MIA",
+     "player": "Seydou Traore",
+     "pos": "TE",
+     "reason": "depth chart TE4 (top 3 only); roster: reserve list (R01)"
+    },
+    {
+     "team": "MIA",
+     "player": "Malik Washington",
+     "pos": "WR",
+     "reason": "depth chart WR6 (top 5 only); roster: reserve list (R01)"
+    },
+    {
+     "team": "MIA",
+     "player": "Jared Wayne",
+     "pos": "WR",
+     "reason": "not on MIA depth chart at WR; roster: cut"
+    },
+    {
+     "team": "MIA",
+     "player": "Carlos Washington",
+     "pos": "RB",
+     "reason": "not on MIA depth chart at RB; roster: inactive (roster)"
+    },
+    {
+     "team": "MIA",
+     "player": "Jalen Reagor",
+     "pos": "WR",
+     "reason": "roster: inactive (roster)"
+    },
+    {
+     "team": "MIA",
+     "player": "DJ Herman",
+     "pos": "RB",
+     "reason": "depth chart RB5 (top 3 only)"
+    },
+    {
+     "team": "BUF",
+     "player": "Josh Palmer",
+     "pos": "WR",
+     "reason": "injury report: Injured Reserve; depth chart WR7 (top 5 only); roster: reserve list (R01)"
+    },
+    {
+     "team": "BUF",
+     "player": "Frank Gore Jr.",
+     "pos": "RB",
+     "reason": "not on BUF depth chart at RB; roster: practice squad (P01)"
+    },
+    {
+     "team": "BUF",
+     "player": "Skyler Bell",
+     "pos": "WR",
+     "reason": "roster: inactive (roster)"
+    },
+    {
+     "team": "BUF",
+     "player": "Keleki Latu",
+     "pos": "TE",
+     "reason": "depth chart TE4 (top 3 only); roster: inactive (roster)"
+    },
+    {
+     "team": "BUF",
+     "player": "Greg Dortch",
+     "pos": "WR",
+     "reason": "depth chart WR6 (top 5 only)"
+    },
+    {
+     "team": "BUF",
+     "player": "Trent Sherfield",
+     "pos": "WR",
+     "reason": "not on BUF depth chart at WR; roster: practice squad (P07)"
+    }
+   ],
+   "vacancy": [],
+   "either": {
+    "top_pairs": [
+     {
+      "pair": "James Cook or DJ Moore (Q)",
+      "teams": "BUF",
+      "p": 0.31834307618814267,
+      "fair": "+214",
+      "take_at": "+277",
+      "status": "Q"
+     },
+     {
+      "pair": "James Cook or Josh Allen",
+      "teams": "BUF",
+      "p": 0.31800378111125466,
+      "fair": "+214",
+      "take_at": "+277",
+      "status": ""
+     },
+     {
+      "pair": "James Cook or Khalil Shakir",
+      "teams": "BUF",
+      "p": 0.2939814170134255,
+      "fair": "+240",
+      "take_at": "+308",
+      "status": ""
+     }
+    ],
+    "same_team": {
+     "BUF": {
+      "pair": "James Cook or DJ Moore (Q)",
+      "teams": "BUF",
+      "p": 0.31834307618814267,
+      "fair": "+214",
+      "take_at": "+277",
+      "status": "Q"
+     },
+     "MIA": {
+      "pair": "Ollie Gordon II (Q) or Kyle McCord",
+      "teams": "MIA",
+      "p": 0.05933442980188143,
+      "fair": "+1585",
+      "take_at": "+1922",
+      "status": "Q"
+     }
+    }
+   }
+  },
+  {
+   "game": "MIN @ NYJ",
+   "kickoff": "Sunday 2027-01-03 13:00",
+   "spread_line": "-4.5",
+   "total_line": "37.5",
+   "p_home": 0.3517087214928035,
+   "p_away": 0.5808452762568135,
+   "p_non": 0.05512646635716443,
+   "p_none": 0.012319535893218703,
+   "p_home_recv": 0.37597112562725343,
+   "top": [
+    {
+     "name": "Aaron Jones",
+     "team": "MIN",
+     "pos": "RB",
+     "share": 0.2063703950658319,
+     "p": 0.11986926913324088,
+     "status": ""
+    },
+    {
+     "name": "Justin Jefferson",
+     "team": "MIN",
+     "pos": "WR",
+     "share": 0.18613169246147576,
+     "p": 0.10811371432793414,
+     "status": ""
+    },
+    {
+     "name": "Jordan Mason",
+     "team": "MIN",
+     "pos": "RB",
+     "share": 0.14497147431293164,
+     "p": 0.08420599604665231,
+     "status": ""
+    },
+    {
+     "name": "T.J. Hockenson",
+     "team": "MIN",
+     "pos": "TE",
+     "share": 0.13656137243994304,
+     "p": 0.07932102810088831,
+     "status": ""
+    },
+    {
+     "name": "Jordan Addison",
+     "team": "MIN",
+     "pos": "WR",
+     "share": 0.13037298904304706,
+     "p": 0.07572653483713519,
+     "status": ""
+    },
+    {
+     "name": "Breece Hall",
+     "team": "NYJ",
+     "pos": "RB",
+     "share": 0.2107377917148595,
+     "p": 0.07411831929424996,
+     "status": ""
+    }
+   ],
+   "team_top": {
+    "NYJ": [
+     {
+      "name": "Breece Hall",
+      "share": 0.2107377917148595
+     },
+     {
+      "name": "Garrett Wilson",
+      "share": 0.16045539201077372
+     },
+     {
+      "name": "Braelon Allen",
+      "share": 0.15014662359188774
+     }
+    ],
+    "MIN": [
+     {
+      "name": "Aaron Jones",
+      "share": 0.2063703950658319
+     },
+     {
+      "name": "Justin Jefferson",
+      "share": 0.18613169246147576
+     },
+     {
+      "name": "Jordan Mason",
+      "share": 0.14497147431293164
+     }
+    ]
+   },
+   "excluded": [
+    {
+     "team": "NYJ",
+     "player": "Kene Nwangwu",
+     "pos": "RB",
+     "reason": "depth chart RB4 (top 3 only)"
+    },
+    {
+     "team": "NYJ",
+     "player": "Sterling Shepard",
+     "pos": "WR",
+     "reason": "not on NYJ depth chart at WR; roster: practice squad (P07)"
+    },
+    {
+     "team": "NYJ",
+     "player": "Tim Patrick",
+     "pos": "WR",
+     "reason": "depth chart WR6 (top 5 only); roster: inactive (roster)"
+    },
+    {
+     "team": "NYJ",
+     "player": "Jelani Woods",
+     "pos": "TE",
+     "reason": "depth chart TE5 (top 3 only); roster: inactive (roster)"
+    },
+    {
+     "team": "NYJ",
+     "player": "Tyler Johnson",
+     "pos": "WR",
+     "reason": "not on NYJ depth chart at WR; roster: cut"
+    },
+    {
+     "team": "NYJ",
+     "player": "Arian Smith",
+     "pos": "WR",
+     "reason": "depth chart WR7 (top 5 only); roster: reserve list (R01)"
+    },
+    {
+     "team": "MIN",
+     "player": "Gavin Bartholomew",
+     "pos": "TE",
+     "reason": "depth chart TE5 (top 3 only); roster: reserve list (R01)"
+    },
+    {
+     "team": "MIN",
+     "player": "Odell Beckham Jr.",
+     "pos": "WR",
+     "reason": "not on MIN depth chart at WR; roster: practice squad (P07)"
+    },
+    {
+     "team": "MIN",
+     "player": "C.J. Ham",
+     "pos": "RB",
+     "reason": "not on MIN depth chart at RB; roster: retired"
+    },
+    {
+     "team": "MIN",
+     "player": "Josh Oliver",
+     "pos": "TE",
+     "reason": "injury report: Injured Reserve; depth chart TE4 (top 3 only)"
+    },
+    {
+     "team": "MIN",
+     "player": "Jauan Jennings",
+     "pos": "WR",
+     "reason": "not on MIN depth chart at WR; roster: cut"
+    },
+    {
+     "team": "MIN",
+     "player": "Max Bredeson",
+     "pos": "RB",
+     "reason": "depth chart RB5 (top 3 only)"
+    }
+   ],
+   "vacancy": [],
+   "either": {
+    "top_pairs": [
+     {
+      "pair": "Aaron Jones or Justin Jefferson",
+      "teams": "MIN",
+      "p": 0.22798298346117502,
+      "fair": "+339",
+      "take_at": "+426",
+      "status": ""
+     },
+     {
+      "pair": "Aaron Jones or Jordan Mason",
+      "teams": "MIN",
+      "p": 0.2040752651798932,
+      "fair": "+390",
+      "take_at": "+488",
+      "status": ""
+     },
+     {
+      "pair": "Aaron Jones or T.J. Hockenson",
+      "teams": "MIN",
+      "p": 0.19919029723412918,
+      "fair": "+402",
+      "take_at": "+502",
+      "status": ""
+     }
+    ],
+    "same_team": {
+     "MIN": {
+      "pair": "Aaron Jones or Justin Jefferson",
+      "teams": "MIN",
+      "p": 0.22798298346117502,
+      "fair": "+339",
+      "take_at": "+426",
+      "status": ""
+     },
+     "NYJ": {
+      "pair": "Breece Hall or Garrett Wilson",
+      "teams": "NYJ",
+      "p": 0.13055188007498578,
+      "fair": "+666",
+      "take_at": "+819",
+      "status": ""
+     }
+    }
+   }
+  },
+  {
+   "game": "LA @ TB",
+   "kickoff": "Sunday 2027-01-03 13:00",
+   "spread_line": "-3.5",
+   "total_line": "40.5",
+   "p_home": 0.40537427993736386,
+   "p_away": 0.5399082318886563,
+   "p_non": 0.047949403061805215,
+   "p_none": 0.006768085112174432,
+   "p_home_recv": 0.5786651694353413,
+   "top": [
+    {
+     "name": "Kyren Williams",
+     "team": "LA",
+     "pos": "RB",
+     "share": 0.2486632878055014,
+     "p": 0.13425535605468833,
+     "status": ""
+    },
+    {
+     "name": "Blake Corum",
+     "team": "LA",
+     "pos": "RB",
+     "share": 0.2223941987838288,
+     "p": 0.12007245864767137,
+     "status": ""
+    },
+    {
+     "name": "Sean Tucker",
+     "team": "TB",
+     "pos": "RB",
+     "share": 0.2612595351327522,
+     "p": 0.10590789593120983,
+     "status": ""
+    },
+    {
+     "name": "Colby Parkinson",
+     "team": "LA",
+     "pos": "TE",
+     "share": 0.1312459272193204,
+     "p": 0.07086075650757055,
+     "status": "Questionable"
+    },
+    {
+     "name": "Emeka Egbuka",
+     "team": "TB",
+     "pos": "WR",
+     "share": 0.15259782766420069,
+     "p": 0.06185923450938129,
+     "status": ""
+    },
+    {
+     "name": "Tyler Higbee",
+     "team": "LA",
+     "pos": "TE",
+     "share": 0.09356361924831982,
+     "p": 0.05051576823746381,
+     "status": ""
+    }
+   ],
+   "team_top": {
+    "TB": [
+     {
+      "name": "Sean Tucker",
+      "share": 0.2612595351327522
+     },
+     {
+      "name": "Emeka Egbuka",
+      "share": 0.15259782766420069
+     },
+     {
+      "name": "Cade Otton",
+      "share": 0.11173305137719627
+     }
+    ],
+    "LA": [
+     {
+      "name": "Kyren Williams",
+      "share": 0.2486632878055014
+     },
+     {
+      "name": "Blake Corum",
+      "share": 0.2223941987838288
+     },
+     {
+      "name": "Colby Parkinson",
+      "share": 0.1312459272193204
+     }
+    ]
+   },
+   "excluded": [
+    {
+     "team": "TB",
+     "player": "Bucky Irving",
+     "pos": "RB",
+     "reason": "injury report: Out; depth chart RB4 (top 3 only); roster: inactive (roster)"
+    },
+    {
+     "team": "TB",
+     "player": "David Sills",
+     "pos": "WR",
+     "reason": "not on TB depth chart at WR; roster: practice squad (P07)"
+    },
+    {
+     "team": "TB",
+     "player": "Kenny Gainwell",
+     "pos": "RB",
+     "reason": "injury report: Injured Reserve; depth chart RB5 (top 3 only); roster: reserve list (R01)"
+    },
+    {
+     "team": "LA",
+     "player": "Jack Stoll",
+     "pos": "TE",
+     "reason": "depth chart TE4 (top 3 only)"
+    },
+    {
+     "team": "LA",
+     "player": "Davante Adams",
+     "pos": "WR",
+     "reason": "injury report: Injured Reserve; depth chart WR6 (top 5 only)"
+    },
+    {
+     "team": "LA",
+     "player": "Puka Nacua",
+     "pos": "WR",
+     "reason": "depth chart WR8 (top 5 only); roster: reserve list (R01)"
+    },
+    {
+     "team": "LA",
+     "player": "Davis Allen",
+     "pos": "TE",
+     "reason": "depth chart TE5 (top 3 only); roster: reserve list (R01)"
+    },
+    {
+     "team": "LA",
+     "player": "Jordan Whittington",
+     "pos": "WR",
+     "reason": "depth chart WR7 (top 5 only); roster: reserve list (R01)"
+    },
+    {
+     "team": "LA",
+     "player": "Alex Bachman",
+     "pos": "WR",
+     "reason": "not on LA depth chart at WR; roster: practice squad (P07)"
+    },
+    {
+     "team": "LA",
+     "player": "Terrance Ferguson",
+     "pos": "TE",
+     "reason": "depth chart TE6 (top 3 only); roster: reserve list (R01)"
+    }
+   ],
+   "vacancy": [
+    "TB: RB out (Bucky Irving); next up Sean Tucker"
+   ],
+   "either": {
+    "top_pairs": [
+     {
+      "pair": "Kyren Williams or Blake Corum",
+      "teams": "LA",
+      "p": 0.2543278147023597,
+      "fair": "+293",
+      "take_at": "+372",
+      "status": ""
+     },
+     {
+      "pair": "Kyren Williams or Sean Tucker",
+      "teams": "LA/TB",
+      "p": 0.24016325198589816,
+      "fair": "+316",
+      "take_at": "+400",
+      "status": ""
+     },
+     {
+      "pair": "Blake Corum or Sean Tucker",
+      "teams": "LA/TB",
+      "p": 0.22598035457888122,
+      "fair": "+343",
+      "take_at": "+431",
+      "status": ""
+     }
+    ],
+    "same_team": {
+     "LA": {
+      "pair": "Kyren Williams or Blake Corum",
+      "teams": "LA",
+      "p": 0.2543278147023597,
+      "fair": "+293",
+      "take_at": "+372",
+      "status": ""
+     },
+     "TB": {
+      "pair": "Sean Tucker or Emeka Egbuka",
+      "teams": "TB",
+      "p": 0.16776713044059113,
+      "fair": "+496",
+      "take_at": "+615",
+      "status": ""
+     }
+    }
+   }
+  },
+  {
+   "game": "PIT @ TEN",
+   "kickoff": "Sunday 2027-01-03 13:00",
+   "spread_line": "-1.5",
+   "total_line": "37.5",
+   "p_home": 0.4264443656547377,
+   "p_away": 0.5030422555282468,
+   "p_non": 0.05544041310535604,
+   "p_none": 0.015072965711659503,
+   "p_home_recv": 0.5539259752451096,
+   "top": [
+    {
+     "name": "Tony Pollard",
+     "team": "TEN",
+     "pos": "RB",
+     "share": 0.32480103544357114,
+     "p": 0.13850957152373566,
+     "status": ""
+    },
+    {
+     "name": "Jaylen Warren",
+     "team": "PIT",
+     "pos": "RB",
+     "share": 0.2100691076389599,
+     "p": 0.10567363772350843,
+     "status": ""
+    },
+    {
+     "name": "DK Metcalf",
+     "team": "PIT",
+     "pos": "WR",
+     "share": 0.16962455855036804,
+     "p": 0.0853283205261603,
+     "status": ""
+    },
+    {
+     "name": "Rico Dowdle",
+     "team": "PIT",
+     "pos": "RB",
+     "share": 0.15894419996405237,
+     "p": 0.07995564885304958,
+     "status": ""
+    },
+    {
+     "name": "Elic Ayomanor",
+     "team": "TEN",
+     "pos": "WR",
+     "share": 0.1383685232235118,
+     "p": 0.059006477112633335,
+     "status": ""
+    },
+    {
+     "name": "Darnell Washington",
+     "team": "PIT",
+     "pos": "TE",
+     "share": 0.1104021613004431,
+     "p": 0.05553695223576822,
+     "status": ""
+    }
+   ],
+   "team_top": {
+    "TEN": [
+     {
+      "name": "Tony Pollard",
+      "share": 0.32480103544357114
+     },
+     {
+      "name": "Elic Ayomanor",
+      "share": 0.1383685232235118
+     },
+     {
+      "name": "Cam Ward",
+      "share": 0.10971979057102248
+     }
+    ],
+    "PIT": [
+     {
+      "name": "Jaylen Warren",
+      "share": 0.2100691076389599
+     },
+     {
+      "name": "DK Metcalf",
+      "share": 0.16962455855036804
+     },
+     {
+      "name": "Rico Dowdle",
+      "share": 0.15894419996405237
+     }
+    ]
+   },
+   "excluded": [
+    {
+     "team": "TEN",
+     "player": "Wan'Dale Robinson",
+     "pos": "WR",
+     "reason": "depth chart WR6 (top 5 only); roster: reserve list (R01)"
+    },
+    {
+     "team": "TEN",
+     "player": "Tyjae Spears",
+     "pos": "RB",
+     "reason": "depth chart RB4 (top 3 only); roster: reserve list (R01)"
+    },
+    {
+     "team": "TEN",
+     "player": "Michael Carter",
+     "pos": "RB",
+     "reason": "not on TEN depth chart at RB; roster: practice squad (P07)"
+    },
+    {
+     "team": "TEN",
+     "player": "David Martin-Robinson",
+     "pos": "TE",
+     "reason": "injury report: Injured Reserve; depth chart TE5 (top 3 only)"
+    },
+    {
+     "team": "TEN",
+     "player": "James Proche",
+     "pos": "WR",
+     "reason": "not on TEN depth chart at WR; roster: practice squad (P07)"
+    },
+    {
+     "team": "TEN",
+     "player": "Carnell Tate",
+     "pos": "WR",
+     "reason": "roster: inactive (roster)"
+    },
+    {
+     "team": "TEN",
+     "player": "Chimere Dike",
+     "pos": "WR",
+     "reason": "depth chart WR7 (top 5 only); roster: reserve list (R01)"
+    },
+    {
+     "team": "PIT",
+     "player": "Riley Nowakowski",
+     "pos": "RB",
+     "reason": "depth chart RB6 (top 3 only)"
+    },
+    {
+     "team": "PIT",
+     "player": "Ben Skowronek",
+     "pos": "WR",
+     "reason": "depth chart WR7 (top 5 only); roster: reserve list (R01)"
+    },
+    {
+     "team": "PIT",
+     "player": "Travis Homer",
+     "pos": "RB",
+     "reason": "depth chart RB5 (top 3 only); roster: reserve list (R01)"
+    },
+    {
+     "team": "PIT",
+     "player": "Brandon Smith",
+     "pos": "WR",
+     "reason": "not on PIT depth chart at WR; roster: practice squad (P01)"
+    },
+    {
+     "team": "PIT",
+     "player": "Pat Freiermuth",
+     "pos": "TE",
+     "reason": "roster: inactive (roster)"
+    },
+    {
+     "team": "PIT",
+     "player": "Brandon Johnson",
+     "pos": "WR",
+     "reason": "not on PIT depth chart at WR; roster: practice squad (P06)"
+    }
+   ],
+   "vacancy": [
+    "TEN: WR out (Carnell Tate); next up Calvin Ridley",
+    "PIT: TE out (Pat Freiermuth); next up Darnell Washington"
+   ],
+   "either": {
+    "top_pairs": [
+     {
+      "pair": "Tony Pollard or Jaylen Warren",
+      "teams": "TEN/PIT",
+      "p": 0.2441832092472441,
+      "fair": "+310",
+      "take_at": "+391",
+      "status": ""
+     },
+     {
+      "pair": "Tony Pollard or DK Metcalf",
+      "teams": "TEN/PIT",
+      "p": 0.22383789204989596,
+      "fair": "+347",
+      "take_at": "+436",
+      "status": ""
+     },
+     {
+      "pair": "Tony Pollard or Rico Dowdle",
+      "teams": "TEN/PIT",
+      "p": 0.21846522037678523,
+      "fair": "+358",
+      "take_at": "+449",
+      "status": ""
+     }
+    ],
+    "same_team": {
+     "PIT": {
+      "pair": "Jaylen Warren or DK Metcalf",
+      "teams": "PIT",
+      "p": 0.19100195824966873,
+      "fair": "+424",
+      "take_at": "+528",
+      "status": ""
+     },
+     "TEN": {
+      "pair": "Tony Pollard or Elic Ayomanor",
+      "teams": "TEN",
+      "p": 0.197516048636369,
+      "fair": "+406",
+      "take_at": "+508",
+      "status": ""
+     }
+    }
+   }
+  },
+  {
+   "game": "LV @ ARI",
+   "kickoff": "Sunday 2027-01-03 16:05",
+   "spread_line": "-5.5",
+   "total_line": "46.5",
+   "p_home": 0.39406164473342076,
+   "p_away": 0.5647960621475793,
+   "p_non": 0.0396237267294736,
+   "p_none": 0.0015185663895264253,
+   "p_home_recv": 0.5884823343807613,
+   "top": [
+    {
+     "name": "Ashton Jeanty",
+     "team": "LV",
+     "pos": "RB",
+     "share": 0.276237525263143,
+     "p": 0.1560178664860156,
+     "status": ""
+    },
+    {
+     "name": "Brock Bowers",
+     "team": "LV",
+     "pos": "TE",
+     "share": 0.21263946319500537,
+     "p": 0.12009793146971415,
+     "status": ""
+    },
+    {
+     "name": "Trey McBride",
+     "team": "ARI",
+     "pos": "TE",
+     "share": 0.21919585919973267,
+     "p": 0.08637668079500198,
+     "status": "Questionable"
+    },
+    {
+     "name": "Tyler Allgeier",
+     "team": "ARI",
+     "pos": "RB",
+     "share": 0.18870462683075157,
+     "p": 0.07436125561773237,
+     "status": ""
+    },
+    {
+     "name": "Jeremiyah Love",
+     "team": "ARI",
+     "pos": "RB",
+     "share": 0.16879304163311074,
+     "p": 0.06651486360550038,
+     "status": ""
+    },
+    {
+     "name": "Tre Tucker",
+     "team": "LV",
+     "pos": "WR",
+     "share": 0.0986957950916084,
+     "p": 0.05574299641826481,
+     "status": ""
+    }
+   ],
+   "team_top": {
+    "ARI": [
+     {
+      "name": "Trey McBride",
+      "share": 0.21919585919973267
+     },
+     {
+      "name": "Tyler Allgeier",
+      "share": 0.18870462683075157
+     },
+     {
+      "name": "Jeremiyah Love",
+      "share": 0.16879304163311074
+     }
+    ],
+    "LV": [
+     {
+      "name": "Ashton Jeanty",
+      "share": 0.276237525263143
+     },
+     {
+      "name": "Brock Bowers",
+      "share": 0.21263946319500537
+     },
+     {
+      "name": "Tre Tucker",
+      "share": 0.0986957950916084
+     }
+    ]
+   },
+   "excluded": [
+    {
+     "team": "ARI",
+     "player": "Michael Wilson",
+     "pos": "WR",
+     "reason": "roster: reserve list (R01)"
+    },
+    {
+     "team": "ARI",
+     "player": "Tip Reiman",
+     "pos": "TE",
+     "reason": "depth chart TE5 (top 3 only); roster: reserve list (R04)"
+    },
+    {
+     "team": "ARI",
+     "player": "Jerome Ford",
+     "pos": "RB",
+     "reason": "not on ARI depth chart at RB; roster: practice squad (P07)"
+    },
+    {
+     "team": "ARI",
+     "player": "Teagan Quitoriano",
+     "pos": "TE",
+     "reason": "depth chart TE6 (top 3 only); roster: reserve list (R01)"
+    },
+    {
+     "team": "ARI",
+     "player": "Evan Hull",
+     "pos": "RB",
+     "reason": "depth chart RB4 (top 3 only); roster: inactive (roster)"
+    },
+    {
+     "team": "ARI",
+     "player": "Xavier Weaver",
+     "pos": "WR",
+     "reason": "not on ARI depth chart at WR; roster: cut"
+    },
+    {
+     "team": "ARI",
+     "player": "Kendrick Bourne",
+     "pos": "WR",
+     "reason": "depth chart WR6 (top 5 only); roster: reserve list (R01)"
+    },
+    {
+     "team": "ARI",
+     "player": "Zay Jones",
+     "pos": "WR",
+     "reason": "not on ARI depth chart at WR; roster: practice squad (P07)"
+    },
+    {
+     "team": "ARI",
+     "player": "Jalen Brooks",
+     "pos": "WR",
+     "reason": "depth chart WR7 (top 5 only); roster: reserve list (R01)"
+    },
+    {
+     "team": "ARI",
+     "player": "Trey Benson",
+     "pos": "RB",
+     "reason": "depth chart RB6 (top 3 only); roster: reserve list (R01)"
+    },
+    {
+     "team": "ARI",
+     "player": "James Conner",
+     "pos": "RB",
+     "reason": "depth chart RB5 (top 3 only)"
+    },
+    {
+     "team": "LV",
+     "player": "Dont'e Thornton Jr.",
+     "pos": "WR",
+     "reason": "depth chart WR6 (top 5 only); roster: inactive (roster)"
+    },
+    {
+     "team": "LV",
+     "player": "Michael Mayer",
+     "pos": "TE",
+     "reason": "injury report: Injured Reserve; depth chart TE4 (top 3 only); roster: inactive (roster)"
+    },
+    {
+     "team": "LV",
+     "player": "Albert Okwuegbunam",
+     "pos": "TE",
+     "reason": "not on LV depth chart at TE; roster: practice squad (P07)"
+    },
+    {
+     "team": "LV",
+     "player": "Chris Collier",
+     "pos": "RB",
+     "reason": "not on LV depth chart at RB; roster: cut"
+    },
+    {
+     "team": "LV",
+     "player": "Deven Thompkins",
+     "pos": "WR",
+     "reason": "not on LV depth chart at WR; roster: practice squad (P07)"
+    },
+    {
+     "team": "LV",
+     "player": "Connor Heyward",
+     "pos": "RB",
+     "reason": "depth chart RB4 (top 3 only)"
+    }
+   ],
+   "vacancy": [],
+   "either": {
+    "top_pairs": [
+     {
+      "pair": "Ashton Jeanty or Brock Bowers",
+      "teams": "LV",
+      "p": 0.2761157979557297,
+      "fair": "+262",
+      "take_at": "+335",
+      "status": ""
+     },
+     {
+      "pair": "Ashton Jeanty or Trey McBride (Q)",
+      "teams": "LV/ARI",
+      "p": 0.24239454728101756,
+      "fair": "+313",
+      "take_at": "+395",
+      "status": "Q"
+     },
+     {
+      "pair": "Ashton Jeanty or Tyler Allgeier",
+      "teams": "LV/ARI",
+      "p": 0.23037912210374795,
+      "fair": "+334",
+      "take_at": "+421",
+      "status": ""
+     }
+    ],
+    "same_team": {
+     "LV": {
+      "pair": "Ashton Jeanty or Brock Bowers",
+      "teams": "LV",
+      "p": 0.2761157979557297,
+      "fair": "+262",
+      "take_at": "+335",
+      "status": ""
+     },
+     "ARI": {
+      "pair": "Trey McBride (Q) or Tyler Allgeier",
+      "teams": "ARI",
+      "p": 0.16073793641273434,
+      "fair": "+522",
+      "take_at": "+647",
+      "status": "Q"
+     }
+    }
+   }
+  },
+  {
+   "game": "DET @ CHI",
+   "kickoff": "Sunday 2027-01-03 16:25",
+   "spread_line": "4.5",
+   "total_line": "51.5",
+   "p_home": 0.554097271879586,
+   "p_away": 0.4118477277948721,
+   "p_non": 0.03368897914245056,
+   "p_none": 0.00036602118309153695,
+   "p_home_recv": 0.4898065336949332,
+   "top": [
+    {
+     "name": "D'Andre Swift",
+     "team": "CHI",
+     "pos": "RB",
+     "share": 0.4175268318608958,
+     "p": 0.23135047847064896,
+     "status": ""
+    },
+    {
+     "name": "Jahmyr Gibbs",
+     "team": "DET",
+     "pos": "RB",
+     "share": 0.4074213824507763,
+     "p": 0.1677955706173978,
+     "status": ""
+    },
+    {
+     "name": "Amon-Ra St. Brown",
+     "team": "DET",
+     "pos": "WR",
+     "share": 0.18203236863284394,
+     "p": 0.07496961740655533,
+     "status": ""
+    },
+    {
+     "name": "Rome Odunze",
+     "team": "CHI",
+     "pos": "WR",
+     "share": 0.12992861847196352,
+     "p": 0.07199309303439858,
+     "status": ""
+    },
+    {
+     "name": "Colston Loveland",
+     "team": "CHI",
+     "pos": "TE",
+     "share": 0.1250443369246985,
+     "p": 0.06928672595396722,
+     "status": ""
+    },
+    {
+     "name": "Luther Burden III",
+     "team": "CHI",
+     "pos": "WR",
+     "share": 0.10249892051314338,
+     "p": 0.056794372226935286,
+     "status": ""
+    }
+   ],
+   "team_top": {
+    "CHI": [
+     {
+      "name": "D'Andre Swift",
+      "share": 0.4175268318608958
+     },
+     {
+      "name": "Rome Odunze",
+      "share": 0.12992861847196352
+     },
+     {
+      "name": "Colston Loveland",
+      "share": 0.1250443369246985
+     }
+    ],
+    "DET": [
+     {
+      "name": "Jahmyr Gibbs",
+      "share": 0.4074213824507763
+     },
+     {
+      "name": "Amon-Ra St. Brown",
+      "share": 0.18203236863284394
+     },
+     {
+      "name": "Jameson Williams",
+      "share": 0.13371309741757936
+     }
+    ]
+   },
+   "excluded": [
+    {
+     "team": "CHI",
+     "player": "Salvon Ahmed",
+     "pos": "RB",
+     "reason": "roster: inactive (roster)"
+    },
+    {
+     "team": "CHI",
+     "player": "Roschon Johnson",
+     "pos": "RB",
+     "reason": "depth chart RB4 (top 3 only)"
+    },
+    {
+     "team": "CHI",
+     "player": "Stephen Carlson",
+     "pos": "TE",
+     "reason": "depth chart TE6 (top 3 only); roster: reserve list (R01)"
+    },
+    {
+     "team": "CHI",
+     "player": "Kaden Davis",
+     "pos": "WR",
+     "reason": "not on CHI depth chart at WR; roster: practice squad (P01)"
+    },
+    {
+     "team": "CHI",
+     "player": "Brittain Brown",
+     "pos": "RB",
+     "reason": "depth chart RB6 (top 3 only); roster: reserve list (R01)"
+    },
+    {
+     "team": "CHI",
+     "player": "Cole Kmet",
+     "pos": "TE",
+     "reason": "depth chart TE5 (top 3 only); roster: reserve list (R01)"
+    },
+    {
+     "team": "CHI",
+     "player": "Kyle Monangai",
+     "pos": "RB",
+     "reason": "injury report: Out"
+    },
+    {
+     "team": "DET",
+     "player": "DeAndre Carter",
+     "pos": "WR",
+     "reason": "not on DET depth chart at WR; roster: cut"
+    },
+    {
+     "team": "DET",
+     "player": "Cedrick Wilson Jr.",
+     "pos": "WR",
+     "reason": "not on DET depth chart at WR"
+    },
+    {
+     "team": "DET",
+     "player": "Isaac TeSlaa",
+     "pos": "WR",
+     "reason": "roster: inactive (roster)"
+    },
+    {
+     "team": "DET",
+     "player": "Tom Kennedy",
+     "pos": "WR",
+     "reason": "roster: reserve list (R01)"
+    },
+    {
+     "team": "DET",
+     "player": "Isiah Pacheco",
+     "pos": "RB",
+     "reason": "roster: inactive (roster)"
+    }
+   ],
+   "vacancy": [
+    "DET: WR out (Isaac TeSlaa, Cedrick Wilson Jr.); next up Tay Martin"
+   ],
+   "either": {
+    "top_pairs": [
+     {
+      "pair": "D'Andre Swift or Jahmyr Gibbs",
+      "teams": "CHI/DET",
+      "p": 0.39914604908804674,
+      "fair": "+151",
+      "take_at": "+201",
+      "status": ""
+     },
+     {
+      "pair": "D'Andre Swift or Amon-Ra St. Brown",
+      "teams": "CHI/DET",
+      "p": 0.3063200958772043,
+      "fair": "+226",
+      "take_at": "+292",
+      "status": ""
+     },
+     {
+      "pair": "D'Andre Swift or Rome Odunze",
+      "teams": "CHI",
+      "p": 0.30334357150504754,
+      "fair": "+230",
+      "take_at": "+296",
+      "status": ""
+     }
+    ],
+    "same_team": {
+     "CHI": {
+      "pair": "D'Andre Swift or Rome Odunze",
+      "teams": "CHI",
+      "p": 0.30334357150504754,
+      "fair": "+230",
+      "take_at": "+296",
+      "status": ""
+     },
+     "DET": {
+      "pair": "Jahmyr Gibbs or Amon-Ra St. Brown",
+      "teams": "DET",
+      "p": 0.24276518802395314,
+      "fair": "+312",
+      "take_at": "+394",
+      "status": ""
+     }
+    }
+   }
+  },
+  {
+   "game": "PHI @ SF",
+   "kickoff": "Sunday 2027-01-03 16:25",
+   "spread_line": "17.5",
+   "total_line": "41.5",
+   "p_home": 0.8044585680477231,
+   "p_away": 0.15117465034258382,
+   "p_non": 0.04137259002968603,
+   "p_none": 0.00299419158000701,
+   "p_home_recv": 0.5135776223023821,
+   "top": [
+    {
+     "name": "Christian McCaffrey",
+     "team": "SF",
+     "pos": "RB",
+     "share": 0.3070829696621982,
+     "p": 0.24703552604629436,
+     "status": ""
+    },
+    {
+     "name": "George Kittle",
+     "team": "SF",
+     "pos": "TE",
+     "share": 0.2014300169748864,
+     "p": 0.16204210301744568,
+     "status": ""
+    },
+    {
+     "name": "Keenan Allen",
+     "team": "SF",
+     "pos": "WR",
+     "share": 0.12755524243941968,
+     "p": 0.10261290767979571,
+     "status": ""
+    },
+    {
+     "name": "Jordan Watkins",
+     "team": "SF",
+     "pos": "WR",
+     "share": 0.09407270590185364,
+     "p": 0.07567759428217977,
+     "status": ""
+    },
+    {
+     "name": "Demarcus Robinson",
+     "team": "SF",
+     "pos": "WR",
+     "share": 0.07924793396269565,
+     "p": 0.06375167947637067,
+     "status": ""
+    },
+    {
+     "name": "Kaelon Black",
+     "team": "SF",
+     "pos": "RB",
+     "share": 0.06655491916481326,
+     "p": 0.05354067496785764,
+     "status": ""
+    }
+   ],
+   "team_top": {
+    "SF": [
+     {
+      "name": "Christian McCaffrey",
+      "share": 0.3070829696621982
+     },
+     {
+      "name": "George Kittle",
+      "share": 0.2014300169748864
+     },
+     {
+      "name": "Keenan Allen",
+      "share": 0.12755524243941968
+     }
+    ],
+    "PHI": [
+     {
+      "name": "Tank Bigsby",
+      "share": 0.26605680851085495
+     },
+     {
+      "name": "DeVonta Smith",
+      "share": 0.15394748059316776
+     },
+     {
+      "name": "Dallas Goedert",
+      "share": 0.13101060553011493
+     }
+    ]
+   },
+   "excluded": [
+    {
+     "team": "SF",
+     "player": "Brandin Cooks",
+     "pos": "WR",
+     "reason": "depth chart WR6 (top 5 only)"
+    },
+    {
+     "team": "SF",
+     "player": "Jacob Cowing",
+     "pos": "WR",
+     "reason": "depth chart WR7 (top 5 only)"
+    },
+    {
+     "team": "SF",
+     "player": "De'Zhaun Stribling",
+     "pos": "WR",
+     "reason": "injury report: Injured Reserve; depth chart WR8 (top 5 only); roster: reserve list (R01)"
+    },
+    {
+     "team": "SF",
+     "player": "KhaDarel Hodge",
+     "pos": "WR",
+     "reason": "not on SF depth chart at WR; roster: practice squad (P07)"
+    },
+    {
+     "team": "SF",
+     "player": "Christian Kirk",
+     "pos": "WR",
+     "reason": "depth chart WR9 (top 5 only); roster: reserve list (R01)"
+    },
+    {
+     "team": "SF",
+     "player": "Jake Tonges",
+     "pos": "TE",
+     "reason": "depth chart TE4 (top 3 only); roster: reserve list (R01)"
+    },
+    {
+     "team": "SF",
+     "player": "Deebo Samuel Sr.",
+     "pos": "WR",
+     "reason": "roster: inactive (roster)"
+    },
+    {
+     "team": "SF",
+     "player": "Ricky Pearsall",
+     "pos": "WR",
+     "reason": "depth chart WR10 (top 5 only); roster: reserve list (R01)"
+    },
+    {
+     "team": "SF",
+     "player": "Mike Evans",
+     "pos": "WR",
+     "reason": "roster: inactive (roster)"
+    },
+    {
+     "team": "SF",
+     "player": "Isaac Guerendo",
+     "pos": "RB",
+     "reason": "depth chart RB4 (top 3 only); roster: reserve list (R04)"
+    },
+    {
+     "team": "SF",
+     "player": "Kyle Juszczyk",
+     "pos": "RB",
+     "reason": "depth chart RB5 (top 3 only)"
+    },
+    {
+     "team": "PHI",
+     "player": "Johnny Wilson",
+     "pos": "WR",
+     "reason": "depth chart WR8 (top 5 only); roster: reserve list (R01)"
+    },
+    {
+     "team": "PHI",
+     "player": "Dontayvion Wicks",
+     "pos": "WR",
+     "reason": "depth chart WR7 (top 5 only); roster: reserve list (R01)"
+    },
+    {
+     "team": "PHI",
+     "player": "Johnny Mundt",
+     "pos": "TE",
+     "reason": "depth chart TE4 (top 3 only)"
+    },
+    {
+     "team": "PHI",
+     "player": "Erik Ezukanma",
+     "pos": "WR",
+     "reason": "not on PHI depth chart at WR"
+    },
+    {
+     "team": "PHI",
+     "player": "Grant Calcaterra",
+     "pos": "TE",
+     "reason": "depth chart TE5 (top 3 only); roster: inactive (roster)"
+    },
+    {
+     "team": "PHI",
+     "player": "Carson Steele",
+     "pos": "RB",
+     "reason": "not on PHI depth chart at RB"
+    },
+    {
+     "team": "PHI",
+     "player": "Elijah Mitchell",
+     "pos": "RB",
+     "reason": "not on PHI depth chart at RB; roster: cut"
+    },
+    {
+     "team": "PHI",
+     "player": "Saquon Barkley",
+     "pos": "RB",
+     "reason": "depth chart RB4 (top 3 only); roster: reserve list (R01)"
+    },
+    {
+     "team": "PHI",
+     "player": "Will Shipley",
+     "pos": "RB",
+     "reason": "roster: inactive (roster)"
+    },
+    {
+     "team": "PHI",
+     "player": "Darius Cooper",
+     "pos": "WR",
+     "reason": "roster: inactive (roster)"
+    },
+    {
+     "team": "PHI",
+     "player": "Marquise Brown",
+     "pos": "WR",
+     "reason": "not on PHI depth chart at WR"
+    }
+   ],
+   "vacancy": [
+    "SF: WR out (Mike Evans, Deebo Samuel Sr.); next up Jordan Watkins",
+    "PHI: RB out (Saquon Barkley, Will Shipley); next up Tank Bigsby",
+    "PHI: WR out (Darius Cooper); next up Elijah Moore"
+   ],
+   "either": {
+    "top_pairs": [
+     {
+      "pair": "Christian McCaffrey or George Kittle",
+      "teams": "SF",
+      "p": 0.40907762906374,
+      "fair": "+144",
+      "take_at": "+193",
+      "status": ""
+     },
+     {
+      "pair": "Christian McCaffrey or Keenan Allen",
+      "teams": "SF",
+      "p": 0.34964843372609006,
+      "fair": "+186",
+      "take_at": "+243",
+      "status": ""
+     },
+     {
+      "pair": "Christian McCaffrey or Jordan Watkins",
+      "teams": "SF",
+      "p": 0.3227131203284741,
+      "fair": "+210",
+      "take_at": "+272",
+      "status": ""
+     }
+    ],
+    "same_team": {
+     "SF": {
+      "pair": "Christian McCaffrey or George Kittle",
+      "teams": "SF",
+      "p": 0.40907762906374,
+      "fair": "+144",
+      "take_at": "+193",
+      "status": ""
+     },
+     "PHI": {
+      "pair": "Tank Bigsby or DeVonta Smith (Q)",
+      "teams": "PHI",
+      "p": 0.06349400154768611,
+      "fair": "+1475",
+      "take_at": "+1790",
+      "status": "Q"
+     }
+    }
+   }
+  },
+  {
+   "game": "DEN @ NE",
+   "kickoff": "Sunday 2027-01-03 20:20",
+   "spread_line": "-3",
+   "total_line": "38.5",
+   "p_home": 0.39126384770670264,
+   "p_away": 0.5488781318172701,
+   "p_non": 0.05166953663254157,
+   "p_none": 0.008188483843485922,
+   "p_home_recv": 0.3661709626882764,
+   "top": [
+    {
+     "name": "Jonah Coleman",
+     "team": "DEN",
+     "pos": "RB",
+     "share": 0.2178497569592151,
+     "p": 0.11957296761662031,
+     "status": ""
+    },
+    {
+     "name": "Rhamondre Stevenson",
+     "team": "NE",
+     "pos": "RB",
+     "share": 0.28397407225452925,
+     "p": 0.11110878815924831,
+     "status": "Questionable"
+    },
+    {
+     "name": "RJ Harvey",
+     "team": "DEN",
+     "pos": "RB",
+     "share": 0.14587577675037589,
+     "p": 0.08006802382013947,
+     "status": ""
+    },
+    {
+     "name": "Pat Bryant",
+     "team": "DEN",
+     "pos": "WR",
+     "share": 0.11609409299391937,
+     "p": 0.06372150887752288,
+     "status": ""
+    },
+    {
+     "name": "Jaylen Waddle",
+     "team": "DEN",
+     "pos": "WR",
+     "share": 0.11009935700425902,
+     "p": 0.06043112938678036,
+     "status": ""
+    },
+    {
+     "name": "Courtland Sutton",
+     "team": "DEN",
+     "pos": "WR",
+     "share": 0.09472289376644395,
+     "p": 0.051991324970851495,
+     "status": ""
+    }
+   ],
+   "team_top": {
+    "NE": [
+     {
+      "name": "Rhamondre Stevenson",
+      "share": 0.28397407225452925
+     },
+     {
+      "name": "Hunter Henry",
+      "share": 0.12518725642965162
+     },
+     {
+      "name": "Romeo Doubs",
+      "share": 0.11947894186608023
+     }
+    ],
+    "DEN": [
+     {
+      "name": "Jonah Coleman",
+      "share": 0.2178497569592151
+     },
+     {
+      "name": "RJ Harvey",
+      "share": 0.14587577675037589
+     },
+     {
+      "name": "Pat Bryant",
+      "share": 0.11609409299391937
+     }
+    ]
+   },
+   "excluded": [
+    {
+     "team": "NE",
+     "player": "Reggie Gilliam",
+     "pos": "RB",
+     "reason": "depth chart RB7 (top 3 only); roster: reserve list (R01)"
+    },
+    {
+     "team": "NE",
+     "player": "Ryan Miller",
+     "pos": "WR",
+     "reason": "not on NE depth chart at WR; roster: practice squad (P06)"
+    },
+    {
+     "team": "NE",
+     "player": "TreVeyon Henderson",
+     "pos": "RB",
+     "reason": "injury report: Injured Reserve; depth chart RB4 (top 3 only)"
+    },
+    {
+     "team": "NE",
+     "player": "Terrell Jennings",
+     "pos": "RB",
+     "reason": "not on NE depth chart at RB; roster: practice squad (P01)"
+    },
+    {
+     "team": "NE",
+     "player": "A.J. Brown",
+     "pos": "WR",
+     "reason": "depth chart WR6 (top 5 only); roster: reserve list (R01)"
+    },
+    {
+     "team": "NE",
+     "player": "Jack Westover",
+     "pos": "TE",
+     "reason": "depth chart RB6 (top 3 only)"
+    },
+    {
+     "team": "DEN",
+     "player": "Adam Prentice",
+     "pos": "RB",
+     "reason": "depth chart RB4 (top 3 only)"
+    },
+    {
+     "team": "DEN",
+     "player": "Lil'Jordan Humphrey",
+     "pos": "WR",
+     "reason": "not on DEN depth chart at WR; roster: practice squad (P07)"
+    },
+    {
+     "team": "DEN",
+     "player": "Lucas Krull",
+     "pos": "TE",
+     "reason": "not on DEN depth chart at TE; roster: practice squad (P07)"
+    }
+   ],
+   "vacancy": [],
+   "either": {
+    "top_pairs": [
+     {
+      "pair": "Jonah Coleman or Rhamondre Stevenson (Q)",
+      "teams": "DEN/NE",
+      "p": 0.23068175577586864,
+      "fair": "+333",
+      "take_at": "+420",
+      "status": "Q"
+     },
+     {
+      "pair": "Jonah Coleman or RJ Harvey",
+      "teams": "DEN",
+      "p": 0.19964099143675978,
+      "fair": "+401",
+      "take_at": "+501",
+      "status": ""
+     },
+     {
+      "pair": "Rhamondre Stevenson (Q) or RJ Harvey",
+      "teams": "NE/DEN",
+      "p": 0.1911768119793878,
+      "fair": "+423",
+      "take_at": "+528",
+      "status": "Q"
+     }
+    ],
+    "same_team": {
+     "DEN": {
+      "pair": "Jonah Coleman or RJ Harvey",
+      "teams": "DEN",
+      "p": 0.19964099143675978,
+      "fair": "+401",
+      "take_at": "+501",
+      "status": ""
+     },
+     "NE": {
+      "pair": "Rhamondre Stevenson (Q) or Hunter Henry",
+      "teams": "NE",
+      "p": 0.16009003579375947,
+      "fair": "+525",
+      "take_at": "+650",
+      "status": "Q"
+     }
+    }
+   }
+  },
+  {
+   "game": "HOU @ GB",
+   "kickoff": "Monday 2027-01-04 20:15",
+   "spread_line": "3.5",
+   "total_line": "43.5",
+   "p_home": 0.5382181383961704,
+   "p_away": 0.4153319424274044,
+   "p_non": 0.04360138741535406,
+   "p_none": 0.0028485317610712126,
+   "p_home_recv": 0.4656712781950886,
+   "top": [
+    {
+     "name": "Josh Jacobs",
+     "team": "GB",
+     "pos": "RB",
+     "share": 0.2790509853069575,
+     "p": 0.15019030182952775,
+     "status": ""
+    },
+    {
+     "name": "Woody Marks",
+     "team": "HOU",
+     "pos": "RB",
+     "share": 0.22592511150556702,
+     "p": 0.09383391540473508,
+     "status": "Questionable"
+    },
+    {
+     "name": "Christian Watson",
+     "team": "GB",
+     "pos": "WR",
+     "share": 0.15883484008069912,
+     "p": 0.08548779194068731,
+     "status": ""
+    },
+    {
+     "name": "Matthew Golden",
+     "team": "GB",
+     "pos": "WR",
+     "share": 0.1493610817883434,
+     "p": 0.08038884338896034,
+     "status": ""
+    },
+    {
+     "name": "Nico Collins",
+     "team": "HOU",
+     "pos": "WR",
+     "share": 0.184007967123118,
+     "p": 0.07642438640736257,
+     "status": ""
+    },
+    {
+     "name": "MarShawn Lloyd",
+     "team": "GB",
+     "pos": "RB",
+     "share": 0.10673055573185691,
+     "p": 0.05744432101598874,
+     "status": ""
+    }
+   ],
+   "team_top": {
+    "GB": [
+     {
+      "name": "Josh Jacobs",
+      "share": 0.2790509853069575
+     },
+     {
+      "name": "Christian Watson",
+      "share": 0.15883484008069912
+     },
+     {
+      "name": "Matthew Golden",
+      "share": 0.1493610817883434
+     }
+    ],
+    "HOU": [
+     {
+      "name": "Woody Marks",
+      "share": 0.22592511150556702
+     },
+     {
+      "name": "Nico Collins",
+      "share": 0.184007967123118
+     },
+     {
+      "name": "Marvin Harrison Jr.",
+      "share": 0.12542400316151306
+     }
+    ]
+   },
+   "excluded": [
+    {
+     "team": "GB",
+     "player": "Tucker Kraft",
+     "pos": "TE",
+     "reason": "depth chart TE4 (top 3 only); roster: reserve list (R01)"
+    },
+    {
+     "team": "GB",
+     "player": "J. Michael Sturdivant",
+     "pos": "WR",
+     "reason": "depth chart WR6 (top 5 only)"
+    },
+    {
+     "team": "GB",
+     "player": "Kaleb Johnson",
+     "pos": "RB",
+     "reason": "depth chart RB4 (top 3 only); roster: inactive (roster)"
+    },
+    {
+     "team": "GB",
+     "player": "Drake Dabney",
+     "pos": "TE",
+     "reason": "not on GB depth chart at TE; roster: practice squad (P01)"
+    },
+    {
+     "team": "GB",
+     "player": "Luke Musgrave",
+     "pos": "TE",
+     "reason": "depth chart TE5 (top 3 only); roster: reserve list (R04)"
+    },
+    {
+     "team": "GB",
+     "player": "Jayden Reed",
+     "pos": "WR",
+     "reason": "depth chart WR7 (top 5 only); roster: reserve list (R01)"
+    },
+    {
+     "team": "GB",
+     "player": "Josh Whyle",
+     "pos": "TE",
+     "reason": "depth chart TE6 (top 3 only); roster: reserve list (R01)"
+    },
+    {
+     "team": "HOU",
+     "player": "Dare Ogunbowale",
+     "pos": "RB",
+     "reason": "not on HOU depth chart at RB; roster: traded"
+    },
+    {
+     "team": "HOU",
+     "player": "Cade Stover",
+     "pos": "TE",
+     "reason": "depth chart TE4 (top 3 only)"
+    },
+    {
+     "team": "HOU",
+     "player": "Marlin Klein",
+     "pos": "TE",
+     "reason": "roster: inactive (roster)"
+    },
+    {
+     "team": "HOU",
+     "player": "Jaylin Noel",
+     "pos": "WR",
+     "reason": "depth chart WR8 (top 5 only); roster: reserve list (R01)"
+    },
+    {
+     "team": "HOU",
+     "player": "Jayden Higgins",
+     "pos": "WR",
+     "reason": "depth chart WR7 (top 5 only); roster: reserve list (R01)"
+    },
+    {
+     "team": "HOU",
+     "player": "Tank Dell",
+     "pos": "WR",
+     "reason": "roster: inactive (roster)"
+    },
+    {
+     "team": "HOU",
+     "player": "British Brooks",
+     "pos": "RB",
+     "reason": "roster: reserve list (R01)"
+    },
+    {
+     "team": "HOU",
+     "player": "Lewis Bond",
+     "pos": "WR",
+     "reason": "not on HOU depth chart at WR; roster: practice squad (P01)"
+    },
+    {
+     "team": "HOU",
+     "player": "Brevin Jordan",
+     "pos": "TE",
+     "reason": "depth chart TE5 (top 3 only)"
+    },
+    {
+     "team": "HOU",
+     "player": "Jawhar Jordan",
+     "pos": "RB",
+     "reason": "not on HOU depth chart at RB; roster: practice squad (P01)"
+    },
+    {
+     "team": "HOU",
+     "player": "David Montgomery",
+     "pos": "RB",
+     "reason": "depth chart RB4 (top 3 only); roster: reserve list (R01)"
+    },
+    {
+     "team": "HOU",
+     "player": "Josh Kelly",
+     "pos": "WR",
+     "reason": "not on HOU depth chart at WR; roster: practice squad (P01)"
+    }
+   ],
+   "vacancy": [],
+   "either": {
+    "top_pairs": [
+     {
+      "pair": "Josh Jacobs or Woody Marks (Q)",
+      "teams": "GB/HOU",
+      "p": 0.24402421723426282,
+      "fair": "+310",
+      "take_at": "+392",
+      "status": "Q"
+     },
+     {
+      "pair": "Josh Jacobs or Christian Watson",
+      "teams": "GB",
+      "p": 0.23567809377021506,
+      "fair": "+324",
+      "take_at": "+409",
+      "status": ""
+     },
+     {
+      "pair": "Josh Jacobs or Matthew Golden",
+      "teams": "GB",
+      "p": 0.2305791452184881,
+      "fair": "+334",
+      "take_at": "+420",
+      "status": ""
+     }
+    ],
+    "same_team": {
+     "GB": {
+      "pair": "Josh Jacobs or Christian Watson",
+      "teams": "GB",
+      "p": 0.23567809377021506,
+      "fair": "+324",
+      "take_at": "+409",
+      "status": ""
+     },
+     "HOU": {
+      "pair": "Woody Marks (Q) or Nico Collins",
+      "teams": "HOU",
+      "p": 0.17025830181209767,
+      "fair": "+487",
+      "take_at": "+605",
+      "status": "Q"
+     }
+    }
+   }
+  }
+ ]
+}
