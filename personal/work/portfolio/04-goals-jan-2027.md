@@ -42,3 +42,6 @@ Log which items were missing, per trainer.
 - Mario does the final check and sees the trainee's completion date. A trainee on Mario's list = trainee did their part, trainer did not.
 - Log per case: trainer, trainee, trainee certified date, trainee computer completion date (from Mario), date Mario flagged it, date trainer says they did it.
 - Days late = trainer-reported date (or Mario's flag date if still open) minus trainee certified date. 0-1 = OK, 2+ = violation (red).
+### Hours vs schedule (Tim 12/31, brainstorm, still tabled)
+- Tracker must accurately count hours and MISSED hours based on the schedule.
+- Open questions for Tim: whose hours (trainee training hours, trainer hours, or both); where the schedule comes from (typed in, imported, fixed shifts); what counts as missed (absent day, late/early out, partial); does a trainee need a set number of hours before certification; roll up by month/year like the other analytics.
