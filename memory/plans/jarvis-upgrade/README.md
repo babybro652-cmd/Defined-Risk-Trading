@@ -57,3 +57,4 @@ Do not activate any of this until Tim says to build.
 
 ## Connectors and apps research (1/1/27)
 - Brain (learning + memory, lead section), connectors, apps, mini PC software, starter stack ($29/mo) and Tim's decisions: `research/ai-company/connectors-apps-2027-01.md`
+- Questions for Tim: memory/plans/jarvis-upgrade/questions-for-tim.md (1/1/27, 41 questions). Tim 1/1: still do not build.
