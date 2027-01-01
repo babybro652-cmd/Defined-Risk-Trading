@@ -55,6 +55,8 @@ Background: memory/plans/jarvis-upgrade/README.md and research/ai-company/connec
 
 - AI glasses for POV video (detailing, lifestyle; trades stay screen-recorded): Ray-Ban Meta Gen 2 (~$284-379, pick), Oakley Meta Vanguard (~$424-499, sweat/water) or skip? Clips sync to the phone, then the mini PC/Drive for Atlas to edit. (Researched 1/1/27; recheck prices.) A:
 
+- Later option: Claude in your glasses (Even Realities G2, no camera; community apps plus its Terminal Mode, needs the mini PC running a helper). No glasses connect to Claude officially (checked 1/1/27). Want this after the mini PC? A:
+
 ## 7. Trading and safety
 36. Keep NinjaTrader/Tradovate (Lucid accounts) off-limits to AI, read-only or none? (Advice: none.) A:
 37. OK for the trading agent to use the TradingView connector (charts, indicators, alerts, no orders)? A:
