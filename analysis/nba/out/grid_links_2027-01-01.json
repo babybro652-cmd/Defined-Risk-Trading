@@ -1,0 +1,1022 @@
+[
+ {
+  "n": 1,
+  "set": "Early 2-legs",
+  "legs": [
+   "Victor Wembanyama",
+   "Jalen Duren"
+  ],
+  "p": 0.03887,
+  "fair": "+2473",
+  "take": "+2988",
+  "fd_legs": [
+   "+310",
+   "+600"
+  ],
+  "fd_product": "+2770",
+  "vs_take": "SHORT",
+  "link": "https://www.gambly.com/deeplink/odds/2/31892731483,31891784798/_,_?utm_campaign=timwilliams",
+  "status": "full_support"
+ },
+ {
+  "n": 2,
+  "set": "Early 2-legs",
+  "legs": [
+   "Victor Wembanyama",
+   "Desmond Bane"
+  ],
+  "p": 0.03267,
+  "fair": "+2961",
+  "take": "+3574",
+  "fd_legs": [
+   "+310",
+   "+500"
+  ],
+  "fd_product": "+2360",
+  "vs_take": "SHORT",
+  "link": "https://www.gambly.com/deeplink/odds/2/31892731483,31891598502/_,_?utm_campaign=timwilliams",
+  "status": "full_support"
+ },
+ {
+  "n": 3,
+  "set": "Early 2-legs",
+  "legs": [
+   "Devin Vassell",
+   "Jalen Duren"
+  ],
+  "p": 0.0188,
+  "fair": "+5220",
+  "take": "+6284",
+  "fd_legs": [
+   "+600",
+   "+600"
+  ],
+  "fd_product": "+4800",
+  "vs_take": "SHORT",
+  "link": "https://www.gambly.com/deeplink/odds/2/31892731475,31891784798/_,_?utm_campaign=timwilliams",
+  "status": "full_support"
+ },
+ {
+  "n": 4,
+  "set": "Early 2-legs",
+  "legs": [
+   "Devin Vassell",
+   "Desmond Bane"
+  ],
+  "p": 0.0158,
+  "fair": "+6230",
+  "take": "+7496",
+  "fd_legs": [
+   "+600",
+   "+500"
+  ],
+  "fd_product": "+4100",
+  "vs_take": "SHORT",
+  "link": "https://www.gambly.com/deeplink/odds/2/31892731475,31891598502/_,_?utm_campaign=timwilliams",
+  "status": "full_support"
+ },
+ {
+  "n": 5,
+  "set": "Early 2-legs",
+  "legs": [
+   "Victor Wembanyama",
+   "Collin Murray-Boyles"
+  ],
+  "p": 0.03879,
+  "fair": "+2478",
+  "take": "+2994",
+  "fd_legs": [
+   "+310",
+   "+600"
+  ],
+  "fd_product": "+2770",
+  "vs_take": "SHORT",
+  "link": "https://www.gambly.com/deeplink/odds/2/31892731483,31895180536/_,_?utm_campaign=timwilliams",
+  "status": "full_support"
+ },
+ {
+  "n": 6,
+  "set": "Early 2-legs",
+  "legs": [
+   "Victor Wembanyama",
+   "Jakob Poeltl"
+  ],
+  "p": 0.03287,
+  "fair": "+2942",
+  "take": "+3551",
+  "fd_legs": [
+   "+310",
+   "+700"
+  ],
+  "fd_product": "+3180",
+  "vs_take": "SHORT",
+  "link": "https://www.gambly.com/deeplink/odds/2/31892731483,31895180551/_,_?utm_campaign=timwilliams",
+  "status": "full_support"
+ },
+ {
+  "n": 7,
+  "set": "Early 2-legs",
+  "legs": [
+   "Devin Vassell",
+   "Collin Murray-Boyles"
+  ],
+  "p": 0.01876,
+  "fair": "+5231",
+  "take": "+6297",
+  "fd_legs": [
+   "+600",
+   "+600"
+  ],
+  "fd_product": "+4800",
+  "vs_take": "SHORT",
+  "link": "https://www.gambly.com/deeplink/odds/2/31892731475,31895180536/_,_?utm_campaign=timwilliams",
+  "status": "full_support"
+ },
+ {
+  "n": 8,
+  "set": "Early 2-legs",
+  "legs": [
+   "Devin Vassell",
+   "Jakob Poeltl"
+  ],
+  "p": 0.0159,
+  "fair": "+6191",
+  "take": "+7449",
+  "fd_legs": [
+   "+600",
+   "+700"
+  ],
+  "fd_product": "+5500",
+  "vs_take": "SHORT",
+  "link": "https://www.gambly.com/deeplink/odds/2/31892731475,31895180551/_,_?utm_campaign=timwilliams",
+  "status": "full_support"
+ },
+ {
+  "n": 9,
+  "set": "Early 2-legs",
+  "legs": [
+   "Jalen Duren",
+   "Collin Murray-Boyles"
+  ],
+  "p": 0.02297,
+  "fair": "+4254",
+  "take": "+5125",
+  "fd_legs": [
+   "+600",
+   "+600"
+  ],
+  "fd_product": "+4800",
+  "vs_take": "SHORT",
+  "link": "https://www.gambly.com/deeplink/odds/2/31891784798,31895180536/_,_?utm_campaign=timwilliams",
+  "status": "full_support"
+ },
+ {
+  "n": 10,
+  "set": "Early 2-legs",
+  "legs": [
+   "Jalen Duren",
+   "Jakob Poeltl"
+  ],
+  "p": 0.01946,
+  "fair": "+5038",
+  "take": "+6066",
+  "fd_legs": [
+   "+600",
+   "+700"
+  ],
+  "fd_product": "+5500",
+  "vs_take": "SHORT",
+  "link": "https://www.gambly.com/deeplink/odds/2/31891784798,31895180551/_,_?utm_campaign=timwilliams",
+  "status": "full_support"
+ },
+ {
+  "n": 11,
+  "set": "Early 2-legs",
+  "legs": [
+   "Desmond Bane",
+   "Collin Murray-Boyles"
+  ],
+  "p": 0.0193,
+  "fair": "+5080",
+  "take": "+6116",
+  "fd_legs": [
+   "+500",
+   "+600"
+  ],
+  "fd_product": "+4100",
+  "vs_take": "SHORT",
+  "link": "https://www.gambly.com/deeplink/odds/2/31891598502,31895180536/_,_?utm_campaign=timwilliams",
+  "status": "full_support"
+ },
+ {
+  "n": 12,
+  "set": "Early 2-legs",
+  "legs": [
+   "Desmond Bane",
+   "Jakob Poeltl"
+  ],
+  "p": 0.01636,
+  "fair": "+6013",
+  "take": "+7236",
+  "fd_legs": [
+   "+500",
+   "+700"
+  ],
+  "fd_product": "+4700",
+  "vs_take": "SHORT",
+  "link": "https://www.gambly.com/deeplink/odds/2/31891598502,31895180551/_,_?utm_campaign=timwilliams",
+  "status": "full_support"
+ },
+ {
+  "n": 13,
+  "set": "Early 3-legs",
+  "legs": [
+   "Victor Wembanyama",
+   "Jalen Duren",
+   "Collin Murray-Boyles"
+  ],
+  "p": 0.00588,
+  "fair": "+16895",
+  "take": "+20293",
+  "fd_legs": [
+   "+310",
+   "+600",
+   "+600"
+  ],
+  "fd_product": "+19990",
+  "vs_take": "SHORT",
+  "link": "https://www.gambly.com/deeplink/odds/2/31892731483,31891784798,31895180536/_,_,_?utm_campaign=timwilliams",
+  "status": "full_support"
+ },
+ {
+  "n": 14,
+  "set": "Early 3-legs",
+  "legs": [
+   "Victor Wembanyama",
+   "Jalen Duren",
+   "Jakob Poeltl"
+  ],
+  "p": 0.00499,
+  "fair": "+19954",
+  "take": "+23965",
+  "fd_legs": [
+   "+310",
+   "+600",
+   "+700"
+  ],
+  "fd_product": "+22860",
+  "vs_take": "SHORT",
+  "link": "https://www.gambly.com/deeplink/odds/2/31892731483,31891784798,31895180551/_,_,_?utm_campaign=timwilliams",
+  "status": "full_support"
+ },
+ {
+  "n": 15,
+  "set": "Early 3-legs",
+  "legs": [
+   "Victor Wembanyama",
+   "Desmond Bane",
+   "Collin Murray-Boyles"
+  ],
+  "p": 0.00495,
+  "fair": "+20120",
+  "take": "+24164",
+  "fd_legs": [
+   "+310",
+   "+500",
+   "+600"
+  ],
+  "fd_product": "+17120",
+  "vs_take": "SHORT",
+  "link": "https://www.gambly.com/deeplink/odds/2/31892731483,31891598502,31895180536/_,_,_?utm_campaign=timwilliams",
+  "status": "full_support"
+ },
+ {
+  "n": 16,
+  "set": "Early 3-legs",
+  "legs": [
+   "Victor Wembanyama",
+   "Desmond Bane",
+   "Jakob Poeltl"
+  ],
+  "p": 0.00419,
+  "fair": "+23761",
+  "take": "+28533",
+  "fd_legs": [
+   "+310",
+   "+500",
+   "+700"
+  ],
+  "fd_product": "+19580",
+  "vs_take": "SHORT",
+  "link": "https://www.gambly.com/deeplink/odds/2/31892731483,31891598502,31895180551/_,_,_?utm_campaign=timwilliams",
+  "status": "full_support"
+ },
+ {
+  "n": 17,
+  "set": "Early 3-legs",
+  "legs": [
+   "Devin Vassell",
+   "Jalen Duren",
+   "Collin Murray-Boyles"
+  ],
+  "p": 0.00285,
+  "fair": "+35041",
+  "take": "+42070",
+  "fd_legs": [
+   "+600",
+   "+600",
+   "+600"
+  ],
+  "fd_product": "+34200",
+  "vs_take": "SHORT",
+  "link": "https://www.gambly.com/deeplink/odds/2/31892731475,31891784798,31895180536/_,_,_?utm_campaign=timwilliams",
+  "status": "full_support"
+ },
+ {
+  "n": 18,
+  "set": "Early 3-legs",
+  "legs": [
+   "Devin Vassell",
+   "Jalen Duren",
+   "Jakob Poeltl"
+  ],
+  "p": 0.00241,
+  "fair": "+41368",
+  "take": "+49662",
+  "fd_legs": [
+   "+600",
+   "+600",
+   "+700"
+  ],
+  "fd_product": "+39100",
+  "vs_take": "SHORT",
+  "link": "https://www.gambly.com/deeplink/odds/2/31892731475,31891784798,31895180551/_,_,_?utm_campaign=timwilliams",
+  "status": "full_support"
+ },
+ {
+  "n": 19,
+  "set": "Early 3-legs",
+  "legs": [
+   "Devin Vassell",
+   "Desmond Bane",
+   "Collin Murray-Boyles"
+  ],
+  "p": 0.00239,
+  "fair": "+41711",
+  "take": "+50073",
+  "fd_legs": [
+   "+600",
+   "+500",
+   "+600"
+  ],
+  "fd_product": "+29300",
+  "vs_take": "SHORT",
+  "link": "https://www.gambly.com/deeplink/odds/2/31892731475,31891598502,31895180536/_,_,_?utm_campaign=timwilliams",
+  "status": "full_support"
+ },
+ {
+  "n": 20,
+  "set": "Early 3-legs",
+  "legs": [
+   "Devin Vassell",
+   "Desmond Bane",
+   "Jakob Poeltl"
+  ],
+  "p": 0.00203,
+  "fair": "+49239",
+  "take": "+59107",
+  "fd_legs": [
+   "+600",
+   "+500",
+   "+700"
+  ],
+  "fd_product": "+33500",
+  "vs_take": "SHORT",
+  "link": "https://www.gambly.com/deeplink/odds/2/31892731475,31891598502,31895180551/_,_,_?utm_campaign=timwilliams",
+  "status": "full_support"
+ },
+ {
+  "n": 21,
+  "set": "Late 2-legs",
+  "legs": [
+   "Kel'el Ware",
+   "Alperen Sengun"
+  ],
+  "p": 0.02372,
+  "fair": "+4115",
+  "take": "+4959",
+  "fd_legs": [
+   "+800",
+   "+430"
+  ],
+  "fd_product": "+4670",
+  "vs_take": "SHORT",
+  "link": "https://www.gambly.com/deeplink/odds/2/31896926180,31855124151/_,_?utm_campaign=timwilliams",
+  "status": "full_support"
+ },
+ {
+  "n": 22,
+  "set": "Late 2-legs",
+  "legs": [
+   "Kel'el Ware",
+   "Kevin Durant"
+  ],
+  "p": 0.01783,
+  "fair": "+5510",
+  "take": "+6631",
+  "fd_legs": [
+   "+800",
+   "+600"
+  ],
+  "fd_product": "+6200",
+  "vs_take": "SHORT",
+  "link": "https://www.gambly.com/deeplink/odds/2/31896926180,31855124152/_,_?utm_campaign=timwilliams",
+  "status": "full_support"
+ },
+ {
+  "n": 23,
+  "set": "Late 2-legs",
+  "legs": [
+   "Jaylen Brown",
+   "Alperen Sengun"
+  ],
+  "p": 0.02101,
+  "fair": "+4660",
+  "take": "+5612",
+  "fd_legs": [
+   "+550",
+   "+430"
+  ],
+  "fd_product": "+3345",
+  "vs_take": "SHORT",
+  "link": "https://www.gambly.com/deeplink/odds/2/31896926176,31855124151/_,_?utm_campaign=timwilliams",
+  "status": "full_support"
+ },
+ {
+  "n": 24,
+  "set": "Late 2-legs",
+  "legs": [
+   "Jaylen Brown",
+   "Kevin Durant"
+  ],
+  "p": 0.01579,
+  "fair": "+6234",
+  "take": "+7501",
+  "fd_legs": [
+   "+550",
+   "+600"
+  ],
+  "fd_product": "+4450",
+  "vs_take": "SHORT",
+  "link": "https://www.gambly.com/deeplink/odds/2/31896926176,31855124152/_,_?utm_campaign=timwilliams",
+  "status": "full_support"
+ },
+ {
+  "n": 25,
+  "set": "Late 2-legs",
+  "legs": [
+   "Kel'el Ware",
+   "Paul George"
+  ],
+  "p": 0.0231,
+  "fair": "+4228",
+  "take": "+5094",
+  "fd_legs": [
+   "+800",
+   "+600"
+  ],
+  "fd_product": "+6200",
+  "vs_take": "TAKE",
+  "link": "https://www.gambly.com/deeplink/odds/2/31896926180,31862612859/_,_?utm_campaign=timwilliams",
+  "status": "full_support"
+ },
+ {
+  "n": 26,
+  "set": "Late 2-legs",
+  "legs": [
+   "Kel'el Ware",
+   "Jaren Jackson Jr."
+  ],
+  "p": 0.02154,
+  "fair": "+4542",
+  "take": "+5471",
+  "fd_legs": [
+   "+800",
+   "+600"
+  ],
+  "fd_product": "+6200",
+  "vs_take": "TAKE",
+  "link": "https://www.gambly.com/deeplink/odds/2/31896926180,31862612862/_,_?utm_campaign=timwilliams",
+  "status": "full_support"
+ },
+ {
+  "n": 27,
+  "set": "Late 2-legs",
+  "legs": [
+   "Jaylen Brown",
+   "Paul George"
+  ],
+  "p": 0.02046,
+  "fair": "+4788",
+  "take": "+5765",
+  "fd_legs": [
+   "+550",
+   "+600"
+  ],
+  "fd_product": "+4450",
+  "vs_take": "SHORT",
+  "link": "https://www.gambly.com/deeplink/odds/2/31896926176,31862612859/_,_?utm_campaign=timwilliams",
+  "status": "full_support"
+ },
+ {
+  "n": 28,
+  "set": "Late 2-legs",
+  "legs": [
+   "Jaylen Brown",
+   "Jaren Jackson Jr."
+  ],
+  "p": 0.01908,
+  "fair": "+5142",
+  "take": "+6191",
+  "fd_legs": [
+   "+550",
+   "+600"
+  ],
+  "fd_product": "+4450",
+  "vs_take": "SHORT",
+  "link": "https://www.gambly.com/deeplink/odds/2/31896926176,31862612862/_,_?utm_campaign=timwilliams",
+  "status": "full_support"
+ },
+ {
+  "n": 29,
+  "set": "Late 2-legs",
+  "legs": [
+   "Alperen Sengun",
+   "Paul George"
+  ],
+  "p": 0.02768,
+  "fair": "+3512",
+  "take": "+4235",
+  "fd_legs": [
+   "+430",
+   "+600"
+  ],
+  "fd_product": "+3610",
+  "vs_take": "SHORT",
+  "link": "https://www.gambly.com/deeplink/odds/2/31855124151,31862612859/_,_?utm_campaign=timwilliams",
+  "status": "full_support"
+ },
+ {
+  "n": 30,
+  "set": "Late 2-legs",
+  "legs": [
+   "Alperen Sengun",
+   "Jaren Jackson Jr."
+  ],
+  "p": 0.02581,
+  "fair": "+3774",
+  "take": "+4549",
+  "fd_legs": [
+   "+430",
+   "+600"
+  ],
+  "fd_product": "+3610",
+  "vs_take": "SHORT",
+  "link": "https://www.gambly.com/deeplink/odds/2/31855124151,31862612862/_,_?utm_campaign=timwilliams",
+  "status": "full_support"
+ },
+ {
+  "n": 31,
+  "set": "Late 2-legs",
+  "legs": [
+   "Kevin Durant",
+   "Paul George"
+  ],
+  "p": 0.0208,
+  "fair": "+4707",
+  "take": "+5668",
+  "fd_legs": [
+   "+600",
+   "+600"
+  ],
+  "fd_product": "+4800",
+  "vs_take": "SHORT",
+  "link": "https://www.gambly.com/deeplink/odds/2/31855124152,31862612859/_,_?utm_campaign=timwilliams",
+  "status": "full_support"
+ },
+ {
+  "n": 32,
+  "set": "Late 2-legs",
+  "legs": [
+   "Kevin Durant",
+   "Jaren Jackson Jr."
+  ],
+  "p": 0.0194,
+  "fair": "+5055",
+  "take": "+6086",
+  "fd_legs": [
+   "+600",
+   "+600"
+  ],
+  "fd_product": "+4800",
+  "vs_take": "SHORT",
+  "link": "https://www.gambly.com/deeplink/odds/2/31855124152,31862612862/_,_?utm_campaign=timwilliams",
+  "status": "full_support"
+ },
+ {
+  "n": 33,
+  "set": "Combo 2-legs",
+  "legs": [
+   "Victor Wembanyama",
+   "Alperen Sengun"
+  ],
+  "p": 0.0432,
+  "fair": "+2215",
+  "take": "+2678",
+  "fd_legs": [
+   "+310",
+   "+430"
+  ],
+  "fd_product": "+2073",
+  "vs_take": "SHORT",
+  "link": "https://www.gambly.com/deeplink/odds/2/31892731483,31855124151/_,_?utm_campaign=timwilliams",
+  "status": "full_support"
+ },
+ {
+  "n": 34,
+  "set": "Combo 2-legs",
+  "legs": [
+   "Victor Wembanyama",
+   "Kevin Durant"
+  ],
+  "p": 0.03246,
+  "fair": "+2981",
+  "take": "+3597",
+  "fd_legs": [
+   "+310",
+   "+600"
+  ],
+  "fd_product": "+2770",
+  "vs_take": "SHORT",
+  "link": "https://www.gambly.com/deeplink/odds/2/31892731483,31855124152/_,_?utm_campaign=timwilliams",
+  "status": "full_support"
+ },
+ {
+  "n": 35,
+  "set": "Combo 2-legs",
+  "legs": [
+   "Devin Vassell",
+   "Alperen Sengun"
+  ],
+  "p": 0.02089,
+  "fair": "+4687",
+  "take": "+5645",
+  "fd_legs": [
+   "+600",
+   "+430"
+  ],
+  "fd_product": "+3610",
+  "vs_take": "SHORT",
+  "link": "https://www.gambly.com/deeplink/odds/2/31892731475,31855124151/_,_?utm_campaign=timwilliams",
+  "status": "full_support"
+ },
+ {
+  "n": 36,
+  "set": "Combo 2-legs",
+  "legs": [
+   "Devin Vassell",
+   "Kevin Durant"
+  ],
+  "p": 0.0157,
+  "fair": "+6270",
+  "take": "+7544",
+  "fd_legs": [
+   "+600",
+   "+600"
+  ],
+  "fd_product": "+4800",
+  "vs_take": "SHORT",
+  "link": "https://www.gambly.com/deeplink/odds/2/31892731475,31855124152/_,_?utm_campaign=timwilliams",
+  "status": "full_support"
+ },
+ {
+  "n": 37,
+  "set": "Combo 2-legs",
+  "legs": [
+   "Jalen Duren",
+   "Paul George"
+  ],
+  "p": 0.02491,
+  "fair": "+3915",
+  "take": "+4718",
+  "fd_legs": [
+   "+600",
+   "+600"
+  ],
+  "fd_product": "+4800",
+  "vs_take": "TAKE",
+  "link": "https://www.gambly.com/deeplink/odds/2/31891784798,31862612859/_,_?utm_campaign=timwilliams",
+  "status": "full_support"
+ },
+ {
+  "n": 38,
+  "set": "Combo 2-legs",
+  "legs": [
+   "Jalen Duren",
+   "Jaren Jackson Jr."
+  ],
+  "p": 0.02323,
+  "fair": "+4206",
+  "take": "+5067",
+  "fd_legs": [
+   "+600",
+   "+600"
+  ],
+  "fd_product": "+4800",
+  "vs_take": "SHORT",
+  "link": "https://www.gambly.com/deeplink/odds/2/31891784798,31862612862/_,_?utm_campaign=timwilliams",
+  "status": "full_support"
+ },
+ {
+  "n": 39,
+  "set": "Combo 2-legs",
+  "legs": [
+   "Desmond Bane",
+   "Paul George"
+  ],
+  "p": 0.02094,
+  "fair": "+4677",
+  "take": "+5632",
+  "fd_legs": [
+   "+500",
+   "+600"
+  ],
+  "fd_product": "+4100",
+  "vs_take": "SHORT",
+  "link": "https://www.gambly.com/deeplink/odds/2/31891598502,31862612859/_,_?utm_campaign=timwilliams",
+  "status": "full_support"
+ },
+ {
+  "n": 40,
+  "set": "Combo 2-legs",
+  "legs": [
+   "Desmond Bane",
+   "Jaren Jackson Jr."
+  ],
+  "p": 0.01952,
+  "fair": "+5023",
+  "take": "+6047",
+  "fd_legs": [
+   "+500",
+   "+600"
+  ],
+  "fd_product": "+4100",
+  "vs_take": "SHORT",
+  "link": "https://www.gambly.com/deeplink/odds/2/31891598502,31862612862/_,_?utm_campaign=timwilliams",
+  "status": "full_support"
+ },
+ {
+  "n": 41,
+  "set": "Combo 2-legs",
+  "legs": [
+   "Collin Murray-Boyles",
+   "Kel'el Ware"
+  ],
+  "p": 0.0213,
+  "fair": "+4594",
+  "take": "+5533",
+  "fd_legs": [
+   "+600",
+   "+800"
+  ],
+  "fd_product": "+6200",
+  "vs_take": "TAKE",
+  "link": "https://www.gambly.com/deeplink/odds/2/31895180536,31896926180/_,_?utm_campaign=timwilliams",
+  "status": "full_support"
+ },
+ {
+  "n": 42,
+  "set": "Combo 2-legs",
+  "legs": [
+   "Collin Murray-Boyles",
+   "Jaylen Brown"
+  ],
+  "p": 0.01886,
+  "fair": "+5201",
+  "take": "+6261",
+  "fd_legs": [
+   "+600",
+   "+550"
+  ],
+  "fd_product": "+4450",
+  "vs_take": "SHORT",
+  "link": "https://www.gambly.com/deeplink/odds/2/31895180536,31896926176/_,_?utm_campaign=timwilliams",
+  "status": "full_support"
+ },
+ {
+  "n": 43,
+  "set": "Combo 2-legs",
+  "legs": [
+   "Jakob Poeltl",
+   "Kel'el Ware"
+  ],
+  "p": 0.01805,
+  "fair": "+5440",
+  "take": "+6548",
+  "fd_legs": [
+   "+700",
+   "+800"
+  ],
+  "fd_product": "+7100",
+  "vs_take": "TAKE",
+  "link": "https://www.gambly.com/deeplink/odds/2/31895180551,31896926180/_,_?utm_campaign=timwilliams",
+  "status": "full_support"
+ },
+ {
+  "n": 44,
+  "set": "Combo 2-legs",
+  "legs": [
+   "Jakob Poeltl",
+   "Jaylen Brown"
+  ],
+  "p": 0.01599,
+  "fair": "+6155",
+  "take": "+7406",
+  "fd_legs": [
+   "+700",
+   "+550"
+  ],
+  "fd_product": "+5100",
+  "vs_take": "SHORT",
+  "link": "https://www.gambly.com/deeplink/odds/2/31895180551,31896926176/_,_?utm_campaign=timwilliams",
+  "status": "full_support"
+ },
+ {
+  "n": 45,
+  "set": "Combo 3-legs A",
+  "legs": [
+   "Victor Wembanyama",
+   "Collin Murray-Boyles",
+   "Alperen Sengun"
+  ],
+  "p": 0.00654,
+  "fair": "+15191",
+  "take": "+18249",
+  "fd_legs": [
+   "+310",
+   "+600",
+   "+430"
+  ],
+  "fd_product": "+15111",
+  "vs_take": "SHORT",
+  "link": "https://www.gambly.com/deeplink/odds/2/31892731483,31895180536,31855124151/_,_,_?utm_campaign=timwilliams",
+  "status": "full_support"
+ },
+ {
+  "n": 46,
+  "set": "Combo 3-legs A",
+  "legs": [
+   "Victor Wembanyama",
+   "Collin Murray-Boyles",
+   "Kevin Durant"
+  ],
+  "p": 0.00491,
+  "fair": "+20248",
+  "take": "+24317",
+  "fd_legs": [
+   "+310",
+   "+600",
+   "+600"
+  ],
+  "fd_product": "+19990",
+  "vs_take": "SHORT",
+  "link": "https://www.gambly.com/deeplink/odds/2/31892731483,31895180536,31855124152/_,_,_?utm_campaign=timwilliams",
+  "status": "full_support"
+ },
+ {
+  "n": 47,
+  "set": "Combo 3-legs A",
+  "legs": [
+   "Victor Wembanyama",
+   "Jakob Poeltl",
+   "Alperen Sengun"
+  ],
+  "p": 0.00554,
+  "fair": "+17944",
+  "take": "+21553",
+  "fd_legs": [
+   "+310",
+   "+700",
+   "+430"
+  ],
+  "fd_product": "+17284",
+  "vs_take": "SHORT",
+  "link": "https://www.gambly.com/deeplink/odds/2/31892731483,31895180551,31855124151/_,_,_?utm_campaign=timwilliams",
+  "status": "full_support"
+ },
+ {
+  "n": 48,
+  "set": "Combo 3-legs A",
+  "legs": [
+   "Victor Wembanyama",
+   "Jakob Poeltl",
+   "Kevin Durant"
+  ],
+  "p": 0.00416,
+  "fair": "+23911",
+  "take": "+28714",
+  "fd_legs": [
+   "+310",
+   "+700",
+   "+600"
+  ],
+  "fd_product": "+22860",
+  "vs_take": "SHORT",
+  "link": "https://www.gambly.com/deeplink/odds/2/31892731483,31895180551,31855124152/_,_,_?utm_campaign=timwilliams",
+  "status": "full_support"
+ },
+ {
+  "n": 49,
+  "set": "Combo 3-legs A",
+  "legs": [
+   "Devin Vassell",
+   "Collin Murray-Boyles",
+   "Alperen Sengun"
+  ],
+  "p": 0.00316,
+  "fair": "+31519",
+  "take": "+37843",
+  "fd_legs": [
+   "+600",
+   "+600",
+   "+430"
+  ],
+  "fd_product": "+25870",
+  "vs_take": "SHORT",
+  "link": "https://www.gambly.com/deeplink/odds/2/31892731475,31895180536,31855124151/_,_,_?utm_campaign=timwilliams",
+  "status": "full_support"
+ },
+ {
+  "n": 50,
+  "set": "Combo 3-legs A",
+  "legs": [
+   "Devin Vassell",
+   "Collin Murray-Boyles",
+   "Kevin Durant"
+  ],
+  "p": 0.00238,
+  "fair": "+41975",
+  "take": "+50390",
+  "fd_legs": [
+   "+600",
+   "+600",
+   "+600"
+  ],
+  "fd_product": "+34200",
+  "vs_take": "SHORT",
+  "link": "https://www.gambly.com/deeplink/odds/2/31892731475,31895180536,31855124152/_,_,_?utm_campaign=timwilliams",
+  "status": "full_support"
+ },
+ {
+  "n": 51,
+  "set": "Combo 3-legs A",
+  "legs": [
+   "Devin Vassell",
+   "Jakob Poeltl",
+   "Alperen Sengun"
+  ],
+  "p": 0.00268,
+  "fair": "+37212",
+  "take": "+44674",
+  "fd_legs": [
+   "+600",
+   "+700",
+   "+430"
+  ],
+  "fd_product": "+29580",
+  "vs_take": "SHORT",
+  "link": "https://www.gambly.com/deeplink/odds/2/31892731475,31895180551,31855124151/_,_,_?utm_campaign=timwilliams",
+  "status": "full_support"
+ },
+ {
+  "n": 52,
+  "set": "Combo 3-legs A",
+  "legs": [
+   "Devin Vassell",
+   "Jakob Poeltl",
+   "Kevin Durant"
+  ],
+  "p": 0.00201,
+  "fair": "+49551",
+  "take": "+59481",
+  "fd_legs": [
+   "+600",
+   "+700",
+   "+600"
+  ],
+  "fd_product": "+39100",
+  "vs_take": "SHORT",
+  "link": "https://www.gambly.com/deeplink/odds/2/31892731475,31895180551,31855124152/_,_,_?utm_campaign=timwilliams",
+  "status": "full_support"
+ }
+]
