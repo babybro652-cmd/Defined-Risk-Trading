@@ -143,3 +143,18 @@ NBA total $46 (23 bets; budget $20/day; Tim's choice). FD balance after: $9.41.
 - Cross bets placed 3:00-3:09 PM, $0.10 each (seen open 3:36): Bane+Giannis +3322, Bane+Bam +3440, Burries+Bane+Bam +24680, Burries+McDaniels +6200, Burries+LaMelo +4450, Mobley+Bane+McDaniels +32300, Mobley+Bane+LaMelo +23300, Burries+Klay+Reaves +41337 (screenshot cut off below this). FD balance $47.84 at 3:36.
 - ~3:45 PM placed at $1 each (Tim): Reaves straight +550; Wolves 2-legs LaMelo/McDaniels x Bam/Giannis/Klay/Luka/Reaves/LaRavia (12); Heat x Lakers 2-legs Klay+Luka, Klay+Reaves, Klay+LaRavia, Bam+LaRavia, Giannis+LaRavia (5). 18 bets, $18. FD balance before ~$47.84, after ~$29.84.
 - ~7:55 PM placed (Tim): team first basket 3-legs at $1 each: Bam+Luka+Towns, Bam+Fears+Towns, Bam+Luka+Booker, Giannis+Fears+Brunson ($4). Team FB straights/2-legs/team-to-score-first NOT placed.
+### 12/31 graded 1/1 (ESPN play-by-play + box scores; first points incl FT; team FB = player's team first FG)
+- First points: Diabate (SA@CHA), Burries FT (MIL@ATL), Mobley (LAC@CLE), Bane (ORL@IND), Cam Johnson FT (DEN@MIN), Sabonis (BKN@SAC), Jalen Green (LAL@NO), Giannis 18-ft jumper 11:44 (MIA@OKC), Dadiet layup 11:28 (NY@PHX).
+- Team first FG: MIA Giannis, OKC SGA, LAL LaRavia (3 at 9:51; Luka and Reaves missed), NO Jalen Green, NY Dadiet, PHX Booker.
+- Straights (18): W Burries +600 $2 ($14.00 back), Mobley +480 $2 ($11.60), Bane +490 $2 ($11.80), Giannis +490 $2 x2 ($23.60). L Wemby, Vassell, Bam x2, McDaniels, J. Allen, Luka, LaMelo, Klay, Suggs, LaRavia, Ware ($2 each), Reaves $1.
+- 12:19 2-legs 6 x $2: all L (SA leg).
+- 3 PM cross slips $0.10 (8 seen): Bane+Giannis +3322 W ($3.42 back). L: Bane+Bam, Burries+Bane+Bam, Burries+McDaniels, Burries+LaMelo, Mobley+Bane+McDaniels, Mobley+Bane+LaMelo, Burries+Klay+Reaves. Any slips below the screenshot cut-off: not known.
+- 3:45 PM $1 (18): Reaves straight L (above), Wolves 2-legs 12 L (MIN leg), Heat x Lakers 2-legs Klay+Luka, Klay+Reaves, Klay+LaRavia, Bam+LaRavia, Giannis+LaRavia 5 L (LAL leg).
+- 7:55 PM team FB 3-legs $1 (4): Bam+Luka+Towns, Bam+Fears+Towns, Bam+Luka+Booker, Giannis+Fears+Brunson all L (Bam, Luka, Fears, Towns, Brunson all missed; Giannis and Booker hit).
+- Group A (12 slips: 8 three-legs + 4 two-legs) all L (Luka/Reaves leg). Group C (8) all L (SA leg). Stake unconfirmed. Group B (8) placement unconfirmed; all would be L (Allen, Suggs, LaMelo, McDaniels).
+- Known stakes: 53 bets, 6-47, staked $68.80, returned $64.42, net -$4.38. Plus Group A + C: 20 slips, 0-20, stake unconfirmed (at $0.10 each net -$6.38; at $1 each -$24.38).
+- Expected FD balance if nothing else moved: about $52.86 ($29.84 after 3:45 - $4 team FB + $23.60 Giannis + $3.42 Bane+Giannis). Tim's real balance backs out the A/C stake.
+- NFL BAL@CIN (CIN 37-30): nothing placed in nfl_track or here. Model note: Ja'Marr Chase first TD (our #1, FD +450) hit; Henry anytime hit.
+- CBB 12/31: not placed (plan only). Model picks 1-9 incl conditionals (JMU -2.5 W 96-93; MARQ +2.5, Elon -5.5, BELL -4.5, EIU +4.5, EIU ML, USI +8.5, APP -8.5, KENN +1.5, KENN ML L). Graded in cbb_track.
+- Underdog Champions pick 3: Dejounte Murray 3PM U1.5 DID NOT PLAY (illness, ESPN). Pick should void; streak stays 2 of 2 (JJJ + Sheppard, ~575x). Tim: check the app for a new pick 3 (deadline Jan 10 12:52 AM).
+- Lesson: the money came from straights on our #2 picks (Burries, Mobley, Bane, Giannis); 60+ parlays returned $3.42 because one shared leg (LAL, SA, MIN) sank each whole group.
