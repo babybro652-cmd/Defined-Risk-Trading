@@ -131,6 +131,14 @@
    "note": "95 starts"
   },
   {
+   "player": "Darius Garland",
+   "team": "LAC",
+   "game": "LAC @ CLE",
+   "market": "3+ threes",
+   "p": 0.457,
+   "note": "71 starts"
+  },
+  {
    "player": "Brandon Ingram",
    "team": "LAC",
    "game": "LAC @ CLE",
@@ -379,12 +387,12 @@
    "note": "61 starts"
   },
   {
-   "player": "De'Andre Hunter",
+   "player": "Keegan Murray",
    "team": "SAC",
    "game": "BKN @ SAC",
    "market": "3+ threes",
-   "p": 0.33,
-   "note": "54 starts"
+   "p": 0.119,
+   "note": "37 starts"
   },
   {
    "player": "Luka Doncic",
@@ -419,14 +427,6 @@
    "note": "70 starts"
   },
   {
-   "player": "Walker Kessler",
-   "team": "LAL",
-   "game": "LAL @ NO",
-   "market": "3+ threes",
-   "p": 0.01,
-   "note": "37 starts"
-  },
-  {
    "player": "Jeremiah Fears",
    "team": "NO",
    "game": "LAL @ NO",
@@ -443,12 +443,12 @@
    "note": "57 starts"
   },
   {
-   "player": "Michael Porter Jr.",
+   "player": "Saddiq Bey",
    "team": "NO",
    "game": "LAL @ NO",
    "market": "3+ threes",
-   "p": 0.641,
-   "note": "83 starts"
+   "p": 0.432,
+   "note": "72 starts"
   },
   {
    "player": "Davion Mitchell",
@@ -537,14 +537,6 @@
    "market": "3+ threes",
    "p": 0.253,
    "note": "116 starts"
-  },
-  {
-   "player": "OG Anunoby",
-   "team": "NY",
-   "game": "NY @ PHX",
-   "market": "3+ threes",
-   "p": 0.369,
-   "note": "95 starts"
   },
   {
    "player": "Karl-Anthony Towns",
