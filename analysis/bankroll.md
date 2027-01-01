@@ -169,3 +169,4 @@ NBA total $46 (23 bets; budget $20/day; Tim's choice). FD balance after: $9.41.
 - 1:22 PM: Vassell first basket +650, $5, pays $37.50. SA@WSH.
 - FD balance after: $32.84.
 - ~4:50 PM: Tim placed ALL Spurs combos at $0.50 (FD): #1-8 (Early 2), #13-20 (Early 3), #33-36 (Combo 2), #45-52 (Combo 3A) = 28 x $0.50 = $14. Links: analysis/nba/out/grid_links_2027-01-01.md. Not yet placed: #9-12, #21-32, #37-44 (24 combos, $12).
+- 6:25 PM halftime check (ESPN): SA@WSH first basket = AJ Dybantsa (WSH) 8-ft floater at 11:26 Q1. SA won the tip (Vassell possession), Vassell missed the first shot. Wemby $10 L (Bet Reset Token should return a bonus bet), Vassell $5 L, all 28 Spurs parlays L (-$14). SA total -$29 cash. Dybantsa was our WSH #2 (9.1%). Leftover combos (no SA legs) unaffected.
