@@ -54,3 +54,6 @@ Do not activate any of this until Tim says to build.
 - Sections sketched 12/31: greeting line; trading (eval balance, % to target, room before consistency target rises, cushion over loss line); money (paycheck vs bills due, next bills); bets (yesterday's net, Underdog streak, tonight's plan); content (today's posts, last post views); top 3 to-dos; next calendar item. Optional "Play briefing" audio.
 - Tim did NOT like the plain text-box look of the first sketch. Style still to pick: (1) Tony Stark dark/glowing, (2) clean phone cards, (3) TradingView dark, or a screenshot he likes.
 - Note: CLAUDE.md says no dashboard (removed 9/30); building this needs Tim's go and a CLAUDE.md update.
+
+## Connectors and apps research (1/1/27)
+- Brain (learning + memory, lead section), connectors, apps, mini PC software, starter stack ($29/mo) and Tim's decisions: `research/ai-company/connectors-apps-2027-01.md`
