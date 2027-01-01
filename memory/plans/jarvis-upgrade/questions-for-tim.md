@@ -53,6 +53,8 @@ Background: memory/plans/jarvis-upgrade/README.md and research/ai-company/connec
 34. Texting Atlas: Claude app only, or also a Telegram bot (free, but not end-to-end encrypted)? A:
 35. Voice: do you want to talk to Atlas out loud (spoken morning briefing)? A:
 
+- AI glasses for POV video (detailing, lifestyle; trades stay screen-recorded): Ray-Ban Meta Gen 2 (~$284-379, pick), Oakley Meta Vanguard (~$424-499, sweat/water) or skip? Clips sync to the phone, then the mini PC/Drive for Atlas to edit. (Researched 1/1/27; recheck prices.) A:
+
 ## 7. Trading and safety
 36. Keep NinjaTrader/Tradovate (Lucid accounts) off-limits to AI, read-only or none? (Advice: none.) A:
 37. OK for the trading agent to use the TradingView connector (charts, indicators, alerts, no orders)? A:
