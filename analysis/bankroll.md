@@ -162,3 +162,4 @@ NBA total $46 (23 bets; budget $20/day; Tim's choice). FD balance after: $9.41.
 - **12/31 NBA day net FINAL: -$6.98** (known -$4.38 + groups -$2.60).
 - **Pikkit (all books) 12/31, Tim screenshot 1/1 5:49 PM: 101 bets, 12-89-0, wagered $88.85, +$30.09, ROI 33.86%. Use Pikkit as the official day total.** Our FanDuel-only log said -$6.98 (about 81 bets, 6 wins), so about 20 bets and 6 wins were on other books or unlogged.
 - Balances 1/1 (Pikkit): total $96.50. FanDuel $51.93 (our estimate was $52.86), Underdog $40.89 (was $10 on 12/31), Fliff $2.14, Bet365 $0.55, PrizePicks $0.40, ParlayPlay $0.35, Sleeper $0.15, BetMGM $0.09. Pikkit shows "3 issues" (sync).
+- Underdog 12/31 WIN (Tim's own picks, not ours): 5-pick Champions entry, $2.80 bonus, 12.76x, paid $35.37. SGA U9.5 1Q pts (7), McCain O4.5 1Q pts (6), Davion Mitchell U1.5 3PM (1), Fears U5.5 ast (4), Ryan Dunn U1.5 1Q reb (1). All hit.
