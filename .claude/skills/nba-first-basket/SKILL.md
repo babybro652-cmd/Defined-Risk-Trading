@@ -13,6 +13,8 @@ Who runs what: Jarvis runs STEP 0's schedule check and the `send_later` calls; t
 (model, refresh, lessons log) and `analysis/odds/README.md` (odds feed). This skill is the run order.
 If a rule here and bets.md ever disagree, bets.md wins; fix this file.
 
+**SET TRACKING (Tim 1/1/27):** every parlay set Tim plays (Early, Late, Combo; 2-legs and 3-legs, plus any named group) gets one row per set per day in `analysis/nba/data/set_track.csv` (combos, stake, model chance any hits, status planned/placed/dropped). STEP 0 grades each set the next morning (hits, returned, net) and, after 10+ days, reports which set type does best.
+
 ## Rules (read every run)
 
 1. **OUR MODEL only.** StarTool cards, cheat sheets, TipProj, Gemini and the like are saved for comparison and
