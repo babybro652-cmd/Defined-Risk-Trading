@@ -25,7 +25,7 @@ If a rule here and bets.md ever disagree, bets.md wins; fix this file.
    ask Tim if unknown).
    Tails (Tim 12/27): bets copied from Jason ("First Basket King", @JPWVOH) or any outside picker are normal size
    ($0.50-1) and count INSIDE the daily budget. Log every Jason pick he posts (tailed or not) in
-   `analysis/nba/data/jason_picks.csv` with our rank, chance and fair price; judge him only after 50+ picks.
+   `analysis/nba/data/jason_picks.csv` with our rank, chance and fair price; judge him only after 50+ picks. HellRaiser (another outside picker, first list 1/1/27) goes in `analysis/nba/data/hellraiser_picks.csv`, same columns and same 50-pick rule. Don't mix the two.
 4. **Share every Gambly link, TAKE or SHORT** (Tim 12/23). Mark TAKE/SHORT next to it, never hold one back. Every
    link tagged `?utm_campaign=timwilliams` (`unabated.tracked_link()`; `log_prices.py` does it).
 5. **Every combo gets ONE parlay link** with all legs: `analysis/odds/unabated.py` `parlay_link([line_ids], points)`.
