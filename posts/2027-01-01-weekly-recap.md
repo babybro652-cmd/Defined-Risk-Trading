@@ -36,3 +36,12 @@ TikTok 143 chars, personal 140 (before disclaimer). Comment SKOOL in IG only. No
 ## Planned time (only on Tim's go)
 Tonight Fri 1/1: FB 7:30 PM, TikTok DRT 8:00 PM, IG 8:15 PM, personal TikTok 8:45 PM ET (queue empty). Go before 5:20 PM: routine slot 5:30 PM (22:30 UTC) for all.
 Trending-audio draft flow not used this week; offered for the DRT TikTok.
+
+## Scheduled (Tim via Jarvis: "Go, leave Tuesday out", Fri 1/1 after 5:20 PM). No edits; Tuesday stays out; Monday total unanswered (not in copy). Direct TikTok post, no draft flow.
+| Time (ET) Fri 1/1 | Platform | Submission id | Schedule id | Status |
+|---|---|---|---|---|
+| 7:30 PM | Facebook 50185 / page 993318963868124 (reel) | 675b19be-4056-4fb4-9d5b-62277ccbd852 | 9605893 | scheduled, confirmed |
+| 8:00 PM | TikTok DRT 58063 (PUBLIC_TO_EVERYONE, isAiGenerated true) | acbb8ea8-a043-4bf0-9dc3-e8e87013d38c | 9605899 | scheduled, confirmed |
+| 8:15 PM | Instagram reel 68887 | de53a120-7c45-4083-9190-7b185a9d05ea | 9605901 | scheduled, confirmed |
+| 8:45 PM | TikTok personal 59764 (PUBLIC_TO_EVERYONE, isAiGenerated true) | cc348d7d-637f-49e4-84a5-8e2c7605f3c0 | 9605904 | scheduled, confirmed |
+Captions = captions.json verbatim. Blotato re-hosted copies md5-checked against 1176516f9ed7818d3f5ba950e2944674 (music version).
