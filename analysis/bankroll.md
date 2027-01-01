@@ -168,3 +168,4 @@ NBA total $46 (23 bets; budget $20/day; Tim's choice). FD balance after: $9.41.
 - 1:22 PM: Wembanyama first basket +300, $10 (Bet Reset Token / bet-back promo), pays $40.00. SA@WSH 5:10 PM.
 - 1:22 PM: Vassell first basket +650, $5, pays $37.50. SA@WSH.
 - FD balance after: $32.84.
+- ~4:50 PM: Tim placed ALL Spurs combos at $0.50 (FD): #1-8 (Early 2), #13-20 (Early 3), #33-36 (Combo 2), #45-52 (Combo 3A) = 28 x $0.50 = $14. Links: analysis/nba/out/grid_links_2027-01-01.md. Not yet placed: #9-12, #21-32, #37-44 (24 combos, $12).
