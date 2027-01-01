@@ -28,6 +28,7 @@ Newest decisions win; move finished items to Done with the date.
 - [ ] Phone widget: ON HOLD (Tim 12/16). Mockups sent (tonight's picks / bills / trading rules / daily dashboard); Jarvis recommends the daily dashboard. Build with the android-widget-builder skill when Tim says go.
 - [ ] Desk upgrade: tiered list in personal/desk-upgrade.md (buy after Verizon/Spotloan are caught up). Find the clap-on light.
 - [ ] Work: PIT TEST Documents (9 photos, 12/15, Work folder): check full-page captures later (Drive can read them as text).
+- [ ] OneMain $137.66 due 1/1: NOT paid yet (Tim 1/1).
 - [ ] TradeSyncer: start Basic trial Fri 1/1 (market closed), leader = new eval ...074, follower ...071 at 1x, cap 4, DLL $1,100 + Lockout, reverse OFF. 1-contract test trade Fri 1/2 session; stop = plain Stop with matching qty. Steps: drt/prop-copy-trading/copier-comparison.md. Cancel by day 6 if not keeping.
 - [ ] Wyoming LLC renewal (Legion Legacy Holdings, LLC) due within 60 days of 12/31 (PRIME notice). State annual report min $60; decide PRIME vs file direct at wyobiz.wyo.gov.
 - [ ] Boost Mobile credit line: payment failed, plan paused (ref 427522). Reschedule by email or 530-471-5414. (Real, not spam.)
@@ -137,6 +138,7 @@ Newest decisions win; move finished items to Done with the date.
 - 10/1 Verizon past-due paid.
 - 10/1 October rent ($675) paid.
 - 11/5 November rent paid: $850 (Tim covered $175 extra; spouse was short).
+- 1/1 January rent ($675) paid. Zip (Amazon order) $28.83 paid 1/1 after the 12/31 failed payment.
 - 9/30 Faceless channel: paused (theme-page research verified; skip paid coaching; a $0 30-day Reddit-story test is ready if revisited).
 - 9/30 support@definedrisktrading.com forwards to babybro652@gmail.com (confirmed).
 - 9/30 Install CRT Pro logging (Pine code + tracker + alert), then Entry/SL/TP1-3 added and reinstalled.
