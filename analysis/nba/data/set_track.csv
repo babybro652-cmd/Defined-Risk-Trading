@@ -1,8 +1,8 @@
 date,set,legs,combos,stake_each,total_stake,model_p_any_hit,status,hits,returned,net,notes
-2027-01-01,Early,2,12,0.10,1.20,0.23,planned,,,,SA x ORL/DET x LAC/TOR pools
-2027-01-01,Early,3,8,0.10,0.80,0.030,planned,,,,
-2027-01-01,Late,2,12,0.10,1.20,0.21,planned,,,,PHI/MIL x DAL/HOU x BOS/UTAH pools
-2027-01-01,Late,3,8,0.10,0.80,0.025,dropped,,,,Tim 1/1: dropped (weakest)
-2027-01-01,Combo,2,12,0.10,1.20,0.25,planned,,,,SA x DAL/HOU, ORL/DET x BOS/UTAH, LAC/TOR x PHI/MIL
-2027-01-01,Combo,3A,8,0.10,0.80,0.032,planned,,,,SA x LAC/TOR x DAL/HOU
-2027-01-01,Combo,3B,8,0.10,0.80,0.024,dropped,,,,Tim 1/1: dropped (weakest)
+2027-01-01,Early,2,12,0.50,6.00,0.23,planned,,,,SA x ORL/DET x LAC/TOR pools
+2027-01-01,Early,3,8,0.50,4.00,0.030,planned,,,,
+2027-01-01,Late,2,12,0.50,6.00,0.21,planned,,,,PHI/MIL x DAL/HOU x BOS/UTAH pools
+2027-01-01,Late,3,8,0.50,4.00,0.025,dropped,,,,Tim 1/1: dropped (weakest)
+2027-01-01,Combo,2,12,0.50,6.00,0.25,planned,,,,SA x DAL/HOU, ORL/DET x BOS/UTAH, LAC/TOR x PHI/MIL
+2027-01-01,Combo,3A,8,0.50,4.00,0.032,planned,,,,SA x LAC/TOR x DAL/HOU
+2027-01-01,Combo,3B,8,0.50,4.00,0.024,dropped,,,,Tim 1/1: dropped (weakest)
