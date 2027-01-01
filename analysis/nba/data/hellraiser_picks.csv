@@ -1,13 +1,13 @@
 date,game,player,team,market,fd_odds,tim_stake,tim_placed,our_game_rank,our_team_rank,our_p,our_fair,price_vs_fair,espn_first_scorer,result,fd_settlement,tim_pnl,notes
-2027-01-01,SA @ WSH,Stephon Castle,SA,First basket,+700,,No,,,,,,,,,,HellRaiser list 1/1; our ranks filled at STEP 1
-2027-01-01,SA @ WSH,Devin Vassell,SA,First basket,+700,,No,,,,,,,,,,HellRaiser list 1/1
-2027-01-01,ORL @ DET,Wendell Carter Jr.,ORL,First basket,+750,,No,,,,,,,,,,HellRaiser list 1/1
-2027-01-01,ORL @ DET,Isaiah Joe,DET,First basket,+750,,No,,,,,,,,,,HellRaiser list 1/1 (card lists Joe under DET)
-2027-01-01,LAC @ TOR,Brandon Ingram,LAC,First basket,+650,,No,,,,,,,,,,HellRaiser list 1/1
-2027-01-01,LAC @ TOR,Collin Murray-Boyles,TOR,First basket,+600,,No,,,,,,,,,,HellRaiser list 1/1
-2027-01-01,PHI @ MIL,Tyler Herro,MIL,First basket,+650,,No,,,,,,,,,,HellRaiser list 1/1
-2027-01-01,PHI @ MIL,Kel'el Ware,MIL,First basket,+750,,No,,,,,,,,,,HellRaiser list 1/1
-2027-01-01,DAL @ HOU,Alperen Sengun,HOU,First basket,+410,,No,,,,,,,,,,HellRaiser list 1/1
-2027-01-01,DAL @ HOU,Jabari Smith Jr.,HOU,First basket,+850,,No,,,,,,,,,,HellRaiser list 1/1
-2027-01-01,BOS @ UTAH,Lauri Markkanen,UTAH,First basket,+480,,No,,,,,,,,,,HellRaiser list 1/1
-2027-01-01,BOS @ UTAH,Paul George,BOS,First basket,+550,,No,,,,,,,,,,HellRaiser list 1/1
+2027-01-01,SA @ WSH,Stephon Castle,SA,First basket,+700,,No,OUT,,,,,,,,,"HellRaiser list 1/1; our ranks filled at STEP 1; OUT (rest) per ESPN 1/1, void if listed"
+2027-01-01,SA @ WSH,Devin Vassell,SA,First basket,+700,,No,2,2,0.126,+696,above fair,,,,,HellRaiser list 1/1
+2027-01-01,ORL @ DET,Wendell Carter Jr.,ORL,First basket,+750,,No,3,2,0.120,+733,above fair,,,,,HellRaiser list 1/1
+2027-01-01,ORL @ DET,Isaiah Joe,DET,First basket,+750,,No,7,3,0.089,+1017,below fair,,,,,HellRaiser list 1/1 (card lists Joe under DET)
+2027-01-01,LAC @ TOR,Brandon Ingram,LAC,First basket,+650,,No,5,2,0.102,+885,below fair,,,,,HellRaiser list 1/1
+2027-01-01,LAC @ TOR,Collin Murray-Boyles,TOR,First basket,+600,,No,1,1,0.151,+561,above fair,,,,,HellRaiser list 1/1
+2027-01-01,PHI @ MIL,Tyler Herro,MIL,First basket,+650,,No,7,3,0.100,+902,below fair,,,,,HellRaiser list 1/1
+2027-01-01,PHI @ MIL,Kel'el Ware,MIL,First basket,+750,,No,1,1,0.141,+611,past take-at,,,,,HellRaiser list 1/1
+2027-01-01,DAL @ HOU,Alperen Sengun,HOU,First basket,+410,,No,1,1,0.169,+493,below fair,,,,,HellRaiser list 1/1
+2027-01-01,DAL @ HOU,Jabari Smith Jr.,HOU,First basket,+850,,No,10,5,0.066,+1406,below fair,,,,,HellRaiser list 1/1
+2027-01-01,BOS @ UTAH,Lauri Markkanen,UTAH,First basket,+480,,No,3,2,0.124,+706,below fair,,,,,HellRaiser list 1/1
+2027-01-01,BOS @ UTAH,Paul George,BOS,First basket,+550,,No,1,1,0.164,+509,above fair,,,,,HellRaiser list 1/1

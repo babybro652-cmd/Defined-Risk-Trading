@@ -294,3 +294,21 @@ date,game,scope,team,player,pos,model_pct,fair,take_at,fd_price,first_scorer,res
 2026-12-29,HOU@LAL,game,LAL,Luka Doncic,G,21.3,+368,+462,+410,Fred VanVleet,L
 2026-12-29,HOU@LAL,team,HOU,Amen Thompson,G,19.7,+408,+510,+360,Fred VanVleet,L
 2026-12-29,HOU@LAL,team,LAL,Luka Doncic,G,37.9,+164,+217,+180,Jake LaRavia,L
+2027-01-01,SA@WSH,game,SA,Devin Vassell,G,12.6,+696,+855,+600,,
+2027-01-01,SA@WSH,team,SA,Devin Vassell,G,21.3,+369,+463,+360,,
+2027-01-01,SA@WSH,team,WSH,Will Riley,G,20.0,+400,+499,+410,,
+2027-01-01,ORL@DET,game,ORL,Desmond Bane,G,12.8,+684,+841,+500,,
+2027-01-01,ORL@DET,team,ORL,Desmond Bane,G,23.5,+325,+410,+210,,
+2027-01-01,ORL@DET,team,DET,Ausar Thompson,G,19.0,+426,+531,+350,,
+2027-01-01,LAC@TOR,game,TOR,Immanuel Quickley,G,8.1,+1142,+1391,+800,,
+2027-01-01,LAC@TOR,team,LAC,Keaton Wagler,G,18.1,+454,+564,+350,,
+2027-01-01,LAC@TOR,team,TOR,Immanuel Quickley,G,16.2,+518,+642,+390,,
+2027-01-01,PHI@MIL,game,PHI,Jaylen Brown,G,12.5,+703,+863,+550,,
+2027-01-01,PHI@MIL,team,PHI,Jaylen Brown,G,23.4,+328,+414,+280,,
+2027-01-01,PHI@MIL,team,MIL,Tyler Herro,G,22.1,+353,+444,+240,,
+2027-01-01,DAL@HOU,game,HOU,Amen Thompson,G,9.7,+932,+1138,+650,,
+2027-01-01,DAL@HOU,team,DAL,Walter Clayton Jr.,G,18.4,+442,+551,,,
+2027-01-01,DAL@HOU,team,HOU,Amen Thompson,G,19.3,+418,+522,+330,,
+2027-01-01,BOS@UTAH,game,BOS,Jordan Walsh,G,8.3,+1108,+1349,+1200,,
+2027-01-01,BOS@UTAH,team,BOS,Derrick White,G,16.6,+502,+623,+400,,
+2027-01-01,BOS@UTAH,team,UTAH,Keyonte George,G,16.7,+499,+619,+290,,

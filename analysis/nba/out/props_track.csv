@@ -1486,3 +1486,47 @@ date,sport,model,game,market,pick,line,rank,inputs,model_p,fair,take_at,book_pri
 2026-12-29,NBA,nba_team_fb,SA @ MEM,Team first basket,"#2: Cedric Coward team first basket (MEM), 8:00 PM ET (fair +335, take +422; FT counts)",,2,team_share=0.230; old=0.235; inj=-,0.2297,+335,+422,+260,,Pick,L,J. Wells,-1.00,live
 2026-12-29,NBA,nba_team_fb,SA @ MEM,Team first basket,"#2: Devin Vassell team first basket (SA), 8:00 PM ET (fair +396, take +495; FT counts)",,2,team_share=0.202; old=0.191; inj=-,0.2015,+396,+495,+390,,Pick,L,Wembanyama FT,-1.00,live
 2026-12-29,NBA,nba_threes,HOU @ LAL,Threes,"Luka Doncic 4+ threes (shortlist 62%; 3+ is 79%, shorter than -300; Luka Q)",3.5,1,shortlist blend,0.6200,-163,,-200,,Pick,W,6 threes,0.50,live
+2027-01-01,NBA,nba_method,BOS @ UTAH,Method of first basket,Jaren Jackson Jr. - Other,,1,,0.0704,+1321,+1606,,,Pick,,,,live
+2027-01-01,NBA,nba_method,BOS @ UTAH,Method of first basket,Paul George - Other,,2,,0.0664,+1406,+1707,,,Pick,,,,live
+2027-01-01,NBA,nba_method,DAL @ HOU,Method of first basket,Kevin Durant - Other,,1,,0.0806,+1141,+1389,,,Pick,,,,live
+2027-01-01,NBA,nba_method,DAL @ HOU,Method of first basket,Alperen Sengun - Other,,2,,0.0685,+1359,+1651,,,Pick,,,,live
+2027-01-01,NBA,nba_method,LAC @ TOR,Method of first basket,Jakob Poeltl - Layup,,1,,0.0638,+1467,+1780,,,Pick,,,,live
+2027-01-01,NBA,nba_method,LAC @ TOR,Method of first basket,Brandon Ingram - Other,,2,,0.0535,+1768,+2142,,,Pick,,,,live
+2027-01-01,NBA,nba_method,ORL @ DET,Method of first basket,Desmond Bane - Three Point Field Goal,,1,,0.0588,+1600,+1939,,,Pick,,,,live
+2027-01-01,NBA,nba_method,ORL @ DET,Method of first basket,Jalen Duren - Layup,,2,,0.0585,+1608,+1950,,,Pick,,,,live
+2027-01-01,NBA,nba_method,PHI @ MIL,Method of first basket,AJ Green - Three Point Field Goal,,1,,0.0578,+1631,+1977,,,Pick,,,,live
+2027-01-01,NBA,nba_method,PHI @ MIL,Method of first basket,Joel Embiid - Other,,2,,0.0559,+1690,+2048,,,Pick,,,,live
+2027-01-01,NBA,nba_method,SA @ WSH,Method of first basket,Victor Wembanyama - Dunk,,1,,0.0999,+901,+1102,,,Pick,,,,live
+2027-01-01,NBA,nba_method,SA @ WSH,Method of first basket,Devin Vassell - Three Point Field Goal,,2,,0.0577,+1632,+1979,,,Pick,,,,live
+2027-01-01,NBA,nba_method_combo,DAL@HOU / BOS@UTAH,Method combo,Kevin Durant - Other + Jaren Jackson Jr. - Other,,,,0.0057,+17540,+21069,,0.10,Yes,,,,live
+2027-01-01,NBA,nba_method_combo,SA@WSH / BOS@UTAH,Method combo,Victor Wembanyama - Dunk + Jaren Jackson Jr. - Other,,,,0.0070,+14132,+16978,,0.10,Yes,,,,live
+2027-01-01,NBA,nba_method_combo,SA@WSH / BOS@UTAH,Method combo,Victor Wembanyama - Dunk + Paul George - Other,,,,0.0066,+14975,+17990,,0.10,Yes,,,,live
+2027-01-01,NBA,nba_method_combo,SA@WSH / DAL@HOU,Method combo,Devin Vassell - Three Point FG + Kevin Durant - Other,,,,0.0046,+21398,+25698,,0.10,Yes,,,,live
+2027-01-01,NBA,nba_method_combo,SA@WSH / DAL@HOU,Method combo,Victor Wembanyama - Dunk + Alperen Sengun - Other,,,,0.0069,+14508,+17429,,0.10,Yes,,,,live
+2027-01-01,NBA,nba_method_combo,SA@WSH / DAL@HOU,Method combo,Victor Wembanyama - Dunk + Kevin Durant - Other,,,,0.0080,+12327,+14812,,0.10,Yes,,,,live
+2027-01-01,NBA,nba_streaks,BOS @ UTAH,Underdog Streaks PTS,Sam Hauser PTS Higher 4.5 (line est),4.5,,"proj=9; season=7.6; last5=3,0,3,6,6; starts 9.8 pts 26.8 min; Tatum/Robinson/Carter out",0.6600,-194,-162,,,Pick,,,,live
+2027-01-01,NBA,nba_streaks,SA @ WSH,Underdog Streaks REB,AJ Dybantsa REB Higher 5.5 (line est),5.5,,"proj=6.5; season=7.0; last5=6,5,3,4,7; last10 5/10; Sarr Q",0.6000,-150,-125,,,Pick,,,,live
+2027-01-01,NBA,nba_team_fb,BOS @ UTAH,Team first basket,"#1: Jaren Jackson Jr. team first basket (UTAH), 9:30 PM ET (fair +276, take +351; FT counts)",,1,team_share=0.266; old=0.305; inj=-,0.2662,+276,+351,+300,,Pick,,,,live
+2027-01-01,NBA,nba_team_fb,BOS @ UTAH,Team first basket,"#1: Paul George team first basket (BOS), 9:30 PM ET (fair +220, take +284; FT counts)",,1,team_share=0.312; old=0.330; inj=-,0.3124,+220,+284,+230,,Pick,,,,live
+2027-01-01,NBA,nba_team_fb,BOS @ UTAH,Team first basket,"#2: Lauri Markkanen team first basket (UTAH), 9:30 PM ET (fair +300, take +380; FT counts)",,2,team_share=0.250; old=0.247; inj=-,0.2499,+300,+380,+210,,Pick,,,,live
+2027-01-01,NBA,nba_team_fb,BOS @ UTAH,Team first basket,"#2: Neemias Queta team first basket (BOS), 9:30 PM ET (fair +384, take +480; FT counts)",,2,team_share=0.207; old=0.206; inj=-,0.2068,+384,+480,+280,,Pick,,,,live
+2027-01-01,NBA,nba_team_fb,DAL @ HOU,Team first basket,"#1: Alperen Sengun team first basket (HOU), 8:30 PM ET (fair +253, take +324; FT counts)",,1,team_share=0.283; old=0.315; inj=-,0.2833,+253,+324,+200,,Pick,,,,live
+2027-01-01,NBA,nba_team_fb,DAL @ HOU,Team first basket,"#1: Morez Johnson Jr. team first basket (DAL), 8:30 PM ET (fair +333, take +420; FT counts)",,1,team_share=0.231; old=0.262; inj=-,0.2307,+333,+420,+340,,Pick,,,,live
+2027-01-01,NBA,nba_team_fb,DAL @ HOU,Team first basket,"#2: Kevin Durant team first basket (HOU), 8:30 PM ET (fair +315, take +398; FT counts)",,2,team_share=0.241; old=0.236; inj=-,0.2411,+315,+398,+310,,Pick,,,,live
+2027-01-01,NBA,nba_team_fb,DAL @ HOU,Team first basket,"#2: Santi Aldama team first basket (DAL), 8:30 PM ET (fair +371, take +466; FT counts)",,2,team_share=0.212; old=0.197; inj=-,0.2122,+371,+466,+310,,Pick,,,,live
+2027-01-01,NBA,nba_team_fb,LAC @ TOR,Team first basket,"#1: Brandon Ingram team first basket (LAC), 7:30 PM ET (fair +328, take +414; FT counts)",,1,team_share=0.234; old=0.227; inj=-,0.2335,+328,+414,+260,,Pick,,,,live
+2027-01-01,NBA,nba_team_fb,LAC @ TOR,Team first basket,"#1: Collin Murray-Boyles team first basket (TOR), 7:30 PM ET (fair +286, take +363; FT counts)",,1,team_share=0.259; old=0.274; inj=-,0.2591,+286,+363,+270,,Pick,,,,live
+2027-01-01,NBA,nba_team_fb,LAC @ TOR,Team first basket,"#2: Aaron Gordon team first basket (LAC), 7:30 PM ET (fair +362, take +454; FT counts)",,2,team_share=0.217; old=0.208; inj=-,0.2166,+362,+454,+360,,Pick,,,,live
+2027-01-01,NBA,nba_team_fb,LAC @ TOR,Team first basket,"#2: Jakob Poeltl team first basket (TOR), 7:30 PM ET (fair +356, take +447; FT counts)",,2,team_share=0.220; old=0.232; inj=Day-To-Day,0.2195,+356,+447,+360,,Pick,,,,live
+2027-01-01,NBA,nba_team_fb,ORL @ DET,Team first basket,"#1: Desmond Bane team first basket (ORL), 7:30 PM ET (fair +325, take +410; FT counts)",,1,team_share=0.235; old=0.247; inj=-,0.2351,+325,+410,+210,,Pick,,,,live
+2027-01-01,NBA,nba_team_fb,ORL @ DET,Team first basket,"#1: Jalen Duren team first basket (DET), 7:30 PM ET (fair +249, take +319; FT counts)",,1,team_share=0.286; old=0.313; inj=-,0.2863,+249,+319,+260,,Pick,,,,live
+2027-01-01,NBA,nba_team_fb,ORL @ DET,Team first basket,"#2: Ausar Thompson team first basket (DET), 7:30 PM ET (fair +426, take +531; FT counts)",,2,team_share=0.190; old=0.189; inj=-,0.1901,+426,+531,+350,,Pick,,,,live
+2027-01-01,NBA,nba_team_fb,ORL @ DET,Team first basket,"#2: Wendell Carter Jr. team first basket (ORL), 7:30 PM ET (fair +361, take +454; FT counts)",,2,team_share=0.217; old=0.233; inj=-,0.2168,+361,+454,+340,,Pick,,,,live
+2027-01-01,NBA,nba_team_fb,PHI @ MIL,Team first basket,"#1: Jaylen Brown team first basket (PHI), 8:00 PM ET (fair +328, take +414; FT counts)",,1,team_share=0.234; old=0.234; inj=-,0.2335,+328,+414,+280,,Pick,,,,live
+2027-01-01,NBA,nba_team_fb,PHI @ MIL,Team first basket,"#1: Kel'el Ware team first basket (MIL), 8:00 PM ET (fair +257, take +328; FT counts)",,1,team_share=0.281; old=0.300; inj=-,0.2805,+257,+328,+310,,Pick,,,,live
+2027-01-01,NBA,nba_team_fb,PHI @ MIL,Team first basket,"#2: Joel Embiid team first basket (PHI), 8:00 PM ET (fair +365, take +458; FT counts)",,2,team_share=0.215; old=0.223; inj=-,0.2149,+365,+458,+300,,Pick,,,,live
+2027-01-01,NBA,nba_team_fb,PHI @ MIL,Team first basket,"#2: Tyler Herro team first basket (MIL), 8:00 PM ET (fair +353, take +444; FT counts)",,2,team_share=0.221; old=0.213; inj=-,0.2207,+353,+444,+240,,Pick,,,,live
+2027-01-01,NBA,nba_team_fb,SA @ WSH,Team first basket,"#1: Alex Sarr team first basket (WSH), 5:00 PM ET (fair +307, take +389; FT counts)",,1,team_share=0.246; old=0.258; inj=Day-To-Day,0.2456,+307,+389,+280,,Pick,,,,live
+2027-01-01,NBA,nba_team_fb,SA @ WSH,Team first basket,"#1: Victor Wembanyama team first basket (SA), 5:00 PM ET (fair +175, take +230; FT counts)",,1,team_share=0.364; old=0.422; inj=-,0.3641,+175,+230,+160,,Pick,,,,live
+2027-01-01,NBA,nba_team_fb,SA @ WSH,Team first basket,"#2: AJ Dybantsa team first basket (WSH), 5:00 PM ET (fair +336, take +423; FT counts)",,2,team_share=0.229; old=0.225; inj=-,0.2294,+336,+423,+270,,Pick,,,,live
+2027-01-01,NBA,nba_team_fb,SA @ WSH,Team first basket,"#2: Devin Vassell team first basket (SA), 5:00 PM ET (fair +369, take +463; FT counts)",,2,team_share=0.213; old=0.204; inj=-,0.2130,+369,+463,+360,,Pick,,,,live

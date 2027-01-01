@@ -1,0 +1,1087 @@
+{
+ "combos_fb_2027-01-01": [
+  {
+   "section": "2-leg",
+   "legs": [
+    {
+     "label": "Victor Wembanyama",
+     "game": "SA@WSH",
+     "p": 0.2602,
+     "tm": "SA",
+     "tip": 74
+    },
+    {
+     "label": "Desmond Bane",
+     "game": "ORL@DET",
+     "p": 0.1275,
+     "tm": "ORL",
+     "tip": 61
+    }
+   ],
+   "p": 0.0331755,
+   "fair": "+2914",
+   "take": "+3517",
+   "group": "main"
+  },
+  {
+   "section": "2-leg",
+   "legs": [
+    {
+     "label": "Victor Wembanyama",
+     "game": "SA@WSH",
+     "p": 0.2602,
+     "tm": "SA",
+     "tip": 74
+    },
+    {
+     "label": "Wendell Carter Jr.",
+     "game": "ORL@DET",
+     "p": 0.1201,
+     "tm": "ORL",
+     "tip": 61
+    }
+   ],
+   "p": 0.031250019999999996,
+   "fair": "+3100",
+   "take": "+3740",
+   "group": "main"
+  },
+  {
+   "section": "2-leg",
+   "legs": [
+    {
+     "label": "Devin Vassell",
+     "game": "SA@WSH",
+     "p": 0.1256,
+     "tm": "SA",
+     "tip": 74
+    },
+    {
+     "label": "Desmond Bane",
+     "game": "ORL@DET",
+     "p": 0.1275,
+     "tm": "ORL",
+     "tip": 61
+    }
+   ],
+   "p": 0.016014,
+   "fair": "+6145",
+   "take": "+7393",
+   "group": "main"
+  },
+  {
+   "section": "2-leg",
+   "legs": [
+    {
+     "label": "Devin Vassell",
+     "game": "SA@WSH",
+     "p": 0.1256,
+     "tm": "SA",
+     "tip": 74
+    },
+    {
+     "label": "Wendell Carter Jr.",
+     "game": "ORL@DET",
+     "p": 0.1201,
+     "tm": "ORL",
+     "tip": 61
+    }
+   ],
+   "p": 0.015084559999999999,
+   "fair": "+6529",
+   "take": "+7855",
+   "group": "main"
+  },
+  {
+   "section": "3-leg",
+   "legs": [
+    {
+     "label": "Victor Wembanyama",
+     "game": "SA@WSH",
+     "p": 0.2602,
+     "tm": "SA",
+     "tip": 74
+    },
+    {
+     "label": "Desmond Bane",
+     "game": "ORL@DET",
+     "p": 0.1275,
+     "tm": "ORL",
+     "tip": 61
+    },
+    {
+     "label": "Alperen Sengun",
+     "game": "DAL@HOU",
+     "p": 0.1686,
+     "tm": "HOU",
+     "tip": 51
+    }
+   ],
+   "p": 0.0055933892999999995,
+   "fair": "+17778",
+   "take": "+21354",
+   "group": "main"
+  },
+  {
+   "section": "3-leg",
+   "legs": [
+    {
+     "label": "Victor Wembanyama",
+     "game": "SA@WSH",
+     "p": 0.2602,
+     "tm": "SA",
+     "tip": 74
+    },
+    {
+     "label": "Wendell Carter Jr.",
+     "game": "ORL@DET",
+     "p": 0.1201,
+     "tm": "ORL",
+     "tip": 61
+    },
+    {
+     "label": "Alperen Sengun",
+     "game": "DAL@HOU",
+     "p": 0.1686,
+     "tm": "HOU",
+     "tip": 51
+    }
+   ],
+   "p": 0.0052687533719999995,
+   "fair": "+18880",
+   "take": "+22676",
+   "group": "main"
+  },
+  {
+   "section": "3-leg",
+   "legs": [
+    {
+     "label": "Victor Wembanyama",
+     "game": "SA@WSH",
+     "p": 0.2602,
+     "tm": "SA",
+     "tip": 74
+    },
+    {
+     "label": "Desmond Bane",
+     "game": "ORL@DET",
+     "p": 0.1275,
+     "tm": "ORL",
+     "tip": 61
+    },
+    {
+     "label": "Kevin Durant",
+     "game": "DAL@HOU",
+     "p": 0.1267,
+     "tm": "HOU",
+     "tip": 51
+    }
+   ],
+   "p": 0.00420333585,
+   "fair": "+23691",
+   "take": "+28449",
+   "group": "main"
+  },
+  {
+   "section": "3-leg",
+   "legs": [
+    {
+     "label": "Devin Vassell",
+     "game": "SA@WSH",
+     "p": 0.1256,
+     "tm": "SA",
+     "tip": 74
+    },
+    {
+     "label": "Desmond Bane",
+     "game": "ORL@DET",
+     "p": 0.1275,
+     "tm": "ORL",
+     "tip": 61
+    },
+    {
+     "label": "Alperen Sengun",
+     "game": "DAL@HOU",
+     "p": 0.1686,
+     "tm": "HOU",
+     "tip": 51
+    }
+   ],
+   "p": 0.0026999604,
+   "fair": "+36938",
+   "take": "+44345",
+   "group": "main"
+  },
+  {
+   "section": "4-leg",
+   "legs": [
+    {
+     "label": "Victor Wembanyama",
+     "game": "SA@WSH",
+     "p": 0.2602,
+     "tm": "SA",
+     "tip": 74
+    },
+    {
+     "label": "Desmond Bane",
+     "game": "ORL@DET",
+     "p": 0.1275,
+     "tm": "ORL",
+     "tip": 61
+    },
+    {
+     "label": "Alperen Sengun",
+     "game": "DAL@HOU",
+     "p": 0.1686,
+     "tm": "HOU",
+     "tip": 51
+    },
+    {
+     "label": "Paul George",
+     "game": "BOS@UTAH",
+     "p": 0.1642,
+     "tm": "BOS",
+     "tip": 50
+    }
+   ],
+   "p": 0.00091843452306,
+   "fair": "+108781",
+   "take": "+130557",
+   "group": "main"
+  },
+  {
+   "section": "4-leg",
+   "legs": [
+    {
+     "label": "Victor Wembanyama",
+     "game": "SA@WSH",
+     "p": 0.2602,
+     "tm": "SA",
+     "tip": 74
+    },
+    {
+     "label": "Wendell Carter Jr.",
+     "game": "ORL@DET",
+     "p": 0.1201,
+     "tm": "ORL",
+     "tip": 61
+    },
+    {
+     "label": "Alperen Sengun",
+     "game": "DAL@HOU",
+     "p": 0.1686,
+     "tm": "HOU",
+     "tip": 51
+    },
+    {
+     "label": "Paul George",
+     "game": "BOS@UTAH",
+     "p": 0.1642,
+     "tm": "BOS",
+     "tip": 50
+    }
+   ],
+   "p": 0.0008651293036823999,
+   "fair": "+115490",
+   "take": "+138608",
+   "group": "main"
+  },
+  {
+   "section": "4-leg",
+   "legs": [
+    {
+     "label": "Victor Wembanyama",
+     "game": "SA@WSH",
+     "p": 0.2602,
+     "tm": "SA",
+     "tip": 74
+    },
+    {
+     "label": "Desmond Bane",
+     "game": "ORL@DET",
+     "p": 0.1275,
+     "tm": "ORL",
+     "tip": 61
+    },
+    {
+     "label": "Kevin Durant",
+     "game": "DAL@HOU",
+     "p": 0.1267,
+     "tm": "HOU",
+     "tip": 51
+    },
+    {
+     "label": "Paul George",
+     "game": "BOS@UTAH",
+     "p": 0.1642,
+     "tm": "BOS",
+     "tip": 50
+    }
+   ],
+   "p": 0.00069018774657,
+   "fair": "+144788",
+   "take": "+173766",
+   "group": "main"
+  },
+  {
+   "section": "4-leg",
+   "legs": [
+    {
+     "label": "Victor Wembanyama",
+     "game": "SA@WSH",
+     "p": 0.2602,
+     "tm": "SA",
+     "tip": 74
+    },
+    {
+     "label": "Desmond Bane",
+     "game": "ORL@DET",
+     "p": 0.1275,
+     "tm": "ORL",
+     "tip": 61
+    },
+    {
+     "label": "Alperen Sengun",
+     "game": "DAL@HOU",
+     "p": 0.1686,
+     "tm": "HOU",
+     "tip": 51
+    },
+    {
+     "label": "Neemias Queta",
+     "game": "BOS@UTAH",
+     "p": 0.1025,
+     "tm": "BOS",
+     "tip": 50
+    }
+   ],
+   "p": 0.0005733224032499999,
+   "fair": "+174322",
+   "take": "+209206",
+   "group": "main"
+  },
+  {
+   "section": "4-leg",
+   "legs": [
+    {
+     "label": "Devin Vassell",
+     "game": "SA@WSH",
+     "p": 0.1256,
+     "tm": "SA",
+     "tip": 74
+    },
+    {
+     "label": "Desmond Bane",
+     "game": "ORL@DET",
+     "p": 0.1275,
+     "tm": "ORL",
+     "tip": 61
+    },
+    {
+     "label": "Alperen Sengun",
+     "game": "DAL@HOU",
+     "p": 0.1686,
+     "tm": "HOU",
+     "tip": 51
+    },
+    {
+     "label": "Paul George",
+     "game": "BOS@UTAH",
+     "p": 0.1642,
+     "tm": "BOS",
+     "tip": 50
+    }
+   ],
+   "p": 0.00044333349768000004,
+   "fair": "+225464",
+   "take": "+270577",
+   "group": "main"
+  }
+ ],
+ "combos_method_2027-01-01": [
+  {
+   "section": "2-leg",
+   "legs": [
+    {
+     "label": "Victor Wembanyama - Dunk",
+     "game": "SA@WSH",
+     "p": 0.09987359543875976,
+     "tm": null,
+     "tip": null
+    },
+    {
+     "label": "Kevin Durant - Other",
+     "game": "DAL@HOU",
+     "p": 0.0805744682576965,
+     "tm": null,
+     "tip": null
+    }
+   ],
+   "p": 0.00804726184546237,
+   "fair": "+12327",
+   "take": "+14812",
+   "group": "method"
+  },
+  {
+   "section": "2-leg",
+   "legs": [
+    {
+     "label": "Victor Wembanyama - Dunk",
+     "game": "SA@WSH",
+     "p": 0.09987359543875976,
+     "tm": null,
+     "tip": null
+    },
+    {
+     "label": "Jaren Jackson Jr. - Other",
+     "game": "BOS@UTAH",
+     "p": 0.07035451130735308,
+     "tm": null,
+     "tip": null
+    }
+   ],
+   "p": 0.007026557999602231,
+   "fair": "+14132",
+   "take": "+16978",
+   "group": "method"
+  },
+  {
+   "section": "2-leg",
+   "legs": [
+    {
+     "label": "Victor Wembanyama - Dunk",
+     "game": "SA@WSH",
+     "p": 0.09987359543875976,
+     "tm": null,
+     "tip": null
+    },
+    {
+     "label": "Alperen Sengun - Other",
+     "game": "DAL@HOU",
+     "p": 0.06854303183147606,
+     "tm": null,
+     "tip": null
+    }
+   ],
+   "p": 0.006845639031282873,
+   "fair": "+14508",
+   "take": "+17429",
+   "group": "method"
+  },
+  {
+   "section": "2-leg",
+   "legs": [
+    {
+     "label": "Victor Wembanyama - Dunk",
+     "game": "SA@WSH",
+     "p": 0.09987359543875976,
+     "tm": null,
+     "tip": null
+    },
+    {
+     "label": "Paul George - Other",
+     "game": "BOS@UTAH",
+     "p": 0.06641753427283113,
+     "tm": null,
+     "tip": null
+    }
+   ],
+   "p": 0.006633357948004698,
+   "fair": "+14975",
+   "take": "+17990",
+   "group": "method"
+  },
+  {
+   "section": "2-leg",
+   "legs": [
+    {
+     "label": "Kevin Durant - Other",
+     "game": "DAL@HOU",
+     "p": 0.0805744682576965,
+     "tm": null,
+     "tip": null
+    },
+    {
+     "label": "Jaren Jackson Jr. - Other",
+     "game": "BOS@UTAH",
+     "p": 0.07035451130735308,
+     "tm": null,
+     "tip": null
+    }
+   ],
+   "p": 0.00566877733812007,
+   "fair": "+17540",
+   "take": "+21069",
+   "group": "method"
+  },
+  {
+   "section": "2-leg",
+   "legs": [
+    {
+     "label": "Devin Vassell - Three Point FG",
+     "game": "SA@WSH",
+     "p": 0.057730381484895496,
+     "tm": null,
+     "tip": null
+    },
+    {
+     "label": "Kevin Durant - Other",
+     "game": "DAL@HOU",
+     "p": 0.0805744682576965,
+     "tm": null,
+     "tip": null
+    }
+   ],
+   "p": 0.004651594790459422,
+   "fair": "+21398",
+   "take": "+25698",
+   "group": "method"
+  }
+ ],
+ "combos_fbtest_2027-01-01": [
+  {
+   "section": "Tip 60%+ test: 2-leg",
+   "legs": [
+    {
+     "label": "Victor Wembanyama",
+     "game": "SA@WSH",
+     "p": 0.2602,
+     "tm": "SA",
+     "tip": 74
+    },
+    {
+     "label": "Desmond Bane",
+     "game": "ORL@DET",
+     "p": 0.1275,
+     "tm": "ORL",
+     "tip": 61
+    }
+   ],
+   "p": 0.0331755,
+   "fair": "+2914",
+   "take": "+3517",
+   "group": "tip60"
+  },
+  {
+   "section": "Tip 60%+ test: 2-leg",
+   "legs": [
+    {
+     "label": "Victor Wembanyama",
+     "game": "SA@WSH",
+     "p": 0.2602,
+     "tm": "SA",
+     "tip": 74
+    },
+    {
+     "label": "Wendell Carter Jr.",
+     "game": "ORL@DET",
+     "p": 0.1201,
+     "tm": "ORL",
+     "tip": 61
+    }
+   ],
+   "p": 0.031250019999999996,
+   "fair": "+3100",
+   "take": "+3740",
+   "group": "tip60"
+  },
+  {
+   "section": "Tip 60%+ test: 2-leg",
+   "legs": [
+    {
+     "label": "Devin Vassell",
+     "game": "SA@WSH",
+     "p": 0.1256,
+     "tm": "SA",
+     "tip": 74
+    },
+    {
+     "label": "Desmond Bane",
+     "game": "ORL@DET",
+     "p": 0.1275,
+     "tm": "ORL",
+     "tip": 61
+    }
+   ],
+   "p": 0.016014,
+   "fair": "+6145",
+   "take": "+7393",
+   "group": "tip60"
+  },
+  {
+   "section": "Tip 60%+ test: 2-leg",
+   "legs": [
+    {
+     "label": "Devin Vassell",
+     "game": "SA@WSH",
+     "p": 0.1256,
+     "tm": "SA",
+     "tip": 74
+    },
+    {
+     "label": "Wendell Carter Jr.",
+     "game": "ORL@DET",
+     "p": 0.1201,
+     "tm": "ORL",
+     "tip": 61
+    }
+   ],
+   "p": 0.015084559999999999,
+   "fair": "+6529",
+   "take": "+7855",
+   "group": "tip60"
+  },
+  {
+   "section": "Lower-tip test: 2-leg",
+   "legs": [
+    {
+     "label": "Alperen Sengun",
+     "game": "DAL@HOU",
+     "p": 0.1686,
+     "tm": "HOU",
+     "tip": 51
+    },
+    {
+     "label": "Paul George",
+     "game": "BOS@UTAH",
+     "p": 0.1642,
+     "tm": "BOS",
+     "tip": 50
+    }
+   ],
+   "p": 0.027684120000000003,
+   "fair": "+3512",
+   "take": "+4235",
+   "group": "lowtip"
+  },
+  {
+   "section": "Lower-tip test: 2-leg",
+   "legs": [
+    {
+     "label": "Alperen Sengun",
+     "game": "DAL@HOU",
+     "p": 0.1686,
+     "tm": "HOU",
+     "tip": 51
+    },
+    {
+     "label": "Collin Murray-Boyles",
+     "game": "LAC@TOR",
+     "p": 0.1514,
+     "tm": "TOR",
+     "tip": 52
+    }
+   ],
+   "p": 0.02552604,
+   "fair": "+3818",
+   "take": "+4601",
+   "group": "lowtip"
+  },
+  {
+   "section": "Lower-tip test: 2-leg",
+   "legs": [
+    {
+     "label": "Paul George",
+     "game": "BOS@UTAH",
+     "p": 0.1642,
+     "tm": "BOS",
+     "tip": 50
+    },
+    {
+     "label": "Kel'el Ware",
+     "game": "PHI@MIL",
+     "p": 0.1407,
+     "tm": "MIL",
+     "tip": 51
+    }
+   ],
+   "p": 0.02310294,
+   "fair": "+4228",
+   "take": "+5094",
+   "group": "lowtip"
+  },
+  {
+   "section": "Lower-tip test: 2-leg",
+   "legs": [
+    {
+     "label": "Collin Murray-Boyles",
+     "game": "LAC@TOR",
+     "p": 0.1514,
+     "tm": "TOR",
+     "tip": 52
+    },
+    {
+     "label": "Kel'el Ware",
+     "game": "PHI@MIL",
+     "p": 0.1407,
+     "tm": "MIL",
+     "tip": 51
+    }
+   ],
+   "p": 0.021301979999999998,
+   "fair": "+4594",
+   "take": "+5533",
+   "group": "lowtip"
+  },
+  {
+   "section": "Lower-tip test: 3-leg",
+   "legs": [
+    {
+     "label": "Alperen Sengun",
+     "game": "DAL@HOU",
+     "p": 0.1686,
+     "tm": "HOU",
+     "tip": 51
+    },
+    {
+     "label": "Paul George",
+     "game": "BOS@UTAH",
+     "p": 0.1642,
+     "tm": "BOS",
+     "tip": 50
+    },
+    {
+     "label": "Collin Murray-Boyles",
+     "game": "LAC@TOR",
+     "p": 0.1514,
+     "tm": "TOR",
+     "tip": 52
+    }
+   ],
+   "p": 0.004191375768000001,
+   "fair": "+23759",
+   "take": "+28530",
+   "group": "lowtip"
+  },
+  {
+   "section": "Lower-tip test: 3-leg",
+   "legs": [
+    {
+     "label": "Alperen Sengun",
+     "game": "DAL@HOU",
+     "p": 0.1686,
+     "tm": "HOU",
+     "tip": 51
+    },
+    {
+     "label": "Paul George",
+     "game": "BOS@UTAH",
+     "p": 0.1642,
+     "tm": "BOS",
+     "tip": 50
+    },
+    {
+     "label": "Kel'el Ware",
+     "game": "PHI@MIL",
+     "p": 0.1407,
+     "tm": "MIL",
+     "tip": 51
+    }
+   ],
+   "p": 0.0038951556840000003,
+   "fair": "+25573",
+   "take": "+30707",
+   "group": "lowtip"
+  },
+  {
+   "section": "Lower-tip test: 3-leg",
+   "legs": [
+    {
+     "label": "Kevin Durant",
+     "game": "DAL@HOU",
+     "p": 0.1267,
+     "tm": "HOU",
+     "tip": 51
+    },
+    {
+     "label": "Collin Murray-Boyles",
+     "game": "LAC@TOR",
+     "p": 0.1514,
+     "tm": "TOR",
+     "tip": 52
+    },
+    {
+     "label": "Kel'el Ware",
+     "game": "PHI@MIL",
+     "p": 0.1407,
+     "tm": "MIL",
+     "tip": 51
+    }
+   ],
+   "p": 0.0026989608660000003,
+   "fair": "+36951",
+   "take": "+44362",
+   "group": "lowtip"
+  },
+  {
+   "section": "Lower-tip test: 3-leg",
+   "legs": [
+    {
+     "label": "Kevin Durant",
+     "game": "DAL@HOU",
+     "p": 0.1267,
+     "tm": "HOU",
+     "tip": 51
+    },
+    {
+     "label": "Jakob Poeltl",
+     "game": "LAC@TOR",
+     "p": 0.1283,
+     "tm": "TOR",
+     "tip": 52
+    },
+    {
+     "label": "Ryan Rollins",
+     "game": "PHI@MIL",
+     "p": 0.1032,
+     "tm": "MIL",
+     "tip": 51
+    }
+   ],
+   "p": 0.001677578952,
+   "fair": "+59510",
+   "take": "+71432",
+   "group": "lowtip"
+  },
+  {
+   "section": "Lower-tip test: 4-leg",
+   "legs": [
+    {
+     "label": "Alperen Sengun",
+     "game": "DAL@HOU",
+     "p": 0.1686,
+     "tm": "HOU",
+     "tip": 51
+    },
+    {
+     "label": "Paul George",
+     "game": "BOS@UTAH",
+     "p": 0.1642,
+     "tm": "BOS",
+     "tip": 50
+    },
+    {
+     "label": "Collin Murray-Boyles",
+     "game": "LAC@TOR",
+     "p": 0.1514,
+     "tm": "TOR",
+     "tip": 52
+    },
+    {
+     "label": "Kel'el Ware",
+     "game": "PHI@MIL",
+     "p": 0.1407,
+     "tm": "MIL",
+     "tip": 51
+    }
+   ],
+   "p": 0.0005897265705576001,
+   "fair": "+169470",
+   "take": "+203384",
+   "group": "lowtip"
+  },
+  {
+   "section": "Lower-tip test: 4-leg",
+   "legs": [
+    {
+     "label": "Alperen Sengun",
+     "game": "DAL@HOU",
+     "p": 0.1686,
+     "tm": "HOU",
+     "tip": 51
+    },
+    {
+     "label": "Paul George",
+     "game": "BOS@UTAH",
+     "p": 0.1642,
+     "tm": "BOS",
+     "tip": 50
+    },
+    {
+     "label": "Jakob Poeltl",
+     "game": "LAC@TOR",
+     "p": 0.1283,
+     "tm": "TOR",
+     "tip": 52
+    },
+    {
+     "label": "Kel'el Ware",
+     "game": "PHI@MIL",
+     "p": 0.1407,
+     "tm": "MIL",
+     "tip": 51
+    }
+   ],
+   "p": 0.0004997484742572001,
+   "fair": "+200001",
+   "take": "+240021",
+   "group": "lowtip"
+  },
+  {
+   "section": "Lower-tip test: 4-leg",
+   "legs": [
+    {
+     "label": "Kevin Durant",
+     "game": "DAL@HOU",
+     "p": 0.1267,
+     "tm": "HOU",
+     "tip": 51
+    },
+    {
+     "label": "Neemias Queta",
+     "game": "BOS@UTAH",
+     "p": 0.1025,
+     "tm": "BOS",
+     "tip": 50
+    },
+    {
+     "label": "Collin Murray-Boyles",
+     "game": "LAC@TOR",
+     "p": 0.1514,
+     "tm": "TOR",
+     "tip": 52
+    },
+    {
+     "label": "Ryan Rollins",
+     "game": "PHI@MIL",
+     "p": 0.1032,
+     "tm": "MIL",
+     "tip": 51
+    }
+   ],
+   "p": 0.00020291121564000003,
+   "fair": "+492726",
+   "take": "+591292",
+   "group": "lowtip"
+  },
+  {
+   "section": "Lower-tip test: 4-leg",
+   "legs": [
+    {
+     "label": "Kevin Durant",
+     "game": "DAL@HOU",
+     "p": 0.1267,
+     "tm": "HOU",
+     "tip": 51
+    },
+    {
+     "label": "Neemias Queta",
+     "game": "BOS@UTAH",
+     "p": 0.1025,
+     "tm": "BOS",
+     "tip": 50
+    },
+    {
+     "label": "Jakob Poeltl",
+     "game": "LAC@TOR",
+     "p": 0.1283,
+     "tm": "TOR",
+     "tip": 52
+    },
+    {
+     "label": "Ryan Rollins",
+     "game": "PHI@MIL",
+     "p": 0.1032,
+     "tm": "MIL",
+     "tip": 51
+    }
+   ],
+   "p": 0.00017195184258,
+   "fair": "+581458",
+   "take": "+697770",
+   "group": "lowtip"
+  },
+  {
+   "section": "Tip 65 mix test: 2-leg (65%+ tip leg + other game #1 at 16%+)",
+   "legs": [
+    {
+     "label": "Victor Wembanyama",
+     "game": "SA@WSH",
+     "p": 0.2602,
+     "tm": "SA",
+     "tip": 74
+    },
+    {
+     "label": "Alperen Sengun",
+     "game": "DAL@HOU",
+     "p": 0.1686,
+     "tm": "HOU",
+     "tip": 51
+    }
+   ],
+   "p": 0.04386972,
+   "fair": "+2179",
+   "take": "+2635",
+   "group": "tip65mix"
+  },
+  {
+   "section": "Tip 65 mix test: 2-leg (65%+ tip leg + other game #1 at 16%+)",
+   "legs": [
+    {
+     "label": "Victor Wembanyama",
+     "game": "SA@WSH",
+     "p": 0.2602,
+     "tm": "SA",
+     "tip": 74
+    },
+    {
+     "label": "Paul George",
+     "game": "BOS@UTAH",
+     "p": 0.1642,
+     "tm": "BOS",
+     "tip": 50
+    }
+   ],
+   "p": 0.04272484,
+   "fair": "+2241",
+   "take": "+2709",
+   "group": "tip65mix"
+  },
+  {
+   "section": "Tip 65 mix test: 2-leg (65%+ tip leg + other game #1 at 16%+)",
+   "legs": [
+    {
+     "label": "Devin Vassell",
+     "game": "SA@WSH",
+     "p": 0.1256,
+     "tm": "SA",
+     "tip": 74
+    },
+    {
+     "label": "Alperen Sengun",
+     "game": "DAL@HOU",
+     "p": 0.1686,
+     "tm": "HOU",
+     "tip": 51
+    }
+   ],
+   "p": 0.02117616,
+   "fair": "+4622",
+   "take": "+5567",
+   "group": "tip65mix"
+  },
+  {
+   "section": "Tip 65 mix test: 2-leg (65%+ tip leg + other game #1 at 16%+)",
+   "legs": [
+    {
+     "label": "Devin Vassell",
+     "game": "SA@WSH",
+     "p": 0.1256,
+     "tm": "SA",
+     "tip": 74
+    },
+    {
+     "label": "Paul George",
+     "game": "BOS@UTAH",
+     "p": 0.1642,
+     "tm": "BOS",
+     "tip": 50
+    }
+   ],
+   "p": 0.02062352,
+   "fair": "+4749",
+   "take": "+5719",
+   "group": "tip65mix"
+  }
+ ]
+}

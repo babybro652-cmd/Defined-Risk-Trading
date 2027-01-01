@@ -1,0 +1,14 @@
+{
+ "SA": {"five": ["Dylan Harper", "Carter Bryant", "Harrison Barnes", "Devin Vassell", "Victor Wembanyama"]},
+ "WSH": {"five": ["Trae Young", "Tre Johnson", "AJ Dybantsa", "Will Riley", "Alex Sarr"]},
+ "ORL": {"five": ["Jalen Suggs", "Desmond Bane", "Tristan da Silva", "Wendell Carter Jr.", "Nikola Vucevic"]},
+ "DET": {"five": ["Daniss Jenkins", "Isaiah Joe", "Duncan Robinson", "Ausar Thompson", "Jalen Duren"]},
+ "LAC": {"five": ["Keaton Wagler", "Brandon Ingram", "Kobe Sanders", "Aaron Gordon", "Brook Lopez"]},
+ "TOR": {"five": ["Immanuel Quickley", "Ja'Kobe Walter", "RJ Barrett", "Collin Murray-Boyles", "Jakob Poeltl"]},
+ "PHI": {"five": ["Tyrese Maxey", "VJ Edgecombe", "Jaylen Brown", "LeBron James", "Joel Embiid"]},
+ "MIL": {"five": ["Ryan Rollins", "Tyler Herro", "AJ Green", "Pete Nance", "Kel'el Ware"]},
+ "DAL": {"five": ["Walter Clayton Jr.", "Max Christie", "Zaccharie Risacher", "Morez Johnson Jr.", "Santi Aldama"]},
+ "HOU": {"five": ["Fred VanVleet", "Amen Thompson", "Kevin Durant", "Jabari Smith Jr.", "Alperen Sengun"]},
+ "BOS": {"five": ["Derrick White", "Jordan Walsh", "Sam Hauser", "Paul George", "Neemias Queta"]},
+ "UTAH": {"five": ["Keyonte George", "Svi Mykhailiuk", "Lauri Markkanen", "Jaren Jackson Jr.", "Mo Bamba"]}
+}

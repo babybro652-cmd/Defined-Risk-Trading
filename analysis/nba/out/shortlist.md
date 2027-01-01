@@ -2,69 +2,69 @@
 
 Tip winner scores first 66% (25-26).
 
-- **First basket: Victor Wembanyama** (SA @ WSH 5:00). Est 25% (fair +301; old model 23%; tip jumper x1.2 if his team wins the tip; chain model): SA scores first 62%; first pts 24/57 and first shot 22/57 starts 25-26, 12/33 26-27, first 3 FGA 1.01 per start, FG 52%; WSH vs F x0.96; De'Aaron Fox out (26% share spread to the rest)
-- **First basket: Alperen Sengun** (HOU vs DAL 8:30). Est 17% (fair +499; old model 12%; tip jumper x1.2 if his team wins the tip; chain model): HOU scores first 53%; first pts 20/72 and first shot 23/72 starts 25-26, 5/30 26-27, first 3 FGA 0.84 per start, FG 53%; DAL vs C x1.06
-- **First basket: Paul George** (BOS @ UTAH 9:30). Est 15% (fair +552; old model 19%; chain model): BOS scores first 52%; first pts 12/37 and first shot 12/37 starts 25-26, 11/28 26-27, first 3 FGA 0.95 per start, FG 45%; UTAH vs F x0.85
-- **First basket: Jaren Jackson Jr.** (UTAH vs BOS 9:30). Est 15% (fair +559; old model 14%; tip jumper x1.2 if his team wins the tip; chain model): UTAH scores first 48%; first pts 15/48 and first shot 17/48 starts 25-26, 2/9 26-27, first 3 FGA 0.95 per start, FG 46%; BOS vs F x1.10
-- **First basket: Collin Murray-Boyles** (TOR vs LAC 7:30). Est 15% (fair +566; old model 20%; chain model): TOR scores first 55%; first pts 4/22 and first shot 6/22 starts 25-26, 7/14 26-27, first 3 FGA 0.61 per start, FG 51%; LAC vs F x1.11; Scottie Barnes out (25% share spread to the rest)
+- **First basket: Victor Wembanyama** (SA @ WSH 5:00). Est 26% (fair +284; old model 23%; tip jumper x1.2 if his team wins the tip; chain model): SA scores first 62%; first pts 24/57 and first shot 22/57 starts 25-26, 12/33 26-27, first 3 FGA 1.01 per start, FG 52%; WSH vs F x0.96; De'Aaron Fox out (26% share spread to the rest)
+- **First basket: Alperen Sengun** (HOU vs DAL 8:30). Est 17% (fair +493; old model 12%; tip jumper x1.2 if his team wins the tip; chain model): HOU scores first 54%; first pts 20/72 and first shot 23/72 starts 25-26, 5/30 26-27, first 3 FGA 0.84 per start, FG 53%; DAL vs C x1.06
+- **First basket: Paul George** (BOS @ UTAH 9:30). Est 16% (fair +509; old model 19%; chain model): BOS scores first 50%; first pts 12/37 and first shot 12/37 starts 25-26, 11/28 26-27, first 3 FGA 0.95 per start, FG 45%; UTAH vs F x0.85; Jayson Tatum out (26% share spread to the rest)
+- **First basket: Jaren Jackson Jr.** (UTAH vs BOS 9:30). Est 15% (fair +553; old model 14%; tip jumper x1.2 if his team wins the tip; chain model): UTAH scores first 50%; first pts 15/48 and first shot 17/48 starts 25-26, 2/9 26-27, first 3 FGA 0.95 per start, FG 46%; BOS vs F x1.10
+- **First basket: Jalen Duren** (DET vs ORL 7:30). Est 15% (fair +559; old model 12%; tip jumper x1.2 if his team wins the tip; chain model): DET scores first 48%; first pts 26/73 and first shot 15/73 starts 25-26, 0/4 26-27, first 3 FGA 0.57 per start, FG 61%; ORL vs C x1.00; John Collins out (25% share spread to the rest)
+- **First basket: Collin Murray-Boyles** (TOR vs LAC 7:30). Est 15% (fair +561; old model 20%; chain model): TOR scores first 55%; first pts 4/22 and first shot 6/22 starts 25-26, 7/14 26-27, first 3 FGA 0.61 per start, FG 51%; LAC vs F x1.11; Scottie Barnes out (25% share spread to the rest)
 - **First basket: Kel'el Ware** (MIL vs PHI 8:00). Est 14% (fair +611; old model 12%; tip jumper x1.2 if his team wins the tip; chain model): MIL scores first 47%; first pts 10/34 and first shot 3/34 starts 25-26, 3/16 26-27, first 3 FGA 0.62 per start, FG 50%; PHI vs C x1.12; Jaime Jaquez Jr. out (25% share spread to the rest)
-- **First basket: Cooper Flagg** (DAL @ HOU 8:30). Est 14% (fair +620; old model 12%; chain model): DAL scores first 47%; first pts 17/70 and first shot 16/70 starts 25-26, 10/30 26-27, first 3 FGA 0.73 per start, FG 48%; HOU vs F x0.94; Kyrie Irving out (29% share spread to the rest); Day-To-Day
-- **First basket: Paul Reed** (DET vs ORL 7:30). Est 14% (fair +631; old model 14%; tip jumper x1.2 if his team wins the tip; chain model): DET scores first 47%; first pts 5/11 and first shot 3/11 starts 25-26, 2/8 26-27, first 3 FGA 0.63 per start, FG 55%; ORL vs F x0.92; John Collins out (25% share spread to the rest)
-- **Team first basket: Victor Wembanyama** (SA @ WSH). Model share of SA's first points 35% (old 37%); raw 25-26 24/57, first shot 22/57, FG 52%; De'Aaron Fox out (26% share spread to the rest)
-- **Team first basket: Cooper Flagg** (DAL @ HOU). Model share of DAL's first points 29% (old 25%); raw 25-26 17/70, first shot 16/70, FG 48%; Kyrie Irving out (29% share spread to the rest)
+- **First basket: Jakob Poeltl** (TOR vs LAC 7:30). Est 13% (fair +679; old model 9%; tip jumper x1.2 if his team wins the tip; chain model): TOR scores first 55%; first pts 9/44 and first shot 5/44 starts 25-26, 5/25 26-27, first 3 FGA 0.45 per start, FG 61%; LAC vs C x1.02; Scottie Barnes out (25% share spread to the rest); Day-To-Day
+- **Team first basket: Victor Wembanyama** (SA @ WSH). Model share of SA's first points 36% (old 37%); raw 25-26 24/57, first shot 22/57, FG 52%; De'Aaron Fox out (26% share spread to the rest)
+- **Team first basket: Paul George** (BOS @ UTAH). Model share of BOS's first points 31% (old 37%); raw 25-26 12/37, first shot 12/37, FG 45%; Jayson Tatum out (26% share spread to the rest)
+- **Team first basket: Jalen Duren** (DET vs ORL). Model share of DET's first points 29% (old 24%); raw 25-26 26/73, first shot 15/73, FG 61%; John Collins out (25% share spread to the rest)
 - **Team first basket: Alperen Sengun** (HOU vs DAL). Model share of HOU's first points 28% (old 23%); raw 25-26 20/72, first shot 23/72, FG 53%
-- **Team first basket: Paul George** (BOS @ UTAH). Model share of BOS's first points 28% (old 37%); raw 25-26 12/37, first shot 12/37, FG 45%
 - **Over 24.5 points: Victor Wembanyama** (SA @ WSH). Over 24.5 in 76% of starts (blend); last 5 starts 25-26: 40 17 34 41 41; singles only, never in a parlay
-- **Over 19.5 points: Jayson Tatum** (BOS @ UTAH). Over 19.5 in 85% of starts (blend); last 5 starts 25-26: 24 23 23 23 25; fair -581 is shorter than -300, so take over 24.5 instead (47%, fair +114); singles only, never in a parlay
 - **Over 19.5 points: Tyrese Maxey** (PHI @ MIL). Over 19.5 in 75% of starts (blend); last 5 starts 25-26: 21 32 24 15 23; singles only, never in a parlay
 - **Over 19.5 points: Jaylen Brown** (PHI @ MIL). Over 19.5 in 74% of starts (blend); last 5 starts 25-26: 23 35 26 26 43; singles only, never in a parlay
 - **Over 19.5 points: Kevin Durant** (HOU vs DAL). Over 19.5 in 73% of starts (blend); last 5 starts 25-26: 33 29 24 31 25; singles only, never in a parlay
 - **Over 1.5 threes: Lauri Markkanen** (UTAH vs BOS). Over 1.5 in 83% of starts (blend); last 5 starts 25-26: 1 1 3 3 3; fair -500 is shorter than -300, so take over 2.5 instead (66%, fair -191)
+- **Over 1.5 threes: Duncan Robinson** (DET vs ORL). Over 1.5 in 83% of starts (blend); last 5 starts 25-26: 1 3 4 3 3; fair -496 is shorter than -300, so take over 2.5 instead (65%, fair -187)
 
 ## First basket two-slot picks (chain model)
 
 1st-shot pick = most likely to take and make (or draw FTs on) his team's first shot. 2nd-chance pick = most likely to score his team's first points after a miss (rebound, putback, FTs). Fair = his chance to score the GAME's first points (FanDuel first basket, FT included).
 
 - SA @ WSH 5:00: tip SA 74% (Victor Wembanyama vs Alex Sarr); SA scores first 62%
-  - SA: 1st-shot pick Victor Wembanyama 25% (fair +301; scores on SA's first shot 16%); 2nd-chance pick Devin Vassell 12% (fair +729; after a miss 10%)
-  - WSH: 1st-shot pick Alex Sarr 10% (fair +864; scores on WSH's first shot 10%); 2nd-chance pick AJ Dybantsa 9% (fair +1002; after a miss 14%)
-- ORL @ DET 7:30: tip ORL 62% (Wendell Carter Jr. vs Paul Reed); ORL scores first 53%
-  - ORL: 1st-shot pick Desmond Bane 13% (fair +667; scores on ORL's first shot 12%); 2nd-chance pick Wendell Carter Jr. 12% (fair +714; after a miss 14%)
-  - DET: 1st-shot pick Paul Reed 14% (fair +631; scores on DET's first shot 12%); 2nd-chance pick Daniss Jenkins 7% (fair +1242; after a miss 10%)
+  - SA: 1st-shot pick Victor Wembanyama 26% (fair +284; scores on SA's first shot 17%); 2nd-chance pick Devin Vassell 13% (fair +696; after a miss 11%)
+  - WSH: 1st-shot pick Alex Sarr 10% (fair +912; scores on WSH's first shot 10%); 2nd-chance pick AJ Dybantsa 9% (fair +1061; after a miss 14%)
+- ORL @ DET 7:30: tip ORL 61% (Wendell Carter Jr. vs Jalen Duren); ORL scores first 52%
+  - ORL: 1st-shot pick Desmond Bane 13% (fair +684; scores on ORL's first shot 12%); 2nd-chance pick Wendell Carter Jr. 12% (fair +733; after a miss 14%)
+  - DET: 1st-shot pick Jalen Duren 15% (fair +559; scores on DET's first shot 13%); 2nd-chance pick Daniss Jenkins 7% (fair +1264; after a miss 10%)
 - LAC @ TOR 7:30: tip TOR 52% (Brook Lopez vs Jakob Poeltl); LAC scores first 45%
-  - TOR: 1st-shot pick Collin Murray-Boyles 15% (fair +566; scores on TOR's first shot 15%); 2nd-chance pick Jakob Poeltl 13% (fair +686; after a miss 13%)
-  - LAC: 1st-shot pick Darius Garland 9% (fair +958; scores on LAC's first shot 10%); 2nd-chance pick Aaron Gordon 9% (fair +1018; after a miss 13%)
+  - TOR: 1st-shot pick Collin Murray-Boyles 15% (fair +561; scores on TOR's first shot 15%); 2nd-chance pick Jakob Poeltl 13% (fair +679; after a miss 13%)
+  - LAC: 1st-shot pick Brandon Ingram 10% (fair +885; scores on LAC's first shot 10%); 2nd-chance pick Aaron Gordon 9% (fair +975; after a miss 14%)
 - PHI @ MIL 8:00: tip MIL 51% (Joel Embiid vs Kel'el Ware); PHI scores first 53%
   - MIL: 1st-shot pick Ryan Rollins 10% (fair +869; scores on MIL's first shot 11%); 2nd-chance pick Kel'el Ware 14% (fair +611; after a miss 19%)
   - PHI: 1st-shot pick Jaylen Brown 12% (fair +703; scores on PHI's first shot 12%); 2nd-chance pick Joel Embiid 12% (fair +745; after a miss 14%)
-- DAL @ HOU 8:30: tip HOU 56% (Daniel Gafford vs Alperen Sengun); DAL scores first 47%
-  - HOU: 1st-shot pick Alperen Sengun 17% (fair +499; scores on HOU's first shot 13%); 2nd-chance pick Kevin Durant 12% (fair +707; after a miss 12%)
-  - DAL: 1st-shot pick Cooper Flagg 14% (fair +620; scores on DAL's first shot 15%); 2nd-chance pick Daniel Gafford 11% (fair +836; after a miss 12%)
-- BOS @ UTAH 9:30: tip BOS 50% (Neemias Queta vs Jaren Jackson Jr.); BOS scores first 52%
-  - BOS: 1st-shot pick Paul George 15% (fair +552; scores on BOS's first shot 15%); 2nd-chance pick Neemias Queta 10% (fair +950; after a miss 13%)
-  - UTAH: 1st-shot pick Jaren Jackson Jr. 15% (fair +559; scores on UTAH's first shot 13%); 2nd-chance pick Lauri Markkanen 13% (fair +689; after a miss 16%)
+- DAL @ HOU 8:30: tip HOU 51% (Morez Johnson Jr. vs Alperen Sengun); DAL scores first 46%
+  - HOU: 1st-shot pick Alperen Sengun 17% (fair +493; scores on HOU's first shot 13%); 2nd-chance pick Kevin Durant 13% (fair +689; after a miss 12%)
+  - DAL: 1st-shot pick Morez Johnson Jr. 12% (fair +724; scores on DAL's first shot 10%); 2nd-chance pick Santi Aldama 9% (fair +993; after a miss 13%)
+- BOS @ UTAH 9:30: tip BOS 50% (Neemias Queta vs Jaren Jackson Jr.); BOS scores first 50%
+  - BOS: 1st-shot pick Paul George 16% (fair +509; scores on BOS's first shot 16%); 2nd-chance pick Neemias Queta 10% (fair +876; after a miss 14%)
+  - UTAH: 1st-shot pick Jaren Jackson Jr. 15% (fair +553; scores on UTAH's first shot 14%); 2nd-chance pick Lauri Markkanen 12% (fair +706; after a miss 14%)
 
 ## First basket method
 
 Dunk/layup includes tip-ins and putbacks; 2pt jumper includes floaters and hooks (book rules vary). First points counts free throws; first basket is the first made FG (FanDuel). Sample: 1235 games 25-26, 506 games 26-27.
 
-- SA @ WSH 5:00: first points Dunk/layup 36% (+176), 2pt jumper 24% (+309), 3-pointer 28% (+261), Free throw 12% (+758); first basket Dunk/layup 42% (+138), 2pt jumper 28% (+263), 3-pointer 30% (+228)
-- ORL @ DET 7:30: first points Dunk/layup 39% (+160), 2pt jumper 24% (+310), 3-pointer 24% (+316), Free throw 13% (+667); first basket Dunk/layup 43% (+131), 2pt jumper 27% (+266), 3-pointer 29% (+240)
-- LAC @ TOR 7:30: first points Dunk/layup 38% (+164), 2pt jumper 30% (+237), 3-pointer 23% (+344), Free throw 10% (+915); first basket Dunk/layup 41% (+142), 2pt jumper 32% (+215), 3-pointer 27% (+272)
+- SA @ WSH 5:00: first points Dunk/layup 36% (+177), 2pt jumper 24% (+308), 3-pointer 28% (+261), Free throw 12% (+758); first basket Dunk/layup 42% (+139), 2pt jumper 28% (+262), 3-pointer 30% (+228)
+- ORL @ DET 7:30: first points Dunk/layup 38% (+160), 2pt jumper 24% (+308), 3-pointer 24% (+315), Free throw 13% (+673); first basket Dunk/layup 43% (+132), 2pt jumper 27% (+265), 3-pointer 29% (+240)
+- LAC @ TOR 7:30: first points Dunk/layup 38% (+164), 2pt jumper 30% (+237), 3-pointer 23% (+343), Free throw 10% (+919); first basket Dunk/layup 41% (+142), 2pt jumper 32% (+215), 3-pointer 27% (+272)
 - PHI @ MIL 8:00: first points Dunk/layup 36% (+176), 2pt jumper 22% (+357), 3-pointer 29% (+240), Free throw 12% (+706); first basket Dunk/layup 43% (+133), 2pt jumper 24% (+314), 3-pointer 33% (+203)
-- DAL @ HOU 8:30: first points Dunk/layup 35% (+187), 2pt jumper 29% (+239), 3-pointer 27% (+274), Free throw 9% (+1026); first basket Dunk/layup 40% (+152), 2pt jumper 32% (+208), 3-pointer 28% (+260)
-- BOS @ UTAH 9:30: first points Dunk/layup 27% (+272), 2pt jumper 30% (+231), 3-pointer 34% (+194), Free throw 9% (+1019); first basket Dunk/layup 28% (+255), 2pt jumper 33% (+201), 3-pointer 39% (+159)
+- DAL @ HOU 8:30: first points Dunk/layup 35% (+187), 2pt jumper 30% (+239), 3-pointer 27% (+275), Free throw 9% (+1029); first basket Dunk/layup 40% (+152), 2pt jumper 33% (+207), 3-pointer 28% (+260)
+- BOS @ UTAH 9:30: first points Dunk/layup 27% (+271), 2pt jumper 30% (+231), 3-pointer 34% (+195), Free throw 9% (+1021); first basket Dunk/layup 28% (+255), 2pt jumper 33% (+201), 3-pointer 39% (+159)
 
 Best player + method (fair price; bet only if the book pays more):
 
-- **Victor Wembanyama first basket: Dunk/layup** (SA @ WSH 5:00). Est 14.3% (fair +597) = FB 25% x 58% if he scores first; his first-FG sample 60, made FGs 1692
-- **Collin Murray-Boyles first basket: Dunk/layup** (TOR vs LAC 7:30). Est 10.3% (fair +870) = FB 15% x 69% if he scores first; his first-FG sample 25, made FGs 537
-- **Jaren Jackson Jr. first basket: 2pt jumper** (UTAH vs BOS 9:30). Est 8.6% (fair +1057) = FB 15% x 57% if he scores first; his first-FG sample 22, made FGs 510
-- **Daniel Gafford first basket: Dunk/layup** (DAL @ HOU 8:30). Est 8.5% (fair +1083) = FB 11% x 79% if he scores first; his first-FG sample 35, made FGs 594
+- **Victor Wembanyama first basket: Dunk/layup** (SA @ WSH 5:00). Est 15.0% (fair +567) = FB 26% x 58% if he scores first; his first-FG sample 60, made FGs 1692
+- **Jalen Duren first basket: Dunk/layup** (DET vs ORL 7:30). Est 12.7% (fair +688) = FB 15% x 84% if he scores first; his first-FG sample 21, made FGs 577
+- **Collin Murray-Boyles first basket: Dunk/layup** (TOR vs LAC 7:30). Est 10.4% (fair +863) = FB 15% x 69% if he scores first; his first-FG sample 25, made FGs 537
+- **Jaren Jackson Jr. first basket: 2pt jumper** (UTAH vs BOS 9:30). Est 8.7% (fair +1047) = FB 15% x 57% if he scores first; his first-FG sample 22, made FGs 510
 - **Kel'el Ware first basket: Dunk/layup** (MIL vs PHI 8:00). Est 8.3% (fair +1108) = FB 14% x 59% if he scores first; his first-FG sample 22, made FGs 863
-- **Alperen Sengun first basket: Dunk/layup** (HOU vs DAL 8:30). Est 8.0% (fair +1143) = FB 17% x 48% if he scores first; his first-FG sample 38, made FGs 1363
-- **Kevin Durant first basket: 2pt jumper** (HOU vs DAL 8:30). Est 8.0% (fair +1149) = FB 12% x 65% if he scores first; his first-FG sample 48, made FGs 1393
-- **Paul Reed first basket: Dunk/layup** (DET vs ORL 7:30). Est 8.0% (fair +1152) = FB 14% x 58% if he scores first; his first-FG sample 11, made FGs 566
+- **Kevin Durant first basket: 2pt jumper** (HOU vs DAL 8:30). Est 8.2% (fair +1122) = FB 13% x 65% if he scores first; his first-FG sample 48, made FGs 1393
+- **Alperen Sengun first basket: Dunk/layup** (HOU vs DAL 8:30). Est 8.1% (fair +1132) = FB 17% x 48% if he scores first; his first-FG sample 38, made FGs 1363
+- **Morez Johnson Jr. first basket: Dunk/layup** (DAL @ HOU 8:30). Est 8.1% (fair +1138) = FB 12% x 67% if he scores first; his first-FG sample 0, made FGs 267
 
 ## StarTool check (side by side, no blend)
 
@@ -73,11 +73,11 @@ Best player + method (fair price; bet only if the book pays more):
 ## Tip-off
 
 - SA @ WSH 5:00 ET: Victor Wembanyama vs Alex Sarr; away wins tip 74%, away scores first 62%; raw tip 89% (before the 12/13 calibration)
-- ORL @ DET 7:30 ET: Wendell Carter Jr. vs Paul Reed; away wins tip 62%, away scores first 53%; raw tip 72% (before the 12/13 calibration)
+- ORL @ DET 7:30 ET: Wendell Carter Jr. vs Jalen Duren; away wins tip 61%, away scores first 52%; raw tip 71% (before the 12/13 calibration)
 - LAC @ TOR 7:30 ET: Brook Lopez vs Jakob Poeltl; away wins tip 48%, away scores first 45%; raw tip 47% (before the 12/13 calibration)
 - PHI @ MIL 8:00 ET: Joel Embiid vs Kel'el Ware; away wins tip 49%, away scores first 53%; raw tip 47% (before the 12/13 calibration)
-- DAL @ HOU 8:30 ET: Daniel Gafford vs Alperen Sengun; away wins tip 44%, away scores first 47%; raw tip 38% (before the 12/13 calibration)
-- BOS @ UTAH 9:30 ET: Neemias Queta vs Jaren Jackson Jr.; away wins tip 50%, away scores first 52%; raw tip 51% (before the 12/13 calibration)
+- DAL @ HOU 8:30 ET: Morez Johnson Jr. vs Alperen Sengun; away wins tip 49%, away scores first 46%; raw tip 48% (before the 12/13 calibration)
+- BOS @ UTAH 9:30 ET: Neemias Queta vs Jaren Jackson Jr.; away wins tip 50%, away scores first 50%; raw tip 51% (before the 12/13 calibration)
 
 <!-- parlays:begin -->
 ## Parlays 2027-01-01 (2-3 legs, $0.10 to $0.20)

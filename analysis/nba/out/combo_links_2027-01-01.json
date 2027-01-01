@@ -1,0 +1,839 @@
+[
+ {
+  "group": "main",
+  "section": "2-leg",
+  "legs": [
+   "Victor Wembanyama",
+   "Desmond Bane"
+  ],
+  "games": [
+   "SA@WSH",
+   "ORL@DET"
+  ],
+  "p": 0.0331755,
+  "fair": "+2914",
+  "take": "+3517",
+  "fd_legs": [
+   "+300",
+   "+500"
+  ],
+  "fd_product": "+2300",
+  "vs_take": "SHORT",
+  "link": "https://www.gambly.com/deeplink/odds/2/31892731483,31891598502/_,_?utm_campaign=timwilliams",
+  "status": "full_support"
+ },
+ {
+  "group": "main",
+  "section": "2-leg",
+  "legs": [
+   "Victor Wembanyama",
+   "Wendell Carter Jr."
+  ],
+  "games": [
+   "SA@WSH",
+   "ORL@DET"
+  ],
+  "p": 0.031250019999999996,
+  "fair": "+3100",
+  "take": "+3740",
+  "fd_legs": [
+   "+300",
+   "+750"
+  ],
+  "fd_product": "+3300",
+  "vs_take": "SHORT",
+  "link": "https://www.gambly.com/deeplink/odds/2/31892731483,31891598503/_,_?utm_campaign=timwilliams",
+  "status": "full_support"
+ },
+ {
+  "group": "main",
+  "section": "2-leg",
+  "legs": [
+   "Devin Vassell",
+   "Desmond Bane"
+  ],
+  "games": [
+   "SA@WSH",
+   "ORL@DET"
+  ],
+  "p": 0.016014,
+  "fair": "+6145",
+  "take": "+7393",
+  "fd_legs": [
+   "+600",
+   "+500"
+  ],
+  "fd_product": "+4100",
+  "vs_take": "SHORT",
+  "link": "https://www.gambly.com/deeplink/odds/2/31892731475,31891598502/_,_?utm_campaign=timwilliams",
+  "status": "full_support"
+ },
+ {
+  "group": "main",
+  "section": "2-leg",
+  "legs": [
+   "Devin Vassell",
+   "Wendell Carter Jr."
+  ],
+  "games": [
+   "SA@WSH",
+   "ORL@DET"
+  ],
+  "p": 0.015084559999999999,
+  "fair": "+6529",
+  "take": "+7855",
+  "fd_legs": [
+   "+600",
+   "+750"
+  ],
+  "fd_product": "+5850",
+  "vs_take": "SHORT",
+  "link": "https://www.gambly.com/deeplink/odds/2/31892731475,31891598503/_,_?utm_campaign=timwilliams",
+  "status": "full_support"
+ },
+ {
+  "group": "main",
+  "section": "3-leg",
+  "legs": [
+   "Victor Wembanyama",
+   "Desmond Bane",
+   "Alperen Sengun"
+  ],
+  "games": [
+   "SA@WSH",
+   "ORL@DET",
+   "DAL@HOU"
+  ],
+  "p": 0.0055933892999999995,
+  "fair": "+17778",
+  "take": "+21354",
+  "fd_legs": [
+   "+300",
+   "+500",
+   "+430"
+  ],
+  "fd_product": "+12620",
+  "vs_take": "SHORT",
+  "link": "https://www.gambly.com/deeplink/odds/2/31892731483,31891598502,31855124151/_,_,_?utm_campaign=timwilliams",
+  "status": "full_support"
+ },
+ {
+  "group": "main",
+  "section": "3-leg",
+  "legs": [
+   "Victor Wembanyama",
+   "Wendell Carter Jr.",
+   "Alperen Sengun"
+  ],
+  "games": [
+   "SA@WSH",
+   "ORL@DET",
+   "DAL@HOU"
+  ],
+  "p": 0.0052687533719999995,
+  "fair": "+18880",
+  "take": "+22676",
+  "fd_legs": [
+   "+300",
+   "+750",
+   "+430"
+  ],
+  "fd_product": "+17920",
+  "vs_take": "SHORT",
+  "link": "https://www.gambly.com/deeplink/odds/2/31892731483,31891598503,31855124151/_,_,_?utm_campaign=timwilliams",
+  "status": "full_support"
+ },
+ {
+  "group": "main",
+  "section": "3-leg",
+  "legs": [
+   "Victor Wembanyama",
+   "Desmond Bane",
+   "Kevin Durant"
+  ],
+  "games": [
+   "SA@WSH",
+   "ORL@DET",
+   "DAL@HOU"
+  ],
+  "p": 0.00420333585,
+  "fair": "+23691",
+  "take": "+28449",
+  "fd_legs": [
+   "+300",
+   "+500",
+   "+600"
+  ],
+  "fd_product": "+16700",
+  "vs_take": "SHORT",
+  "link": "https://www.gambly.com/deeplink/odds/2/31892731483,31891598502,31855124152/_,_,_?utm_campaign=timwilliams",
+  "status": "full_support"
+ },
+ {
+  "group": "main",
+  "section": "3-leg",
+  "legs": [
+   "Devin Vassell",
+   "Desmond Bane",
+   "Alperen Sengun"
+  ],
+  "games": [
+   "SA@WSH",
+   "ORL@DET",
+   "DAL@HOU"
+  ],
+  "p": 0.0026999604,
+  "fair": "+36938",
+  "take": "+44345",
+  "fd_legs": [
+   "+600",
+   "+500",
+   "+430"
+  ],
+  "fd_product": "+22160",
+  "vs_take": "SHORT",
+  "link": "https://www.gambly.com/deeplink/odds/2/31892731475,31891598502,31855124151/_,_,_?utm_campaign=timwilliams",
+  "status": "full_support"
+ },
+ {
+  "group": "main",
+  "section": "4-leg",
+  "legs": [
+   "Victor Wembanyama",
+   "Desmond Bane",
+   "Alperen Sengun",
+   "Paul George"
+  ],
+  "games": [
+   "SA@WSH",
+   "ORL@DET",
+   "DAL@HOU",
+   "BOS@UTAH"
+  ],
+  "p": 0.00091843452306,
+  "fair": "+108781",
+  "take": "+130557",
+  "fd_legs": [
+   "+300",
+   "+500",
+   "+430",
+   "+600"
+  ],
+  "fd_product": "+88940",
+  "vs_take": "SHORT",
+  "link": "https://www.gambly.com/deeplink/odds/2/31892731483,31891598502,31855124151,31862612859/_,_,_,_?utm_campaign=timwilliams",
+  "status": "full_support"
+ },
+ {
+  "group": "main",
+  "section": "4-leg",
+  "legs": [
+   "Victor Wembanyama",
+   "Wendell Carter Jr.",
+   "Alperen Sengun",
+   "Paul George"
+  ],
+  "games": [
+   "SA@WSH",
+   "ORL@DET",
+   "DAL@HOU",
+   "BOS@UTAH"
+  ],
+  "p": 0.0008651293036823999,
+  "fair": "+115490",
+  "take": "+138608",
+  "fd_legs": [
+   "+300",
+   "+750",
+   "+430",
+   "+600"
+  ],
+  "fd_product": "+126040",
+  "vs_take": "SHORT",
+  "link": "https://www.gambly.com/deeplink/odds/2/31892731483,31891598503,31855124151,31862612859/_,_,_,_?utm_campaign=timwilliams",
+  "status": "full_support"
+ },
+ {
+  "group": "main",
+  "section": "4-leg",
+  "legs": [
+   "Victor Wembanyama",
+   "Desmond Bane",
+   "Kevin Durant",
+   "Paul George"
+  ],
+  "games": [
+   "SA@WSH",
+   "ORL@DET",
+   "DAL@HOU",
+   "BOS@UTAH"
+  ],
+  "p": 0.00069018774657,
+  "fair": "+144788",
+  "take": "+173766",
+  "fd_legs": [
+   "+300",
+   "+500",
+   "+600",
+   "+600"
+  ],
+  "fd_product": "+117500",
+  "vs_take": "SHORT",
+  "link": "https://www.gambly.com/deeplink/odds/2/31892731483,31891598502,31855124152,31862612859/_,_,_,_?utm_campaign=timwilliams",
+  "status": "full_support"
+ },
+ {
+  "group": "main",
+  "section": "4-leg",
+  "legs": [
+   "Victor Wembanyama",
+   "Desmond Bane",
+   "Alperen Sengun",
+   "Neemias Queta"
+  ],
+  "games": [
+   "SA@WSH",
+   "ORL@DET",
+   "DAL@HOU",
+   "BOS@UTAH"
+  ],
+  "p": 0.0005733224032499999,
+  "fair": "+174322",
+  "take": "+209206",
+  "fd_legs": [
+   "+300",
+   "+500",
+   "+430",
+   "+700"
+  ],
+  "fd_product": "+101660",
+  "vs_take": "SHORT",
+  "link": "https://www.gambly.com/deeplink/odds/2/31892731483,31891598502,31855124151,31862612864/_,_,_,_?utm_campaign=timwilliams",
+  "status": "full_support"
+ },
+ {
+  "group": "main",
+  "section": "4-leg",
+  "legs": [
+   "Devin Vassell",
+   "Desmond Bane",
+   "Alperen Sengun",
+   "Paul George"
+  ],
+  "games": [
+   "SA@WSH",
+   "ORL@DET",
+   "DAL@HOU",
+   "BOS@UTAH"
+  ],
+  "p": 0.00044333349768000004,
+  "fair": "+225464",
+  "take": "+270577",
+  "fd_legs": [
+   "+600",
+   "+500",
+   "+430",
+   "+600"
+  ],
+  "fd_product": "+155720",
+  "vs_take": "SHORT",
+  "link": "https://www.gambly.com/deeplink/odds/2/31892731475,31891598502,31855124151,31862612859/_,_,_,_?utm_campaign=timwilliams",
+  "status": "full_support"
+ },
+ {
+  "group": "tip60",
+  "section": "Tip 60%+ test: 2-leg",
+  "legs": [
+   "Victor Wembanyama",
+   "Desmond Bane"
+  ],
+  "games": [
+   "SA@WSH",
+   "ORL@DET"
+  ],
+  "p": 0.0331755,
+  "fair": "+2914",
+  "take": "+3517",
+  "fd_legs": [
+   "+300",
+   "+500"
+  ],
+  "fd_product": "+2300",
+  "vs_take": "SHORT",
+  "link": "https://www.gambly.com/deeplink/odds/2/31892731483,31891598502/_,_?utm_campaign=timwilliams",
+  "status": "full_support"
+ },
+ {
+  "group": "tip60",
+  "section": "Tip 60%+ test: 2-leg",
+  "legs": [
+   "Victor Wembanyama",
+   "Wendell Carter Jr."
+  ],
+  "games": [
+   "SA@WSH",
+   "ORL@DET"
+  ],
+  "p": 0.031250019999999996,
+  "fair": "+3100",
+  "take": "+3740",
+  "fd_legs": [
+   "+300",
+   "+750"
+  ],
+  "fd_product": "+3300",
+  "vs_take": "SHORT",
+  "link": "https://www.gambly.com/deeplink/odds/2/31892731483,31891598503/_,_?utm_campaign=timwilliams",
+  "status": "full_support"
+ },
+ {
+  "group": "tip60",
+  "section": "Tip 60%+ test: 2-leg",
+  "legs": [
+   "Devin Vassell",
+   "Desmond Bane"
+  ],
+  "games": [
+   "SA@WSH",
+   "ORL@DET"
+  ],
+  "p": 0.016014,
+  "fair": "+6145",
+  "take": "+7393",
+  "fd_legs": [
+   "+600",
+   "+500"
+  ],
+  "fd_product": "+4100",
+  "vs_take": "SHORT",
+  "link": "https://www.gambly.com/deeplink/odds/2/31892731475,31891598502/_,_?utm_campaign=timwilliams",
+  "status": "full_support"
+ },
+ {
+  "group": "tip60",
+  "section": "Tip 60%+ test: 2-leg",
+  "legs": [
+   "Devin Vassell",
+   "Wendell Carter Jr."
+  ],
+  "games": [
+   "SA@WSH",
+   "ORL@DET"
+  ],
+  "p": 0.015084559999999999,
+  "fair": "+6529",
+  "take": "+7855",
+  "fd_legs": [
+   "+600",
+   "+750"
+  ],
+  "fd_product": "+5850",
+  "vs_take": "SHORT",
+  "link": "https://www.gambly.com/deeplink/odds/2/31892731475,31891598503/_,_?utm_campaign=timwilliams",
+  "status": "full_support"
+ },
+ {
+  "group": "lowtip",
+  "section": "Lower-tip test: 2-leg",
+  "legs": [
+   "Alperen Sengun",
+   "Paul George"
+  ],
+  "games": [
+   "DAL@HOU",
+   "BOS@UTAH"
+  ],
+  "p": 0.027684120000000003,
+  "fair": "+3512",
+  "take": "+4235",
+  "fd_legs": [
+   "+430",
+   "+600"
+  ],
+  "fd_product": "+3610",
+  "vs_take": "SHORT",
+  "link": "https://www.gambly.com/deeplink/odds/2/31855124151,31862612859/_,_?utm_campaign=timwilliams",
+  "status": "full_support"
+ },
+ {
+  "group": "lowtip",
+  "section": "Lower-tip test: 2-leg",
+  "legs": [
+   "Alperen Sengun",
+   "Collin Murray-Boyles"
+  ],
+  "games": [
+   "DAL@HOU",
+   "LAC@TOR"
+  ],
+  "p": 0.02552604,
+  "fair": "+3818",
+  "take": "+4601",
+  "fd_legs": [
+   "+430",
+   "+600"
+  ],
+  "fd_product": "+3610",
+  "vs_take": "SHORT",
+  "link": "https://www.gambly.com/deeplink/odds/2/31855124151,31895180536/_,_?utm_campaign=timwilliams",
+  "status": "full_support"
+ },
+ {
+  "group": "lowtip",
+  "section": "Lower-tip test: 2-leg",
+  "legs": [
+   "Paul George",
+   "Kel'el Ware"
+  ],
+  "games": [
+   "BOS@UTAH",
+   "PHI@MIL"
+  ],
+  "p": 0.02310294,
+  "fair": "+4228",
+  "take": "+5094",
+  "fd_legs": [
+   "+600",
+   "+800"
+  ],
+  "fd_product": "+6200",
+  "vs_take": "TAKE",
+  "link": "https://www.gambly.com/deeplink/odds/2/31862612859,31896926180/_,_?utm_campaign=timwilliams",
+  "status": "full_support"
+ },
+ {
+  "group": "lowtip",
+  "section": "Lower-tip test: 2-leg",
+  "legs": [
+   "Collin Murray-Boyles",
+   "Kel'el Ware"
+  ],
+  "games": [
+   "LAC@TOR",
+   "PHI@MIL"
+  ],
+  "p": 0.021301979999999998,
+  "fair": "+4594",
+  "take": "+5533",
+  "fd_legs": [
+   "+600",
+   "+800"
+  ],
+  "fd_product": "+6200",
+  "vs_take": "TAKE",
+  "link": "https://www.gambly.com/deeplink/odds/2/31895180536,31896926180/_,_?utm_campaign=timwilliams",
+  "status": "full_support"
+ },
+ {
+  "group": "lowtip",
+  "section": "Lower-tip test: 3-leg",
+  "legs": [
+   "Alperen Sengun",
+   "Paul George",
+   "Collin Murray-Boyles"
+  ],
+  "games": [
+   "DAL@HOU",
+   "BOS@UTAH",
+   "LAC@TOR"
+  ],
+  "p": 0.004191375768000001,
+  "fair": "+23759",
+  "take": "+28530",
+  "fd_legs": [
+   "+430",
+   "+600",
+   "+600"
+  ],
+  "fd_product": "+25870",
+  "vs_take": "SHORT",
+  "link": "https://www.gambly.com/deeplink/odds/2/31855124151,31862612859,31895180536/_,_,_?utm_campaign=timwilliams",
+  "status": "full_support"
+ },
+ {
+  "group": "lowtip",
+  "section": "Lower-tip test: 3-leg",
+  "legs": [
+   "Alperen Sengun",
+   "Paul George",
+   "Kel'el Ware"
+  ],
+  "games": [
+   "DAL@HOU",
+   "BOS@UTAH",
+   "PHI@MIL"
+  ],
+  "p": 0.0038951556840000003,
+  "fair": "+25573",
+  "take": "+30707",
+  "fd_legs": [
+   "+430",
+   "+600",
+   "+800"
+  ],
+  "fd_product": "+33290",
+  "vs_take": "TAKE",
+  "link": "https://www.gambly.com/deeplink/odds/2/31855124151,31862612859,31896926180/_,_,_?utm_campaign=timwilliams",
+  "status": "full_support"
+ },
+ {
+  "group": "lowtip",
+  "section": "Lower-tip test: 3-leg",
+  "legs": [
+   "Kevin Durant",
+   "Collin Murray-Boyles",
+   "Kel'el Ware"
+  ],
+  "games": [
+   "DAL@HOU",
+   "LAC@TOR",
+   "PHI@MIL"
+  ],
+  "p": 0.0026989608660000003,
+  "fair": "+36951",
+  "take": "+44362",
+  "fd_legs": [
+   "+600",
+   "+600",
+   "+800"
+  ],
+  "fd_product": "+44000",
+  "vs_take": "SHORT",
+  "link": "https://www.gambly.com/deeplink/odds/2/31855124152,31895180536,31896926180/_,_,_?utm_campaign=timwilliams",
+  "status": "full_support"
+ },
+ {
+  "group": "lowtip",
+  "section": "Lower-tip test: 3-leg",
+  "legs": [
+   "Kevin Durant",
+   "Jakob Poeltl",
+   "Ryan Rollins"
+  ],
+  "games": [
+   "DAL@HOU",
+   "LAC@TOR",
+   "PHI@MIL"
+  ],
+  "p": 0.001677578952,
+  "fair": "+59510",
+  "take": "+71432",
+  "fd_legs": [
+   "+600",
+   "+750",
+   ""
+  ],
+  "fd_product": "",
+  "vs_take": "",
+  "link": "",
+  "status": "missing legs: Ryan Rollins"
+ },
+ {
+  "group": "lowtip",
+  "section": "Lower-tip test: 4-leg",
+  "legs": [
+   "Alperen Sengun",
+   "Paul George",
+   "Collin Murray-Boyles",
+   "Kel'el Ware"
+  ],
+  "games": [
+   "DAL@HOU",
+   "BOS@UTAH",
+   "LAC@TOR",
+   "PHI@MIL"
+  ],
+  "p": 0.0005897265705576001,
+  "fair": "+169470",
+  "take": "+203384",
+  "fd_legs": [
+   "+430",
+   "+600",
+   "+600",
+   "+800"
+  ],
+  "fd_product": "+233630",
+  "vs_take": "TAKE",
+  "link": "https://www.gambly.com/deeplink/odds/2/31855124151,31862612859,31895180536,31896926180/_,_,_,_?utm_campaign=timwilliams",
+  "status": "full_support"
+ },
+ {
+  "group": "lowtip",
+  "section": "Lower-tip test: 4-leg",
+  "legs": [
+   "Alperen Sengun",
+   "Paul George",
+   "Jakob Poeltl",
+   "Kel'el Ware"
+  ],
+  "games": [
+   "DAL@HOU",
+   "BOS@UTAH",
+   "LAC@TOR",
+   "PHI@MIL"
+  ],
+  "p": 0.0004997484742572001,
+  "fair": "+200001",
+  "take": "+240021",
+  "fd_legs": [
+   "+430",
+   "+600",
+   "+750",
+   "+800"
+  ],
+  "fd_product": "+283715",
+  "vs_take": "TAKE",
+  "link": "https://www.gambly.com/deeplink/odds/2/31855124151,31862612859,31895180551,31896926180/_,_,_,_?utm_campaign=timwilliams",
+  "status": "full_support"
+ },
+ {
+  "group": "lowtip",
+  "section": "Lower-tip test: 4-leg",
+  "legs": [
+   "Kevin Durant",
+   "Neemias Queta",
+   "Collin Murray-Boyles",
+   "Ryan Rollins"
+  ],
+  "games": [
+   "DAL@HOU",
+   "BOS@UTAH",
+   "LAC@TOR",
+   "PHI@MIL"
+  ],
+  "p": 0.00020291121564000003,
+  "fair": "+492726",
+  "take": "+591292",
+  "fd_legs": [
+   "+600",
+   "+700",
+   "+600",
+   ""
+  ],
+  "fd_product": "",
+  "vs_take": "",
+  "link": "",
+  "status": "missing legs: Ryan Rollins"
+ },
+ {
+  "group": "lowtip",
+  "section": "Lower-tip test: 4-leg",
+  "legs": [
+   "Kevin Durant",
+   "Neemias Queta",
+   "Jakob Poeltl",
+   "Ryan Rollins"
+  ],
+  "games": [
+   "DAL@HOU",
+   "BOS@UTAH",
+   "LAC@TOR",
+   "PHI@MIL"
+  ],
+  "p": 0.00017195184258,
+  "fair": "+581458",
+  "take": "+697770",
+  "fd_legs": [
+   "+600",
+   "+700",
+   "+750",
+   ""
+  ],
+  "fd_product": "",
+  "vs_take": "",
+  "link": "",
+  "status": "missing legs: Ryan Rollins"
+ },
+ {
+  "group": "tip65mix",
+  "section": "Tip 65 mix test: 2-leg (65%+ tip leg + other game #1 at 16%+)",
+  "legs": [
+   "Victor Wembanyama",
+   "Alperen Sengun"
+  ],
+  "games": [
+   "SA@WSH",
+   "DAL@HOU"
+  ],
+  "p": 0.04386972,
+  "fair": "+2179",
+  "take": "+2635",
+  "fd_legs": [
+   "+300",
+   "+430"
+  ],
+  "fd_product": "+2020",
+  "vs_take": "SHORT",
+  "link": "https://www.gambly.com/deeplink/odds/2/31892731483,31855124151/_,_?utm_campaign=timwilliams",
+  "status": "full_support"
+ },
+ {
+  "group": "tip65mix",
+  "section": "Tip 65 mix test: 2-leg (65%+ tip leg + other game #1 at 16%+)",
+  "legs": [
+   "Victor Wembanyama",
+   "Paul George"
+  ],
+  "games": [
+   "SA@WSH",
+   "BOS@UTAH"
+  ],
+  "p": 0.04272484,
+  "fair": "+2241",
+  "take": "+2709",
+  "fd_legs": [
+   "+300",
+   "+600"
+  ],
+  "fd_product": "+2700",
+  "vs_take": "SHORT",
+  "link": "https://www.gambly.com/deeplink/odds/2/31892731483,31862612859/_,_?utm_campaign=timwilliams",
+  "status": "full_support"
+ },
+ {
+  "group": "tip65mix",
+  "section": "Tip 65 mix test: 2-leg (65%+ tip leg + other game #1 at 16%+)",
+  "legs": [
+   "Devin Vassell",
+   "Alperen Sengun"
+  ],
+  "games": [
+   "SA@WSH",
+   "DAL@HOU"
+  ],
+  "p": 0.02117616,
+  "fair": "+4622",
+  "take": "+5567",
+  "fd_legs": [
+   "+600",
+   "+430"
+  ],
+  "fd_product": "+3610",
+  "vs_take": "SHORT",
+  "link": "https://www.gambly.com/deeplink/odds/2/31892731475,31855124151/_,_?utm_campaign=timwilliams",
+  "status": "full_support"
+ },
+ {
+  "group": "tip65mix",
+  "section": "Tip 65 mix test: 2-leg (65%+ tip leg + other game #1 at 16%+)",
+  "legs": [
+   "Devin Vassell",
+   "Paul George"
+  ],
+  "games": [
+   "SA@WSH",
+   "BOS@UTAH"
+  ],
+  "p": 0.02062352,
+  "fair": "+4749",
+  "take": "+5719",
+  "fd_legs": [
+   "+600",
+   "+600"
+  ],
+  "fd_product": "+4800",
+  "vs_take": "SHORT",
+  "link": "https://www.gambly.com/deeplink/odds/2/31892731475,31862612859/_,_?utm_campaign=timwilliams",
+  "status": "full_support"
+ }
+]
