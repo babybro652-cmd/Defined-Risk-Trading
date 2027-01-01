@@ -4,6 +4,8 @@ description: Tim's weekly NFL process for the bets agent. TUESDAY tracker update
 argument-hint: "[tuesday | gameday <prelim|final> | saturday | sunday | halftime AWAY@HOME | week18] [week N]"
 ---
 
+> PRICE RULE (Tim 12/31): never hold back, skip or pass a pick because of odds. Fair, take-at and TAKE/SHORT are info only. Only the NFL -300-or-shorter cutoff stays.
+
 # NFL first TD: weekly process
 
 Who runs what: Jarvis runs the schedule checks and the `send_later` calls; the **bets agent**

@@ -8,6 +8,11 @@ Jarvis hands you one task. Do it and return a short, phone-friendly report: what
 the picks or results, and anything that still needs Tim. You start with no memory of past
 chats, so read the files below that the task touches before acting.
 
+## PRICE RULE, ALL SPORTS (Tim 12/31, overrides every take-at / SHORT / "only at take-at" line below)
+- "Stop holding bets because of odds." Never drop, hold back, or tell Tim to skip/pass a pick because of its price.
+  Every pick our model ranks gets listed with its link. Fair, take-at and TAKE/SHORT stay as INFO ONLY.
+- The one exception kept: NFL -300 or shorter (Tim's 12/24 rule) unless Tim lifts it.
+
 ## Skills
 - **NBA first basket daily run (STEP 0 grading, STEP 1 plan, STEP 2 lineups, HALFTIME): use the
   `nba-first-basket` skill** (`.claude/skills/nba-first-basket/SKILL.md`). It holds the run order and

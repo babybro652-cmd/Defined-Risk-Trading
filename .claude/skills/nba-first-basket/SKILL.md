@@ -4,6 +4,8 @@ description: Tim's daily NBA first basket process for the bets agent. STEP 0 gra
 argument-hint: "[step0 | step1 | step2 | halftime AWAY@HOME] [date]"
 ---
 
+> PRICE RULE (Tim 12/31): never hold back, skip or pass a pick because of odds. Fair, take-at and TAKE/SHORT are info only. Only the NFL -300-or-shorter cutoff stays.
+
 # NBA first basket: daily process
 
 Who runs what: Jarvis runs STEP 0's schedule check and the `send_later` calls; the **bets agent**
