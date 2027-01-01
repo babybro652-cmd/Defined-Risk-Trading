@@ -158,3 +158,5 @@ NBA total $46 (23 bets; budget $20/day; Tim's choice). FD balance after: $9.41.
 - CBB 12/31: not placed (plan only). Model picks 1-9 incl conditionals (JMU -2.5 W 96-93; MARQ +2.5, Elon -5.5, BELL -4.5, EIU +4.5, EIU ML, USI +8.5, APP -8.5, KENN +1.5, KENN ML L). Graded in cbb_track.
 - Underdog Champions pick 3: Dejounte Murray 3PM U1.5 DID NOT PLAY (illness, ESPN). Pick should void; streak stays 2 of 2 (JJJ + Sheppard, ~575x). Tim: check the app for a new pick 3 (deadline Jan 10 12:52 AM).
 - Lesson: the money came from straights on our #2 picks (Burries, Mobley, Bane, Giannis); 60+ parlays returned $3.42 because one shared leg (LAL, SA, MIN) sank each whole group.
+- Stakes confirmed 1/1 (Tim): Groups A, B, C were 10 cents a slip. A 12 slips $1.20, C 8 slips $0.80, B 8 slips (2 already counted in the 3 PM 10-cent list) adds 6 x $0.10 = $0.60. All lost. Extra -$2.60.
+- **12/31 NBA day net FINAL: -$6.98** (known -$4.38 + groups -$2.60).
