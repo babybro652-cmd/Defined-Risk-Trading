@@ -13,6 +13,9 @@ Background: memory/plans/jarvis-upgrade/README.md and research/ai-company/connec
 7. Turn on Claude's own auto-notes on the mini PC, saved into the repo? A:
 8. Do you want to browse the brain on your phone (Obsidian Sync, about $4-5/mo), or just ask Atlas? A:
 
+9. Saving processes and procedures (Tim 1/1): when Atlas figures out how to do something (a new routine, a fix, a step-by-step), it saves it as a skill or SOP so it never re-learns it. OK for Atlas to write new SOPs on its own and tell you after, or show you each one first? A:
+10. Which processes should be written down first? (Examples: trade post, morning brief, betting picks, PIT tracker, TradeSyncer, Legionz job checklist.) A:
+
 ## 2. The executive assistant (answers messages for you)
 9. Which accounts can it reply on: DRT IG/FB/TikTok, personal TikTok, PL, Propa Pit, Legionz, email support@? A:
 10. Replies only from approved FAQs, everything else comes to you. Still right? A:
