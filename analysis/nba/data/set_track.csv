@@ -1,8 +1,8 @@
 date,set,legs,combos,stake_each,total_stake,model_p_any_hit,status,hits,returned,net,notes
-2027-01-01,Early,2,12,0.50,6.00,0.231,planned,,,,"SA x ORL/DET x LAC/TOR pools; STEP 2 4:35 PM: pools unchanged, final #1-12; Poeltl Q (if out, swap Brook Lopez)"
-2027-01-01,Early,3,8,0.50,4.00,0.030,planned,,,,"STEP 2 4:35 PM: pools unchanged, final #13-20; Poeltl Q (if out, swap Brook Lopez)"
+2027-01-01,Early,2,12,0.50,6.00,0.231,planned,,,,"SA x ORL/DET x LAC/TOR pools; STEP 2 4:35 PM: pools unchanged, final #1-12; 5:30 PM Poeltl OUT: #10, 12 -> Brook Lopez; Spurs #1-8 placed, #9-12 leftover"
+2027-01-01,Early,3,8,0.50,4.00,0.030,planned,,,,"STEP 2 4:35 PM: pools unchanged, final #13-20; all Spurs, placed with Poeltl in #14, 16, 18, 20 (Poeltl OUT 5:30 PM)"
 2027-01-01,Late,2,12,0.50,6.00,0.207,planned,,,,"PHI/MIL x DAL/HOU x BOS/UTAH pools; STEP 2 4:35 PM: pools unchanged, final #21-32"
 2027-01-01,Late,3,8,0.50,4.00,0.025,dropped,,,,Tim 1/1: dropped (weakest)
-2027-01-01,Combo,2,12,0.50,6.00,0.251,planned,,,,"SA x DAL/HOU; ORL/DET x BOS/UTAH; LAC/TOR x PHI/MIL; STEP 2 4:35 PM: pools unchanged, final #33-44; Poeltl Q (if out, swap Brook Lopez)"
-2027-01-01,Combo,3A,8,0.50,4.00,0.031,planned,,,,"SA x LAC/TOR x DAL/HOU; STEP 2 4:35 PM: pools unchanged, final #45-52; Poeltl Q (if out, swap Brook Lopez)"
+2027-01-01,Combo,2,12,0.50,6.00,0.251,planned,,,,"SA x DAL/HOU; ORL/DET x BOS/UTAH; LAC/TOR x PHI/MIL; STEP 2 4:35 PM: pools unchanged, final #33-44; 5:30 PM Poeltl OUT: #43, 44 -> Brook Lopez; #33-36 placed, #37-44 leftover"
+2027-01-01,Combo,3A,8,0.50,4.00,0.031,planned,,,,"SA x LAC/TOR x DAL/HOU; STEP 2 4:35 PM: pools unchanged, final #45-52; all Spurs, placed with Poeltl in #47, 48, 51, 52 (Poeltl OUT 5:30 PM)"
 2027-01-01,Combo,3B,8,0.50,4.00,0.024,dropped,,,,Tim 1/1: dropped (weakest)

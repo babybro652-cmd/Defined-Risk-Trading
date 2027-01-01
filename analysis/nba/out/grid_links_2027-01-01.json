@@ -158,36 +158,41 @@
    "Jalen Duren",
    "Collin Murray-Boyles"
   ],
-  "p": 0.02297,
-  "fair": "+4254",
-  "take": "+5125",
+  "p": 0.02506,
+  "fair": "+3890",
+  "take": "+4688",
   "fd_legs": [
    "+600",
    "+600"
   ],
   "fd_product": "+4800",
-  "vs_take": "SHORT",
+  "vs_take": "TAKE",
   "link": "https://www.gambly.com/deeplink/odds/2/31891784798,31895180536/_,_?utm_campaign=timwilliams",
-  "status": "full_support"
+  "status": "full_support",
+  "fd_note": "LAC/TOR FB market SUSPENDED on FD at 5:30 PM (Poeltl news); price = last posted",
+  "relinked": "2027-01-01 5:30 PM"
  },
  {
   "n": 10,
   "set": "Early 2-legs",
   "legs": [
    "Jalen Duren",
-   "Jakob Poeltl"
+   "Brook Lopez"
   ],
-  "p": 0.01946,
-  "fair": "+5038",
-  "take": "+6066",
+  "p": 0.01819,
+  "fair": "+5398",
+  "take": "+6497",
   "fd_legs": [
    "+600",
-   "+700"
+   "+750"
   ],
-  "fd_product": "+5500",
+  "fd_product": "+5850",
   "vs_take": "SHORT",
-  "link": "https://www.gambly.com/deeplink/odds/2/31891784798,31895180551/_,_?utm_campaign=timwilliams",
-  "status": "full_support"
+  "link": "https://www.gambly.com/deeplink/odds/2/31891784798,31895180555/_,_?utm_campaign=timwilliams",
+  "status": "full_support",
+  "changed": "Poeltl OUT (1/1 5:30 PM) -> Brook Lopez",
+  "fd_note": "LAC/TOR FB market SUSPENDED on FD at 5:30 PM (Poeltl news); price = last posted",
+  "relinked": "2027-01-01 5:30 PM"
  },
  {
   "n": 11,
@@ -196,9 +201,9 @@
    "Desmond Bane",
    "Collin Murray-Boyles"
   ],
-  "p": 0.0193,
-  "fair": "+5080",
-  "take": "+6116",
+  "p": 0.02106,
+  "fair": "+4648",
+  "take": "+5597",
   "fd_legs": [
    "+500",
    "+600"
@@ -206,26 +211,31 @@
   "fd_product": "+4100",
   "vs_take": "SHORT",
   "link": "https://www.gambly.com/deeplink/odds/2/31891598502,31895180536/_,_?utm_campaign=timwilliams",
-  "status": "full_support"
+  "status": "full_support",
+  "fd_note": "LAC/TOR FB market SUSPENDED on FD at 5:30 PM (Poeltl news); price = last posted",
+  "relinked": "2027-01-01 5:30 PM"
  },
  {
   "n": 12,
   "set": "Early 2-legs",
   "legs": [
    "Desmond Bane",
-   "Jakob Poeltl"
+   "Brook Lopez"
   ],
-  "p": 0.01636,
-  "fair": "+6013",
-  "take": "+7236",
+  "p": 0.01529,
+  "fair": "+6441",
+  "take": "+7750",
   "fd_legs": [
    "+500",
-   "+700"
+   "+750"
   ],
-  "fd_product": "+4700",
+  "fd_product": "+5000",
   "vs_take": "SHORT",
-  "link": "https://www.gambly.com/deeplink/odds/2/31891598502,31895180551/_,_?utm_campaign=timwilliams",
-  "status": "full_support"
+  "link": "https://www.gambly.com/deeplink/odds/2/31891598502,31895180555/_,_?utm_campaign=timwilliams",
+  "status": "full_support",
+  "changed": "Poeltl OUT (1/1 5:30 PM) -> Brook Lopez",
+  "fd_note": "LAC/TOR FB market SUSPENDED on FD at 5:30 PM (Poeltl news); price = last posted",
+  "relinked": "2027-01-01 5:30 PM"
  },
  {
   "n": 13,
@@ -412,7 +422,8 @@
   "fd_product": "+4670",
   "vs_take": "SHORT",
   "link": "https://www.gambly.com/deeplink/odds/2/31896926180,31855124151/_,_?utm_campaign=timwilliams",
-  "status": "full_support"
+  "status": "full_support",
+  "relinked": "2027-01-01 5:30 PM"
  },
  {
   "n": 22,
@@ -431,7 +442,8 @@
   "fd_product": "+6200",
   "vs_take": "SHORT",
   "link": "https://www.gambly.com/deeplink/odds/2/31896926180,31855124152/_,_?utm_campaign=timwilliams",
-  "status": "full_support"
+  "status": "full_support",
+  "relinked": "2027-01-01 5:30 PM"
  },
  {
   "n": 23,
@@ -444,13 +456,14 @@
   "fair": "+4660",
   "take": "+5612",
   "fd_legs": [
-   "+550",
+   "+600",
    "+430"
   ],
-  "fd_product": "+3345",
+  "fd_product": "+3610",
   "vs_take": "SHORT",
   "link": "https://www.gambly.com/deeplink/odds/2/31896926176,31855124151/_,_?utm_campaign=timwilliams",
-  "status": "full_support"
+  "status": "full_support",
+  "relinked": "2027-01-01 5:30 PM"
  },
  {
   "n": 24,
@@ -463,13 +476,14 @@
   "fair": "+6234",
   "take": "+7501",
   "fd_legs": [
-   "+550",
+   "+600",
    "+600"
   ],
-  "fd_product": "+4450",
+  "fd_product": "+4800",
   "vs_take": "SHORT",
   "link": "https://www.gambly.com/deeplink/odds/2/31896926176,31855124152/_,_?utm_campaign=timwilliams",
-  "status": "full_support"
+  "status": "full_support",
+  "relinked": "2027-01-01 5:30 PM"
  },
  {
   "n": 25,
@@ -483,12 +497,13 @@
   "take": "+5094",
   "fd_legs": [
    "+800",
-   "+600"
+   "+550"
   ],
-  "fd_product": "+6200",
+  "fd_product": "+5750",
   "vs_take": "TAKE",
   "link": "https://www.gambly.com/deeplink/odds/2/31896926180,31862612859/_,_?utm_campaign=timwilliams",
-  "status": "full_support"
+  "status": "full_support",
+  "relinked": "2027-01-01 5:30 PM"
  },
  {
   "n": 26,
@@ -502,12 +517,13 @@
   "take": "+5471",
   "fd_legs": [
    "+800",
-   "+600"
+   "+650"
   ],
-  "fd_product": "+6200",
+  "fd_product": "+6650",
   "vs_take": "TAKE",
   "link": "https://www.gambly.com/deeplink/odds/2/31896926180,31862612862/_,_?utm_campaign=timwilliams",
-  "status": "full_support"
+  "status": "full_support",
+  "relinked": "2027-01-01 5:30 PM"
  },
  {
   "n": 27,
@@ -520,13 +536,14 @@
   "fair": "+4788",
   "take": "+5765",
   "fd_legs": [
-   "+550",
-   "+600"
+   "+600",
+   "+550"
   ],
   "fd_product": "+4450",
   "vs_take": "SHORT",
   "link": "https://www.gambly.com/deeplink/odds/2/31896926176,31862612859/_,_?utm_campaign=timwilliams",
-  "status": "full_support"
+  "status": "full_support",
+  "relinked": "2027-01-01 5:30 PM"
  },
  {
   "n": 28,
@@ -539,13 +556,14 @@
   "fair": "+5142",
   "take": "+6191",
   "fd_legs": [
-   "+550",
-   "+600"
+   "+600",
+   "+650"
   ],
-  "fd_product": "+4450",
+  "fd_product": "+5150",
   "vs_take": "SHORT",
   "link": "https://www.gambly.com/deeplink/odds/2/31896926176,31862612862/_,_?utm_campaign=timwilliams",
-  "status": "full_support"
+  "status": "full_support",
+  "relinked": "2027-01-01 5:30 PM"
  },
  {
   "n": 29,
@@ -559,12 +577,13 @@
   "take": "+4235",
   "fd_legs": [
    "+430",
-   "+600"
+   "+550"
   ],
-  "fd_product": "+3610",
+  "fd_product": "+3345",
   "vs_take": "SHORT",
   "link": "https://www.gambly.com/deeplink/odds/2/31855124151,31862612859/_,_?utm_campaign=timwilliams",
-  "status": "full_support"
+  "status": "full_support",
+  "relinked": "2027-01-01 5:30 PM"
  },
  {
   "n": 30,
@@ -578,12 +597,13 @@
   "take": "+4549",
   "fd_legs": [
    "+430",
-   "+600"
+   "+650"
   ],
-  "fd_product": "+3610",
+  "fd_product": "+3875",
   "vs_take": "SHORT",
   "link": "https://www.gambly.com/deeplink/odds/2/31855124151,31862612862/_,_?utm_campaign=timwilliams",
-  "status": "full_support"
+  "status": "full_support",
+  "relinked": "2027-01-01 5:30 PM"
  },
  {
   "n": 31,
@@ -597,12 +617,13 @@
   "take": "+5668",
   "fd_legs": [
    "+600",
-   "+600"
+   "+550"
   ],
-  "fd_product": "+4800",
+  "fd_product": "+4450",
   "vs_take": "SHORT",
   "link": "https://www.gambly.com/deeplink/odds/2/31855124152,31862612859/_,_?utm_campaign=timwilliams",
-  "status": "full_support"
+  "status": "full_support",
+  "relinked": "2027-01-01 5:30 PM"
  },
  {
   "n": 32,
@@ -616,12 +637,13 @@
   "take": "+6086",
   "fd_legs": [
    "+600",
-   "+600"
+   "+650"
   ],
-  "fd_product": "+4800",
+  "fd_product": "+5150",
   "vs_take": "SHORT",
   "link": "https://www.gambly.com/deeplink/odds/2/31855124152,31862612862/_,_?utm_campaign=timwilliams",
-  "status": "full_support"
+  "status": "full_support",
+  "relinked": "2027-01-01 5:30 PM"
  },
  {
   "n": 33,
@@ -711,12 +733,13 @@
   "take": "+4718",
   "fd_legs": [
    "+600",
-   "+600"
+   "+550"
   ],
-  "fd_product": "+4800",
-  "vs_take": "TAKE",
+  "fd_product": "+4450",
+  "vs_take": "SHORT",
   "link": "https://www.gambly.com/deeplink/odds/2/31891784798,31862612859/_,_?utm_campaign=timwilliams",
-  "status": "full_support"
+  "status": "full_support",
+  "relinked": "2027-01-01 5:30 PM"
  },
  {
   "n": 38,
@@ -730,12 +753,13 @@
   "take": "+5067",
   "fd_legs": [
    "+600",
-   "+600"
+   "+650"
   ],
-  "fd_product": "+4800",
-  "vs_take": "SHORT",
+  "fd_product": "+5150",
+  "vs_take": "TAKE",
   "link": "https://www.gambly.com/deeplink/odds/2/31891784798,31862612862/_,_?utm_campaign=timwilliams",
-  "status": "full_support"
+  "status": "full_support",
+  "relinked": "2027-01-01 5:30 PM"
  },
  {
   "n": 39,
@@ -749,12 +773,13 @@
   "take": "+5632",
   "fd_legs": [
    "+500",
-   "+600"
+   "+550"
   ],
-  "fd_product": "+4100",
+  "fd_product": "+3800",
   "vs_take": "SHORT",
   "link": "https://www.gambly.com/deeplink/odds/2/31891598502,31862612859/_,_?utm_campaign=timwilliams",
-  "status": "full_support"
+  "status": "full_support",
+  "relinked": "2027-01-01 5:30 PM"
  },
  {
   "n": 40,
@@ -768,12 +793,13 @@
   "take": "+6047",
   "fd_legs": [
    "+500",
-   "+600"
+   "+650"
   ],
-  "fd_product": "+4100",
+  "fd_product": "+4400",
   "vs_take": "SHORT",
   "link": "https://www.gambly.com/deeplink/odds/2/31891598502,31862612862/_,_?utm_campaign=timwilliams",
-  "status": "full_support"
+  "status": "full_support",
+  "relinked": "2027-01-01 5:30 PM"
  },
  {
   "n": 41,
@@ -782,9 +808,9 @@
    "Collin Murray-Boyles",
    "Kel'el Ware"
   ],
-  "p": 0.0213,
-  "fair": "+4594",
-  "take": "+5533",
+  "p": 0.02324,
+  "fair": "+4202",
+  "take": "+5063",
   "fd_legs": [
    "+600",
    "+800"
@@ -792,7 +818,9 @@
   "fd_product": "+6200",
   "vs_take": "TAKE",
   "link": "https://www.gambly.com/deeplink/odds/2/31895180536,31896926180/_,_?utm_campaign=timwilliams",
-  "status": "full_support"
+  "status": "full_support",
+  "fd_note": "LAC/TOR FB market SUSPENDED on FD at 5:30 PM (Poeltl news); price = last posted",
+  "relinked": "2027-01-01 5:30 PM"
  },
  {
   "n": 42,
@@ -801,55 +829,63 @@
    "Collin Murray-Boyles",
    "Jaylen Brown"
   ],
-  "p": 0.01886,
-  "fair": "+5201",
-  "take": "+6261",
+  "p": 0.02058,
+  "fair": "+4758",
+  "take": "+5730",
   "fd_legs": [
    "+600",
-   "+550"
+   "+600"
   ],
-  "fd_product": "+4450",
+  "fd_product": "+4800",
   "vs_take": "SHORT",
   "link": "https://www.gambly.com/deeplink/odds/2/31895180536,31896926176/_,_?utm_campaign=timwilliams",
-  "status": "full_support"
+  "status": "full_support",
+  "fd_note": "LAC/TOR FB market SUSPENDED on FD at 5:30 PM (Poeltl news); price = last posted",
+  "relinked": "2027-01-01 5:30 PM"
  },
  {
   "n": 43,
   "set": "Combo 2-legs",
   "legs": [
-   "Jakob Poeltl",
+   "Brook Lopez",
    "Kel'el Ware"
   ],
-  "p": 0.01805,
-  "fair": "+5440",
-  "take": "+6548",
+  "p": 0.01687,
+  "fair": "+5828",
+  "take": "+7013",
   "fd_legs": [
-   "+700",
+   "+750",
    "+800"
   ],
-  "fd_product": "+7100",
+  "fd_product": "+7550",
   "vs_take": "TAKE",
-  "link": "https://www.gambly.com/deeplink/odds/2/31895180551,31896926180/_,_?utm_campaign=timwilliams",
-  "status": "full_support"
+  "link": "https://www.gambly.com/deeplink/odds/2/31895180555,31896926180/_,_?utm_campaign=timwilliams",
+  "status": "full_support",
+  "changed": "Poeltl OUT (1/1 5:30 PM) -> Brook Lopez",
+  "fd_note": "LAC/TOR FB market SUSPENDED on FD at 5:30 PM (Poeltl news); price = last posted",
+  "relinked": "2027-01-01 5:30 PM"
  },
  {
   "n": 44,
   "set": "Combo 2-legs",
   "legs": [
-   "Jakob Poeltl",
+   "Brook Lopez",
    "Jaylen Brown"
   ],
-  "p": 0.01599,
-  "fair": "+6155",
-  "take": "+7406",
+  "p": 0.01494,
+  "fair": "+6594",
+  "take": "+7932",
   "fd_legs": [
-   "+700",
-   "+550"
+   "+750",
+   "+600"
   ],
-  "fd_product": "+5100",
+  "fd_product": "+5850",
   "vs_take": "SHORT",
-  "link": "https://www.gambly.com/deeplink/odds/2/31895180551,31896926176/_,_?utm_campaign=timwilliams",
-  "status": "full_support"
+  "link": "https://www.gambly.com/deeplink/odds/2/31895180555,31896926176/_,_?utm_campaign=timwilliams",
+  "status": "full_support",
+  "changed": "Poeltl OUT (1/1 5:30 PM) -> Brook Lopez",
+  "fd_note": "LAC/TOR FB market SUSPENDED on FD at 5:30 PM (Poeltl news); price = last posted",
+  "relinked": "2027-01-01 5:30 PM"
  },
  {
   "n": 45,
