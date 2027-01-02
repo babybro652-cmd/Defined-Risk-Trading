@@ -13,6 +13,8 @@ Who runs what: Jarvis runs STEP 0's schedule check and the `send_later` calls; t
 (model, refresh, lessons log) and `analysis/odds/README.md` (odds feed). This skill is the run order.
 If a rule here and bets.md ever disagree, bets.md wins; fix this file.
 
+**TIP-TEAM LIVE LOG (Tim 1/1/27):** at STEP 2 (final build), add one row per game to `analysis/nba/data/tipteam_live_log.csv`: tip favorite, model tip %, projected jumpers, the model's chance the tip favorite's TEAM scores first, play-list yes/no. STEP 0 fills actual tip winner and first-scoring team (ESPN). After ~300 games where the tip favorite is 60%+ (about 5 months, around June), rerun analysis/nba/fb_tipteam_bump_test.py on this live log and report to Tim.
+
 **SET TRACKING (Tim 1/1/27):** every parlay set Tim plays (Early, Late, Combo; 2-legs and 3-legs, plus any named group) gets one row per set per day in `analysis/nba/data/set_track.csv` (combos, stake, model chance any hits, status planned/placed/dropped). STEP 0 grades each set the next morning (hits, returned, net) and, after 10+ days, reports which set type does best.
 
 ## Rules (read every run)
