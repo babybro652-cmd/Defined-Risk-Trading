@@ -53,8 +53,19 @@ date,sport,model,game,market,pick,line,rank,inputs,model_p,fair,take_at,book_pri
 2026-12-19,NCAAF,cfb_td,Texas Tech @ Miami,Anytime TD,J'Koby Williams anytime TD,,,TD 11 of 13; TTU implied 27.5,0.6000,-150,-125,-130,,Pick,L,0 TD,-1.00,live
 2026-12-19,NCAAF,cfb_td,Texas Tech @ Miami,Anytime TD,Javian Mallory anytime TD,,,"TD 7 of 13; MIA implied 35; carries 4,4 last 2",0.4200,+138,+166,200,0.50,Pick,L,0 TD,-1.00,live
 2026-12-19,NCAAF,cfb_td,Texas Tech @ Miami,Anytime TD,Mark Fletcher Jr. anytime TD,,,"15 TD, 9 of 13; MIA implied 35",0.6600,-194,-162,-230,,Pick,W,1-yd rush TD,0.43,live
-2026-12-26,NCAAF,cfb_td,Illinois @ North Carolina,Anytime TD,Benjamin Hall anytime TD,,,"TD 5 of 11, 3 of last 4; 7-10 car; UNC implied 27.5; committee x0.9",0.4300,+133,+159,195,,Pick,,,,live
-2026-12-26,NCAAF,cfb_td,James Madison @ Pittsburgh,Anytime TD,JC Evans anytime TD,,,"QB rush TD 4 of 8, 7 in last 4; JMU implied 29; QB trim x0.9",0.4800,+108,+130,-135,,Pick,,,,live
-2026-12-26,NCAAF,cfb_td,Marshall @ Central Michigan,Anytime TD,Nick Woodford anytime TD,,,TD 5 of 11; 21-25 car lead back; CMU 3rd-string QB; CMU implied 20.5,0.4000,+150,+180,-105,,Pick,,,,live
-2026-12-26,NCAAF,cfb_td,Marshall @ Central Michigan,Anytime TD,TJ Lester anytime TD,,,"TD 6 of 12; car 3,3,16 last 3; MRSH implied 24; role x0.85",0.4100,+144,+173,175,,Pick,,,,live
-2026-12-26,NCAAF,cfb_td,Virginia @ Northwestern,Anytime TD,Nicco Marchiol anytime TD,,,QB rush TD 3 straight starts; 8-23 car; NU implied 23; QB trim x0.9,0.4200,+138,+166,145,,Pick,,,,live
+2026-12-26,NCAAF,cfb_td,Illinois @ North Carolina,Anytime TD,Benjamin Hall anytime TD,,,"TD 5 of 11, 3 of last 4; 7-10 car; UNC implied 27.5; committee x0.9",0.4300,+133,+159,195,,Pick,L,0 TD (3 car),-1.00,live
+2026-12-26,NCAAF,cfb_td,James Madison @ Pittsburgh,Anytime TD,JC Evans anytime TD,,,"QB rush TD 4 of 8, 7 in last 4; JMU implied 29; QB trim x0.9",0.4800,+108,+130,-135,,Pick,W,1 rush TD,0.74,live
+2026-12-26,NCAAF,cfb_td,Marshall @ Central Michigan,Anytime TD,Nick Woodford anytime TD,,,TD 5 of 11; 21-25 car lead back; CMU 3rd-string QB; CMU implied 20.5,0.4000,+150,+180,-105,,Pick,W,1 rush TD,0.95,live
+2026-12-26,NCAAF,cfb_td,Marshall @ Central Michigan,Anytime TD,TJ Lester anytime TD,,,"TD 6 of 12; car 3,3,16 last 3; MRSH implied 24; role x0.85",0.4100,+144,+173,175,,Pick,W,3 rush TD,1.75,live
+2026-12-26,NCAAF,cfb_td,Virginia @ Northwestern,Anytime TD,Nicco Marchiol anytime TD,,,QB rush TD 3 straight starts; 8-23 car; NU implied 23; QB trim x0.9,0.4200,+138,+166,145,,Pick,L,0 TD (9 car),-1.00,live
+2027-01-02,NCAAF,cfb_spread,Iowa State @ LSU,Spread,LSU -6.5,-6.5,,"fpi=LSU 83.7%; fair_line=LSU -15.7; gap=9.2; downgraded: LSU opt-outs WR Harris, TE Green, RB Berry, DE Umanmielen, LB Weeks, LB Dottery; OC+DC gone; raw cover 72% cut to 60%",0.6000,-150,-125,-115,,Pick,,,,live
+2027-01-02,NCAAF,cfb_td,Iowa State @ LSU,Anytime TD,Aiden Flora anytime TD,,,"tracking; TD 8 of 12, 17 TD, last 4 all; ISU implied 23",0.6000,-150,-125,-290,,Pick,,,,live
+2027-01-02,NCAAF,cfb_td,Iowa State @ LSU,Anytime TD,Cameron Pettaway anytime TD,,,"WR, TD 4 of 12, 3 of last 4; ISU implied 23; LSU DBs/LBs thin; WR shrink to 25%",0.2500,+300,+360,500,,Pick,,,,live
+2027-01-02,NCAAF,cfb_td,Iowa State @ LSU,Anytime TD,Dilin Jones anytime TD,,,"TD 8 of 12, 17-23 car; Berry out (portal); LSU implied 29.5",0.6700,-203,-169,-230,,Pick,,,,live
+2027-01-02,NCAAF,cfb_td,Memphis @ Louisiana Tech,Anytime TD,Jaylin Carter anytime TD,,,"TD 9 of 12, 18 TD, 2+ TD last 4; 21-23 car; MEM implied 34; new QB; cap 72%",0.7200,-257,-214,-290,,Pick,,,,live
+2027-01-02,NCAAF,cfb_td,Oklahoma @ Wisconsin,Anytime TD,Colton Joseph anytime TD,,,"tracking; QB TD 6 of 10, 5 TD last 2; WIS implied 18.5; QB x0.9",0.4200,+138,+166,115,,Pick,,,,live
+2027-01-02,NCAAF,cfb_td,Oklahoma @ Wisconsin,Anytime TD,John Mateer anytime TD,,,"tracking; QB rush TD 3 straight, 14-19 car; OU implied 20",0.3200,+212,+255,190,,Pick,,,,live
+2027-01-02,NCAAF,cfb_td,Texas @ Wake Forest,Anytime TD,Deuce Lawrence anytime TD,,,"TD 6 of 13, 3 of last 4; Ty Clark out (lead back now); WAKE implied 23; x1.1 role",0.4800,+108,+130,100,,Pick,,,,live
+2027-01-02,NCAAF,cfb_td,Texas @ Wake Forest,Anytime TD,Gio Lopez anytime TD,,,"QB rush TD 7 of 12, 12 TD, rush TD 4 straight; WAKE implied 23; QB x0.9",0.4700,+113,+135,125,,Pick,,,,live
+2027-01-02,NCAAF,cfb_td,Texas @ Wake Forest,Anytime TD,Jack Foley anytime TD,,,"tracking; WR TD 6 of 10, 1-2 rec; WAKE implied 23",0.3000,+233,+280,290,,Pick,,,,live
+2027-01-02,NCAAF,cfb_total,Memphis @ Louisiana Tech,Total,Under 54.5,54.5,,"no totals model; season est 60.7; MEM QB Noland 1st start (Stokes portal); LT top 3 QBs in portal, freshman/4th string starts",0.5500,-122,-102,-110,,Pick,,,,live
