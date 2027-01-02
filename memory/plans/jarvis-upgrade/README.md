@@ -58,3 +58,12 @@ Do not activate any of this until Tim says to build.
 ## Connectors and apps research (1/1/27)
 - Brain (learning + memory, lead section), connectors, apps, mini PC software, starter stack ($29/mo) and Tim's decisions: `research/ai-company/connectors-apps-2027-01.md`
 - Questions for Tim: memory/plans/jarvis-upgrade/questions-for-tim.md (1/1/27, 41 questions). Tim 1/1: still do not build.
+
+## Learning loop example (Tim 1/1/27: "This is part of that learning that I want in the upgrade")
+The 1/1 NBA work is the pattern the Atlas brain should run for every business:
+1. Notice a miss (SA tip team won, missed first shot, lost first basket; all Spurs bets lost).
+2. Test the idea on real history before changing anything (fb-miss-pool-test, fb-tipteam-bump-test): fades and cross-team pairs were worse; tip-team bump under 1 SE. Verdict: no change.
+3. Save the lesson with numbers (memory/bets.md) so nobody re-tests it from scratch.
+4. Start a live log (analysis/nba/data/tipteam_live_log.csv, set_track.csv) and set a "recheck by" date (~June 2027, 300 games).
+5. Retest on the live data, then keep, change or drop the rule with Tim's OK.
+Same loop for DRT posts (views/follows), Propa Pit (sales), trades (rules vs results). Build this as the brain's standard "lesson" format.

@@ -12,3 +12,10 @@ Dated bullets. Newest first. Keep under ~150 lines.
 - Keep Your Million (Underdog, started 12/7): one pick at a time, next unlocks after that game; 20 picks within 60 days. Use our single best edge each time, split ~our chance (80/20 at 70%). Log: analysis/underdog/keep-your-million-2026-12-07.md
 - 2026-12-09 · KYM pick 1 lost on both accounts (Barner 34 rec yds on 1 catch; Charbonnet 14 vs 13.5). Both at $200K. Lesson: low-target receiving unders die on one catch; use volume lines for big splits. Pick 2 proposed: Mason O47.5 rush (acct 1), Stevenson O59.5 rush (acct 2), 60/40 each.
 - 12/9 NFL sheet push was partial to save usage: Notes, Defense, Week Shortlist (top 60). Scorers, Red Zone, Injuries tabs still show the prior push; push them on the next full run.
+
+## 1/1/27 lessons (NBA first basket misses)
+- Fading first-shot missers (Vassell type): worse in every walk-forward test (1,438 games). Don't re-test before the All-Star break.
+- Backup pairs: two from the tip team (36% one scores first) beat tip #1 + other team #1 (28%). Keep same-team pools.
+- Tip-team score-first bump: gain under 1 SE; live picks show no gap. Not adopted. Live log started (tipteam_live_log.csv); retest ~June 2027.
+- Spurs: not overrated (scored first 67% vs 59% modeled); recent cold run is variance (~7%).
+- Set tracking started 1/1 (data/set_track.csv): Early / Late / Combo, 2 and 3 legs.
