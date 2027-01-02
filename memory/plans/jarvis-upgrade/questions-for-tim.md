@@ -16,6 +16,9 @@ Background: memory/plans/jarvis-upgrade/README.md and research/ai-company/connec
 9. Saving processes and procedures (Tim 1/1): when Atlas figures out how to do something (a new routine, a fix, a step-by-step), it saves it as a skill or SOP so it never re-learns it. OK for Atlas to write new SOPs on its own and tell you after, or show you each one first? A:
 10. Which processes should be written down first? (Examples: trade post, morning brief, betting picks, PIT tracker, TradeSyncer, Legionz job checklist.) A:
 
+- Learning loop (from the 1/1 NBA work): notice a miss, test it on real history, save the lesson with numbers, start a live log with a recheck date, retest, then keep/change/drop with your OK. Use this as the standard way Atlas learns for every business (DRT posts, Propa Pit sales, trades, bets)? A:
+- For the learning loop: which rule changes can Atlas make on its own after a test passes, and which need your OK first? (Suggest: all need your OK at first.) A:
+
 ## 2. The executive assistant (answers messages for you)
 9. Which accounts can it reply on: DRT IG/FB/TikTok, personal TikTok, PL, Propa Pit, Legionz, email support@? A:
 10. Replies only from approved FAQs, everything else comes to you. Still right? A:
